@@ -1,0 +1,84 @@
+{
+  "episode_id": "DRAMA_fbed5ee0",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "shots": [
+    {
+      "shot_id": "E01-01_C01",
+      "label": "E01-01 close/Push In | 工牌特写缓缓推向陈默的手 | 出镜:C01",
+      "camera": {
+        "label": "MV_Cam_close",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "dolly_in"
+      },
+      "cut_start": 0,
+      "cut_end": 120,
+      "set": {
+        "asset": "SET_ELEVATOR"
+      },
+      "dialogue_ref": "D_S01_002"
+    },
+    {
+      "shot_id": "E01-01_C02",
+      "label": "E01-01 medium/Pan Right | 陈默抬头看向楼层显示 | 出镜:C01",
+      "camera": {
+        "label": "MV_Cam_medium",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "pan_right"
+      },
+      "cut_start": 120,
+      "cut_end": 180,
+      "set": {
+        "asset": "SET_ELEVATOR"
+      }
+    },
+    {
+      "shot_id": "E01-02_C01",
+      "label": "E01-02 wide/Static Shot | 电梯门自行打开，露出空值班室 | 出镜:C01",
+      "camera": {
+        "label": "MV_Cam_wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 180,
+      "cut_end": 270,
+      "set": {
+        "asset": "SET_ELEVATOR"
+      },
+      "dialogue_ref": "D_S02_002"
+    }
+  ]
+}

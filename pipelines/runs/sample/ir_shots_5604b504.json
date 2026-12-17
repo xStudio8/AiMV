@@ -1,0 +1,53 @@
+{
+  "episode_id": "DRAMA_fbed5ee0",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "shots": [
+    {
+      "shot_id": "SH001",
+      "label": "S01 INT. 停运电梯 - 夜",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 0,
+      "cut_end": 360
+    },
+    {
+      "shot_id": "SH002",
+      "label": "S02 INT. 走廊尽头 - 夜",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 360,
+      "cut_end": 720
+    }
+  ],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow"
+}

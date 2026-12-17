@@ -1,0 +1,61 @@
+{
+  "plan": [
+    {
+      "demand_id": null,
+      "shot_id": "SH001",
+      "text": "S01 EXT. 下山古道 - 黄昏",
+      "status": "generate",
+      "kind": "scene",
+      "candidates": []
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH002",
+      "text": "S02 INT. 荒庙 - 夜",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_Elevator_Night",
+          "path": "/Game/MV/Maps/MV_Stage_rainbow",
+          "license": "UE EULA（内置场景）",
+          "score": 2.0
+        },
+        {
+          "asset_id": "ENV_Corridor_Night",
+          "path": "/Game/MV/Maps/MV_Stage",
+          "license": "UE EULA（内置场景）",
+          "score": 2.0
+        }
+      ]
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH003",
+      "text": "S03 INT. 荒庙 - 晨",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_Elevator_Night",
+          "path": "/Game/MV/Maps/MV_Stage_rainbow",
+          "license": "UE EULA（内置场景）",
+          "score": 1.0
+        },
+        {
+          "asset_id": "ENV_Corridor_Night",
+          "path": "/Game/MV/Maps/MV_Stage",
+          "license": "UE EULA（内置场景）",
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "gap": [
+    {
+      "demand_id": null,
+      "status": "generate",
+      "text": "S01 EXT. 下山古道 - 黄昏"
+    }
+  ]
+}

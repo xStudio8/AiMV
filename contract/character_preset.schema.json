@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CharacterPreset",
+  "type": "object",
+  "required": [
+    "preset_id",
+    "version",
+    "source",
+    "base_asset",
+    "face",
+    "body",
+    "outfit",
+    "groom",
+    "materials",
+    "slots",
+    "provenance",
+    "preset_sha256"
+  ],
+  "properties": {
+    "preset_id": {"type": "string"},
+    "version": {"type": "integer"},
+    "source": {"type": "string", "enum": ["mutable", "metahuman", "cc5", "xcc"]},
+    "base_asset": {"type": "string"},
+    "face": {"type": "object"},
+    "body": {"type": "object"},
+    "outfit": {"type": "object"},
+    "groom": {"type": "array"},
+    "materials": {"type": "array"},
+    "slots": {"type": "array"},
+    "provenance": {"type": "object"},
+    "preset_sha256": {"type": "string"}
+  }
+}

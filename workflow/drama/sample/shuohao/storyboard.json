@@ -1,0 +1,41 @@
+{
+  "source": "最后一班电梯",
+  "aspectRatio": "16:9",
+  "promptLang": "zh",
+  "params": {"maxSegmentSeconds": 15, "minCutSeconds": 2, "maxCutSeconds": 5, "tolerance": 0.15},
+  "episodes": [
+    {
+      "ep": 1,
+      "segments": [
+        {
+          "id": "E01-01",
+          "sceneIndex": 1,
+          "blocking": "老周在画面左侧，背对镜头，工牌在右手",
+          "soundscape": "电梯机械声，低频嗡鸣",
+          "cuts": [
+            {"beats": [1, 2], "seconds": 4, "size": "close", "camera": "Push In",
+             "characters": ["C01"], "frame": "特写：工牌翻面", "shot": "推近至工牌特写，老周拇指擦过纸面",
+             "lens": "85mm 长焦，极浅景深", "cameraPosition": "老周 + 平视",
+             "composition": "中心构图", "eyeline": "手中工牌", "focus": "锁定工牌", "stability": "stable"},
+            {"beats": [3, 4], "seconds": 2, "size": "medium", "camera": "Pan Right",
+             "characters": ["C01"], "frame": "中景：老周抬头看向电梯", "shot": "右摇至电梯门",
+             "lens": "50mm 标准，中浅景深", "cameraPosition": "老周 + 平视侧面",
+             "composition": "三分法", "eyeline": "电梯方向", "focus": "锁定老周上半身", "stability": "stable"}
+          ]
+        },
+        {
+          "id": "E01-02",
+          "sceneIndex": 2,
+          "blocking": "老周站走廊尽头，电梯在画面右侧",
+          "soundscape": "电梯铃停顿后自动运行",
+          "cuts": [
+            {"beats": [5, 6], "seconds": 3, "size": "wide", "camera": "Static Shot",
+             "characters": ["C01"], "frame": "全景：电梯门开，无人", "shot": "固定全景，电梯门开",
+             "lens": "35mm 广角，深景深", "cameraPosition": "走廊尽头 + 平视",
+             "composition": "对称", "eyeline": "电梯", "focus": "全景锁定", "stability": "stable"}
+          ]
+        }
+      ]
+    }
+  ]
+}

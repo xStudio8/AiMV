@@ -1,0 +1,73 @@
+{
+  "episode_id": "DRAMA_07a6a559",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "shots": [
+    {
+      "shot_id": "SH001",
+      "label": "S01 EXT. 下山古道 - 黄昏",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 0,
+      "cut_end": 288
+    },
+    {
+      "shot_id": "SH002",
+      "label": "S02 INT. 荒庙 - 夜",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 288,
+      "cut_end": 576
+    },
+    {
+      "shot_id": "SH003",
+      "label": "S03 INT. 荒庙 - 晨",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 576,
+      "cut_end": 864
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "normalized",
+  "source": "最后一班电梯",
+  "title": "最后一班电梯",
+  "target_duration_seconds": 120,
+  "scenes": [
+    {
+      "scene_id": "E01_S01",
+      "slug": "INT. S01 - 夜",
+      "goal": "钩子：捡到工牌",
+      "conflict": "末班电梯里，陈默捡起一张工牌",
+      "turn": "末班电梯里，陈默捡起一张工牌",
+      "dialogues": [
+        {"id": "D_S01_002", "speaker_id": "C01", "text": "这卡三天前就锁值班室了。"}
+      ],
+      "action_lines": ["末班电梯里，陈默捡起一张工牌"],
+      "characters": ["C01"],
+      "tags": ["S01"]
+    },
+    {
+      "scene_id": "E01_S02",
+      "slug": "INT. S02 - 夜",
+      "goal": "承接悬念：电梯咳嗽声",
+      "conflict": "电梯门自行打开",
+      "turn": "电梯咳嗽声",
+      "dialogues": [
+        {"id": "D_S02_002", "speaker_id": "VO", "text": "他没进去。"}
+      ],
+      "action_lines": ["电梯门自行打开"],
+      "characters": ["C01"],
+      "tags": ["S02"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "MV_NAME": "MV_Generic",
+  "STAGE_MAP": "/Game/MV/Maps/MV_Stage",
+  "MASTER_SEQ": "/Game/UDE/MV_Generic/MV_UDE_Generic",
+  "CHAR_MESH": "/Game/Characters/MMD/LanRuo/lanruo_Apose",
+  "DANCE_ANIM": "/Game/Characters/MMD/VMD/侠客行-all_bone_anim",
+  "MUSIC": "/Game/MV/Music/彩虹节拍音频",
+  "ACTOR_LABEL": "LanRuo",
+  "SPAWN_LOC": [0.0, 0.0, 0.0],
+  "SPAWN_YAW": 0.0,
+  "FPS": 30,
+  "BPM": 128,
+  "CAMERAS": [
+    ["MV_Cam_Wide", [450.0, 0.0, 170.0]],
+    ["MV_Cam_Close", [260.0, 140.0, 165.0]],
+    ["MV_Cam_Side", [-80.0, -520.0, 175.0]],
+    ["MV_Cam_High", [600.0, -450.0, 350.0]]
+  ]
+}

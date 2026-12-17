@@ -1,0 +1,36 @@
+{
+  "episode_id": "step3_ue5",
+  "fps": 30,
+  "resolution": [1280, 720],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow",
+  "shots": [
+    {
+      "shot_id": "S002_Notify",
+      "label": "T14 实机：anim_notify 事件轨卡点（L2 事件轨）",
+      "set": {},
+      "actor": {
+        "asset": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+        "anim": "/Game/Animations/RIGIPOFreeAnims/Anims/Zombie/AS_Zombie_Walks_FWD_Loop"
+      },
+      "interactions": [
+        {
+          "frame": 45,
+          "type": "anim_notify",
+          "event": "SwingSword",
+          "payload": {"vfx": "剑气_蓝", "sfx": "剑鸣.wav"}
+        }
+      ],
+      "camera": {
+        "label": "MV_Cam_Close",
+        "loc": [708.7, 381.5, 278.9],
+        "rot": [-12.6, -151.7, 0.0],
+        "fov": 26.73,
+        "movement": "dolly_in",
+        "movement_args": {"dolly_distance": 120.0}
+      },
+      "light": {"preset": "cold"},
+      "cut_start": 0,
+      "cut_end": 90
+    }
+  ]
+}

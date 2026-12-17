@@ -1,0 +1,18 @@
+asset_id,category,path,tags,native_bpm,beats_length,loopable,duration_sec,notes
+CHAR_Fritia,character,/Game/Characters/NPR/Fritia/Fritia,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_LanRuo,character,/Game/Characters/NPR/LanRuo/lanruo_Apose,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_LanYing,character,/Game/Characters/NPR/LanYing-M2U/LanYing,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_Iva,character,/Game/Characters/NPR/iva/SK_iva,gender:female;genre:pop,,,False,0,实存资产 2026-11-26 核验
+CHAR_SourMiku_ARP,character,/Game/CC5/SourMiku_ARP/SourMiku_ARP,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_Miku_ARP,character,/Game/CC5/Miku_ARP/Miku_ARP,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_Tifa_ARP,character,/Game/CC5/Tifa_ARP/Tifa_ARP,gender:female;genre:cpop,,,False,0,实存资产 2026-11-26 核验
+CHAR_CC3_Base_Plus,character,/Game/CC5/CC3_Base_Plus/CC3_Base_Plus,gender:female;genre:pop,,,False,0,实存资产 2026-11-26 核验
+DANCE_GASP_Shared,dance,/Game/Characters/Motions/Retargeted_GASP_To_FBX,genre:pop;energy:3,120,16,True,8.0,GASP 通用适配层 1601 支 实存
+DANCE_VMD_Xiake,dance,/Game/MV/Motions/侠客行/侠客行,genre:cpop;energy:4,100,16,True,10.0,VMD 侠客行舞蹈 实存
+STAGE_MV_Stage,stage,/Game/MV/Maps/MV_Stage,genre:cpop;mood:dreamy;genre:rock;genre:pop,,,False,0,MV 主舞台 .umap 实存 含预置机位
+STAGE_MV_Stage_Block,stage,/Game/MV/Maps/MV_Stage_Block,genre:pop;mood:night,,,False,0,白膜预演地图 .umap 实存
+FX_Dust_Motes,fx,/Game/AnimationSample/Assets/VFX/Dust/NS_DustMotes_V,energy:2;mood:dreamy;section:Intro;section:Outro,,,True,8.0,Niagara 实存 AnimationSample VFX
+FX_Debris_Glass,fx,/Game/AnimationSample/Assets/VFX/Debris/NS_DebrisGlass_A,energy:5;mood:aggressive;section:Chorus;section:Drop,,,True,8.0,Niagara 实存 AnimationSample VFX
+CAM_MV_Stage_Rig,camera,/Game/MV/Maps/MV_Stage,genre:pop;mood:night,,,False,0,MV_Stage 预置 4 机位 MV_Cam_Wide/Close/Side/High 实存
+PP_MV_Stage,pp,/Game/MV/Maps/MV_Stage,mood:dreamy;mood:night,,,True,4.0,MV_Stage 后处理体积随舞台关卡提供 实存
+LIGHT_MV_Stage_Rig,light,/Game/MV/Maps/MV_Stage,mood:dreamy;mood:night;energy:3,,,True,2.0,MV_Stage 灯光 rig（cold/neutral/warm 预设经 light_presets 驱动）实存

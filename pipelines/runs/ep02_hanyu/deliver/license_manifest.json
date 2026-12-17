@@ -1,0 +1,54 @@
+{
+  "schema": "license-manifest/v1",
+  "entries": [
+    {
+      "asset_id": "ENV_HanYu_Cliff",
+      "path": "/Game/MV/Maps/L_HanYu_Cliff",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    },
+    {
+      "asset_id": "ENV_HanYu_Miao",
+      "path": "/Game/MV/Maps/L_HanYu_Miao",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    },
+    {
+      "asset_id": "ENV_HanYu_Dongfu",
+      "path": "/Game/MV/Maps/L_HanYu_Dongfu",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    },
+    {
+      "asset_id": "CHAR_ShengYan",
+      "path": "/Game/Characters/SK_JianXiu_01",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    },
+    {
+      "asset_id": "PROP_HanYuBook",
+      "path": "/Game/Props/SM_Book_Hanyu",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    },
+    {
+      "asset_id": "PROP_BrokenSword_Frag",
+      "path": "/Game/Props/SM_BrokenSword_Frag",
+      "license": "self",
+      "commercial_ok": true,
+      "source": "",
+      "attribution": ""
+    }
+  ],
+  "generated_by": "contract/delivery.py"
+}

@@ -1,0 +1,63 @@
+{
+  "episode_id": "step4_ue5",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "map": "/Game/MV/Maps/MV_Stage_Block",
+  "shots": [
+    {
+      "shot_id": "S003_Trigger",
+      "label": "T15 实机：trigger_event / physics_impulse 直驱登记（L3）",
+      "set": {},
+      "actor": {
+        "asset": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+        "anim": "/Game/Animations/RIGIPOFreeAnims/Anims/Zombie/AS_Zombie_Walks_FWD_Loop",
+        "root_motion": true
+      },
+      "interactions": [
+        {
+          "frame": 50,
+          "type": "trigger_event",
+          "target": "SKM_Manny_Simple",
+          "action": "Open"
+        },
+        {
+          "frame": 70,
+          "type": "physics_impulse",
+          "target": "Rock_03",
+          "impulse": [
+            0.0,
+            0.0,
+            500.0
+          ]
+        }
+      ],
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "orbit",
+        "movement_args": {
+          "orbit_radius": 260.0,
+          "orbit_steps": 6
+        }
+      },
+      "light": {
+        "preset": "neutral"
+      },
+      "cut_start": 0,
+      "cut_end": 90
+    }
+  ]
+}

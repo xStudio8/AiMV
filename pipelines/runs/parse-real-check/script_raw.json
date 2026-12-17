@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "raw",
+  "source": "最后一班电梯",
+  "episodes": [
+    {
+      "ep": 1,
+      "hook": "捡到工牌",
+      "cliff": "电梯咳嗽声",
+      "scenes": [
+        {
+          "sceneId": "S01",
+          "characters": ["C01"],
+          "lighting": "夜",
+          "flow": [
+            {"action": "末班电梯里，陈默捡起一张工牌"},
+            {"speaker": "C01", "line": "这卡三天前就锁值班室了。"}
+          ]
+        },
+        {
+          "sceneId": "S02",
+          "characters": ["C01"],
+          "lighting": "夜",
+          "flow": [
+            {"action": "电梯门自行打开"},
+            {"speaker": "VO", "line": "他没进去。"}
+          ]
+        }
+      ]
+    }
+  ]
+}

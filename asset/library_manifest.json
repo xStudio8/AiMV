@@ -1,0 +1,169 @@
+{
+  "_doc": "MV 库清单: 按歌曲风格动态组合 场景/舞台/灯光/特效/相机。tag 匹配规则见 tools/compose_mv_stage.py。genres/moods 命中越多分越高, energy 在 [min,max] 区间内才可选; 无命中回退 default=true 条目。\n官方模板来源（2026-11-29 盘点核实）：fx 条目引用 /Game/AnimationSample/Assets/VFX/ 下真实官方 Niagara 资产；灯光模板另可用官方 /Game/Maps/MHC_LightingPresets_*（12 个 MetaHuman 官方灯光预设关卡）；官方短片模板 /Game/AnimationSample/Episodes/02_intro_beta/（23 镜头+灯光+渲染队列）。所有资产路径以 Content/ 磁盘实际存在为准，禁止编造。",
+  "categories": {
+    "fx": [
+      {
+        "name": "Sparks2D",
+        "asset": "/Game/AnimationSample/Assets/VFX/Sparks/NS_Sparks2D_B",
+        "tags": {
+          "genres": [
+            "rock",
+            "pop"
+          ],
+          "moods": [
+            "aggressive"
+          ],
+          "energy": [
+            4,
+            5
+          ]
+        },
+        "default": false
+      },
+      {
+        "name": "Lasers",
+        "asset": "/Game/AnimationSample/Assets/VFX/Lasers/NS_Laser_A",
+        "tags": {
+          "genres": [
+            "rock",
+            "pop",
+            "ballad"
+          ],
+          "moods": [
+            "aggressive",
+            "dreamy"
+          ],
+          "energy": [
+            3,
+            5
+          ]
+        },
+        "default": false
+      },
+      {
+        "name": "Smoke",
+        "asset": "/Game/AnimationSample/Assets/VFX/Smoke/NS_Smoke_A",
+        "tags": {
+          "genres": [
+            "ballad",
+            "cpop"
+          ],
+          "moods": [
+            "dreamy",
+            "night"
+          ],
+          "energy": [
+            1,
+            3
+          ]
+        },
+        "default": false
+      },
+      {
+        "name": "DustMotes",
+        "asset": "/Game/AnimationSample/Assets/VFX/Dust/NS_DustMotes_V",
+        "tags": {
+          "genres": [
+            "ballad",
+            "cpop",
+            "pop"
+          ],
+          "moods": [
+            "dreamy",
+            "night"
+          ],
+          "energy": [
+            1,
+            2
+          ]
+        },
+        "default": true
+      },
+      {
+        "name": "Electric",
+        "asset": "/Game/AnimationSample/Assets/VFX/Electricity/NS_Electric_A",
+        "tags": {
+          "genres": [
+            "rock"
+          ],
+          "moods": [
+            "aggressive"
+          ],
+          "energy": [
+            4,
+            5
+          ]
+        },
+        "default": false
+      },
+      {
+        "name": "Steam",
+        "asset": "/Game/AnimationSample/Assets/VFX/Steam/NS_Steam_A",
+        "tags": {
+          "genres": [
+            "ballad",
+            "cpop"
+          ],
+          "moods": [
+            "dreamy",
+            "night"
+          ],
+          "energy": [
+            1,
+            3
+          ]
+        },
+        "default": false
+      }
+    ],
+    "lighting": [
+      {
+        "name": "StageColorA",
+        "level": "/Game/MV/Maps/MV_Stage_Color_A",
+        "tags": {
+          "genres": [
+            "pop",
+            "rock",
+            "ballad",
+            "cpop"
+          ],
+          "moods": [],
+          "energy": [
+            1,
+            5
+          ]
+        },
+        "default": true
+      }
+    ],
+    "scenes": [
+      {
+        "name": "MV_Stage",
+        "level": "/Game/MV/Maps/MV_Stage",
+        "tags": {
+          "genres": [],
+          "moods": [],
+          "energy": [
+            1,
+            5
+          ]
+        },
+        "default": true
+      }
+    ],
+    "cameras": [
+      {
+        "name": "MV_Cam_Wide",
+        "tags": {
+          "genres": [],
+          "moods": [],
+          "energy": [
+            1,
+            5
+          ]
+        },
+        "default": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "manifest": {
+    "schema": "license-manifest/v1",
+    "entries": [
+      {
+        "asset_id": "ENV_HanYu_Cliff",
+        "path": "/Game/MV/Maps/L_HanYu_Cliff",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      },
+      {
+        "asset_id": "ENV_HanYu_Miao",
+        "path": "/Game/MV/Maps/L_HanYu_Miao",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      },
+      {
+        "asset_id": "ENV_HanYu_Dongfu",
+        "path": "/Game/MV/Maps/L_HanYu_Dongfu",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      },
+      {
+        "asset_id": "CHAR_ShengYan",
+        "path": "/Game/Characters/SK_JianXiu_01",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      },
+      {
+        "asset_id": "PROP_HanYuBook",
+        "path": "/Game/Props/SM_Book_Hanyu",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      },
+      {
+        "asset_id": "PROP_BrokenSword_Frag",
+        "path": "/Game/Props/SM_BrokenSword_Frag",
+        "license": "self",
+        "commercial_ok": true,
+        "source": "",
+        "attribution": ""
+      }
+    ],
+    "generated_by": "contract/delivery.py"
+  },
+  "disclosure": {
+    "schema": "ai-disclosure/v1",
+    "episode_id": "DRAMA_07a6a559",
+    "label_explicit": "本作品部分或全部内容由人工智能（AI）生成或合成",
+    "label_implicit": {
+      "AIGenerated": true,
+      "AIGC_SegmentCount": 3
+    },
+    "ai_segments": [
+      {
+        "segment": "DM_SH001_scene",
+        "kind": "voice",
+        "note": "TTS 对白轨（audio-first）"
+      },
+      {
+        "segment": "DM_SH002_scene",
+        "kind": "voice",
+        "note": "TTS 对白轨（audio-first）"
+      },
+      {
+        "segment": "DM_SH003_scene",
+        "kind": "voice",
+        "note": "TTS 对白轨（audio-first）"
+      }
+    ],
+    "human_segments": [],
+    "tts_model": "TTS（017-D 接入）"
+  }
+}

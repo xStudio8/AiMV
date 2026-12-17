@@ -1,0 +1,21 @@
+{
+  "schema": "mv-standards/v1",
+  "id": "stages_standard",
+  "version": 1,
+  "title": "12 阶段状态与入口标准",
+  "checks": [
+    {"id": "stages.statuses", "label": "阶段状态枚举", "file": "ue/stages/registry.py", "expr": "STAGE_STATUSES", "equals": ["active", "thin", "planned"]},
+    {"id": "stages.s01", "label": "阶段 s01_preprod", "file": "ue/stages/registry.py", "contains": "\"id\": \"s01_preprod\""},
+    {"id": "stages.s02", "label": "阶段 s02_model", "file": "ue/stages/registry.py", "contains": "\"id\": \"s02_model\""},
+    {"id": "stages.s03", "label": "阶段 s03_rig", "file": "ue/stages/registry.py", "contains": "\"id\": \"s03_rig\""},
+    {"id": "stages.s04", "label": "阶段 s04_anim", "file": "ue/stages/registry.py", "contains": "\"id\": \"s04_anim\""},
+    {"id": "stages.s05", "label": "阶段 s05_set", "file": "ue/stages/registry.py", "contains": "\"id\": \"s05_set\""},
+    {"id": "stages.s06", "label": "阶段 s06_pcg", "file": "ue/stages/registry.py", "contains": "\"id\": \"s06_pcg\""},
+    {"id": "stages.s07", "label": "阶段 s07_fx", "file": "ue/stages/registry.py", "contains": "\"id\": \"s07_fx\""},
+    {"id": "stages.s08", "label": "阶段 s08_light", "file": "ue/stages/registry.py", "contains": "\"id\": \"s08_light\""},
+    {"id": "stages.s09", "label": "阶段 s09_camera", "file": "ue/stages/registry.py", "contains": "\"id\": \"s09_camera\""},
+    {"id": "stages.s10", "label": "阶段 s10_color", "file": "ue/stages/registry.py", "contains": "\"id\": \"s10_color\""},
+    {"id": "stages.s11", "label": "阶段 s11_render", "file": "ue/stages/registry.py", "contains": "\"id\": \"s11_render\""},
+    {"id": "stages.s12", "label": "阶段 s12_post", "file": "ue/stages/registry.py", "contains": "\"id\": \"s12_post\""}
+  ]
+}

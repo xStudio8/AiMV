@@ -1,0 +1,28 @@
+{
+  "episode_id": "step1_anim_track",
+  "fps": 30,
+  "resolution": [1280, 720],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow",
+  "shots": [
+    {
+      "shot_id": "S001_StaticAnim",
+      "label": "单角色动画轨最小闭环：静止角色 + 1 段重定向动画",
+      "set": {},
+      "actor": {
+        "asset": "/Game/MV/Characters/SK_Shinbi",
+        "anim": "/Game/MV/Characters/Motions/Retargeted_GASP/idle_3s",
+        "root_motion": false
+      },
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [0.0, 410.0, 170.0],
+        "rot": [-9.8, -90.0, 0.0],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {"preset": "neutral"},
+      "cut_start": 0,
+      "cut_end": 90
+    }
+  ]
+}

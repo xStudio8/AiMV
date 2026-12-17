@@ -1,0 +1,17 @@
+{
+  "schema": "mv-standards/v1",
+  "id": "blender_standard",
+  "version": 1,
+  "title": "Blender / MMD 官方规范标准",
+  "checks": [
+    {"id": "mmd.scale", "label": "PMX/VMD 导出比例", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.SCALE", "equals": 12.5},
+    {"id": "mmd.fps", "label": "动画帧率契约", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.FPS", "equals": 30.0},
+    {"id": "mmd.texture_mode", "label": "PMX 贴图复制模式", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.COPY_TEXTURES_MODE", "equals": "SKIP_EXISTING"},
+    {"id": "fbx.axis_forward", "label": "FBX 前轴", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.FBX_AXIS_FORWARD", "equals": "-Y"},
+    {"id": "fbx.axis_up", "label": "FBX 上轴", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.FBX_AXIS_UP", "equals": "Z"},
+    {"id": "fbx.global_scale", "label": "FBX 全局缩放", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "expr": "CONFIG.FBX_GLOBAL_SCALE", "equals": 1.0},
+    {"id": "fbx.leaf_bones", "label": "FBX 末端骨禁用", "file": "workflow/s02_model/adapters/mmd/export_mmd_from_blender.py", "contains": "add_leaf_bones=False"},
+    {"id": "dcc.fps", "label": "DCC 公共帧率", "file": "tools/dcc_blender/core.py", "expr": "FPS", "equals": 30},
+    {"id": "dcc.ctrl_prefix", "label": "控制骨/控制器命名前缀", "file": "tools/dcc_blender/core.py", "expr": "CTRL_PREFIX", "equals": ["cs_", "WGT-"]}
+  ]
+}

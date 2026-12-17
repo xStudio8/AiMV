@@ -1,0 +1,45 @@
+{
+  "MV_NAME": "彩虹节拍_Manny",
+  "STAGE_MAP": "/Game/MV/Maps/MV_Stage",
+  "MASTER_SEQ": "/Game/UDE/MV_Manny/MV_UDE_Manny",
+  "CHAR_MESH": "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+  "MUSIC": "/Game/MV/Music/彩虹节拍音频",
+  "ACTOR_LABEL": "MV_Manny_Dancer",
+  "SPAWN_LOC": [0.0, 0.0, 0.0],
+  "SPAWN_YAW": 0.0,
+  "FPS": 30,
+  "BPM": 128,
+  "BARS_PER_BLOCK": 2,
+  "DATA_DIR": "/Game/UDE/Data/Manny",
+  "RETARGETED_PATH": "/Game/UDE/Motions/Manny_Dance",
+  "SOURCE_MESH": "/Game/Animations/MorroMotion/Mannequin/Character/Mesh/SK_Mannequin",
+  "RTARGETER": "/Game/Characters/Mannequin_UE4/Rigs/RTG_UE4Manny_UE5Manny",
+  "SOURCE_ANIMS": [
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_01/Anim_High_Rhythm_Dance_01",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_01/Anim_Mid_Rhythm_Dance_01",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_01/Anim_Slow_Rhythm_Dance_01",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_01/Anim_Moonwalk_Dance_01",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_02/Anim_High_Rhythm_Dance_05",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_02/Anim_Short_Dance_01",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_02/Anim_Slow_Rhythm_Dance_03",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_03/Anim_High_Rhythm_Dance_08",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_03/Anim_Mid_Rhythm_Dance_05",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_04/Anim_High_Rhythm_Dance_11",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_04/Anim_Short_Dance_08",
+    "/Game/Animations/MorroMotion/Animations/Dance_MoCap_05/Anim_Mid_Rhythm_Dance_10"
+  ],
+  "SECTIONS_JSON": "workflow/s01_preprod/examples/sections.json",
+  "CAMERAS": {
+    "MV_Cam_Wide": [450.0, 0.0, 170.0],
+    "MV_Cam_Close": [260.0, 140.0, 165.0],
+    "MV_Cam_Side": [-80.0, -520.0, 175.0],
+    "MV_Cam_High": [600.0, -450.0, 350.0]
+  },
+  "LIGHTING": {
+    "enabled": true,
+    "key": {"loc": [350.0, -350.0, 400.0], "intensity": 8000.0, "color": [1.0, 0.95, 0.88]},
+    "rim": {"loc": [-300.0, 300.0, 350.0], "intensity": 5000.0, "color": [0.85, 0.9, 1.0]},
+    "fill": {"loc": [100.0, -450.0, 250.0], "intensity": 2000.0, "color": [1.0, 1.0, 1.0]},
+    "post_exposure": 0.5
+  }
+}

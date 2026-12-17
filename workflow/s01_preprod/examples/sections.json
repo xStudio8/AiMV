@@ -1,0 +1,16 @@
+{
+  "song": "彩虹节拍",
+  "audio": "/Game/MV/Music/彩虹节拍音频",
+  "fps": 30,
+  "bpm": 120,
+  "transition_frames": 8,
+  "sections": [
+    {"id": "Intro",      "label": "INTRO",      "start": 0.0,   "end": 15.0,   "cam": "MV_Cam_Wide",   "light": "cold",    "template": "wide"},
+    {"id": "Verse1",     "label": "VERSE 1",    "start": 15.0,  "end": 50.0,   "cam": "MV_Cam_Side",   "light": "neutral", "template": "side"},
+    {"id": "PreChorus",  "label": "PRE-CHORUS", "start": 50.0,  "end": 75.0,   "cam": "MV_Cam_Close",  "light": "warm",    "template": "close"},
+    {"id": "Chorus1",    "label": "CHORUS 1",   "start": 75.0,  "end": 110.0,  "cam": "MV_Cam_Wide",   "light": "warm",    "template": "wide"},
+    {"id": "Verse2",     "label": "VERSE 2",    "start": 110.0, "end": 145.0,  "cam": "MV_Cam_High",   "light": "neutral", "template": "high"},
+    {"id": "Chorus2",    "label": "CHORUS 2",   "start": 145.0, "end": 180.0,  "cam": "MV_Cam_Wide",   "light": "warm",    "template": "wide"},
+    {"id": "Outro",      "label": "OUTRO",      "start": 180.0, "end": 214.2,  "cam": "MV_Cam_Close",  "light": "cold",    "template": "close"}
+  ]
+}

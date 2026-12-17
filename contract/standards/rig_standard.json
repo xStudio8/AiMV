@@ -1,0 +1,15 @@
+{
+  "schema": "mv-standards/v1",
+  "id": "rig_standard",
+  "version": 1,
+  "title": "Rig 绑定与重定向规范标准",
+  "checks": [
+    {"id": "rig.manny_mesh", "label": "Manny 源网格", "file": "workflow/s04_anim/retarget/retarget_gasp_to_standard.py", "expr": "MANNY_MESH", "equals": "/Game/Characters/Mannequins/Meshes/SKM_Manny"},
+    {"id": "rig.standard_mesh", "label": "MMD 标准骨架网格", "file": "workflow/s04_anim/retarget/retarget_gasp_to_standard.py", "expr": "STD_MESH", "equals": "/Game/Characters/Rig/MMD/MMD_Standard_Mesh"},
+    {"id": "rig.gasp_root", "label": "GASP 动画根目录", "file": "workflow/s04_anim/retarget/retarget_gasp_to_standard.py", "expr": "GASP_ROOT", "equals": "/Game/Animations/GASP/Animations"},
+    {"id": "rig.target_root", "label": "重定向产物目录", "file": "workflow/s04_anim/retarget/retarget_gasp_to_standard.py", "expr": "TARGET_ROOT", "equals": "/Game/Characters/Motions/Retargeted_GASP"},
+    {"id": "rig.chain_end", "label": "重定向末端骨映射", "file": "workflow/s04_anim/retarget/retarget_gasp_to_standard.py", "expr": "CHAIN_END", "equals": {"Spine": "neck", "Head": "head", "LeftArm": "hand_l", "RightArm": "hand_r", "LeftLeg": "foot_l", "RightLeg": "foot_r"}},
+    {"id": "rig.bone_translation", "label": "MMD 骨名左右翻译", "file": "workflow/s04_anim/retarget/retarget_to_fbx_model.py", "contains": "左肩"},
+    {"id": "rig.root_bone", "label": "重定向根骨", "file": "workflow/s04_anim/retarget/retarget_to_fbx_model.py", "contains": "センター"}
+  ]
+}

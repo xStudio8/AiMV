@@ -1,0 +1,33 @@
+{
+  "schema": "ai-disclosure/v1",
+  "episode_id": "DRAMA_fbed5ee0",
+  "label_explicit": "本作品部分或全部内容由人工智能（AI）生成或合成",
+  "label_implicit": {
+    "AIGenerated": true,
+    "AIGC_SegmentCount": 4
+  },
+  "ai_segments": [
+    {
+      "segment": "DM_SH001_environment",
+      "kind": "voice",
+      "note": "TTS 对白轨（audio-first）"
+    },
+    {
+      "segment": "DM_SH002_environment",
+      "kind": "voice",
+      "note": "TTS 对白轨（audio-first）"
+    },
+    {
+      "segment": "DM_SH001_scene",
+      "kind": "voice",
+      "note": "TTS 对白轨（audio-first）"
+    },
+    {
+      "segment": "DM_SH002_scene",
+      "kind": "voice",
+      "note": "TTS 对白轨（audio-first）"
+    }
+  ],
+  "human_segments": [],
+  "tts_model": "TTS（017-D 接入）"
+}

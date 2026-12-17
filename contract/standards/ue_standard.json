@@ -1,0 +1,20 @@
+{
+  "schema": "mv-standards/v1",
+  "id": "ue_standard",
+  "version": 1,
+  "title": "UE 音乐 MV 官方规范标准",
+  "checks": [
+    {"id": "mv.pipeline", "label": "默认管线", "file": "mv_pipeline.py", "expr": "PIPELINE", "equals": "auto"},
+    {"id": "mv.fps.mmd", "label": "MMD 管线帧率", "file": "mv_pipeline.py", "expr": "CONFIG_MMD.FPS", "equals": 30},
+    {"id": "mv.fps.ue", "label": "UE 管线帧率", "file": "mv_pipeline.py", "expr": "CONFIG_UE.FPS", "equals": 30},
+    {"id": "render.fps_num", "label": "渲染帧率分子", "file": "workflow/s11_render/render_config.py", "expr": "FRAME_RATE_NUM", "equals": 30},
+    {"id": "render.fps_den", "label": "渲染帧率分母", "file": "workflow/s11_render/render_config.py", "expr": "FRAME_RATE_DEN", "equals": 1},
+    {"id": "render.format", "label": "渲染输出格式", "file": "workflow/s11_render/render_config.py", "expr": "OUTPUT_FORMAT", "equals": "mp4"},
+    {"id": "render.width", "label": "输出宽度", "file": "workflow/s11_render/render_config.py", "expr": "OUTPUT_WIDTH", "equals": 1920},
+    {"id": "render.height", "label": "输出高度", "file": "workflow/s11_render/render_config.py", "expr": "OUTPUT_HEIGHT", "equals": 1080},
+    {"id": "render.samples_spatial", "label": "MRQ 空间采样", "file": "workflow/s11_render/render_config.py", "expr": "SPATIAL_SAMPLE_COUNT", "equals": 16},
+    {"id": "render.samples_temporal", "label": "MRQ 时间采样", "file": "workflow/s11_render/render_config.py", "expr": "TEMPORAL_SAMPLE_COUNT", "equals": 8},
+    {"id": "scene.stage", "label": "正式舞台地图", "file": "contract/paths.py", "expr": "SCENES.stage", "equals": "/Game/MV/Maps/MV_Stage"},
+    {"id": "camera.names", "label": "四机位名", "file": "contract/paths.py", "expr": "CAMERA_ORDER", "equals": ["MV_Cam_Wide", "MV_Cam_Close", "MV_Cam_Side", "MV_Cam_High"]}
+  ]
+}

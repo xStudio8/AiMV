@@ -1,0 +1,286 @@
+{
+  "schema": "mv-light-presets/v1",
+  "version": 1,
+  "_doc": "MV 舞台灯光模板库。来源：MHC_LightingPresets_nonRT 六预设（Content/Maps/MHC_LightingPresets_nonRT/，Migrate 到 /Game/MV/Lighting/Presets/ 后实测回填灯位数值）。energy 区间用于按 sections.json 能量自动选型；light_tone 是旧 cold/neutral/warm 字段的兼容桥。数值为首版外推占位，编辑器开箱核对后更新。",
+  "defaults": {
+    "fallback_preset": "portrait",
+    "key_light_label": "MV_KeyLight",
+    "show_flags": {
+      "bloom": true,
+      "local_exposure": false,
+      "eye_adaptation": false
+    },
+    "exposure": {
+      "mode": "manual",
+      "ev_compensation": 0.5
+    }
+  },
+  "presets": [
+    {
+      "id": "portrait",
+      "name": "Portrait",
+      "name_cn": "肖像",
+      "source_preset": "MHC_LightingPresets_nonRT/Portrait",
+      "energy_min": 1,
+      "energy_max": 3,
+      "light_tone": [
+        "neutral",
+        "cold"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 6500,
+          "intensity": 9.0,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        },
+        "fill": {
+          "temperature": 6500,
+          "intensity": 3.0,
+          "color": [
+            220,
+            230,
+            255
+          ]
+        },
+        "rim": {
+          "temperature": 7000,
+          "intensity": 2.0,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": 0.5
+      },
+      "notes": "主歌叙事/低能量柔和单主光"
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight",
+      "name_cn": "月光",
+      "source_preset": "MHC_LightingPresets_nonRT/Moonlight",
+      "energy_min": 1,
+      "energy_max": 3,
+      "light_tone": [
+        "cold"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 8500,
+          "intensity": 10.5,
+          "color": [
+            220,
+            230,
+            255
+          ]
+        },
+        "fill": {
+          "temperature": 8500,
+          "intensity": 2.5,
+          "color": [
+            210,
+            225,
+            255
+          ]
+        },
+        "rim": {
+          "temperature": 9000,
+          "intensity": 2.5,
+          "color": [
+            230,
+            240,
+            255
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": 0.8
+      },
+      "notes": "主歌冷调/月夜留白"
+    },
+    {
+      "id": "split",
+      "name": "Split",
+      "name_cn": "分割光",
+      "source_preset": "MHC_LightingPresets_nonRT/Split",
+      "energy_min": 2,
+      "energy_max": 4,
+      "light_tone": [
+        "neutral",
+        "cold"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 6500,
+          "intensity": 10.0,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        },
+        "fill": {
+          "temperature": 6500,
+          "intensity": 1.5,
+          "color": [
+            220,
+            230,
+            255
+          ]
+        },
+        "rim": {
+          "temperature": 4000,
+          "intensity": 3.0,
+          "color": [
+            255,
+            220,
+            180
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": 0.3
+      },
+      "notes": "Bridge/明暗分割情绪段；rim 冷 key 暖双色占位"
+    },
+    {
+      "id": "fireside",
+      "name": "Fireside",
+      "name_cn": "炉火",
+      "source_preset": "MHC_LightingPresets_nonRT/Fireside",
+      "energy_min": 4,
+      "energy_max": 6,
+      "light_tone": [
+        "warm"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 3800,
+          "intensity": 10.5,
+          "color": [
+            255,
+            220,
+            180
+          ]
+        },
+        "fill": {
+          "temperature": 3800,
+          "intensity": 3.5,
+          "color": [
+            255,
+            210,
+            170
+          ]
+        },
+        "rim": {
+          "temperature": 4500,
+          "intensity": 2.0,
+          "color": [
+            255,
+            230,
+            200
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": 0.2
+      },
+      "notes": "预副歌/暖调渐强"
+    },
+    {
+      "id": "redlantern",
+      "name": "Red Lantern",
+      "name_cn": "红灯笼",
+      "source_preset": "MHC_LightingPresets_nonRT/RedLantern",
+      "energy_min": 7,
+      "energy_max": 10,
+      "light_tone": [
+        "warm"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 3000,
+          "intensity": 12.0,
+          "color": [
+            255,
+            120,
+            80
+          ]
+        },
+        "fill": {
+          "temperature": 3000,
+          "intensity": 4.0,
+          "color": [
+            255,
+            140,
+            100
+          ]
+        },
+        "rim": {
+          "temperature": 3200,
+          "intensity": 3.0,
+          "color": [
+            255,
+            160,
+            120
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": -0.5
+      },
+      "notes": "副歌/高饱和红高能量"
+    },
+    {
+      "id": "tungsten",
+      "name": "Tungsten",
+      "name_cn": "钨丝灯",
+      "source_preset": "MHC_LightingPresets_nonRT/Tungsten",
+      "energy_min": 7,
+      "energy_max": 10,
+      "light_tone": [
+        "warm"
+      ],
+      "lights": {
+        "key": {
+          "temperature": 3200,
+          "intensity": 11.5,
+          "color": [
+            255,
+            200,
+            140
+          ]
+        },
+        "fill": {
+          "temperature": 3200,
+          "intensity": 3.5,
+          "color": [
+            255,
+            190,
+            130
+          ]
+        },
+        "rim": {
+          "temperature": 4000,
+          "intensity": 2.5,
+          "color": [
+            255,
+            210,
+            160
+          ]
+        }
+      },
+      "exposure": {
+        "ev_compensation": -0.3
+      },
+      "notes": "副歌备选/冷暖对撞，与 redlantern 轮替"
+    }
+  ]
+}

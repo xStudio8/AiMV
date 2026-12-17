@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "storyboard.schema.json",
+  "title": "解析层 S-STORYBOARD 分镜切分导出",
+  "description": "五个 Skill 之一：分镜切分导出。形状严格等于 workflow/drama/shuohao_adapter.adapt_storyboard 的输入：episodes/segments/cuts。段(segment)=一次生成任务（≤15秒口径），切(cut)=段内镜头。camera 用 H3 官方词表（Static Shot/Push In/Pan Right…），由适配器的 MOVEMENT_MAP 映射到 episode.schema.camera.movement；未知词→static+WARN。seconds 累加成全局连续帧轴 cut_start/cut_end。",
+  "type": "object",
+  "required": ["schema_version", "source", "episodes"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "source": {"type": "string", "description": "与 script.json.source 一致，用于 episode_id 派生"},
+    "episodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["ep", "segments"],
+        "properties": {
+          "ep": {"type": "integer", "minimum": 1},
+          "segments": {
+            "type": "array",
+            "minItems": 1,
+            "description": "段：一次视频生成任务，建议 ≤15 秒",
+            "items": {
+              "type": "object",
+              "required": ["id", "cuts"],
+              "properties": {
+                "id": {"type": "string", "description": "段号（如 E01-01），归一为 shot_id 前缀"},
+                "sceneIndex": {"type": "integer", "minimum": 1, "description": "指向 script 场次序号"},
+                "set": {"type": "string", "description": "set_id，指向 art_style.scenes"},
+                "cuts": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": ["seconds", "size", "camera"],
+                    "properties": {
+                      "seconds": {"type": "number", "exclusiveMinimum": 0, "description": "切镜时长（秒），×fps 得帧数"},
+                      "size": {"type": "string", "enum": ["wide", "medium", "close", "extreme_close", "over_shoulder"], "description": "景别，映射相机 label MV_Cam_<size>"},
+                      "camera": {
+                        "type": "string",
+                        "description": "H3 运镜词表；映射见 shuohao_adapter.MOVEMENT_MAP",
+                        "enum": ["Static Shot", "Push In", "Pull Out", "Zoom In", "Zoom Out", "Pan Left", "Pan Right", "Truck Left", "Truck Right", "Tilt Up", "Tilt Down", "Pedestal Up", "Pedestal Down", "Arc Shot", "Tracking Shot", "POV", "Shake Slightly", "Shake Strongly"]
+                      },
+                      "beats": {"type": "array", "items": {"type": "integer"}, "description": "对应剧本节拍号"},
+                      "characters": {"type": "array", "items": {"type": "string"}, "description": "出镜 character_id"},
+                      "shot": {"type": "string", "description": "画面/关键帧文字描述，归一进 label"},
+                      "dialogue_ref": {"type": "string", "description": "台词落点：dialogues[].id，用于对齐 TTS 与口型"},
+                      "reference_images": {"type": "array", "items": {"type": "string"}, "description": "角色/场景/关键帧参考图（投产包 manifest 引用）"}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

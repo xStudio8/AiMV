@@ -1,0 +1,12 @@
+======================================================================
+GASP -> MetaHuman 重定向 | GASP_FULL=False
+[warn] 分类目录缺失: /Game/Animations/GASP/Animations/Locomotion
+[pick] Idle: 10/45
+[warn] 分类目录缺失: /Game/Animations/GASP/Animations/Dance
+[retarget][M] Idle[1/1]: anims=10
+[lane:M] ok=10 fail=0
+[retarget][F] Idle[1/1]: anims=10
+[lane:F] ok=10 fail=0
+======================================================================
+RESULT: ok=20 bad=0
+DONE

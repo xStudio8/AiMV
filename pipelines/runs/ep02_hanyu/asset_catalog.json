@@ -1,0 +1,125 @@
+{
+  "asset": [
+    {
+      "asset_id": "ENV_HanYu_Cliff",
+      "path": "/Game/MV/Maps/L_HanYu_Cliff",
+      "kind": "scene",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "cliff",
+        "dusk",
+        "outdoor",
+        "山崖",
+        "黄昏"
+      ]
+    },
+    {
+      "asset_id": "ENV_HanYu_Miao",
+      "path": "/Game/MV/Maps/L_HanYu_Miao",
+      "kind": "scene",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "temple",
+        "night",
+        "dawn",
+        "indoor",
+        "荒庙",
+        "夜"
+      ]
+    },
+    {
+      "asset_id": "ENV_HanYu_Dongfu",
+      "path": "/Game/MV/Maps/L_HanYu_Dongfu",
+      "kind": "scene",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "cave",
+        "hanyu",
+        "indoor",
+        "洞府",
+        "冰窟"
+      ]
+    },
+    {
+      "asset_id": "CHAR_ShengYan",
+      "path": "/Game/Characters/SK_JianXiu_01",
+      "kind": "character",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "sword",
+        "swordman",
+        "剑修",
+        "沈砚"
+      ]
+    },
+    {
+      "asset_id": "PROP_HanYuBook",
+      "path": "/Game/Props/SM_Book_Hanyu",
+      "kind": "prop",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "book",
+        "hanyu",
+        "寒玉册"
+      ]
+    },
+    {
+      "asset_id": "PROP_BrokenSword_Frag",
+      "path": "/Game/Props/SM_BrokenSword_Frag",
+      "kind": "prop",
+      "license": "self",
+      "commercial_ok": true,
+      "tags": [
+        "sword",
+        "fragment",
+        "断剑",
+        "碎片"
+      ]
+    }
+  ],
+  "tag": [],
+  "demand": [
+    {
+      "shot_id": "SH001",
+      "kind": "scene",
+      "text": "S01 EXT. 下山古道 - 黄昏",
+      "tags": [
+        "road",
+        "dusk",
+        "outdoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH001_scene"
+    },
+    {
+      "shot_id": "SH002",
+      "kind": "scene",
+      "text": "S02 INT. 荒庙 - 夜",
+      "tags": [
+        "temple",
+        "night",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH002_scene"
+    },
+    {
+      "shot_id": "SH003",
+      "kind": "scene",
+      "text": "S03 INT. 荒庙 - 晨",
+      "tags": [
+        "temple",
+        "dawn",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH003_scene"
+    }
+  ],
+  "lineage": []
+}

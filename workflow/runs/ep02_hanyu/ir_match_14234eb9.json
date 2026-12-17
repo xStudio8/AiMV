@@ -1,0 +1,45 @@
+{
+  "plan": [
+    {
+      "demand_id": null,
+      "shot_id": "SH001",
+      "text": "S01 EXT. 下山古道 - 黄昏",
+      "status": "generate",
+      "kind": "scene",
+      "candidates": []
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH002",
+      "text": "S02 INT. 荒庙 - 夜",
+      "status": "generate",
+      "kind": "scene",
+      "candidates": []
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH003",
+      "text": "S03 INT. 荒庙 - 晨",
+      "status": "generate",
+      "kind": "scene",
+      "candidates": []
+    }
+  ],
+  "gap": [
+    {
+      "demand_id": null,
+      "status": "generate",
+      "text": "S01 EXT. 下山古道 - 黄昏"
+    },
+    {
+      "demand_id": null,
+      "status": "generate",
+      "text": "S02 INT. 荒庙 - 夜"
+    },
+    {
+      "demand_id": null,
+      "status": "generate",
+      "text": "S03 INT. 荒庙 - 晨"
+    }
+  ]
+}

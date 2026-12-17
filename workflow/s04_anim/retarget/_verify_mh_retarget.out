@@ -1,0 +1,21 @@
+[MH-VERIFY] M_Additive_Stand_Breath.M_Additive_Stand_Breath -> tracks=354 moving=350 OK
+[MH-VERIFY] M_Neutral_Crouch_Idle_Loop.M_Neutral_Crouch_Idle_Loop -> tracks=354 moving=65 OK
+[MH-VERIFY] M_Neutral_Idle_turn_left.M_Neutral_Idle_turn_left -> tracks=354 moving=350 OK
+[MH-VERIFY] M_Neutral_Idle_turn_right.M_Neutral_Idle_turn_right -> tracks=354 moving=350 OK
+[MH-VERIFY] M_Neutral_Stand_Idle_Loop.M_Neutral_Stand_Idle_Loop -> tracks=354 moving=65 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_045_L.M_Neutral_Stand_Turn_045_L -> tracks=354 moving=351 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_045_R.M_Neutral_Stand_Turn_045_R -> tracks=354 moving=351 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_090_L.M_Neutral_Stand_Turn_090_L -> tracks=354 moving=351 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_090_R.M_Neutral_Stand_Turn_090_R -> tracks=354 moving=351 OK
+[MH-VERIFY] M_Relaxed_Stand_Idle_Loop.M_Relaxed_Stand_Idle_Loop -> tracks=354 moving=147 OK
+[MH-VERIFY] M_Additive_Stand_Breath.M_Additive_Stand_Breath -> tracks=342 moving=341 OK
+[MH-VERIFY] M_Neutral_Crouch_Idle_Loop.M_Neutral_Crouch_Idle_Loop -> tracks=342 moving=63 OK
+[MH-VERIFY] M_Neutral_Idle_turn_left.M_Neutral_Idle_turn_left -> tracks=342 moving=341 OK
+[MH-VERIFY] M_Neutral_Idle_turn_right.M_Neutral_Idle_turn_right -> tracks=342 moving=341 OK
+[MH-VERIFY] M_Neutral_Stand_Idle_Loop.M_Neutral_Stand_Idle_Loop -> tracks=342 moving=63 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_045_L.M_Neutral_Stand_Turn_045_L -> tracks=342 moving=342 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_045_R.M_Neutral_Stand_Turn_045_R -> tracks=342 moving=342 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_090_L.M_Neutral_Stand_Turn_090_L -> tracks=342 moving=342 OK
+[MH-VERIFY] M_Neutral_Stand_Turn_090_R.M_Neutral_Stand_Turn_090_R -> tracks=342 moving=342 OK
+[MH-VERIFY] M_Relaxed_Stand_Idle_Loop.M_Relaxed_Stand_Idle_Loop -> tracks=342 moving=140 OK
+[MH-VERIFY] RESULT bad=0

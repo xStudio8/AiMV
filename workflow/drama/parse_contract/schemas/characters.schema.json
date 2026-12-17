@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "characters.schema.json",
+  "title": "解析层 S-CHARACTERS 角色深度设定",
+  "description": "五个 Skill 之一：角色深度设定。character_id 为全链角色主键，与 outline.characters_plan、script.dialogues[].speaker_id、art_style.appearances 对账。arc 三阶段 desire/obstacle/price 与 contract/drama_front.validate_bible 一致（角色自测 355 项口径的来源）。",
+  "type": "object",
+  "required": ["schema_version", "title", "characters", "relationships"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "title": {"type": "string", "minLength": 1},
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["character_id", "name", "arc", "appearance", "consistency_anchors", "voice"],
+        "properties": {
+          "character_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_\\-]+$",
+            "description": "全链角色主键（如 C01 / char_shenyan）；script 的 speaker_id 必须是此值或 VO"
+          },
+          "name": {"type": "string", "minLength": 1},
+          "aliases": {"type": "array", "items": {"type": "string"}, "description": "同人异名，防角色雷同误判"},
+          "role": {"type": "string", "description": "主角/配角/反派/画外等"},
+          "arc": {
+            "type": "object",
+            "description": "弧光三阶段（对齐 drama_front.validate_bible）",
+            "required": ["desire", "obstacle", "price"],
+            "properties": {
+              "desire": {"type": "string", "minLength": 1, "description": "欲望/目标"},
+              "obstacle": {"type": "string", "minLength": 1, "description": "阻碍"},
+              "price": {"type": "string", "minLength": 1, "description": "代价"}
+            }
+          },
+          "personality_keywords": {"type": "array", "items": {"type": "string"}},
+          "appearance": {
+            "type": "object",
+            "description": "外貌与服装；不在剧情里重描时以此为准",
+            "properties": {
+              "face": {"type": "string"},
+              "hair": {"type": "string"},
+              "body": {"type": "string"},
+              "outfit": {"type": "string"},
+              "signature": {"type": "string", "description": "标志性特征"}
+            }
+          },
+          "consistency_anchors": {
+            "type": "array",
+            "minItems": 1,
+            "description": "一致性锚点：每次生成都不能丢的稳定特征（定妆照口径）",
+            "items": {"type": "string"}
+          },
+          "reference_image": {
+            "type": "string",
+            "description": "角色参考图（定妆照）路径；投产包引用"
+          },
+          "voice": {
+            "type": "object",
+            "description": "声音与表演方向；voice_clone 须与 rights.json 书面授权对账",
+            "properties": {
+              "style": {"type": "string"},
+              "timbre": {"type": "string"},
+              "emotion_hint": {"type": "string"},
+              "tts_voice_id": {"type": "string"},
+              "voice_clone": {"type": "boolean", "default": false}
+            }
+          },
+          "asset_binding": {
+            "type": "object",
+            "description": "到 IR 的资产落点（可选，未定则留空由 assembly 匹配）",
+            "properties": {
+              "skeletal_mesh": {"type": "string", "description": "/Game 路径"},
+              "skeleton": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "relation"],
+        "properties": {
+          "from": {"type": "string"},
+          "to": {"type": "string"},
+          "relation": {"type": "string"}
+        }
+      }
+    }
+  }
+}

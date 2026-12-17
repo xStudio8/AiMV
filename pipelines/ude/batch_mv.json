@@ -1,0 +1,36 @@
+{
+  "base_config": "manny_mv.json",
+  "audit": {
+    "max_duration_drift_frames": 2,
+    "known_cameras": ["MV_Cam_Wide", "MV_Cam_Close", "MV_Cam_Side", "MV_Cam_High"],
+    "note": "段落表未提供 BPM 时按 default_bpm 生成 UDE 节拍网格，属结构占位而非音乐分析结果，报告里逐首标注"
+  },
+  "default_bpm": 120,
+  "songs": [
+    {
+      "song": "最初的翅膀",
+      "music": "/Game/MV/Music/最初的翅膀音频",
+      "sections": "workflow/s01_preprod/examples/最初的翅膀.json",
+      "bpm": null
+    },
+    {
+      "song": "秦王破阵歌",
+      "music": "/Game/MV/Music/秦王破阵歌音频",
+      "sections": "workflow/s01_preprod/examples/秦王破阵歌.json",
+      "bpm": null
+    },
+    {
+      "song": "青云之恋",
+      "music": "/Game/MV/Music/青云之恋音频",
+      "sections": "workflow/s01_preprod/examples/青云之恋.json",
+      "bpm": null
+    }
+  ],
+  "excluded": [
+    {
+      "song": "最初的声音",
+      "music": "/Game/MV/Music/最初的声音音频",
+      "reason": "静态体检：缺 sections.json 段落表，且工程内无离线音乐结构分析结果；不编造段落结构，故不纳入批量生成"
+    }
+  ]
+}

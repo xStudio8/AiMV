@@ -1,0 +1,121 @@
+{
+  "asset": [
+    {
+      "asset_id": "ENV_Elevator_Night",
+      "path": "/Game/MV/Maps/MV_Stage_rainbow",
+      "kind": "scene",
+      "license": "UE EULA（内置场景）",
+      "commercial_ok": true,
+      "tags": [
+        "elevator",
+        "night",
+        "indoor",
+        "电梯",
+        "夜"
+      ]
+    },
+    {
+      "asset_id": "ENV_Corridor_Night",
+      "path": "/Game/MV/Maps/MV_Stage",
+      "kind": "scene",
+      "license": "UE EULA（内置场景）",
+      "commercial_ok": true,
+      "tags": [
+        "corridor",
+        "night",
+        "indoor",
+        "走廊",
+        "夜"
+      ]
+    },
+    {
+      "asset_id": "CHR_Manny_Guard",
+      "path": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+      "kind": "character",
+      "license": "Fab 标准许可",
+      "commercial_ok": true,
+      "tags": [
+        "guard",
+        "male",
+        "mannequin"
+      ]
+    },
+    {
+      "asset_id": "PRP_Badge_Prop",
+      "path": "/Game/AIMV/Props/PRP_Badge",
+      "kind": "prop",
+      "license": "自建",
+      "commercial_ok": true,
+      "tags": [
+        "badge",
+        "prop",
+        "metal",
+        "工牌"
+      ]
+    }
+  ],
+  "tag": [],
+  "demand": [
+    {
+      "shot_id": "SH001",
+      "kind": "environment",
+      "text": "S01 INT. 停运电梯 - 夜",
+      "tags": [
+        "elevator",
+        "night",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH001_environment"
+    },
+    {
+      "shot_id": "SH002",
+      "kind": "environment",
+      "text": "S02 INT. 走廊尽头 - 夜",
+      "tags": [
+        "corridor",
+        "night",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH002_environment"
+    },
+    {
+      "shot_id": "SH001",
+      "kind": "scene",
+      "text": "S01 EXT. 下山古道 - 黄昏",
+      "tags": [
+        "road",
+        "dusk",
+        "outdoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH001_scene"
+    },
+    {
+      "shot_id": "SH002",
+      "kind": "scene",
+      "text": "S02 INT. 荒庙 - 夜",
+      "tags": [
+        "temple",
+        "night",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH002_scene"
+    },
+    {
+      "shot_id": "SH003",
+      "kind": "scene",
+      "text": "S03 INT. 荒庙 - 晨",
+      "tags": [
+        "temple",
+        "dawn",
+        "indoor"
+      ],
+      "type": "scene",
+      "demand_id": "DM_SH003_scene"
+    }
+  ],
+  "lineage": []
+}

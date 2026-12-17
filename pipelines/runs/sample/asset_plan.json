@@ -1,0 +1,47 @@
+{
+  "plan": [
+    {
+      "demand_id": null,
+      "shot_id": "SH001",
+      "text": "S01 INT. 停运电梯 - 夜",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_Elevator_Night",
+          "path": "/Game/MV/Maps/MV_Stage_rainbow",
+          "license": "UE EULA（内置场景）",
+          "score": 3.0
+        },
+        {
+          "asset_id": "ENV_Corridor_Night",
+          "path": "/Game/MV/Maps/MV_Stage",
+          "license": "UE EULA（内置场景）",
+          "score": 2.0
+        }
+      ]
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH002",
+      "text": "S02 INT. 走廊尽头 - 夜",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_Corridor_Night",
+          "path": "/Game/MV/Maps/MV_Stage",
+          "license": "UE EULA（内置场景）",
+          "score": 3.0
+        },
+        {
+          "asset_id": "ENV_Elevator_Night",
+          "path": "/Game/MV/Maps/MV_Stage_rainbow",
+          "license": "UE EULA（内置场景）",
+          "score": 2.0
+        }
+      ]
+    }
+  ],
+  "gap": []
+}

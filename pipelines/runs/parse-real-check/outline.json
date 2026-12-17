@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "title": "最后一班电梯",
+    "rights_ref": "runs/last_elevator/rights.json",
+    "source_hash": "a3f5c1d0e2b47a8c9d6e5f4b3a2c1d0e5f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c"
+  },
+  "title": "最后一班电梯",
+  "premise": "保安在末班电梯里捡到一张三天前就已注销的工牌，电梯开始重复同一段夜间。",
+  "main_line": {
+    "keep": ["工牌异常", "电梯循环", "值班室真相"],
+    "drop": ["主角家庭支线（与主线无关，删除）"],
+    "merge": [{"from": ["保安甲", "夜班保安"], "into": "C01", "reason": "同一职能角色合并，避免雷同"}]
+  },
+  "characters_plan": [
+    {"char_id": "C01", "action": "keep", "note": "主角保安"},
+    {"char_id": "VO", "action": "add", "note": "电梯广播画外音，非实体角色"}
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "hook": "捡到工牌",
+      "goal": "查明工牌为何已注销",
+      "turn": "电梯门自行打开，露出空无一人的值班室",
+      "cliff": "电梯里传来咳嗽声",
+      "target_seconds": 120,
+      "reversals": [{"at_ep": 1, "what": "工牌主人三年前已离职"}]
+    }
+  ],
+  "payoff_table": [
+    {"eps": [1], "setup": "工牌异常", "payoff": "值班室真相揭露"}
+  ],
+  "reusable_sets": [
+    {"set_id": "SET_ELEVATOR", "name": "电梯轿厢", "reuse_eps": [1]},
+    {"set_id": "SET_DUTYROOM", "name": "值班室", "reuse_eps": [1]}
+  ]
+}

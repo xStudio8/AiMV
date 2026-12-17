@@ -1,0 +1,12 @@
+{
+  "schema": "mv-song-checks/v1",
+  "version": 1,
+  "defaults": [
+    {"id":"S0","stage":"S0","kind":"sections_valid","label":"结构"},
+    {"id":"S1","stage":"S1","kind":"preset_valid","label":"预设"},
+    {"id":"S2","stage":"S2","kind":"anim_assets","label":"动画"},
+    {"id":"S3","stage":"S3","kind":"sequence_assets","label":"序列"},
+    {"id":"S4","stage":"S4","kind":"music_asset","label":"音乐"}
+  ],
+  "songs": {}
+}

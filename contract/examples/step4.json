@@ -1,0 +1,42 @@
+{
+  "episode_id": "step4_scene_trigger",
+  "fps": 30,
+  "resolution": [1280, 720],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow",
+  "shots": [
+    {
+      "shot_id": "S003_DoorOpen",
+      "label": "场景触发最小闭环：走到门边帧 trigger_event 开门 + 物理冲量示例",
+      "set": {},
+      "actor": {
+        "asset": "/Game/MV/Characters/SK_Shinbi",
+        "anim": "/Game/MV/Characters/Motions/Retargeted_GASP/walk_fwd_2s",
+        "root_motion": true
+      },
+      "interactions": [
+        {
+          "frame": 50,
+          "type": "trigger_event",
+          "target": "Door_01",
+          "action": "Open"
+        },
+        {
+          "frame": 70,
+          "type": "physics_impulse",
+          "target": "Rock_03",
+          "impulse": [0.0, 0.0, 500.0]
+        }
+      ],
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [0.0, 410.0, 170.0],
+        "rot": [-9.8, -90.0, 0.0],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {"preset": "neutral"},
+      "cut_start": 0,
+      "cut_end": 90
+    }
+  ]
+}

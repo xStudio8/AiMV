@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "title": "最后一班电梯",
+  "style_card": {
+    "genre": "都市悬疑·冷调写实",
+    "palette": ["冷绿", "惨白荧光", "深灰"],
+    "rendering": "PBR 写实",
+    "lens_language": ["50mm 中景为主", "85mm 特写压情绪"],
+    "reference_images": ["runs/last_elevator/refs/style_board.png"]
+  },
+  "scenes": [
+    {
+      "set_id": "SET_ELEVATOR",
+      "name": "电梯轿厢",
+      "description": "老旧写字楼末班电梯，镜面不锈钢内壁",
+      "anchors": ["右侧第三块镜面裂纹", "楼层按钮 3 的漆面剥落", "顶灯频闪节律"],
+      "lighting": {"day": "顶灯冷白", "night": "荧光偏绿+频闪", "rain": "无"},
+      "reference_image": "runs/last_elevator/refs/SET_ELEVATOR.png",
+      "level_asset": "/Game/Maps/Drama/L_Elevator"
+    },
+    {
+      "set_id": "SET_DUTYROOM",
+      "name": "值班室",
+      "description": "电梯门后空无一人的值班室",
+      "anchors": ["桌上倒扣的搪瓷杯", "墙上停摆的挂钟"],
+      "lighting": {"night": "门外溢光，室内未开灯"},
+      "reference_image": "runs/last_elevator/refs/SET_DUTYROOM.png",
+      "level_asset": "/Game/Maps/Drama/L_DutyRoom"
+    }
+  ],
+  "props": [
+    {
+      "prop_id": "P_BADGE",
+      "name": "工牌",
+      "anchors": ["边角磨白", "照片已褪色"],
+      "state_variants": ["捡起", "翻面", "留在柜台"],
+      "asset": "/Game/Props/SM_Badge"
+    }
+  ],
+  "invariants": [
+    "电梯楼层按钮 3 的漆面始终剥落，跨镜不变",
+    "陈默始终穿深蓝制服、戴同一枚工牌夹",
+    "末班电梯时间恒定为 23:47，每次循环车厢状态一致",
+    "VO 广播不显形，无实体面孔",
+    "值班室挂钟停摆指针不变",
+    "冷绿荧光色调全片一致，不出现暖色光源"
+  ]
+}

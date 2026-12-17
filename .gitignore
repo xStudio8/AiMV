@@ -1,0 +1,22 @@
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+.tmp/
+*.pyc
+*.blend
+_Bak/
+vendor/one-stop/
+*.zip
+vendor/UnrealMaterialGeneration
+workflow/s04_anim/Docs/
+workflow/s02_model/Docs/
+vendor/cc5/

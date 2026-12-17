@@ -1,0 +1,28 @@
+{
+  "episode_id": "step2_ue5",
+  "fps": 30,
+  "resolution": [1280, 720],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow",
+  "shots": [
+    {
+      "shot_id": "S001_RootMotion",
+      "label": "T13 实机：Root Motion 走位（解释器跳过变换轨）",
+      "set": {},
+      "actor": {
+        "asset": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+        "anim": "/Game/Animations/RIGIPOFreeAnims/Anims/Zombie/AS_Zombie_Walks_FWD_Loop",
+        "root_motion": true
+      },
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [0.0, 410.0, 170.0],
+        "rot": [-9.8, -90.0, 0.0],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {"preset": "neutral"},
+      "cut_start": 0,
+      "cut_end": 90
+    }
+  ]
+}

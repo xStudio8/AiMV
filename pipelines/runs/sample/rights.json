@@ -1,0 +1,15 @@
+{
+  "source_name": "novel_sample.txt",
+  "source_hash": "66b54c744cbf1f8f2f64d535ecdaa9151c32cd1d9653b7f300952921de46fe13",
+  "source_path": "D:\\Project\\VirtualStudio\\Scripts\\MV\\workflow\\drama\\sample\\novel_sample.txt",
+  "scope": {
+    "adapt": true,
+    "derivative": false,
+    "commercial": true,
+    "term": "",
+    "region": "CN"
+  },
+  "voice_clone": false,
+  "status": "cleared",
+  "remediation": ""
+}

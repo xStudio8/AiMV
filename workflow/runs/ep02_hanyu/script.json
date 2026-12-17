@@ -1,0 +1,66 @@
+{
+  "title": "寒玉秘闻",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "slug": "EXT. 下山古道 - 黄昏",
+      "tags": [
+        "road",
+        "dusk",
+        "outdoor"
+      ],
+      "goal": "沈砚带寒玉册下山",
+      "conflict": "册页无字却发烫",
+      "turn": "刻痕成剑形，脑中响起师父之声",
+      "dialogues": [
+        {
+          "id": "D_001",
+          "speaker_id": "shenyan",
+          "text": "剑不在手……在心？"
+        }
+      ],
+      "action_lines": [
+        "册页刻痕弯成一柄剑的形状"
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "slug": "INT. 荒庙 - 夜",
+      "tags": [
+        "temple",
+        "night",
+        "indoor"
+      ],
+      "goal": "借宿歇脚",
+      "conflict": "梦中断剑完整立于石台并质问",
+      "turn": "醒来后册页刻痕变为两道",
+      "dialogues": [
+        {
+          "id": "D_002",
+          "speaker_id": "duanjian",
+          "text": "你以为你斩碎的是我？"
+        }
+      ],
+      "action_lines": [
+        "烛火摇了三摇，庙墙映出师父笔迹：守锁者，终为锁"
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "slug": "INT. 荒庙 - 晨",
+      "tags": [
+        "temple",
+        "dawn",
+        "indoor"
+      ],
+      "goal": "决定去向",
+      "conflict": "袖中碎片震颤指向西北",
+      "turn": "握紧旧剑转身——去砸锁",
+      "dialogues": [],
+      "action_lines": [
+        "晨光进门，庙墙笔迹淡去"
+      ]
+    }
+  ],
+  "target_duration_seconds": 90
+}

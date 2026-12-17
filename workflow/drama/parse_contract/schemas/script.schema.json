@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "script.schema.json",
+  "title": "解析层 S-SCRIPT 剧本（两阶段视图）",
+  "description": "五个 Skill 之一：剧本撰写。本 schema 描述两种产物视图，用 stage 区分：raw=shuohao-skills 原始稿（episodes/scenes/flow），是 workflow/drama/shuohao_adapter.adapt_script 的输入；normalized=归一稿（title/scenes[dialogues/action_lines]），是 contract/drama_front.validate_script 的输入。归一由适配器确定性完成（goal/conflict/turn 从 hook/cliff/末拍派生，不编造剧情）。Fountain 人读稿另存 script.fountain。",
+  "type": "object",
+  "required": ["schema_version", "stage", "source"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "source": {"type": "string", "description": "来源标题，归一后成为 script.title / episode_id 依据"},
+    "stage": {"type": "string", "enum": ["raw", "normalized"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"stage": {"const": "raw"}}, "required": ["stage"]},
+      "then": {
+        "required": ["episodes"],
+        "properties": {
+          "episodes": {
+            "type": "array",
+            "minItems": 1,
+            "description": "shuohao 原始稿分集；ep 与 outline.episodes[].ep 对齐",
+            "items": {
+              "type": "object",
+              "required": ["ep", "scenes"],
+              "properties": {
+                "ep": {"type": "integer", "minimum": 1},
+                "hook": {"type": "string", "description": "集级开场钩子，派生首场 goal"},
+                "cliff": {"type": "string", "description": "集尾悬念，派生末场 turn"},
+                "scenes": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": ["sceneId", "flow"],
+                    "properties": {
+                      "sceneId": {"type": "string", "description": "场号（如 S01），归一为 E{ep}_{sceneId}"},
+                      "characters": {"type": "array", "items": {"type": "string"}, "description": "character_id 或 C01 等；须与 characters.json 对账，VO 豁免"},
+                      "lighting": {"type": "string", "description": "昼夜，归一为 slug 的 INT./EXT. 时段"},
+                      "flow": {
+                        "type": "array",
+                        "minItems": 1,
+                        "description": "节拍流：action 与 speaker+line 二选一；beat 顺序 determinese 台词 id",
+                        "items": {
+                          "type": "object",
+                          "oneOf": [
+                            {"required": ["action"], "properties": {"action": {"type": "string", "minLength": 1}}},
+                            {"required": ["speaker", "line"], "properties": {
+                              "speaker": {"type": "string", "description": "character_id 或 VO（画外音豁免）"},
+                              "line": {"type": "string", "minLength": 1}
+                            }}
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties": {"stage": {"const": "normalized"}}, "required": ["stage"]},
+      "then": {
+        "required": ["title", "scenes"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "target_duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+          "scenes": {
+            "type": "array",
+            "minItems": 1,
+            "description": "归一稿；形状严格等于 drama_front.validate_script 的入参",
+            "items": {
+              "type": "object",
+              "required": ["scene_id", "slug", "goal", "conflict", "turn", "dialogues"],
+              "properties": {
+                "scene_id": {"type": "string", "pattern": "^E\\d+_.+$"},
+                "slug": {"type": "string", "pattern": "^(INT|EXT)[./].+$", "description": "须 INT./EXT. 开头"},
+                "goal": {"type": "string", "minLength": 1},
+                "conflict": {"type": "string", "minLength": 1},
+                "turn": {"type": "string", "minLength": 1},
+                "dialogues": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "speaker_id", "text"],
+                    "properties": {
+                      "id": {"type": "string"},
+                      "speaker_id": {"type": "string", "description": "characters.json 的 character_id 或 VO"},
+                      "text": {"type": "string"}
+                    }
+                  }
+                },
+                "action_lines": {"type": "array", "items": {"type": "string"}},
+                "characters": {"type": "array", "items": {"type": "string"}},
+                "tags": {"type": "array", "items": {"type": "string"}}
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

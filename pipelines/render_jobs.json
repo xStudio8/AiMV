@@ -1,0 +1,38 @@
+{
+  "schema": "mv-render-jobs/v1",
+  "version": 1,
+  "ue": "",
+  "project": "VirtualStudio.uproject",
+  "jobs": {
+    "suntemple_720p": {
+      "map": "/Game/Maps/SunTemple",
+      "sequence": "/Game/MV/Sequences/SunTemplePreview/SunTemple_720p_Preview",
+      "config": "/Game/MV/RenderPresets/SunTemple_720p_HQ",
+      "out": "Saved/MV/Render/SunTemple_720p",
+      "expected_frames": 30,
+      "flags": [
+        "-game",
+        "-unattended",
+        "-nop4",
+        "-NoSplash",
+        "-log"
+      ],
+      "note": "SunTemple 720p 预览；仅关闭硬件光追，Nanite/VSM/MegaLights/Lumen 软件路径全开"
+    },
+    "suntemple_sharp_ab": {
+      "map": "/Game/Maps/SunTemple",
+      "sequence": "/Game/MV/Sequences/SunTemplePreview/SunTemple_720p_Preview",
+      "config": "/Game/MV/RenderPresets/SunTemple_720p_Sharp",
+      "expected_frames": 1,
+      "flags": [
+        "-game",
+        "-unattended",
+        "-nop4",
+        "-NoSplash",
+        "-log"
+      ],
+      "note": "SunTemple 720p 高画质预览；高画质配置强制 RT=0，Nanite/SW Lumen 开启",
+      "out": "Saved/MV/Render/SunTemple_Sharp"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "title": "最后一班电梯",
+  "characters": [
+    {
+      "character_id": "C01",
+      "name": "陈默",
+      "aliases": ["保安", "他"],
+      "role": "主角",
+      "arc": {
+        "desire": "查清工牌为何已注销",
+        "obstacle": "电梯反复回到同一夜，没人承认认识工牌主人",
+        "price": "踏出电梯就要面对自己三年前的失职"
+      },
+      "personality_keywords": ["沉默", "较真", "疲惫"],
+      "appearance": {
+        "face": "方脸，胡茬",
+        "hair": "短发",
+        "body": "中等身材",
+        "outfit": "深蓝保安制服",
+        "signature": "胸前磨旧的工牌夹"
+      },
+      "consistency_anchors": ["深蓝制服", "胸前工牌夹", "右手腕旧伤疤"],
+      "reference_image": "runs/last_elevator/refs/C01.png",
+      "voice": {
+        "style": "低沉克制",
+        "timbre": "男中音",
+        "emotion_hint": "压抑",
+        "tts_voice_id": "zh_male_calm_01",
+        "voice_clone": false
+      },
+      "asset_binding": {"skeletal_mesh": "/Game/Characters/SKM_Security", "skeleton": "SK_Mannequin_Skeleton"}
+    }
+  ],
+  "relationships": [
+    {"from": "C01", "to": "VO", "relation": "电梯广播，身份不明"}
+  ]
+}

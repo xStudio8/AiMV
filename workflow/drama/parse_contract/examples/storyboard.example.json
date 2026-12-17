@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "source": "最后一班电梯",
+  "episodes": [
+    {
+      "ep": 1,
+      "segments": [
+        {
+          "id": "E01-01",
+          "sceneIndex": 1,
+          "set": "SET_ELEVATOR",
+          "cuts": [
+            {
+              "seconds": 4,
+              "size": "close",
+              "camera": "Push In",
+              "beats": [1, 2],
+              "characters": ["C01"],
+              "shot": "工牌特写缓缓推向陈默的手",
+              "dialogue_ref": "D_S01_002",
+              "reference_images": ["runs/last_elevator/refs/C01.png", "runs/last_elevator/refs/SET_ELEVATOR.png"]
+            },
+            {
+              "seconds": 2,
+              "size": "medium",
+              "camera": "Pan Right",
+              "beats": [3, 4],
+              "characters": ["C01"],
+              "shot": "陈默抬头看向楼层显示",
+              "reference_images": ["runs/last_elevator/refs/C01.png"]
+            }
+          ]
+        },
+        {
+          "id": "E01-02",
+          "sceneIndex": 2,
+          "set": "SET_ELEVATOR",
+          "cuts": [
+            {
+              "seconds": 3,
+              "size": "wide",
+              "camera": "Static Shot",
+              "beats": [5, 6],
+              "characters": ["C01"],
+              "shot": "电梯门自行打开，露出空值班室",
+              "dialogue_ref": "D_S02_002",
+              "reference_images": ["runs/last_elevator/refs/SET_DUTYROOM.png"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

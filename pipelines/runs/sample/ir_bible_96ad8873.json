@@ -1,0 +1,37 @@
+{
+  "title": "最后一班电梯",
+  "characters": [
+    {
+      "character_id": "zhou",
+      "display": "老周",
+      "arc": {
+        "desire": "安稳熬到退休",
+        "obstacle": "捡到自己的工牌",
+        "price": "直面被自己压抑的往事",
+        "change": "选择面对"
+      }
+    },
+    {
+      "character_id": "guard_ghost",
+      "display": "电梯里的咳嗽声",
+      "arc": {
+        "desire": "不明",
+        "obstacle": "不明",
+        "price": "不明",
+        "change": "不明"
+      }
+    }
+  ],
+  "invariants": [
+    "工牌只出现在老周身上，不转移给他人",
+    "电梯只在无人看管时自行运行",
+    "全程夜间，走廊应急灯为唯一常亮光源",
+    "老周独居，无家人出场",
+    "咳嗽声只属于老周本人",
+    "顶楼从未在画面中出现"
+  ],
+  "style_card": {
+    "color": "冷色低饱和",
+    "camera": "中近景为主"
+  }
+}

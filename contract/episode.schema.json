@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode.schema.json",
+  "title": "AiMV Episode 契约（唯一接口）",
+  "description": "创作层(开源/LLM)→渲染层(UE) 的唯一数据接口。UE 侧只翻译不决策；所有逻辑关系在创作层算完并校验。",
+  "type": "object",
+  "required": ["episode_id", "fps", "resolution", "shots"],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "description": "全链路贯穿 ID：分镜 JSON → Sequence 命名 → MRQ 输出 → SRT",
+      "pattern": "^[A-Za-z0-9_\\-]+$"
+    },
+    "fps": {"type": "integer", "minimum": 1},
+    "resolution": {
+      "type": "array", "items": {"type": "integer", "minimum": 1},
+      "minItems": 2, "maxItems": 2
+    },
+    "map": {
+      "type": "string",
+      "description": "渲染关卡 /Game 包路径；UE 解释器只加载它，不选它"
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "camera", "cut_start", "cut_end"],
+        "properties": {
+          "shot_id": {
+            "type": "string",
+            "description": "镜头贯穿 ID（如 S001_C003 / Intro）",
+            "pattern": "^[A-Za-z0-9_\\-]+$"
+          },
+          "label": {"type": "string"},
+          "set": {
+            "type": "object",
+            "description": "场景：关卡内已存在的舞台资产与微调",
+            "properties": {
+              "asset": {"type": "string", "description": "/Game 资产路径"},
+              "tweaks": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["material"],
+                  "properties": {
+                    "material": {"type": "string"},
+                    "params": {"type": "object"}
+                  }
+                }
+              }
+            }
+          },
+          "actor": {
+            "type": "object",
+            "properties": {
+              "asset": {"type": "string", "description": "角色 SkeletalMesh /Game 路径"},
+              "anim": {"type": "string", "description": "动画资产路径或动作名（须与角色 Skeleton 兼容，重定向后落库）"},
+              "root_motion": {
+                "type": "boolean",
+                "default": false,
+                "description": "true=位移由动画 Root Motion 曲线驱动。与 transform_keys 二选一：两者同存时校验 WARN，UE 解释器跳过变换轨只写动画轨（防位移翻倍）"
+              },
+              "transform_keys": {
+                "type": "array",
+                "description": "根位移轨迹（走位）关键帧，frame 升序。root_motion=true 时勿填（位移叠加风险）；root_motion 动画则只写起点",
+                "items": {
+                  "type": "object",
+                  "required": ["frame", "loc", "rot"],
+                  "properties": {
+                    "frame": {"type": "integer", "minimum": 0, "description": "关键帧号（序列帧）"},
+                    "loc": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+                    "rot": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3,
+                            "description": "UE Rotator (pitch, yaw, roll)，度"}
+                  }
+                }
+              },
+              "socket_weapon": {"type": "string"}
+            }
+          },
+          "interactions": {
+            "type": "array",
+            "description": "互动声明：frame 精确卡点，∈[cut_start, cut_end)。UE 只发信号不写死逻辑（L2 事件轨 / L3 直驱）；L1 AnimNotify 依赖动画资产内预制通知，此处只声明 event 名",
+            "items": {
+              "type": "object",
+              "required": ["frame", "type"],
+              "properties": {
+                "frame": {"type": "integer", "minimum": 0, "description": "触发帧，须落在 [cut_start, cut_end)"},
+                "type": {
+                  "type": "string",
+                  "enum": ["anim_notify", "spawn_actor", "trigger_event", "physics_impulse"],
+                  "description": "anim_notify=动画通知信号(L1预留)；spawn_actor=挂件/特效生成；trigger_event=关卡 Actor 接口调用；physics_impulse=物理冲量"
+                },
+                "event": {"type": "string", "description": "type=anim_notify 时的事件名"},
+                "asset": {"type": "string", "description": "type=spawn_actor 时生成的 Actor/ Niagara /Game 路径"},
+                "socket": {"type": "string", "description": "type=spawn_actor 时的挂点名（如 hand_r），缺省生成在场景原点"},
+                "target": {"type": "string", "description": "type=trigger_event/physics_impulse 时的关卡 Actor 名"},
+                "action": {"type": "string", "description": "type=trigger_event 时的接口动作名（如 Open）"},
+                "impulse": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3,
+                            "description": "type=physics_impulse 时的冲量向量"},
+                "payload": {"type": "object", "description": "随事件传递的额外数据（vfx/sfx 等），UE 侧原样转发"}
+              }
+            }
+          },
+          "camera": {
+            "type": "object",
+            "description": "机位：loc/rot/fov 由导演类(Director)产出并已通过几何校验",
+            "required": ["fov", "loc", "rot"],
+            "properties": {
+              "loc": {
+                "type": "array", "items": {"type": "number"},
+                "minItems": 3, "maxItems": 3
+              },
+              "rot": {
+                "type": "array", "items": {"type": "number"},
+                "minItems": 3, "maxItems": 3,
+                "description": "UE Rotator (pitch, yaw, roll)，度"
+              },
+              "fov": {"type": "number", "minimum": 1, "maximum": 170},
+              "movement": {
+                "type": "string",
+                "description": "相机运动模板：static/dolly_in/dolly_out/orbit 由解释器实现；其余（H3 词表映射：pan_left/pan_right/tilt_up/tilt_down/truck_left/truck_right/pedestal_up/pedestal_down/arc/tracking/pov/zoom_in/zoom_out/handheld）合法但暂落 static+WARN（017-C 扩展）",
+                "enum": ["static", "dolly_in", "dolly_out", "orbit", "pan_left", "pan_right", "tilt_up", "tilt_down", "truck_left", "truck_right", "pedestal_up", "pedestal_down", "arc", "tracking", "pov", "zoom_in", "zoom_out", "handheld"]
+              },
+              "movement_args": {
+                "type": "object",
+                "description": "运动模板参数（缺省即默认）：dolly_distance=150、orbit_radius=300、orbit_steps=8、total_degrees=orbit 总角度（°，缺省按角速度 30°/s 自适应，上限 360）",
+                "properties": {
+                  "dolly_distance": {"type": "number", "minimum": 1},
+                  "orbit_radius": {"type": "number", "minimum": 1},
+                  "orbit_steps": {"type": "integer", "minimum": 2},
+                  "total_degrees": {"type": "number", "minimum": 1}
+                }
+              },
+              "label": {"type": "string", "description": "机位角色名（MV_Cam_Wide 等）"}
+            }
+          },
+          "audio": {
+            "type": "object",
+            "properties": {
+              "tts": {"type": "string", "description": "wav 路径（磁盘相对路径或 /Game 路径）"},
+              "lip_sync": {"type": "boolean"}
+            }
+          },
+          "light": {
+            "type": "object",
+            "properties": {"preset": {"type": "string"}}
+          },
+          "cut_start": {"type": "integer", "minimum": 0, "description": "切镜起始帧（含）"},
+          "cut_end": {"type": "integer", "minimum": 0, "description": "切镜结束帧（排他，与 MRQ/编排器口径一致）"}
+        }
+      }
+    }
+  }
+}

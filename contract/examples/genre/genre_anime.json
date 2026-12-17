@@ -1,0 +1,63 @@
+{
+  "episode_id": "genre_anime",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "map": "/Game/MV/Maps/MV_Stage_Block",
+  "shots": [
+    {
+      "shot_id": "SH001",
+      "label": "anime 异世界校园全景",
+      "camera": {
+        "label": "MV_Cam_SH001",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 0,
+      "cut_end": 90,
+      "actor": {
+        "asset": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+        "anim": "/Game/Animations/RIGIPOFreeAnims/Anims/Zombie/AS_Zombie_Walks_FWD_Loop",
+        "root_motion": false
+      }
+    },
+    {
+      "shot_id": "SH002",
+      "label": "anime 战场环绕冲锋",
+      "camera": {
+        "label": "MV_Cam_SH002",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 55.0,
+        "movement": "orbit",
+        "movement_args": {
+          "orbit_radius": 200.0,
+          "orbit_steps": 6,
+          "total_degrees": 45.0
+        }
+      },
+      "cut_start": 90,
+      "cut_end": 180
+    }
+  ]
+}

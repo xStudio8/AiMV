@@ -1,0 +1,48 @@
+{
+  "parse_dir": "D:\\Project\\VirtualStudio\\Scripts\\MV\\workflow\\drama\\parse_contract\\examples",
+  "checks": {
+    "outline": {
+      "errors": [],
+      "warnings": []
+    },
+    "characters": {
+      "errors": [],
+      "warnings": []
+    },
+    "art_style": {
+      "errors": [],
+      "warnings": []
+    },
+    "storyboard": {
+      "errors": [],
+      "warnings": []
+    },
+    "script": {
+      "errors": [],
+      "warnings": []
+    },
+    "cross_refs": {
+      "errors": [],
+      "warnings": [
+        "outline.source.rights_ref 目标未找到（跨 run 引用需人工确认）: runs/last_elevator/rights.json"
+      ]
+    }
+  },
+  "warnings": [
+    "cross_refs: outline.source.rights_ref 目标未找到（跨 run 引用需人工确认）: runs/last_elevator/rights.json"
+  ],
+  "archived": [
+    "outline.json",
+    "characters.json",
+    "art_style.json",
+    "script_raw.json",
+    "script_normalized.json",
+    "storyboard.json"
+  ],
+  "manifest": {
+    "stage": "parse",
+    "hash": "07db24dcb2199113236efad676c222fd586347d465539144e96f4deac7f9cdad",
+    "hash8": "07db24dc",
+    "ir_path": "ir_parse_07db24dc.json"
+  }
+}

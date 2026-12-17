@@ -1,0 +1,33 @@
+{
+  "source": "最后一班电梯",
+  "params": {"charsPerSecond": 4.5, "actionSeconds": 2.5, "tolerance": 0.15, "maxLineChars": 35},
+  "episodes": [
+    {
+      "ep": 1,
+      "targetSeconds": 60,
+      "hook": "捡到印着自己名字的工牌",
+      "cliff": "电梯里传来自己熟悉的咳嗽声",
+      "beatsClaimed": [],
+      "hookBeat": [1, 1],
+      "scenes": [
+        {
+          "sceneId": "S01",
+          "characters": ["C01"],
+          "flow": [
+            {"action": "老周翻看工牌，背面空白"},
+            {"speaker": "C01", "line": "这卡三天前就锁值班室了。", "delivery": "低声自语"}
+          ]
+        },
+        {
+          "sceneId": "S02",
+          "characters": ["C01"],
+          "flow": [
+            {"action": "电梯门自行打开"},
+            {"speaker": "C01", "line": "谁在上面？", "delivery": "声音发紧"},
+            {"speaker": "VO", "line": "他没进去。", "delivery": "画外音"}
+          ]
+        }
+      ]
+    }
+  ]
+}

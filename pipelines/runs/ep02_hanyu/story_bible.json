@@ -1,0 +1,47 @@
+{
+  "title": "寒玉秘闻",
+  "characters": [
+    {
+      "character_id": "shenyan",
+      "display": "沈砚",
+      "arc": {
+        "desire": "查明寒玉册与师父警告的真相",
+        "obstacle": "寒玉册是收走持剑人剑心的锁",
+        "price": "梦验与信任的崩塌：师父竟也是守锁人",
+        "change": "从回师门认命转为主动砸锁"
+      }
+    },
+    {
+      "character_id": "duanjian",
+      "display": "断剑（梦中）",
+      "arc": {
+        "desire": "不明",
+        "obstacle": "不明",
+        "price": "不明",
+        "change": "不明"
+      }
+    },
+    {
+      "character_id": "shifu_trace",
+      "display": "师父（笔迹/回声）",
+      "arc": {
+        "desire": "不明",
+        "obstacle": "不明",
+        "price": "不明",
+        "change": "不明"
+      }
+    }
+  ],
+  "invariants": [
+    "沈砚始终使用同一把旧剑（SK_JianXiu_01 + SM_Jian_01），不得换脸换剑",
+    "寒玉册全程为同一本，册页刻痕只增不变（一痕→两痕）",
+    "断剑只出现在梦中冰窟，且保持完整（E01 已碎）",
+    "烛火为暖橘光源，与窗外月色冷白形成固定冷暖对比",
+    "师门方向恒为西北，碎片震颤指向不变",
+    "庙墙笔迹只属于师父，出现即触发剧情推进"
+  ],
+  "style_card": {
+    "color": "冷色低饱和",
+    "camera": "中近景为主"
+  }
+}

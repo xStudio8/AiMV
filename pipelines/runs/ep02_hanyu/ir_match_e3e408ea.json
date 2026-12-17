@@ -1,0 +1,62 @@
+{
+  "plan": [
+    {
+      "demand_id": null,
+      "shot_id": "SH001",
+      "text": "S01 EXT. 下山古道 - 黄昏",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_HanYu_Cliff",
+          "path": "/Game/MV/Maps/L_HanYu_Cliff",
+          "license": "self",
+          "score": 2.0
+        }
+      ]
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH002",
+      "text": "S02 INT. 荒庙 - 夜",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_HanYu_Miao",
+          "path": "/Game/MV/Maps/L_HanYu_Miao",
+          "license": "self",
+          "score": 3.0
+        },
+        {
+          "asset_id": "ENV_HanYu_Dongfu",
+          "path": "/Game/MV/Maps/L_HanYu_Dongfu",
+          "license": "self",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "demand_id": null,
+      "shot_id": "SH003",
+      "text": "S03 INT. 荒庙 - 晨",
+      "status": "matched",
+      "kind": "scene",
+      "candidates": [
+        {
+          "asset_id": "ENV_HanYu_Miao",
+          "path": "/Game/MV/Maps/L_HanYu_Miao",
+          "license": "self",
+          "score": 3.0
+        },
+        {
+          "asset_id": "ENV_HanYu_Dongfu",
+          "path": "/Game/MV/Maps/L_HanYu_Dongfu",
+          "license": "self",
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "gap": []
+}

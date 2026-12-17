@@ -1,0 +1,179 @@
+{
+  "episode_id": "rainbow",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "map": "/Game/MV/Maps/MV_Stage_rainbow",
+  "shots": [
+    {
+      "shot_id": "Intro",
+      "label": "INTRO",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "cold"
+      },
+      "cut_start": 0,
+      "cut_end": 450
+    },
+    {
+      "shot_id": "Verse1",
+      "label": "VERSE 1",
+      "camera": {
+        "label": "MV_Cam_Side",
+        "loc": [
+          -87.1,
+          -566.0,
+          181.7
+        ],
+        "rot": [
+          -8.2,
+          81.3,
+          0.0
+        ],
+        "fov": 37.5,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "neutral"
+      },
+      "cut_start": 450,
+      "cut_end": 1500
+    },
+    {
+      "shot_id": "PreChorus",
+      "label": "PRE-CHORUS",
+      "camera": {
+        "label": "MV_Cam_Close",
+        "loc": [
+          708.7,
+          381.5,
+          278.9
+        ],
+        "rot": [
+          -12.6,
+          -151.7,
+          0.0
+        ],
+        "fov": 26.73,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "warm"
+      },
+      "cut_start": 1500,
+      "cut_end": 2250
+    },
+    {
+      "shot_id": "Chorus1",
+      "label": "CHORUS 1",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "warm"
+      },
+      "cut_start": 2250,
+      "cut_end": 3300
+    },
+    {
+      "shot_id": "Verse2",
+      "label": "VERSE 2",
+      "camera": {
+        "label": "MV_Cam_High",
+        "loc": [
+          600.0,
+          -450.0,
+          350.0
+        ],
+        "rot": [
+          -18.5,
+          143.1,
+          0.0
+        ],
+        "fov": 37.5,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "neutral"
+      },
+      "cut_start": 3300,
+      "cut_end": 4350
+    },
+    {
+      "shot_id": "Chorus2",
+      "label": "CHORUS 2",
+      "camera": {
+        "label": "MV_Cam_Wide",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "warm"
+      },
+      "cut_start": 4350,
+      "cut_end": 5400
+    },
+    {
+      "shot_id": "Outro",
+      "label": "OUTRO",
+      "camera": {
+        "label": "MV_Cam_Close",
+        "loc": [
+          708.7,
+          381.5,
+          278.9
+        ],
+        "rot": [
+          -12.6,
+          -151.7,
+          0.0
+        ],
+        "fov": 26.73,
+        "movement": "static"
+      },
+      "light": {
+        "preset": "cold"
+      },
+      "cut_start": 5400,
+      "cut_end": 6426
+    }
+  ]
+}

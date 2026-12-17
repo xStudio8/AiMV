@@ -1,0 +1,139 @@
+{
+  "秦王破阵歌": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/CC3_Base_Plus/CC3_Base_Plus",
+    "anim_preset": "battle",
+    "anim_status": "pending_retarget",
+    "audio_src": "MV/Music/儒-古曲今唱/秦王破阵/国潮-秦王破阵歌-男声-战歌.wav",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "CC3_Base_Plus",
+    "morphs": {
+      "jawWidth": 0.15,
+      "browDownLeft": 0.1,
+      "browDownRight": 0.1,
+      "cheekSquintLeft": 0.1,
+      "cheekSquintRight": 0.1
+    }
+  },
+  "青云之恋": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/Miku_ARP/Miku_ARP",
+    "anim_preset": "sweet",
+    "anim_status": "pending_retarget",
+    "audio_src": "MV/Music/情-爱情/梦幻诛仙-青云之恋-爱情甜歌-女.wav",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "Miku_ARP",
+    "morphs": {
+      "eyeWideLeft": 0.2,
+      "eyeWideRight": 0.2,
+      "mouthSmileLeft": 0.15,
+      "mouthSmileRight": 0.15,
+      "browOuterUpLeft": 0.15,
+      "browOuterUpRight": 0.15
+    }
+  },
+  "最初的翅膀": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/Tifa_ARP/Tifa_ARP",
+    "anim_preset": "lyric",
+    "anim_status": "pending_retarget",
+    "audio_src": "MV/Music/情-亲情-友情/最初的翅膀.wav",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "Tifa_ARP",
+    "morphs": {
+      "eyeSquintLeft": 0.15,
+      "eyeSquintRight": 0.15,
+      "browDownLeft": 0.12,
+      "browDownRight": 0.12,
+      "mouthStretchLeft": 0.1,
+      "mouthStretchRight": 0.1
+    }
+  },
+  "彩虹节拍": {
+    "source": "mmd",
+    "char_mesh": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+    "anim_preset": "mmd_dance",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage_rainbow",
+    "actor_label": "SourMiku_Dance_0060-5516"
+  },
+  "星海信笺": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/Miku_ARP/Miku_ARP",
+    "anim_preset": "sweet",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "Miku_ARP",
+    "morphs": {
+      "eyeWideLeft": 0.2,
+      "eyeWideRight": 0.2,
+      "mouthSmileLeft": 0.15,
+      "mouthSmileRight": 0.15
+    },
+    "audio_src": "MV/Music/other/Muse/星軌の誓.mp3"
+  },
+  "雪落长安": {
+    "source": "mmd",
+    "char_mesh": "/Game/Characters/NPR/LanRuo/lanruo_Apose",
+    "anim_preset": "lyric",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "LanRuo",
+    "morphs": {},
+    "audio_src": "MV/Music/other/古风/《春庭雪》国风R&B.mp3"
+  },
+  "钢铁心跳": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/CC3_Base_Plus/CC3_Base_Plus",
+    "anim_preset": "battle",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "CC3_Base_Plus",
+    "morphs": {
+      "jawWidth": 0.15,
+      "browDownLeft": 0.1,
+      "browDownRight": 0.1
+    },
+    "audio_src": "MV/Music/Rock/摇滚少年/摇滚-欧美-Heartbeat Storm.wav"
+  },
+  "晴空便利店": {
+    "source": "mmd",
+    "char_mesh": "/Game/Characters/NPR/Fritia/Fritia",
+    "anim_preset": "sweet",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "Fritia",
+    "morphs": {},
+    "audio_src": "MV/Music/other/《捕捉日常 (Everyday Capture)》.mp3"
+  },
+  "霓裳羽衣": {
+    "source": "cc5",
+    "char_mesh": "/Game/CC5/SourMiku_ARP/SourMiku_ARP",
+    "anim_preset": "lyric",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "SourMiku_ARP",
+    "audio_src": "MV/Music/儒-古曲今唱/霓裳羽衣舞曲/国潮-霓裳羽衣舞曲-仙乐版.wav",
+    "morphs": {}
+  },
+  "龙吟九霄": {
+    "source": "mmd",
+    "char_mesh": "/Game/Characters/NPR/LanYing-M2U/LanYing",
+    "anim_preset": "battle",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "LanYing",
+    "audio_src": "MV/Music/儒-武侠江湖/武侠江湖-龙吟九霄-女声.wav",
+    "morphs": {}
+  },
+  "机械之心": {
+    "source": "mmd",
+    "char_mesh": "/Game/Characters/NPR/iva/SK_iva",
+    "anim_preset": "sweet",
+    "anim_status": "pending_retarget",
+    "stage_map": "/Game/MV/Maps/MV_Stage",
+    "actor_label": "iva",
+    "audio_src": "MV/Music/电音-国潮/纯音乐-机械之心.wav",
+    "morphs": {}
+  }
+}

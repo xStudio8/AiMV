@@ -1,0 +1,1 @@
+UnrealEditor-Cmd.exe "你的工程路径\xxx.uproject" -dx12 -game -MoviePipelineConfig="/Game/你的MRQ预设路径/预设名.预设名" -windowed -resx=1920 -resy=1080 -log -notexturestreaming

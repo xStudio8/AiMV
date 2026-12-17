@@ -1,0 +1,50 @@
+{
+  "title": "最后一班电梯",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "slug": "INT. 停运电梯 - 夜",
+      "tags": [
+        "elevator",
+        "night",
+        "indoor"
+      ],
+      "goal": "老周照常巡楼",
+      "conflict": "捡到印着自己名字的工牌",
+      "turn": "工牌背面多了一行小字",
+      "dialogues": [
+        {
+          "id": "D_001",
+          "speaker_id": "zhou",
+          "text": "这卡……三天前就锁值班室了。"
+        }
+      ],
+      "action_lines": [
+        "应急灯闪烁，电梯门缓缓打开"
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "slug": "INT. 走廊尽头 - 夜",
+      "tags": [
+        "corridor",
+        "night",
+        "indoor"
+      ],
+      "goal": "确认工牌来历",
+      "conflict": "背面出现『去顶楼』",
+      "turn": "电梯自行打开",
+      "dialogues": [
+        {
+          "id": "D_002",
+          "speaker_id": "zhou",
+          "text": "谁在上面？"
+        }
+      ],
+      "action_lines": [
+        "电梯里的咳嗽声与老周相同"
+      ]
+    }
+  ],
+  "target_duration_seconds": 60
+}

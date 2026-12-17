@@ -1,0 +1,61 @@
+{
+  "episode_id": "genre_urban",
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "map": "/Game/MV/Maps/MV_Stage_Block",
+  "shots": [
+    {
+      "shot_id": "SH001",
+      "label": "urban 写字楼顶棚对话",
+      "camera": {
+        "label": "MV_Cam_SH001",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "static"
+      },
+      "cut_start": 0,
+      "cut_end": 90,
+      "actor": {
+        "asset": "/Game/Animations/RIGIPOFreeAnims/Demo/UE5Mannequins/Meshes/SKM_Manny_Simple",
+        "anim": "/Game/Animations/RIGIPOFreeAnims/Anims/Zombie/AS_Zombie_Walks_FWD_Loop",
+        "root_motion": false
+      }
+    },
+    {
+      "shot_id": "SH002",
+      "label": "urban 总裁特写摊牌",
+      "camera": {
+        "label": "MV_Cam_SH002",
+        "loc": [
+          0.0,
+          410.0,
+          170.0
+        ],
+        "rot": [
+          -9.8,
+          -90.0,
+          0.0
+        ],
+        "fov": 52.67,
+        "movement": "dolly_in",
+        "movement_args": {
+          "dolly_distance": 120.0
+        }
+      },
+      "cut_start": 90,
+      "cut_end": 180
+    }
+  ]
+}
