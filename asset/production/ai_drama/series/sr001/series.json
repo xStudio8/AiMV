@@ -1,0 +1,71 @@
+{
+ "series_id": "sr001",
+ "title": "雪山救狐",
+ "genre": "仙侠",
+ "aspect": "9:16",
+ "style_profile": "xianxia_anime",
+ "cast": [
+  "ch_xuehu",
+  "ch_langshen"
+ ],
+ "locations": [
+  "loc_snowmountain",
+  "loc_temple"
+ ],
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr001_ep01",
+   "path": "episodes/ep01/episode.json",
+   "title": "雪中救狐",
+   "duration_sec": 90,
+   "status": "rendered",
+   "hash": "a1b2"
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr001_ep02",
+   "path": "episodes/ep02/episode.json",
+   "title": "狐女报恩",
+   "duration_sec": 95,
+   "status": "rendering",
+   "hash": "c3d4",
+   "continuity_from": "sr001_ep01"
+  },
+  {
+   "ep": 3,
+   "episode_id": "sr001_ep03",
+   "path": "episodes/ep03/episode.json",
+   "title": "情根深种",
+   "duration_sec": 100,
+   "status": "parsing",
+   "hash": "e5f6",
+   "continuity_from": "sr001_ep02"
+  }
+ ],
+ "seasons": [
+  {
+   "season_no": 1,
+   "season_id": "sr001_s01",
+   "path": "seasons/s01/season.json",
+   "episode_count": 8,
+   "episode_range": [
+    1,
+    8
+   ]
+  },
+  {
+   "season_no": 2,
+   "season_id": "sr001_s02",
+   "path": "seasons/s02/season.json",
+   "episode_count": 3,
+   "episode_range": [
+    1,
+    3
+   ]
+  }
+ ],
+ "episode_count": 8,
+ "_deprecated_episodesinline": "集清单已迁至 seasons/s01/season.json",
+ "season_count": 2
+}

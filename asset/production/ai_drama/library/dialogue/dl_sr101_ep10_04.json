@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "可是，我还是别再说了。我不希望因为我随便乱讲，给她造成不便。请问你问完了吗？我想应该有人比我更清楚她的事。",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc101_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

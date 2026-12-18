@@ -1,0 +1,2001 @@
+{
+ "series_id": "sr100",
+ "ep": 58,
+ "episode_id": "sr100_ep58",
+ "title": "第五十八回 二心搅乱大乾坤一体难修真寂灭",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep57",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_liujing",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep58_sc01",
+   "location": "果见花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc01_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "二心搅乱大乾坤一体难修真寂灭这行者与沙僧拜辞了菩萨，纵起两道祥光，离了南海。原来行者筋斗云快，沙和尚仙云觉迟，行者就要先行。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc01_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "沙僧扯住道：“大哥不必这等藏头露尾，先去安根，待小弟与你一同走。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧扯住",
+       "verb": "道",
+       "line": "大哥不必这等藏头露尾，先去安根，待小弟与你一同走。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc01_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "不多时，果见花果山，按下云头，二人洞外细看，果见一个行者，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc02",
+   "location": "擅居吾仙洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc02_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "高坐石台之上，与群猴饮酒作乐。模样与大圣无异：也是黄发金箍，金睛火眼；身穿也是锦布直裰，腰系虎皮裙；手中也拿一条儿金箍铁棒，足下也踏一双麂皮靴；也是这等毛脸雷公嘴，朔腮别土星，查耳额颅阔，獠牙向外生。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc02_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "掣铁棒上前骂道：“你是何等妖邪，敢变我的相貌，敢占我的儿孙，擅居吾仙洞，擅作这威福！”",
+     "_dialogue": [
+      {
+       "speaker": "掣铁棒上前",
+       "speaker_raw": "掣铁棒上前",
+       "verb": "骂道",
+       "line": "你是何等妖邪，敢变我的相貌，敢占我的儿孙，擅居吾仙洞，擅作这威福！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc02_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc03",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc03_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "公然不答，也使铁棒来迎。二行者在一处，果是不分真假，好打呀——两条棒，二猴精，这场相敌实非轻。都要护持唐御弟，各施功绩立英名。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_transform",
+     "dialogue_id": null,
+     "_text": "真猴实受沙门教，假怪虚称佛子情。盖为神通多变化，无真无假两相平。一个是混元一气齐天圣，一个是久炼千灵缩地精。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc03_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这个是如意金箍棒，那个是随心铁杆兵。隔架"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc04",
+   "location": "且纵身跳下山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc04_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "遮拦无胜败，撑持抵敌没输赢。先前交手在洞外，少顷争持起半空。他两个各踏云光，跳斗上九霄云内。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc04_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "沙僧在旁，不敢下手，见他们战此一场，诚然难认真假，欲待拔刀相助，又恐伤了真的。忍耐良久，且纵身跳下山崖，使降妖宝杖，打近水帘洞外，惊散群妖，掀翻石凳，把饮酒食肉的器皿，尽情打碎，寻他的"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc05",
+   "location": "打上南海落伽山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "青毡包袱，四下里全然不见。原来他水帘洞本是一股瀑布飞泉，遮挂洞门，远看似一条白布帘儿，近看乃是一股水脉，故曰水帘洞。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc05_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "沙僧不知进步来历，故此难寻。即便纵云，赶到九霄云里，轮着宝杖，又不好下手。大圣道：“沙僧，你既助不得力，且回复师父，说我等这般这般，等老孙与此妖打上南海落伽山"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc06",
+   "location": "径至落伽山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_shaseng",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "菩萨前辨个真假。”道罢，那行者也如此说。沙僧见两个相貌、声音，更无一毫差别，皂白难分，只得依言，拨转云头，回复唐僧不题。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc06_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "你看那两个行者，且行且斗，直嚷到南海，径至落伽山，打打骂骂，喊声不绝。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc06_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_03",
+     "_text": "即报入潮音洞里道：“菩萨，果然两个孙悟空打将来也。”",
+     "_dialogue": [
+      {
+       "speaker": "即报入潮音洞里",
+       "speaker_raw": "即报入潮音洞里",
+       "verb": "道",
+       "line": "菩萨，果然两个孙悟空打将来也。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc06_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc07",
+   "location": "与这厮打到宝山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc07_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "龙女降莲台出门喝道：“那孽畜那里走！”",
+     "_dialogue": [
+      {
+       "speaker": "龙女降莲台出门",
+       "speaker_raw": "龙女降莲台出门",
+       "verb": "喝道",
+       "line": "那孽畜那里走！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc07_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "众诸天与菩萨都看良久，莫想能认。菩萨道：“且放了手，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc08",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "两边站下，等我再看。”果然撒手，两边站定。这边说：“我是真的！”那边说：“他是假的！”菩萨唤木叉与善财上前，悄悄吩咐：“你一个帮住一个，等我暗念《紧箍儿咒》，看那个害疼的便是真，不疼的便是假。”他二人"
+    },
+    {
+     "shot_id": "sr100_ep58_sc08_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "菩萨暗念真言，两个一齐喊疼，都抱着头，地下打滚，只叫：“莫念，莫念！”菩萨不念，他两个又"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc09",
+   "location": "大闹天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc09_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "一齐揪住，照旧嚷斗。菩萨无计奈何，即令诸天木叉，上前助力。众神恐伤真的，亦不敢下手。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "菩萨叫声“孙悟空”，两个一齐答应。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc09_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_03",
+     "_text": "菩萨道：“你当年官拜弼马温，大闹天宫时，神将皆认得你，你且上界去分辨回话。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_guanyin",
+       "speaker_raw": "菩萨",
+       "verb": "道",
+       "line": "你当年官拜弼马温，大闹天宫时，神将皆认得你，你且上界去分辨回话。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc09_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc09_sh04",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "二人扯扯拉拉，口里不住的嚷斗，径至南天门外，慌得那"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc10",
+   "location": "有沙僧至花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc10_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "各使兵器挡住道：“那里走！此间可是争斗之处？”",
+     "_dialogue": [
+      {
+       "speaker": "各使兵器挡住",
+       "speaker_raw": "各使兵器挡住",
+       "verb": "道",
+       "line": "那里走！此间可是争斗之处？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc10_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc11",
+   "location": "我同他到花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc11_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我的巢穴，后到普陀崖告请菩萨，又见我侍立台下，沙僧诳说是我驾筋斗云，又先在菩萨处遮饰。菩萨却是个正明，不听沙僧之言，命我同他到花果山看验。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc11_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "原来这妖精果象老孙模样，才自水帘洞打到普陀山见菩萨，菩萨也难识认，故打至此间，烦诸天眼力，与我认个真假。”说罢，那行者也似这般这般说了一遍。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc11_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "众天神看彀多时，也不能辨。他两个吆喝道：“你们"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc12",
+   "location": "直至灵霄宝殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "既不能认，让开路，等我们去见玉帝！"
+    },
+    {
+     "shot_id": "sr100_ep58_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "元帅同张葛许邱四天师奏道：“下界有一般两个孙悟空，打进天门，口称见王。”",
+     "_dialogue": [
+      {
+       "speaker": "元帅同张葛许邱四天师",
+       "speaker_raw": "元帅同张葛许邱四天师",
+       "verb": "奏道",
+       "line": "下界有一般两个孙悟空，打进天门，口称见王。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc13",
+   "location": "请玉帝同众神观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "命，秉教沙门，再不敢欺心诳上，只因这个妖精变作臣的模样。”如此如彼，把前情备陈了一遍，“指望与臣辨个真假！”那行者也如此陈了一遍。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_liujing",
+      "ch_yudi"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "玉帝即传旨宣托塔李天王，教：“把照妖镜来照这厮谁真谁假，教他假灭真存。”天王即取镜照住，请玉帝同众神观看。镜中乃是两个孙悟空的影子，金箍衣服，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc14",
+   "location": "那沙僧自花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "毫发不差。玉帝亦辨不出，赶出殿外。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "坠落西方路上道：“我和你见师父去，我和你见师父去！”",
+     "_dialogue": [
+      {
+       "speaker": "坠落西方路上",
+       "speaker_raw": "坠落西方路上",
+       "verb": "道",
+       "line": "我和你见师父去，我和你见师父去！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc14_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc14_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_03",
+     "_text": "唐僧自家悔恨道：“当时只说是孙悟空打我一棍，抢去包袱，岂知却是妖精假变的行者！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧自家悔恨",
+       "verb": "道",
+       "line": "当时只说是孙悟空打我一棍，抢去包袱，岂知却是妖精假变的行者！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc14_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc15",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc15_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "告道：“这妖又假变一个长老，一匹白马，又有一个八戒挑着我们包袱，又有一个变作是我。我忍不住恼怒，一杖打死，原是一个猴精。因此惊散，又到菩萨处诉苦。菩萨着我与师兄又同去识认，那妖果与师兄一般模样。我难助",
+     "_dialogue": [
+      {
+       "speaker": "告",
+       "speaker_raw": "告",
+       "verb": "道",
+       "line": "这妖又假变一个长老，一匹白马，又有一个八戒挑着我们包袱，又有一个变作是我。我忍不住恼怒，一杖打死，原是一个猴精。因此惊散，又到菩萨处诉苦。菩萨着我与师兄又同去识认，那妖果与师兄一般模样。我难助力，故先来回复师父。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc15_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc15_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "八戒哈哈大笑道：“好，好，好！应了这施主家婆婆之言了！他说有几起取经的，这却不又是一"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc16",
+   "location": "东胜神洲花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "起？"
+    },
+    {
+     "shot_id": "sr100_ep58_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "沙僧笑道：“我往东胜神洲花果山寻大师兄取讨行李，又到南海普陀山拜见观音菩萨，却又到花果山，方才转回至此。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "笑道",
+       "line": "我往东胜神洲花果山寻大师兄取讨行李，又到南海普陀山拜见观音菩萨，却又到花果山，方才转回至此。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc17",
+   "location": "何过海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "何过海？"
+    },
+    {
+     "shot_id": "sr100_ep58_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "沙僧道：“我们那算得走路，若是我大师兄，只消一二日，可往回也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "我们那算得走路，若是我大师兄，只消一二日，可往回也。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc17_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc17_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_03",
+     "_text": "忍不住手痒道：“等我去认认看。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "忍不住手痒",
+       "verb": "道",
+       "line": "等我去认认看。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc17_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc18_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "那两个一齐应道：“兄弟，来打妖精，来打妖精！”",
+     "_dialogue": [
+      {
+       "speaker": "那两个一齐",
+       "speaker_raw": "那两个一齐",
+       "verb": "应道",
+       "line": "兄弟，来打妖精，来打妖精！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc18_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc19",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc19_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "满口回答道：“不敢，不敢！”",
+     "_dialogue": [
+      {
+       "speaker": "满口回",
+       "speaker_raw": "满口回",
+       "verb": "答道",
+       "line": "不敢，不敢！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc19_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "叫道：“二哥，你也搀住一个。”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "二哥，你也搀住一个。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc19_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc20",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "下云头，径至草舍门外。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "二人一齐叫苦道：“我们这等苦斗，你还咒我怎的？莫念，莫念！”",
+     "_dialogue": [
+      {
+       "speaker": "二人一齐叫苦",
+       "speaker_raw": "二人一齐叫苦",
+       "verb": "道",
+       "line": "我们这等苦斗，你还咒我怎的？莫念，莫念！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc20_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc20_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他两个挣脱手，依然又打。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc20_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_04",
+     "_text": "这大圣道：“兄弟们，保着师父，等我与他打到阎王前折辨去也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "这大圣",
+       "verb": "道",
+       "line": "兄弟们，保着师父，等我与他打到阎王前折辨去也！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc20_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc21",
+   "location": "你既到水帘洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc21_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "八戒道：“沙僧，你既到水帘洞，看见假八戒挑着行李，怎么不抢将来？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "沙僧，你既到水帘洞，看见假八戒挑着行李，怎么不抢将来？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc21_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc22",
+   "location": "先在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "以空手回复师命也。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "八戒道：“你原来不晓得。我前年请他去时，先在洞门外相见，后被我说泛了他，他就跳下，去洞里换衣来时，我看见他将身往水里一钻，那一股瀑布水流，就是洞门。想必那怪将我们包袱收在那里面也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "你原来不晓得。我前年请他去时，先在洞门外相见，后被我说泛了他，他就跳下，去洞里换衣来时，我看见他将身往水里一钻，那一股瀑布水流，就是洞门。想必那怪将我们包袱收在那里面也。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc22_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc23",
+   "location": "径上花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "西天去罢。他就来，我也不用他了。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "八戒道：“我去。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "我去。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc23_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc23_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "却说那两个行者又打嚷到阴山背后，唬得那满山鬼战战兢兢，藏藏躲躲。有先跑的，撞入阴司门里，报上森罗宝殿道："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc24",
+   "location": "背阴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc24_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "“大王，背阴山上，有两个齐天大圣打得来也！”慌得那第一殿秦广王传报与二殿楚江王、三殿宋帝王、四殿卞城王，五殿阎罗王、六殿平等王、七殿泰山王、八殿都市王、九殿忤官王、十殿转轮王。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "一殿转一殿，霎时间，十王会齐，又着人飞报与地藏王。尽在森罗殿上，点聚阴兵，等擒真假。只听得那强风"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc25",
+   "location": "至一山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc25_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "滚滚，惨雾漫漫，二行者一翻一滚的，打至森罗殿下。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc25_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "阴君近前挡住道：“大圣有何事，闹我幽冥？”",
+     "_dialogue": [
+      {
+       "speaker": "阴君近前挡住",
+       "speaker_raw": "阴君近前挡住",
+       "verb": "道",
+       "line": "大圣有何事，闹我幽冥？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc25_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc26",
+   "location": "我同他至花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这妖假立师名，要往西天取经。沙僧逃遁至南海见菩萨，我正在侧。他备说原因，菩萨又命我同他至花果山观看，果被这厮占了我巢穴。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc26_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我与他争辨到菩萨处，其实相貌、言语等俱一般，菩萨也难辨真假。又与这厮打上天堂，众神亦果难辨，因见我师。我师念《紧箍咒》试验，与我一般疼痛。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "故此闹至幽冥，望阴君与我查看生死簿，看假行者是何出身，快早追他魂魄，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc27",
+   "location": "当殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "免教二心沌乱。”那怪亦如此说一遍。阴君闻言，即唤管簿判官一一从头查勘，更无个假行者之名。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "再看毛虫文簿，那猴子一百三十条已是孙大圣幼年得道之时，大闹阴司，消死名一笔勾之，自后来凡是猴属，尽无名号。查勘毕，当殿回报。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc27_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_03",
+     "_text": "对行者道：“大圣，幽冥处既无名号可查，你还到阳间去折辨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "对行者",
+       "verb": "道",
+       "line": "大圣，幽冥处既无名号可查，你还到阳间去折辨。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc27_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc28",
+   "location": "将四大部洲山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc28_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "只听得地藏王菩萨道：“且住，且住！等我着谛听与你听个真假。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_guanyin",
+       "speaker_raw": "只听得地藏王菩萨",
+       "verb": "道",
+       "line": "且住，且住！等我着谛听与你听个真假。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc28_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "他若伏在地下，一霎时，将四大部洲山川社稷，洞天福地之间，蠃虫、麟虫、毛虫、羽虫、昆虫、天仙、地仙、神仙、人仙、鬼仙可以照鉴善恶，察听贤愚。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那兽奉地藏钧旨，就于森罗庭院之中，俯伏在地。须臾，抬起头来，对地藏道：“怪"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc29",
+   "location": "搔扰宝殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "名虽有，但不可当面说破，又不能助力擒他。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "地藏道：“当面说出便怎么？”",
+     "_dialogue": [
+      {
+       "speaker": "地藏",
+       "speaker_raw": "地藏",
+       "verb": "道",
+       "line": "当面说出便怎么？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc29_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc29_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "即对行者道：“你两个形容如一，神"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc30",
+   "location": "须到雷音寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "通无二，若要辨明，须到雷音寺释迦如来那里，方得明白。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "两个一齐嚷道：“说的是，说的是！我和你西天佛祖之前折辨去！”",
+     "_dialogue": [
+      {
+       "speaker": "两个一齐嚷",
+       "speaker_raw": "两个一齐嚷",
+       "verb": "道",
+       "line": "说的是，说的是！我和你西天佛祖之前折辨去！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc30_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "看那两个行者，飞云奔雾，打上西天。有诗为证。诗曰：人有二心生祸灾，天涯海角致疑猜。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc31",
+   "location": "大西天灵鹫仙山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "欲思宝马三公位，又忆金銮一品台。南征北讨无休歇，东挡西除未定哉。禅门须学无心诀，静养婴儿结圣胎。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc31_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他两个在那半空里，扯扯拉拉，抓抓攘攘，且行且斗。直嚷至大西天灵鹫仙山雷音宝刹之外。早见那四大菩萨、八大金刚、五百阿罗、三千揭谛、比丘尼、比丘僧、优婆塞、优婆夷"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc32",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "诸大圣众，都到七宝莲台之下，各听如来说法。那如来正讲到这：不有中有，不无中无。不色中色，不空中空。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc32_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "非有为有，非无为无。非色为色，非空为空。空即是空，色即是色。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "色无定色，色即是空。空无定空，空即是色。知空不空，知色不色。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc32_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "名为照了，始达妙音。概众稽首皈依。流通诵读之际，如来降"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc33_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "对大众道：“汝等俱是一心，且看二心竞斗而来也。”",
+     "_dialogue": [
+      {
+       "speaker": "对大众",
+       "speaker_raw": "对大众",
+       "verb": "道",
+       "line": "汝等俱是一心，且看二心竞斗而来也。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc33_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "上前挡住道：“汝等欲往那里去？”",
+     "_dialogue": [
+      {
+       "speaker": "上前挡住",
+       "speaker_raw": "上前挡住",
+       "verb": "道",
+       "line": "汝等欲往那里去？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc33_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc34",
+   "location": "来造宝山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc34_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_shaseng",
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "道：“弟子保护唐僧，来造宝山，求取真经，一路上炼魔缚怪，不知费了多少精神。前至中途，偶遇强徒劫掳，委是弟子二次打伤几人。师父怪我赶回，不容同拜如来金身。弟子无奈，只得投奔南海，见观音诉苦。不期这个妖精"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc35",
+   "location": "同悟净再至我山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "捏巧言，说有真僧取经之故。悟净脱身至南海，备说详细。观音知之，遂令弟子同悟净再至我山。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc35_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "因此，两人比并真假，打至南海，又打到天宫，又曾打见唐僧，打见冥府，俱莫能辨认。故此大胆轻造，千乞大开方便之门，广垂慈悯之念，与弟子辨明邪正，庶好保护唐僧亲拜金身，取经回东土，永扬大教。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc35_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”大众听他两张口一样声俱说一遍，众亦莫辨；惟如来则通知之。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc36",
+   "location": "他又至天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "正欲道破，忽见南下彩云之间，来了观音，参拜我佛。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "我佛合掌道：“观音尊者，你看那两个行者，谁是真假？”",
+     "_dialogue": [
+      {
+       "speaker": "我佛合掌",
+       "speaker_raw": "我佛合掌",
+       "verb": "道",
+       "line": "观音尊者，你看那两个行者，谁是真假？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc37",
+   "location": "缩千山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc37_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_01",
+     "_text": "菩萨道：“敢问是那四猴？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_guanyin",
+       "speaker_raw": "菩萨",
+       "verb": "道",
+       "line": "敢问是那四猴？",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc37_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc38",
+   "location": "我观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "是六耳猕猴，善聆音，能察理，知前后，万物皆明。此四猴者，不入十类之种，不达两间之名。我观假悟空乃六耳猕猴也。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "此猴若立一处，能知千里外之事，凡人说话，亦能知之，故此善聆音，能察理，知前后，万物皆明。与真悟空同象同音者，六耳猕猴也。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc38_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”那猕猴闻得如来说出他的本象.胆战心惊，急纵身，跳起来就走。如来见他走时，即令大众下手，早有四菩萨、"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "八金刚、五百阿罗、三千揭谛、比丘僧、比丘尼、优婆塞、优婆夷、观音、木叉，一齐围绕。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "如来道：“悟空休动手，待我与你擒他。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_rulai",
+       "speaker_raw": "如来",
+       "verb": "道",
+       "line": "悟空休动手，待我与你擒他。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc39_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "如来将金钵盂撇起去，正盖着那蜂儿，落下来。大众不知，以为走了，如来笑云：“大众休言，妖精未走，见在我这钵盂之下。”大众一发上前，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc40_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "把钵盂揭起，果然见了本象，是一个六耳猕猴。孙大圣忍不住，轮起铁棒，劈头一下打死，至今绝此一种。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "大圣道：“如来不该慈悯他，他打伤我师父，抢夺我包袱，依律问他个得财伤人，白昼抢夺，也该个斩罪哩！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "大圣",
+       "verb": "道",
+       "line": "如来不该慈悯他，他打伤我师父，抢夺我包袱，依律问他个得财伤人，白昼抢夺，也该个斩罪哩！",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc40_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc41",
+   "location": "我教观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "不又劳一番神思！望如来方便，把松箍儿咒念一念，褪下这个金箍，交还如来，放我还俗去罢。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc41_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "如来道：“你休乱想，切莫放刁。我教观音送你去，不怕他不收。好生保护他去，那时功成归极乐，汝亦坐莲台。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_rulai",
+       "speaker_raw": "如来",
+       "verb": "道",
+       "line": "你休乱想，切莫放刁。我教观音送你去，不怕他不收。好生保护他去，那时功成归极乐，汝亦坐莲台。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc41_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "不多时，到了中途草舍人"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc42",
+   "location": "才得到灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "家，沙和尚看见，急请师父拜门迎接。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep58_02",
+     "_text": "菩萨道：“唐僧，前日打你的，乃假行者六耳猕猴也，幸如来知识，已被悟空打死。你今须是收留悟空，一路上魔障未消，须得他保护你，才得到灵山，见佛取经，再休嗔怪。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_guanyin",
+       "speaker_raw": "菩萨",
+       "verb": "道",
+       "line": "唐僧，前日打你的，乃假行者六耳猕猴也，幸如来知识，已被悟空打死。你今须是收留悟空，一路上魔障未消，须得他保护你，才得到灵山，见佛取经，再休嗔怪。",
+       "ep": 58,
+       "shot_id": "sr100_ep58_sc42_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep58_sc42_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "呆子见了菩萨，倒身下拜道：“弟子前"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc43",
+   "location": "了师父至花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc43_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "日别了师父至花果山水帘洞寻得包袱，果见一个假唐僧、假八戒，都被弟子打死，原是两个猴身。却入里，方寻着包袱，当时查点，一物不少。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc43_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie",
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "却驾风转此，更不知两行者下落如何。”菩萨把如来识怪之事，说了一遍。那呆子十分欢喜，称谢不尽。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "师徒们拜谢了，菩萨回海，却都照旧合意同心，洗冤解怒。又"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep58_sc44",
+   "location": "找大路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep58_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "谢了那村舍人家，整束行囊马匹，找大路而西。正是——中道分离乱五行，降妖聚会合元明。神归心舍禅方定，六识祛降丹自成。"
+    },
+    {
+     "shot_id": "sr100_ep58_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "毕竟这去，不知三藏几时得面佛求经，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 44,
+  "shot_count": 107,
+  "char_count": 8,
+  "dialogue_count": 34
+ }
+}

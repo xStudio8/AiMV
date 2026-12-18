@@ -1,0 +1,26 @@
+{
+  "song_ref": "qiannian_zhilian",
+  "lip_sync": {
+    "source": "Audio2Face",
+    "curve_scale": 1.0
+  },
+  "look_at": {
+    "target": "camera",
+    "weight": 0.8
+  },
+  "body": [
+    {
+      "t": 0,
+      "locomotion": "idle_sway"
+    },
+    {
+      "t": 27.17,
+      "pose": "hero_front"
+    },
+    {
+      "t": 108.68,
+      "locomotion": "stage_sway"
+    }
+  ],
+  "hand_keyed": false
+}

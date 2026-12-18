@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "她又",
+   "speaker_raw": "她又",
+   "verb": "问",
+   "line": "我妈妈死了吗？",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc128_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

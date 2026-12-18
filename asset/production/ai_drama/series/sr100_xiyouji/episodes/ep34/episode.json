@@ -1,0 +1,2502 @@
+{
+ "series_id": "sr100",
+ "ep": 34,
+ "episode_id": "sr100_ep34",
+ "title": "第三十四回 魔王巧算困心猿大圣腾那骗宝贝",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep33",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_erlang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep34_sc01",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "魔王巧算困心猿大圣腾那骗宝贝却说那两个小妖，将假葫芦拿在手中，争看一会，忽抬头不见了行者。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc01_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "伶俐虫道：“哥啊，神仙也会打诳语，他说换了宝贝，度我等成仙，怎么不辞就去了？”",
+     "_dialogue": [
+      {
+       "speaker": "伶俐虫",
+       "speaker_raw": "伶俐虫",
+       "verb": "道",
+       "line": "哥啊，神仙也会打诳语，他说换了宝贝，度我等成仙，怎么不辞就去了？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc01_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "慌得个"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc02",
+   "location": "行者是那三座山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc02_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "伶俐虫道：“怎么不装，不装！莫是孙行者假变神仙，将假葫芦换了我们的真的去耶？”",
+     "_dialogue": [
+      {
+       "speaker": "伶俐虫",
+       "speaker_raw": "伶俐虫",
+       "verb": "道",
+       "line": "怎么不装，不装！莫是孙行者假变神仙，将假葫芦换了我们的真的去耶？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc02_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc03",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc03_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "两妖道：“不装不装！一定是个假的。”",
+     "_dialogue": [
+      {
+       "speaker": "两妖",
+       "speaker_raw": "两妖",
+       "verb": "道",
+       "line": "不装不装！一定是个假的。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc03_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc03_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "精细鬼道：“兄弟，拿葫芦来。”",
+     "_dialogue": [
+      {
+       "speaker": "精细鬼",
+       "speaker_raw": "精细鬼",
+       "verb": "道",
+       "line": "兄弟，拿葫芦来。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc03_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc03_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "二妖吓得呆呆挣挣道：“怎的好，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc04",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "怎的好！当时大王将宝贝付与我们，教拿孙行者，今行者既不曾拿得，连宝贝都不见了。我们怎敢去回话？"
+    },
+    {
+     "shot_id": "sr100_ep34_sc04_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这一顿直直的打死了也！怎的好，怎的好！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "伶俐虫道：“我们走了罢。”",
+     "_dialogue": [
+      {
+       "speaker": "伶俐虫",
+       "speaker_raw": "伶俐虫",
+       "verb": "道",
+       "line": "我们走了罢。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc04_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc05",
+   "location": "转步回山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc05_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "得性命，说不过，就打死，还在此间，莫弄得两头不着，去来去来！”那怪商议了，转步回山。行者在半空中见他回去，又摇身一变，变作苍蝇儿飞下去，跟着小妖。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "你道他既变了苍蝇，那宝贝却放在何处？如丢在路上，藏在草里，被人看见拿去，却不是劳而无功？他还带在身上。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc05_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "带在身上啊，苍蝇不过豆粒大小，如何容得？原来他那宝"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc06",
+   "location": "到了洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc06_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "贝，与他金箍棒相同，叫做如意佛宝，随身变化，可以大，可以小，故身上亦可容得。他嘤的一声飞下去，跟定那怪，不一时，到了洞里。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc06_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "只见那两个魔头，坐在那里饮酒。小妖朝上跪下，行者就钉在那门柜上，侧耳听着。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc06_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "小妖道：“大王。”",
+     "_dialogue": [
+      {
+       "speaker": "小妖",
+       "speaker_raw": "小妖",
+       "verb": "道",
+       "line": "大王。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc06_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc07",
+   "location": "走到半山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "否？”小妖叩头，不敢声言。老魔又问，又不敢应，只是叩头。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "问之再三，小妖俯伏在地：“赦小的万千死罪，赦小的万千死罪！我等执着宝贝，走到半山之中，忽遇着蓬莱山一个神仙。他问我们那里去，我们答道，拿孙行者去。那神仙听见说孙行者，他也恼他，要与我们帮功。是我们不曾"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc08",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "我们也是妄想之心，养家之意：他的装天，我的装人，与他换了罢。原说葫芦换葫芦，伶俐虫又贴他个净瓶。谁想他仙家之物，近不得凡人之手。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc08_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "正试演处，就连人都不见了。万望饶小的们死罪！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc08_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "暴躁如雷道：“罢了，罢了！这就是孙行者假妆神仙骗哄去了！那猴头神通广大，处处人熟，不知那个毛神放他出来，骗去宝贝！”",
+     "_dialogue": [
+      {
+       "speaker": "暴躁如雷",
+       "speaker_raw": "暴躁如雷",
+       "verb": "道",
+       "line": "罢了，罢了！这就是孙行者假妆神仙骗哄去了！那猴头神通广大，处处人熟，不知那个毛神放他出来，骗去宝贝！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc08_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc09",
+   "location": "在压龙山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那猴头着然无礼，既有手段，便走了也罢，怎么又骗宝贝？我若没本事拿他，永不在西方路上为怪！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc09_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔道：“怎生拿他？”",
+     "_dialogue": [
+      {
+       "speaker": "老魔",
+       "speaker_raw": "老魔",
+       "verb": "道",
+       "line": "怎生拿他？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc09_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc10",
+   "location": "常随的伴当巴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "收着哩。如今差两个小妖去请母亲来吃唐僧肉，就教他带幌金绳来拿孙行者。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc10_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔道：“差那个去？”",
+     "_dialogue": [
+      {
+       "speaker": "老魔",
+       "speaker_raw": "老魔",
+       "verb": "道",
+       "line": "差那个去？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc10_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc10_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "二人道：“造化，造化！打也不曾打，骂也不曾骂，却就饶了。”",
+     "_dialogue": [
+      {
+       "speaker": "二人",
+       "speaker_raw": "二人",
+       "verb": "道",
+       "line": "造化，造化！打也不曾打，骂也不曾骂，却就饶了。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc10_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc11",
+   "location": "赶上巴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc11_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "俱应道：“小心。”",
+     "_dialogue": [
+      {
+       "speaker": "俱",
+       "speaker_raw": "俱",
+       "verb": "应道",
+       "line": "小心。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc11_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc11_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他展开翅，飞将去，赶上巴山虎，钉在他身上。行经二三里，就要打"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc12",
+   "location": "”那倚海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc12_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "杀他两个。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "又思道：“打死他，有何难事？但他奶奶身边有那幌金绳，又不知住在何处，等我且问他一问再打。”",
+     "_dialogue": [
+      {
+       "speaker": "又思",
+       "speaker_raw": "又思",
+       "verb": "道",
+       "line": "打死他，有何难事？但他奶奶身边有那幌金绳，又不知住在何处，等我且问他一问再打。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc13",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "里来的？"
+    },
+    {
+     "shot_id": "sr100_ep34_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者道：“好哥啊，连自家人也认不得？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "好哥啊，连自家人也认不得？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc13_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc14",
+   "location": "”小妖见说着海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "了正事，又差我来催你们快去。”小妖见说着海底眼，更不疑惑，把行者果认做一家人，急急忙忙，往前飞跑，一气又跑有八九里。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者道：“忒走快了些，我们离家有多少路了？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "忒走快了些，我们离家有多少路了？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc14_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc15",
+   "location": "”变做个巴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc15_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "得那老怪只在林子里外，却立定步，让那小怪前走，即取出铁棒，走上前，着脚后一刮。可怜忒不禁打，就把两个小妖刮做一团肉饼，却拖着脚，藏在路旁深草科里。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc15_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "即便拔下一根毫毛，吹口仙气，叫“变！”变做个巴山虎，自身却变做个倚海龙，假妆做两个小妖，径往那压龙洞请老奶奶。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc15_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "这叫做七十二"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc16",
+   "location": "：“我是平顶山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_transform",
+     "dialogue_id": null,
+     "_text": "变神通大，指物腾那手段高。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者道：“我是平顶山莲花洞里差来请老奶奶的。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "我是平顶山莲花洞里差来请老奶奶的。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc17",
+   "location": "闪着头往里观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "闪着头往里观看，又见那正当中高坐着一个老妈妈儿。你道他怎生模样？但见——雪鬓蓬松，星光晃亮。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "脸皮红润皱文多，牙齿稀疏神气壮。貌似菊残霜里色，形如松老雨余颜。头缠白练攒丝帕，耳坠黄金嵌宝环。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "孙大圣见了，不敢进去，只在二门外仵着脸，脱脱的哭起"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc18_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "来。你道他哭怎的，莫成是怕他？就怕也便不哭，况先哄了他的宝贝，又打杀他的小妖，却为何而哭？"
+    },
+    {
+     "shot_id": "sr100_ep34_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他当时曾下九鼎油锅，就？了七八日也不曾有一点泪儿。只为想起唐僧取经的苦恼，他就泪出痛肠，放眼便哭，心却想道：“老孙既显手段，变做小妖，来请这老怪，没有个直直的站了说话之理，一定见他磕头才是。我为人做了"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc19",
+   "location": "两界山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "南海拜观音，两界山师父救了我，我拜了他四拜。为他使碎六叶连肝肺，用尽三毛七孔心。一卷经能值几何？"
+    },
+    {
+     "shot_id": "sr100_ep34_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "今日却教我去拜此怪。若不跪拜，必定走了风讯。苦啊！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc19_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "算来只为师父受困，故使我受辱于人！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc19_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_04",
+     "_text": "朝上跪下道：“奶奶磕头。”",
+     "_dialogue": [
+      {
+       "speaker": "朝上跪下",
+       "speaker_raw": "朝上跪下",
+       "verb": "道",
+       "line": "奶奶磕头。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc19_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc20",
+   "location": "者道：“平顶山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc20_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "者道：“平顶山莲花洞，蒙二位大王有令，差来请奶奶去吃唐僧肉，教带幌金绳，要拿孙行者哩。”",
+     "_dialogue": [
+      {
+       "speaker": "者",
+       "speaker_raw": "者",
+       "verb": "道",
+       "line": "平顶山莲花洞，蒙二位大王有令，差来请奶奶去吃唐僧肉，教带幌金绳，要拿孙行者哩。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc20_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者道：“我的儿啊！妖精也抬轿！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "我的儿啊！妖精也抬轿！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc20_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc20_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "老怪起身出洞，坐在轿里，后有几个小女怪，捧"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc21",
+   "location": "：“他叫做巴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "着减妆，端着镜架，提着手巾，托着香盒，跟随左右。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "那老怪道：“你们来怎的？我往自家儿子去处，愁那里没人伏侍，要你们去献勤塌嘴？都回去！关了门看家！”",
+     "_dialogue": [
+      {
+       "speaker": "那老怪",
+       "speaker_raw": "那老怪",
+       "verb": "道",
+       "line": "你们来怎的？我往自家儿子去处，愁那里没人伏侍，要你们去献勤塌嘴？都回去！关了门看家！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc21_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "老怪问道：“那差来的叫做什么名字？”",
+     "_dialogue": [
+      {
+       "speaker": "老怪",
+       "speaker_raw": "老怪",
+       "verb": "问道",
+       "line": "那差来的叫做什么名字？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc21_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc22",
+   "location": "与我开路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc22_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "行者暗想道：“可是晦气！经倒不曾取得，且来替他做皂隶！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者暗想",
+       "verb": "道",
+       "line": "可是晦气！经倒不曾取得，且来替他做皂隶！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc22_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc22_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行了五六里远近，他就坐在石崖上，等候那抬轿的到了。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc22_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "行者道：“略歇歇如何？压得肩头疼啊。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "略歇歇如何？压得肩头疼啊。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc22_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc22_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者在轿后，胸脯上拔下一根毫毛，变做一个"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc23",
+   "location": "这远的路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "大烧饼，抱着啃。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "轿夫道：“长官，你吃的是什么？”",
+     "_dialogue": [
+      {
+       "speaker": "轿夫",
+       "speaker_raw": "轿夫",
+       "verb": "道",
+       "line": "长官，你吃的是什么？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc23_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc23_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那老怪听得人哼，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc24",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc24_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "轿子里伸出头来看时，被行者跳到轿前，劈头一棍，打了个窟窿，脑浆迸流，鲜血直冒，拖出轿来看处，原是个九尾狐狸。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者笑道：“造孽畜！叫什么老奶奶！你叫老奶奶，就该称老孙做上太祖公公是！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "造孽畜！叫什么老奶奶！你叫老奶奶，就该称老孙做上太祖公公是！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc24_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc25",
+   "location": "倚海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "做个巴山虎、倚海龙，又拔两根变做两个抬轿的，他却变做老奶奶模样，坐在轿里。将轿子抬起，径回本路。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc25_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "俱在前道：“开门，开门！”",
+     "_dialogue": [
+      {
+       "speaker": "俱在前",
+       "speaker_raw": "俱在前",
+       "verb": "道",
+       "line": "开门，开门！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc25_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc26",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "奶奶来耶。”两个魔头闻说，即命排香案来接。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc26_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者听得暗喜道：“造化！也轮到我为人了！我先变小妖，去请老怪，磕了他一个头。这番来，我变老怪，是他母亲，定行四拜之礼。虽不怎的，好道也赚他两个头儿！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者听得暗",
+       "verb": "喜道",
+       "line": "造化！也轮到我为人了！我先变小妖，去请老怪，磕了他一个头。这番来，我变老怪，是他母亲，定行四拜之礼。虽不怎的，好道也赚他两个头儿！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc26_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那把门的小妖，把空轿抬入门里，他却随后徐行，那般娇娇啻"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc27",
+   "location": "一派响亮；博山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "啻，扭扭捏捏，就象那老怪的行动，径自进去。又只见大小群妖，都来跪接，鼓乐箫韶，一派响亮；博山炉里，霭霭香烟。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc27_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "叫道：“母亲，孩儿拜揖。”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "母亲，孩儿拜揖。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc27_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc27_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "沙僧道：“二哥好啊！吊出笑来也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "二哥好啊！吊出笑来也！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc27_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc28",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc28_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "八戒道：“我们只怕是奶奶来了，就要蒸吃；原来不是奶奶，是旧话来了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "我们只怕是奶奶来了，就要蒸吃；原来不是奶奶，是旧话来了。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc28_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc29",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc29_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "那孙大圣坐在中间问道：“我儿，请我来有何事干？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "那孙大圣坐在中间",
+       "verb": "问道",
+       "line": "我儿，请我来有何事干？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc29_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc30",
+   "location": "那里有几个巡山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "噫，只为呆子一句通情话，走了猴王变化的风。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "报道：“大王，祸事了！孙行者打杀奶奶，假妆来耶！”",
+     "_dialogue": [
+      {
+       "speaker": "报",
+       "speaker_raw": "报",
+       "verb": "道",
+       "line": "大王，祸事了！孙行者打杀奶奶，假妆来耶！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "好大圣，将身一幌，只见满洞红光，预先走了。似这般手段，着实好耍子。正是那聚则成形，散则成气。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc30_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "唬得个老魔头"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc31",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "魂飞魄散，众群精噬指摇头。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc31_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔道：“兄弟，把唐僧与沙僧、八戒、白马、行李都送还那孙行者，闭了是非之门罢。”",
+     "_dialogue": [
+      {
+       "speaker": "老魔",
+       "speaker_raw": "老魔",
+       "verb": "道",
+       "line": "兄弟，把唐僧与沙僧、八戒、白马、行李都送还那孙行者，闭了是非之门罢。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc31_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc32",
+   "location": "急回头观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc32_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "与他比试。取披挂来，等我寻他交战三合。假若他三合胜我不过，唐僧还是我们之食；如三战我不能胜他，那时再送唐僧与他未迟。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔道：“贤弟说得是。”",
+     "_dialogue": [
+      {
+       "speaker": "老魔",
+       "speaker_raw": "老魔",
+       "verb": "道",
+       "line": "贤弟说得是。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc32_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc32_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "你看他怎生打扮——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc33_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_erlang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "头戴凤盔欺腊雪，身披战甲幌镔铁。腰间带是蟒龙筋，粉皮靴豄梅花摺。颜如灌口活真君，貌比巨灵无二别。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc33_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "七星宝剑手中擎，怒气冲霄威烈烈。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc33_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "二魔高叫道：“孙行者！快还我宝贝与我母亲来，我饶你唐僧取经去！”",
+     "_dialogue": [
+      {
+       "speaker": "二魔",
+       "speaker_raw": "二魔",
+       "verb": "高叫道",
+       "line": "孙行者！快还我宝贝与我母亲来，我饶你唐僧取经去！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc33_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc34",
+   "location": "好便似南山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc34_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "公！赶早儿送还我师父师弟白马行囊，仍打发我些盘缠，往西走路。若牙缝里道半个不字，就自家搓根绳儿去罢，也免得你外公动手。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc34_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”二魔闻言，急纵云跳在空中，轮宝剑来刺，行者掣铁棒劈手相迎。他两个在半空中，这场好杀——棋逢对手，将遇良才。棋逢对手难藏兴，将遇良才可用功。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc34_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那两员神将相交，好便似南山虎斗，北海"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc35_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "龙争。龙争处，鳞甲生辉；虎斗时，爪牙乱落。爪牙乱落撒银钩，鳞甲生辉支铁叶。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc35_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这一个翻翻复复，有千般解数；那一个来来往往，无半点放闲。金箍棒，离顶门只隔三分；七星剑，向心窝惟争一錽。那个威风逼得斗牛寒，这个怒气胜如雷电险。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc35_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他两个战了有三十回合，不分胜负。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc36_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "行者暗喜道：“这泼怪倒也架得住老孙的铁棒！我已得了他三件宝贝，却这般苦苦的与他厮杀，可不误了我的工夫？不若拿葫芦或净瓶装他去，多少是好。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者暗",
+       "verb": "喜道",
+       "line": "这泼怪倒也架得住老孙的铁棒！我已得了他三件宝贝，却这般苦苦的与他厮杀，可不误了我的工夫？不若拿葫芦或净瓶装他去，多少是好。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc36_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc36_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "原来那魔头有个《紧绳咒》"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "，有个《松绳咒》。若扣住别人，就念《紧绳咒》，莫能得脱；若扣住自家人，就念《松绳咒》，不得伤身。他认得是自家的宝贝，即念《松绳咒》，把绳松动，便脱出来，反望行者抛将去，却早扣住了大圣。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "大圣正要使“瘦身法”，想要脱身，却被那魔念动《紧绳咒》，紧紧扣住，怎能得脱？褪至颈项之下，原是一个金圈子套住。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那怪将绳一扯，扯将下来，照光头上砍"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc38",
+   "location": "带至洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "了七八宝剑，行者头皮儿也不曾红了一红。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "那魔道：“这猴子，你这等头硬，我不砍你，且带你回去再打你。将我那两件宝贝趁早还我！”",
+     "_dialogue": [
+      {
+       "speaker": "那魔",
+       "speaker_raw": "那魔",
+       "verb": "道",
+       "line": "这猴子，你这等头硬，我不砍你，且带你回去再打你。将我那两件宝贝趁早还我！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc38_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc39_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "二魔道：“孙行者。你来看，你来看。”",
+     "_dialogue": [
+      {
+       "speaker": "二魔",
+       "speaker_raw": "二魔",
+       "verb": "道",
+       "line": "孙行者。你来看，你来看。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc39_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那大圣在柱根下爬蹉，忽惊动八戒。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "哈哈的笑道：“哥哥啊，耳朵吃不成了！”",
+     "_dialogue": [
+      {
+       "speaker": "哈哈的",
+       "speaker_raw": "哈哈的",
+       "verb": "笑道",
+       "line": "哥哥啊，耳朵吃不成了！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc39_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc40",
+   "location": "好到阴司里问路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "羞，不羞！本身难脱，还想救人，罢，罢，罢！师徒们都在一处死了，好到阴司里问路！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "行者道：“不要胡说！你看我出去。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "不要胡说！你看我出去。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc40_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc40_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "见他在里边吃酒，有几个小妖拿盘拿盏，执壶酾酒，不住的两头乱跑，关防的略松了些儿。他见面前无人，就弄神通，顺出棒来，吹口仙气，叫：“变！”即变做一"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "个纯钢的锉儿，扳过那颈项的圈子，三五锉，锉做两段；扳开锉口，脱将出来，拔了一根毫毛，叫变做一个假身，拴在那里，真身却幌一幌，变做个小妖，立在旁边。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc41_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "八戒又在梁上喊道：“不好了，不好了！拴的是假货，吊的是正身！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒又在梁上喊",
+       "verb": "道",
+       "line": "不好了，不好了！拴的是假货，吊的是正身！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc41_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc42",
+   "location": "这一洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc42_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "二魔道：“还说猪八戒老实，原来这等不老实！该打二十多嘴棍！”",
+     "_dialogue": [
+      {
+       "speaker": "二魔",
+       "speaker_raw": "二魔",
+       "verb": "道",
+       "line": "还说猪八戒老实，原来这等不老实！该打二十多嘴棍！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc42_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc43",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "到厨中，锅底上摸了一把，将两臀擦黑，行至前边。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "八戒看见又笑道：“那个猴子去那里混了这一会，弄做个黑屁股来了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒看见又",
+       "verb": "笑道",
+       "line": "那个猴子去那里混了这一会，弄做个黑屁股来了。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc43_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc44",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "接了带，把假妆的行者拴住，换下那条绳子，一窝儿窝儿笼在袖内，又拔一根毫毛，吹口仙气，变作一根假幌金绳，双手送与那怪。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那怪只因贪酒，那曾细看，就便收下。这个是大圣腾那弄本事，毫毛又换幌金绳。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "那把门的小妖问道：“你是甚人，在此呼喝？”",
+     "_dialogue": [
+      {
+       "speaker": "那把门的小妖",
+       "speaker_raw": "那把门的小妖",
+       "verb": "问道",
+       "line": "你是甚人，在此呼喝？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc44_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc45",
+   "location": "走出山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你快早进去报与你那泼魔，说者行孙来了。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔大惊道：“拿住孙行者，又怎么有个者行孙？”",
+     "_dialogue": [
+      {
+       "speaker": "老魔大惊",
+       "speaker_raw": "老魔大惊",
+       "verb": "道",
+       "line": "拿住孙行者，又怎么有个者行孙？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc45_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc46",
+   "location": "锁在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "兄，却来与你寻事的。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "二魔道：“是我拿了，锁在洞中。你今既来，必要索战。我也不与你交兵，我且叫你一声，你敢应我么？”",
+     "_dialogue": [
+      {
+       "speaker": "二魔",
+       "speaker_raw": "二魔",
+       "verb": "道",
+       "line": "是我拿了，锁在洞中。你今既来，必要索战。我也不与你交兵，我且叫你一声，你敢应我么？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc46_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc47",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "不曾听见。你高叫。”那怪物又叫声“者行孙。”行者在底下掐着指头算了一算，道：“我真名字叫做孙行者，起的鬼名字叫做者行孙。真名字可以装得，鬼名字好道装不得。”却就忍不住，应了他一声，飕的被他吸进葫芦去，"
+    },
+    {
+     "shot_id": "sr100_ep34_sc47_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "原来那宝贝，那管什么名字真假，但绰个应的气儿，就装了去也。大圣到他葫芦里，浑然乌黑，把头往上一顶，那里顶得动，且"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc48",
+   "location": "：“当时我在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc48_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "却才心中焦躁道：“当时我在山上，遇着那两个小妖，他曾告诵我说：不拘葫芦净瓶，把人装在里面，只消一时三刻，就化为脓了，敢莫化了我么？”",
+     "_dialogue": [
+      {
+       "speaker": "却才心中焦躁",
+       "speaker_raw": "却才心中焦躁",
+       "verb": "道",
+       "line": "当时我在山上，遇着那两个小妖，他曾告诵我说：不拘葫芦净瓶，把人装在里面，只消一时三刻，就化为脓了，敢莫化了我么？",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc48_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc49",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "的！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc49_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "二魔拿入里面道：“哥哥，拿来了。”",
+     "_dialogue": [
+      {
+       "speaker": "二魔拿入里面",
+       "speaker_raw": "二魔拿入里面",
+       "verb": "道",
+       "line": "哥哥，拿来了。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc49_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc50",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc50_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "罢！"
+    },
+    {
+     "shot_id": "sr100_ep34_sc50_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "又思道，“不好，不好！溺虽可响，只是污了这直裰。等他摇时，我但聚些唾津漱口，稀漓呼喇的，哄他揭开，老孙再走罢。”",
+     "_dialogue": [
+      {
+       "speaker": "又思",
+       "speaker_raw": "又思",
+       "verb": "道",
+       "line": "不好，不好！溺虽可响，只是污了这直裰。等他摇时，我但聚些唾津漱口，稀漓呼喇的，哄他揭开，老孙再走罢。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc50_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc50_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_03",
+     "_text": "忽然叫道：“天呀！孤拐都化了！”",
+     "_dialogue": [
+      {
+       "speaker": "忽然",
+       "speaker_raw": "忽然",
+       "verb": "叫道",
+       "line": "天呀！孤拐都化了！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc50_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc50_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_04",
+     "_text": "大圣又叫道：“娘啊！连腰截骨都化了！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "大圣又",
+       "verb": "叫道",
+       "line": "娘啊！连腰截骨都化了！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc50_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc51",
+   "location": "倚海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc51_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "根毫毛。叫：“变！”变作个半截的身子，在葫芦底上，真身却变做个鑞鑙虫儿，钉在那葫芦口边。只见那二魔揭起帖子看时，大圣早已飞出，打个滚，又变做个倚海龙。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc51_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "倚海龙却是原去请老奶奶的那个小妖，他变了，站在旁边。那老魔扳着葫芦口，张了一张，见是个半截身子动耽，他也不认真假，慌忙叫：“兄弟，盖上，盖上！还不曾化得了哩！”二魔依旧贴上。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc51_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "大"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc52",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc52_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_01",
+     "_text": "圣在旁暗笑道：“不知老孙已在此矣！”",
+     "_dialogue": [
+      {
+       "speaker": "圣在旁暗",
+       "speaker_raw": "圣在旁暗",
+       "verb": "笑道",
+       "line": "不知老孙已在此矣！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc52_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc53",
+   "location": "把葫芦递与倚海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc53_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "敢去接，却把葫芦递与倚海龙，双手去接杯，不知那倚海龙是孙行者变的。你看他端葫芦，殷勤奉侍。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc53_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "老魔道：“不消回酒，我这里陪你一杯罢。”",
+     "_dialogue": [
+      {
+       "speaker": "老魔",
+       "speaker_raw": "老魔",
+       "verb": "道",
+       "line": "不消回酒，我这里陪你一杯罢。",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc53_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep34_sc53_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者顶着葫芦，眼不转睛，看他两个左右传杯，全无计较，他就把个葫芦蒊入衣袖，拔根毫毛变个假葫芦，一样无二，捧在手中。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc53_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那魔递了一会酒，也不看真假，一把接过宝"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep34_sc54",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep34_sc54_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "贝，各上席，安然坐下，依然叙饮。"
+    },
+    {
+     "shot_id": "sr100_ep34_sc54_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep34_02",
+     "_text": "心中暗喜道：“饶这魔头有手段，毕竟葫芦还姓孙！”",
+     "_dialogue": [
+      {
+       "speaker": "心中暗",
+       "speaker_raw": "心中暗",
+       "verb": "喜道",
+       "line": "饶这魔头有手段，毕竟葫芦还姓孙！",
+       "ep": 34,
+       "shot_id": "sr100_ep34_sc54_sh02"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 54,
+  "shot_count": 136,
+  "char_count": 7,
+  "dialogue_count": 53
+ }
+}

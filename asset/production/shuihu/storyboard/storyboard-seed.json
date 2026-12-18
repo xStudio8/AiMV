@@ -1,0 +1,968 @@
+{
+  "source": "水浒传",
+  "aspectRatio": "16:9",
+  "episodes": [
+    {
+      "ep": 1,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S16",
+          "lighting": "阴云压山",
+          "characters": [
+            "C25"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉抓住伏魔殿石门上的锈锁，双手一扯，铁锁断开，锈屑簌簌落下。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人带着几名道士追到石阶下，扑通跪倒，连连磕头。"
+            },
+            {
+              "n": 3,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "C25",
+              "text": "本官奉旨上龙虎山祈禳，你们跪着拦路？"
+            },
+            {
+              "n": 4,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人抬手指向石门上的褪色符纸，又重重摇头。"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C25",
+              "text": "一张旧符纸，也配挡钦差的路？"
+            },
+            {
+              "n": 6,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人从怀里捧出一卷黄绸，双手举过头顶，不肯起身。"
+            },
+            {
+              "n": 7,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C25",
+              "text": "圣旨在身，谁敢抗旨？"
+            },
+            {
+              "n": 8,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉一把推开石门，门缝里的符纸被风撕成两半。"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 4.9,
+              "speaker": "C25",
+              "text": "都退下！本官倒要看看，里面有什么见不得人的。"
+            },
+            {
+              "n": 10,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "殿内阴冷，青石地面蒙着厚灰，烛火被风吹得直晃。"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "殿中央立着一块石碑，碑上刻满符文，碑前压着一条粗铁链。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C25",
+              "text": "一块石碑，也值得你们吓成这样？"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉伸手去掀石碑上的封条，封条一碰就碎。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C25",
+              "text": "这碑上刻的什么？说！"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人伏在地上，浑身发抖，只伸手指了指天。"
+            },
+            {
+              "n": 16,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "C25",
+              "text": "天？本官就是天子派来的！"
+            },
+            {
+              "n": 17,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉抄起香炉边的铁锤，朝石碑裂缝砸了下去。"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "C25",
+              "text": "本官乃朝廷钦差，你们算什么东西？"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人扑上来抱住他的腿，被他一脚踢开。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C25",
+              "text": "再拦，连你们一起治罪！"
+            },
+            {
+              "n": 21,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "石碑被砸得碎石乱飞，殿内回声嗡嗡作响。"
+            },
+            {
+              "n": 22,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C25",
+              "text": "还不快滚开！"
+            },
+            {
+              "n": 23,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "殿外阴云压到屋檐，铜铃乱响，几声闷雷滚过山头。"
+            },
+            {
+              "n": 24,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "C25",
+              "text": "少装神弄鬼！来人，把石碑给本官推倒！"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉抬脚猛踹石碑，石碑晃了晃，裂开一道黑缝。"
+            },
+            {
+              "n": 26,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C25",
+              "text": "用力！今天非把这祸根拔了不可！"
+            },
+            {
+              "n": 27,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "石碑轰然倒地，一股黑气从碑底冲出，直撞殿顶。"
+            },
+            {
+              "n": 28,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C25",
+              "text": "这……这是什么东西？"
+            },
+            {
+              "n": 29,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "黑气在殿梁上盘成一团，殿内烛火一齐熄灭。"
+            },
+            {
+              "n": 30,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "C25",
+              "text": "来人！护驾！快护驾！"
+            },
+            {
+              "n": 31,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉绊在门槛上，仰面摔倒，官帽滚出去老远。"
+            },
+            {
+              "n": 32,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C25",
+              "text": "妖道！你们竟敢设局害本官！"
+            },
+            {
+              "n": 33,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人闭眼摇头，伏在地上念经，不敢抬头。"
+            },
+            {
+              "n": 34,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C25",
+              "text": "念什么经！快把门关上！"
+            },
+            {
+              "n": 35,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "黑气冲出殿门，在半空炸开，化作无数道星光四散而去。"
+            }
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "sceneId": "S16",
+          "lighting": "夜雷",
+          "characters": [
+            "C25"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉从地上爬起来，官帽歪在一边，踉跄着往山下跑。"
+            },
+            {
+              "n": 2,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "洪太尉跑丢了一只鞋，脚下一滑，滚下几级石阶。"
+            },
+            {
+              "n": 3,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C25",
+              "text": "我的鞋！我的官帽！"
+            },
+            {
+              "n": 4,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "他顾不得捡，赤着一只脚继续往山下跑。"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C25",
+              "text": "完了……本官闯下大祸了……"
+            },
+            {
+              "n": 6,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "住持真人瘫坐在石阶上，望着天空长叹一声。"
+            },
+            {
+              "n": 7,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C25",
+              "text": "今天的事，谁也不许传出去！"
+            },
+            {
+              "n": 8,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "一道闪电劈在殿前古柏上，断枝砸在石阶，火星四溅。"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 0.9,
+              "speaker": "C25",
+              "text": "啊——！"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 1.8,
+              "speaker": "C25",
+              "text": "快走！回京复命！"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "殿门上只剩半截断锁，在风里来回摇晃。"
+            },
+            {
+              "n": 12,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "一百零八点星光越过山头，散向四面八方，夜色里亮成一片。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S02",
+          "lighting": "清晨薄雾",
+          "characters": [
+            "C16"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进抱着一摞兵书走过殿帅府廊下，抬头看见高俅穿着紫罗官袍走出正堂，脚步骤然停住。"
+            },
+            {
+              "n": 2,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "C16",
+              "text": "这不是王教头吗？见了本官，怎么不跪？"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进抱紧兵书，低头跪下，脊背绷得笔直。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 4.4,
+              "speaker": "VO",
+              "text": "高俅？当年那个浮浪破落户，竟做了太尉……"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 4.9,
+              "speaker": "C16",
+              "text": "当年你爹一棒打翻本官，这笔账，本官记到今天。"
+            },
+            {
+              "n": 6,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "高俅绕着王进走了半圈，脸上笑意不减。"
+            },
+            {
+              "n": 7,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C16",
+              "text": "明日点卯，迟到一刻，军法从事。"
+            },
+            {
+              "n": 8,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进抬头看了高俅一眼，又迅速低下头。"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "C16",
+              "text": "怎么？不服？"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "VO",
+              "text": "小人不敢。太尉教训的是。"
+            },
+            {
+              "n": 11,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C16",
+              "text": "滚吧。把本官的话，记牢了。"
+            },
+            {
+              "n": 12,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进起身退走，转过廊角便跑了起来。"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "高俅脸上的笑一收，回头叫来两名差役。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "C16",
+              "text": "盯紧王进。他若敢跑，立刻拿来见我。"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "差役应声退下，高俅理了理官袍，慢步走进正堂。"
+            },
+            {
+              "n": 16,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "天色擦黑，王进背起老母，牵马出了东京城门。"
+            },
+            {
+              "n": 17,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "VO",
+              "text": "娘，坐稳。咱们连夜走延安府。"
+            },
+            {
+              "n": 18,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "城门在身后合拢，马蹄声没入夜色。"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "差役踹开王进家门，屋里只剩一盏冷茶。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "C16",
+              "text": "跑了？好一个王进。"
+            },
+            {
+              "n": 21,
+              "kind": "line",
+              "seconds": 3.3,
+              "speaker": "C16",
+              "text": "跑得了和尚，跑不了庙。给我追！"
+            },
+            {
+              "n": 22,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "高俅转身看向门外，茶盏在桌上跳了一下。"
+            }
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "sceneId": "S12",
+          "lighting": "山巅冷雾",
+          "characters": [],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进在崖边空地练棒，一棒扫落松枝，收势时却露出破绽。"
+            },
+            {
+              "n": 2,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "VO",
+              "text": "你这棒法好看，却上不了阵。"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进收棒回头，见一个风尘仆仆的汉子扶着老母站在石阶口。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "VO",
+              "text": "你是何人？敢笑我的棒法！"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "VO",
+              "text": "我使一路，你看着。"
+            },
+            {
+              "n": 6,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进一棒刺出，脚步一错，木棒停在史进咽喉前。"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进愣在原地，手里的棒子啪地掉在地上。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 1.3,
+              "speaker": "VO",
+              "text": "请教头教我！"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 2.7,
+              "speaker": "VO",
+              "text": "我急着赶路，只教你三日。"
+            },
+            {
+              "n": 10,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "三日间，史进跟着王进在崖边练棒，起早贪黑。"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进背起行李，扶着老母走上山道，史进追出几步。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "VO",
+              "text": "师父，到了延安府，一定捎个信来！"
+            },
+            {
+              "n": 13,
+              "kind": "line",
+              "seconds": 2,
+              "speaker": "VO",
+              "text": "把棒练好，别惹事。"
+            },
+            {
+              "n": 14,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "王进的身影没入山雾，史进握着木棒站了很久。"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "当夜，少华山的三名头领提着酒坛走进史家庄。"
+            },
+            {
+              "n": 16,
+              "kind": "line",
+              "seconds": 4.4,
+              "speaker": "VO",
+              "text": "史兄弟，我们借道过去，绝不动庄里一粒粮。"
+            },
+            {
+              "n": 17,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "VO",
+              "text": "几位哥哥放心，今晚吃酒，明早赶路。"
+            },
+            {
+              "n": 18,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "庄里灯火通明，酒碗碰得叮当响。"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "庄外草丛里，一个猎户缩回身子，转身往县衙跑。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "VO",
+              "text": "史进私通少华山贼寇，这可是大功一件！"
+            },
+            {
+              "n": 21,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "天刚亮，庄外传来密集的马蹄声。"
+            },
+            {
+              "n": 22,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进抡起木棒打翻两个官兵，更多火把从庄外涌来，把史家庄围得水泄不通。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "segments": [],
+      "seedScenes": [
+        {
+          "sceneIndex": 1,
+          "sceneId": "S12",
+          "lighting": "山巅冷雾",
+          "characters": [
+            "C04"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达在渭州街口拦下抱头哭诉的父女，金翠莲扶着重病的父亲跪倒在地。"
+            },
+            {
+              "n": 2,
+              "kind": "line",
+              "seconds": 2.9,
+              "speaker": "C04",
+              "text": "你们哭什么？谁欺负你们了？"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "金翠莲抬起头，眼泪把脸上的灰冲开两道印子。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "VO",
+              "text": "小女金翠莲，被郑屠强占为妾。"
+            },
+            {
+              "n": 5,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "VO",
+              "text": "如今又被赶出门来……"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "C04",
+              "text": "郑屠？可是状元桥下卖肉的那个郑屠？"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "金翠莲父亲咳得直不起腰，金翠莲赶紧替他拍背。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 4.9,
+              "speaker": "VO",
+              "text": "他还逼我们还三千贯典身钱，还不上，就要抓人。"
+            },
+            {
+              "n": 9,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达攥紧拳头，指节捏得咯咯响。"
+            },
+            {
+              "n": 10,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "C04",
+              "text": "岂有此理！走，我带你们找他说理！"
+            },
+            {
+              "n": 11,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进从街角快步走来，一把拉住鲁达的胳膊。"
+            },
+            {
+              "n": 12,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "VO",
+              "text": "哥哥息怒，先凑些盘缠让父女俩脱身。"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达摸了摸怀里，掏出几块碎银，又看向史进。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "C04",
+              "text": "我身上只有这些，你先垫上，明日还你。"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "史进解下钱袋，把一锭银子塞进金翠莲手里。"
+            },
+            {
+              "n": 16,
+              "kind": "line",
+              "seconds": 3.6,
+              "speaker": "C04",
+              "text": "拿着。今夜就出城，走得越远越好。"
+            },
+            {
+              "n": 17,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "金翠莲父女跪地磕头，鲁达侧身让开，挥手催他们快走，父女俩钻进巷子不见了。"
+            },
+            {
+              "n": 18,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "C04",
+              "text": "史进兄弟，你在这等着，我去去就回。"
+            },
+            {
+              "n": 19,
+              "kind": "line",
+              "seconds": 2.2,
+              "speaker": "VO",
+              "text": "哥哥，我陪你一起去。"
+            },
+            {
+              "n": 20,
+              "kind": "line",
+              "seconds": 4,
+              "speaker": "C04",
+              "text": "不用。你看着他们出城，我去会会郑屠。"
+            }
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "sceneId": "S12",
+          "lighting": "山巅冷雾",
+          "characters": [
+            "C04"
+          ],
+          "props": [],
+          "beats": [
+            {
+              "n": 1,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠站在肉案后，抡着剔骨刀剁肉，案板震得直响。"
+            },
+            {
+              "n": 2,
+              "kind": "line",
+              "seconds": 4.2,
+              "speaker": "C04",
+              "text": "郑屠！给洒家切十斤精肉，半点肥的不要！"
+            },
+            {
+              "n": 3,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠抬头看了一眼，见是鲁达，脸上堆起笑。"
+            },
+            {
+              "n": 4,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "VO",
+              "text": "提辖要肉，小人这就切。"
+            },
+            {
+              "n": 5,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠切好精肉，用荷叶包了，双手递过去。"
+            },
+            {
+              "n": 6,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C04",
+              "text": "再切十斤肥肉，半点瘦的不要！"
+            },
+            {
+              "n": 7,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠脸上的笑僵住，手里的刀停在半空。"
+            },
+            {
+              "n": 8,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "VO",
+              "text": "提辖……这是消遣小人？"
+            },
+            {
+              "n": 9,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "C04",
+              "text": "再切十斤软骨，半点肉星不要！"
+            },
+            {
+              "n": 10,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠把刀往案板上一拍，绕出肉案，指着鲁达鼻子骂。"
+            },
+            {
+              "n": 11,
+              "kind": "line",
+              "seconds": 3.1,
+              "speaker": "VO",
+              "text": "你算什么东西，也敢来消遣我！"
+            },
+            {
+              "n": 12,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达一把揪住郑屠衣领，抬手就是一拳。"
+            },
+            {
+              "n": 13,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "第一拳打在鼻子上，郑屠仰面摔倒，鼻血喷了出来。"
+            },
+            {
+              "n": 14,
+              "kind": "line",
+              "seconds": 3.8,
+              "speaker": "C04",
+              "text": "洒家倒要看看，你还敢不敢强占民女！"
+            },
+            {
+              "n": 15,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠刚撑起身，鲁达第二拳打在他眼眶上。"
+            },
+            {
+              "n": 16,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠捂着脸嚎叫，在地上滚了半圈。"
+            },
+            {
+              "n": 17,
+              "kind": "line",
+              "seconds": 4.2,
+              "speaker": "C04",
+              "text": "你逼得人家父女走投无路，可曾想过今天？"
+            },
+            {
+              "n": 18,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠张嘴求饶，鲁达第三拳砸在他面门上。"
+            },
+            {
+              "n": 19,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "郑屠身子一挺，倒在地上不动了。"
+            },
+            {
+              "n": 20,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达蹲下探了探鼻息，脸色骤变，起身就往外走。"
+            },
+            {
+              "n": 21,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C04",
+              "text": "装死？洒家可没空陪你！"
+            },
+            {
+              "n": 22,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达一把推开肉铺门口的人，大步冲上街，一边走一边解下官袍扔在路边。"
+            },
+            {
+              "n": 23,
+              "kind": "line",
+              "seconds": 2.4,
+              "speaker": "C04",
+              "text": "史进兄弟，洒家闯祸了！"
+            },
+            {
+              "n": 24,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "肉铺里，郑屠直挺挺躺着，血从嘴角淌到地上，一动不动。"
+            },
+            {
+              "n": 25,
+              "kind": "action",
+              "seconds": 2.5,
+              "text": "鲁达一头扎进山道浓雾，身后传来急促的铜锣声。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

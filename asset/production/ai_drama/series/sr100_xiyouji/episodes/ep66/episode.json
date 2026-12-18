@@ -1,0 +1,1808 @@
+{
+ "series_id": "sr100",
+ "ep": 66,
+ "episode_id": "sr100_ep66",
+ "title": "第六十六回 诸神遭毒手弥勒缚妖魔",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep65",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep66_sc01",
+   "location": "部洲去拜武当山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc01_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "诸神遭毒手弥勒缚妖魔话表孙大圣无计可施，纵一朵祥云，驾筋斗，径转南赡部洲去拜武当山，参请荡魔天尊，解释三藏、八戒、沙僧、天兵等众之灾。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "他在半空里无停止，不一日，早望见祖师仙境，轻轻按落云头，定睛观看，好去处——巨镇东南，中天神岳。芙蓉峰竦杰，紫盖岭巍峨。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "九江水"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc02",
+   "location": "百越山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "尽荆扬远，百越山连翼轸多。上有太虚之宝洞，朱陆之灵台。三十六宫金磬响，百千万客进香来。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "舜巡禹祷，玉简金书。楼阁飞青鸟，幢幡摆赤裾。地设名山雄宇宙，天开仙境透空虚。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc02_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "几树榔梅花正放，满山瑶草色皆舒。龙潜涧底，虎伏崖中。幽含如诉语，驯鹿近人行。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc02_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "白鹤伴云栖老桧，青鸾丹凤向阳鸣。玉虚师相真仙地，金阙仁慈治世门。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc03",
+   "location": "在此山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "上帝祖师，乃净乐国王与善胜皇后梦吞日光，觉而有孕，怀胎一十四个月，于开皇元年甲辰之岁三月初一日午时降诞于王宫。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那爷爷——幼而勇猛，长而神灵。不统王位，惟务修行。父母难禁，弃舍皇宫。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc03_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "参玄入定，在此山中。功完行满，白日飞升。玉皇敕号，真武之名。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc03_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "玄虚上应，龟蛇合形。周天六合，皆称万灵。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc04",
+   "location": "祖师即下殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "无幽不察，无显不成。劫终劫始，剪伐魔精。孙大圣玩着仙境景致，早来到一天门、二天门、三天门，却至太和宫外，忽见那祥光瑞气之间，簇拥着五百灵官。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "那灵官上前迎着道：“那来的是谁？”",
+     "_dialogue": [
+      {
+       "speaker": "那灵官上前迎着",
+       "speaker_raw": "那灵官上前迎着",
+       "verb": "道",
+       "line": "那来的是谁？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc04_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc04_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "祖师即下殿，迎到太"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc05",
+   "location": "有座山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "和宫。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc05_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者作礼道：“我有一事奉劳。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者作礼",
+       "verb": "道",
+       "line": "我有一事奉劳。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc05_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc06",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc06_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "掀揭不起。幸得亢金龙将角透入铙内，将我度出，被我打碎金铙，惊醒怪物。赶战之间，又被撒一个白布搭包儿，将我与二十八宿并五方揭谛，尽皆装去，复用绳捆了。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc06_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "是我当夜脱逃，救了星辰等众与我唐僧等。后为找寻衣钵，又惊醒那妖，与天兵赶战。那怪又拿出搭包儿，理弄之时，我却知道前音，遂走了，众等被他依然装去。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc06_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "我无计可施，特来拜求师相一助力也。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc07",
+   "location": "今日静享武当山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”祖师道：“我当年威镇北方，统摄真武之位，剪伐天下妖邪，乃奉玉帝敕旨。后又披发跣足，踏腾蛇神龟，领五雷神将、巨虬狮子、猛兽毒龙，收降东北方黑气妖氛，乃奉元始天尊符召。今日静享武当山，安逸太和殿，一向海"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc08",
+   "location": "径至山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "法遣众神，又恐玉帝见罪；十分却了大圣，又是我逆了人情。我谅着那西路上纵有妖邪，也不为大害。我今着龟、蛇二将并五大神龙与你助力，管教擒妖精，救你师之难。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc08_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”行者拜谢了祖师，即同龟、蛇、龙神各带精锐之兵，复转西洲之界。不一日，到了小雷音寺，按下云头，径至山门外叫战。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc09",
+   "location": "走出山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc09_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "只见前门上小妖报道：“行者引几个龙蛇龟相，在门外叫战！”",
+     "_dialogue": [
+      {
+       "speaker": "只见前门上小妖报",
+       "speaker_raw": "只见前门上小妖报",
+       "verb": "道",
+       "line": "行者引几个龙蛇龟相，在门外叫战！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc09_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc10",
+   "location": "我乃武当山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc10_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "精神抖擞喝道：“那泼怪！我乃武当山太和宫混元教主荡魔天尊之前五位龙神、龟、蛇二将。今蒙齐天大圣相邀，我天尊符召，到此捕你这妖精，快送唐僧与天星等出来，免你一死！不然，将这一山之怪，碎劈其尸；几间之房，",
+     "_dialogue": [
+      {
+       "speaker": "精神抖擞",
+       "speaker_raw": "精神抖擞",
+       "verb": "喝道",
+       "line": "那泼怪！我乃武当山太和宫混元教主荡魔天尊之前五位龙神、龟、蛇二将。今蒙齐天大圣相邀，我天尊符召，到此捕你这妖精，快送唐僧与天星等出来，免你一死！不然，将这一山之怪，碎劈其尸；几间之房，烧为灰烬！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc10_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc11",
+   "location": "五龙奉旨来西路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc11_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "沙，各执枪刀剑戟，一拥而攻，孙大圣又使铁棒随后。这一场好杀——凶魔施武，行者求兵。凶魔施武，擅据珍楼施佛象；行者求兵，远参宝境借龙神。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc11_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "龟蛇生水火，妖怪动刀兵。五龙奉旨来西路，行者因师在后收。剑戟光明摇彩电，枪刀晃亮闪霓虹。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc11_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这个狼牙棒，强能短软；那个金箍棒，随意如心。只听得磛扑"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc12",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc12_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "响声如爆竹，叮当音韵似敲金。水火齐来征怪物，刀兵共簇绕精灵。喊杀惊狼虎，喧哗振鬼神。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc12_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "浑战正当无胜处，妖魔又取宝和珍。行者帅五龙二将，与妖魔战经半个时辰，那妖精即解下搭包在手。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc12_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_03",
+     "_text": "叫道：“列位仔细！”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "列位仔细！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc12_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc12_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那妖精幌的一声，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc13",
+   "location": "斜欹在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc13_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "把搭包儿撇将起去。孙大圣顾不得五龙二将，驾筋斗，跳在九霄逃脱。他把个龙神龟蛇一搭包子又装将去了。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "妖精得胜回寺，也将绳捆了，抬在地窖子里盖住不题。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc13_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_03",
+     "_text": "懊恨道：“这怪物十分利害！”",
+     "_dialogue": [
+      {
+       "speaker": "懊恨",
+       "speaker_raw": "懊恨",
+       "verb": "道",
+       "line": "这怪物十分利害！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc13_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc14",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "在须臾间矣！”行者急睁睛跳起来看，原来是日值功曹。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者喝道：“你这毛神，这向在那方贪图血食，不来点卯，今日却来惊我！伸过孤拐来，让老孙打两棒解闷！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "喝道",
+       "line": "你这毛神，这向在那方贪图血食，不来点卯，今日却来惊我！伸过孤拐来，让老孙打两棒解闷！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc14_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc15",
+   "location": "师弟都吊在宝殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "众星、揭谛、伽蓝并我师等，被妖精困在何方？受甚罪苦？"
+    },
+    {
+     "shot_id": "sr100_ep66_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "功曹道：“你师父师弟都吊在宝殿廊下，星辰等众都收在地窖之间受罪。这两日不闻大圣消息，却才见妖精又拿了神龙、龟、蛇，又送在地窖里去了，方知是大圣请来之兵，小神特来寻大圣。大圣莫辞劳倦，千万再急急去求救援",
+     "_dialogue": [
+      {
+       "speaker": "功曹",
+       "speaker_raw": "功曹",
+       "verb": "道",
+       "line": "你师父师弟都吊在宝殿廊下，星辰等众都收在地窖之间受罪。这两日不闻大圣消息，却才见妖精又拿了神龙、龟、蛇，又送在地窖里去了，方知是大圣请来之兵，小神特来寻大圣。大圣莫辞劳倦，千万再急急去求救援。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc15_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc16",
+   "location": "南赡部洲盱眙山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "之原由，愁见如来之玉象！才拿去者，乃真武师相之龟、蛇、五龙圣众。教我再无方求救，奈何？"
+    },
+    {
+     "shot_id": "sr100_ep66_sc16_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”功曹笑道：“大圣宽怀，小神想起一处精兵，请来断然可降。适才大圣至武当，是南赡部洲之地。这枝兵也在南赡部洲盱眙山虫宾城，即今泗洲是也。那里有个大圣国师王菩萨，神通广大。他手下有一个徒弟，唤"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc17",
+   "location": "直奔盱眙山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "名小张太子，还有四大神将，昔年曾降伏水母娘娘。你今若去请他，他来施恩相助，准可捉怪救师也。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者心喜道：“你且去保护我师父，勿令伤他，待老孙去请也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者心",
+       "verb": "喜道",
+       "line": "你且去保护我师父，勿令伤他，待老孙去请也。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc17_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "不一日早到，细观真好去处——南近江津，北临淮水。东通海峤，西接封浮。山顶上有楼"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc18",
+   "location": "龟山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "观峥嵘，山凹里有涧泉浩涌。嵯峨怪石，槃秀乔松。百般果品应时新，千样花枝迎日放。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "人如蚁阵往来多，船似雁行归去广。上边有瑞岩观、东岳宫、五显祠、龟山寺，钟韵香烟冲碧汉；又有玻璃泉、五塔峪、八仙台、杏花园，山光树色映虫宾城。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc18_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "白云横不度，幽鸟倦还鸣。说甚泰嵩衡华秀，此间仙景若蓬瀛。大圣点玩不尽，径过了淮河，入虫宾城之内，到大圣禅寺山"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc19",
+   "location": "又见那殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "门外，又见那殿宇轩昂，长廊彩丽，有一座宝塔峥嵘。真是——插云倚汉高千丈，仰视金瓶透碧空。上下有光凝宇宙，东西无影映帘栊。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "风吹宝铎闻天乐，日映冰虬对梵宫。飞宿灵禽时诉语，遥瞻淮水渺无穷。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc20",
+   "location": "上有个小雷音寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc20_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者且观且走，直至二层门下。那国师王菩萨早已知之，即与小张太子出门迎迓。相见叙礼毕，行者道：“我保唐僧西天取经，路上有个小雷音寺，那里有个黄眉怪，假充佛祖。我师父不辨真伪就下拜，被他拿了。又将金铙把我"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc21",
+   "location": "当山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "当山请玄天上帝救援，他差五龙龟蛇拿怪，又被他一搭包子装去。弟子无依无倚，故来拜请菩萨，大展威力，将那收水母之神通，拯生民之妙用，同弟子去救师父一难！"
+    },
+    {
+     "shot_id": "sr100_ep66_sc21_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "取得经回，永传中国，扬我佛之智慧，兴般若之波罗也。”国师王道：“你今日之事，诚我佛教之兴隆，理当亲去，奈时值初夏，正淮水泛涨之时，新收了水猿大圣，那厮遇水即兴，恐我去后，他乘空"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc22",
+   "location": "直至小雷音寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc22_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "生顽，无神可治。今着小徒领四将和你去助力，炼魔收伏罢。”行者称谢，即同四将并小张太子，又驾云回小西天，直至小雷音寺。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc22_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "小张太子使一条楮白枪，四大将轮四把锟鋘剑，和孙大圣上前骂战。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc22_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_03",
+     "_text": "鼓噪而出道：“猢狲！你今又请得何人来也？”",
+     "_dialogue": [
+      {
+       "speaker": "鼓噪而出",
+       "speaker_raw": "鼓噪而出",
+       "verb": "道",
+       "line": "猢狲！你今又请得何人来也？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc22_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc23",
+   "location": "吾乃泗州大圣国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc23_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "太子道：“吾乃泗州大圣国师王菩萨弟子，帅领四大神将，奉令擒你！”",
+     "_dialogue": [
+      {
+       "speaker": "太子",
+       "speaker_raw": "太子",
+       "verb": "道",
+       "line": "吾乃泗州大圣国师王菩萨弟子，帅领四大神将，奉令擒你！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc23_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc24",
+   "location": "擒龙伏虎镇山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "因师远慕长生诀，有分相逢舍药方。半粒丹砂祛病退，愿从修行不为王。学成不老同天寿，容颜永似少年郎。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc24_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "也曾赶赴龙华会，也曾腾云到佛堂。捉雾拿风收水怪，擒龙伏虎镇山场。抚民高立浮屠塔，静海深明舍利光。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc25",
+   "location": "千山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "楮白枪尖能缚怪，淡缁衣袖把妖降。如今静乐虫宾城内，大地扬名说小张！"
+    },
+    {
+     "shot_id": "sr100_ep66_sc25_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "微微冷笑道：“那太子，你舍了国家，从那国师王菩萨，修的是什么长生不老之术？只好收捕淮河水怪，却怎么听信孙行者诳谬之言，千山万水，来此纳命！看你可长生可不老也！”",
+     "_dialogue": [
+      {
+       "speaker": "微微冷",
+       "speaker_raw": "微微冷",
+       "verb": "笑道",
+       "line": "那太子，你舍了国家，从那国师王菩萨，修的是什么长生不老之术？只好收捕淮河水怪，却怎么听信孙行者诳谬之言，千山万水，来此纳命！看你可长生可不老也！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc25_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc26",
+   "location": "又观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc26_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "拥齐攻，孙大圣使铁棒上前又打。好妖精，公然不惧，轮着他那短软狼牙棒，左遮右架，直挺横冲。这场好杀——小太子，楮白枪，四柄锟枪剑更强。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc26_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "悟空又使金箍棒，齐心围绕杀妖王。妖王其实神通大，不惧分毫左右搪。狼牙棒是佛中宝，剑砍枪轮莫可伤。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "只听狂风声吼吼，又观恶气混茫茫。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "那个有意思凡弄本事，这个专心拜佛取经章。几番驰骋，数次张狂。喷云雾，闭三光，奋怒怀嗔各不良。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc27_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "多时三乘无上法，致令百艺苦相将。概众争战多时，不分胜负，那妖精又解搭包儿。行者又叫：“列位仔细！”太子并众等不知“仔细”之意。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那怪滑的一声，把四大将与太子，一搭包又装将进去，只是行者预先知觉走了，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc28",
+   "location": "立于西山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc28_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那妖王得胜回寺，又教取绳捆了，送在地窖，牢封固锁不题。这行者纵筋斗云，起在空中，见那怪回兵闭门，方才按下祥光，立于西山坡上，怅望悲啼道：“师父啊！我——自从秉教入禅林，感荷菩萨脱难深。保你西来求大道，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc29",
+   "location": "满山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "百计千方难救你，东求西告枉劳心！"
+    },
+    {
+     "shot_id": "sr100_ep66_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "有人叫道：“悟空，认得我么？”",
+     "_dialogue": [
+      {
+       "speaker": "有人",
+       "speaker_raw": "有人",
+       "verb": "叫道",
+       "line": "悟空，认得我么？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc29_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc29_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一腔春意喜盈盈，两眼秋波光荡荡。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "敞袖飘然福气多，芒鞋洒落精神壮。极乐场中第一尊，南无弥勒笑和尚。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "连忙下拜道：“东来佛祖那里去？弟子失回避了，万罪，万罪！”",
+     "_dialogue": [
+      {
+       "speaker": "连忙下",
+       "speaker_raw": "连忙下",
+       "verb": "拜道",
+       "line": "东来佛祖那里去？弟子失回避了，万罪，万罪！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc30_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc31",
+   "location": "留他在宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc31_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "高叫一声道：“好个笑和尚！你走了这童儿，教他诳称佛祖，陷害老孙，未免有个家法不谨之过！”",
+     "_dialogue": [
+      {
+       "speaker": "高叫一声",
+       "speaker_raw": "高叫一声",
+       "verb": "道",
+       "line": "好个笑和尚！你走了这童儿，教他诳称佛祖，陷害老孙，未免有个家法不谨之过！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc31_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc32",
+   "location": "道：“我在这山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "未完，故此百灵下界，应该受难。我今来与你收他去也。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者道：“这妖精神通广大，你又无些兵器，何以收之？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "这妖精神通广大，你又无些兵器，何以收之？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc32_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "搭包儿，装他回去。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者道：“此计虽妙，你却怎么认得变的熟瓜？他怎么就肯跟我来此？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "此计虽妙，你却怎么认得变的熟瓜？他怎么就肯跟我来此？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc33_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc34",
+   "location": "直至山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "水，在行者掌上写了一个禁字，教他捏着拳头，见妖精当面放手，他就跟来。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "高叫道：“妖魔，你孙爷爷又来了！可快出来，与你见个上下！”",
+     "_dialogue": [
+      {
+       "speaker": "高",
+       "speaker_raw": "高",
+       "verb": "叫道",
+       "line": "妖魔，你孙爷爷又来了！可快出来，与你见个上下！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc34_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "无处求人，断然是送命来也。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "走出站来叫道：“孙悟空，今番挣挫不得了！”",
+     "_dialogue": [
+      {
+       "speaker": "走出站来",
+       "speaker_raw": "走出站来",
+       "verb": "叫道",
+       "line": "孙悟空，今番挣挫不得了！",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc36_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "住笑道：“这猴儿，你看他弄巧！怎么一只手使棒支吾？”",
+     "_dialogue": [
+      {
+       "speaker": "住",
+       "speaker_raw": "住",
+       "verb": "笑道",
+       "line": "这猴儿，你看他弄巧！怎么一只手使棒支吾？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc36_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc36_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "孙行者迎着面，把拳头一放，双手轮棒。那妖精着了禁，不思退步，果然不弄搭包，只顾使棒来赶。行者虚幌一"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc37",
+   "location": "妖精直赶到西山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc37_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "下，败阵就走，那妖精直赶到西山坡下。行者见有瓜田，打个滚，钻入里面，即变做一个大熟瓜，又熟又甜。那妖精停身四望，不知行者那方去了。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "他却赶至庵边叫道：“瓜是谁人种的？”",
+     "_dialogue": [
+      {
+       "speaker": "他却赶至庵边",
+       "speaker_raw": "他却赶至庵边",
+       "verb": "叫道",
+       "line": "瓜是谁人种的？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc37_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc38",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "变的那瓜，双手递与妖王。妖王更不察情，到此接过手，张口便啃。那行者乘此机会，一毂辘钻入咽喉之下，等不得好歹，就弄手脚抓肠蒯腹，翻根头，竖蜻蜓，任他在里面摆布。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "嘻嘻笑叫道：“孽畜！认得我么？”",
+     "_dialogue": [
+      {
+       "speaker": "嘻嘻笑",
+       "speaker_raw": "嘻嘻笑",
+       "verb": "叫道",
+       "line": "孽畜！认得我么？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc38_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "慌忙跪倒在地，双手揉着肚子，磕头撞脑，只叫：“主人公！饶我命罢，饶我命罢！再不敢了！”弥勒上前一把揪住，解了他的后天袋儿，夺了他的敲磬槌儿，叫：“孙悟空，看我面上，饶他命罢。”行者十分恨苦，却又左一拳"
+    },
+    {
+     "shot_id": "sr100_ep66_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那怪万分疼痛难忍，倒在地下。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_03",
+     "_text": "弥勒又道：“悟空，他也彀了，你饶他罢。”",
+     "_dialogue": [
+      {
+       "speaker": "弥勒又",
+       "speaker_raw": "弥勒又",
+       "verb": "道",
+       "line": "悟空，他也彀了，你饶他罢。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc39_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”那怪虽是肚腹绞痛，还未伤心。俗语云，人未伤心不得死，花残叶落是根枯。他听见叫张口，即便忍着疼，把口大张。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "骂道：“孽畜！金铙偷了那里去了？”",
+     "_dialogue": [
+      {
+       "speaker": "骂",
+       "speaker_raw": "骂",
+       "verb": "道",
+       "line": "孽畜！金铙偷了那里去了？",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc40_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc41",
+   "location": "只得引佛上山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc41_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep66_01",
+     "_text": "嘻嘻笑叫道：“悟空，我和你去寻金还我。”",
+     "_dialogue": [
+      {
+       "speaker": "嘻嘻笑",
+       "speaker_raw": "嘻嘻笑",
+       "verb": "叫道",
+       "line": "悟空，我和你去寻金还我。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc41_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep66_sc41_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "只见那山门紧闭，佛祖使槌一指，门开入里看时，那些小妖，已得知老妖被擒，各自收拾囊底，都要逃生四散。被行者见一个，打一个；见两个，打两个，把五七百个小妖尽皆打死，各现原身，都是些山"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc42",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "精树怪，兽孽禽魔。佛祖将金收攒一处，吹口仙气，念声咒语，即时返本还原，复得金铙一副，别了行者，驾祥云径转极乐世界。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc42_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这大圣却才解下唐僧、八戒、沙僧。那呆子吊了几日，饿得慌了，且不谢大圣，却就虾着腰，跑到厨房寻饭吃。原来那怪正安排了午饭，因行者索战，还未得吃。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc42_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "这呆子看见，即吃"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc43",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "了半锅，却拿出两钵头叫师父、师弟们各吃了两碗，然后才谢了行者。问及妖怪原由，行者把先请祖师龟、蛇，后请大圣借太子，并弥勒收降之事，细陈了一遍。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep66_02",
+     "_text": "行者道：“昨日日值功曹对老孙说，都在地窖之内。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "昨日日值功曹对老孙说，都在地窖之内。",
+       "ep": 66,
+       "shot_id": "sr100_ep66_sc43_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc44",
+   "location": "与四将回虫宾城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc44_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那呆子得食力壮，抖擞精神，寻着他的钉钯，即同大圣到后面，打开地窖，将众等解了绳，请出珍楼之下。三藏披了袈裟，朝上一一拜谢。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这大圣才送五龙二将回武当，送小张太子与四将回虫宾城，后送二十八宿归天府，发放揭谛伽蓝各回境。师徒们却宽住了半日，喂饱了白马，收拾行囊，至次早登程。"
+    },
+    {
+     "shot_id": "sr100_ep66_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "临行时，放上一把火，将那些珍楼、宝座、高阁、讲堂，俱尽"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep66_sc45",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep66_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "烧为灰烬。这里才：无挂无牵逃难去，消灾消障脱身行。毕竟不知几时才到大雷音，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 45,
+  "shot_count": 102,
+  "char_count": 7,
+  "dialogue_count": 26
+ }
+}

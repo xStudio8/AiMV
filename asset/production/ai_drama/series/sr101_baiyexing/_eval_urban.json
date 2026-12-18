@@ -1,0 +1,106 @@
+{
+ "dialogue": {
+  "urban": {
+   "total": 1947,
+   "mapped_known_char": 269,
+   "mapped_by_explicit_hint": 175,
+   "mapped_by_context_chain": 94,
+   "mapped_rate": 0.1382,
+   "hint_rate": 0.0899,
+   "unmapped_named_speaker": 200,
+   "note": "mapped_rate口径=说话人是ch_角色ID;hint=提示语显式点名",
+   "speaker_switch_points": 68
+  },
+  "classic_xiyouji": {
+   "total": 3407,
+   "mapped_known_char": 1777,
+   "mapped_by_explicit_hint": 1777,
+   "mapped_rate": 0.5216,
+   "hint_rate": 0.5216
+  }
+ },
+ "char_recognition_strong_alias": {
+  "precision": 1.0,
+  "recall": 0.9653,
+  "tp": 139,
+  "fp": 0,
+  "fn": 5,
+  "pos": 120,
+  "neg": 40,
+  "neg_false_hit": 2,
+  "disagree": [
+   {
+    "sent": "“嘿，你怎么知道我在调查唐泽雪穗呢？",
+    "gold": [
+     "ch_riko",
+     "ch_xuehui"
+    ],
+    "pred": [
+     "ch_xuehui"
+    ]
+   },
+   {
+    "sent": "”唐泽礼子双手捧着玻璃杯，感慨万千。",
+    "gold": [
+     "ch_riko",
+     "ch_yasuko"
+    ],
+    "pred": [
+     "ch_riko"
+    ]
+   },
+   {
+    "sent": "川岛江利子没有收下半张传单，顺利走出车站，然后与同行的唐泽雪穗相视而笑。",
+    "gold": [
+     "ch_riko",
+     "ch_xuehui"
+    ],
+    "pred": [
+     "ch_xuehui"
+    ]
+   },
+   {
+    "sent": "接着，他便想起唐泽礼子的话：“是意外身亡，我记得是雪穗刚升上小六的时候。",
+    "gold": [
+     "ch_riko",
+     "ch_xuehui",
+     "ch_yasuko"
+    ],
+    "pred": [
+     "ch_riko",
+     "ch_xuehui"
+    ]
+   },
+   {
+    "sent": "“在她还是西本雪穗的时候。",
+    "gold": [
+     "ch_ichizo",
+     "ch_xuehui"
+    ],
+    "pred": [
+     "ch_xuehui"
+    ]
+   }
+  ],
+  "neg_fp": [
+   {
+    "sent": "高宫先生是在赤坂的酒店举行婚礼吧？",
+    "pred": [
+     "ch_masao"
+    ]
+   },
+   {
+    "sent": "他看着桐原，要他继续说。",
+    "pred": [
+     "ch_liquan"
+    ]
+   }
+  ]
+ },
+ "known_issues": {
+  "ambiguous_alias_shared_by_two_chars": [
+   "典子"
+  ],
+  "note": "典子=高宫典子/栗原典子, 礼子=西本礼子/唐泽礼子 同一别名挂两角色，需上下文消歧；弱别名(亮/诚/雪)未进主表以控误报"
+ }
+}

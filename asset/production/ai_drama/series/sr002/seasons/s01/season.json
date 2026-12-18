@@ -1,0 +1,38 @@
+{
+ "season_id": "sr002_s01",
+ "series_id": "sr002",
+ "season_no": 1,
+ "title": "第一季·赤壁",
+ "episode_count": 2,
+ "episode_range": [
+  1,
+  2
+ ],
+ "status": "in_production",
+ "season_continuity": {
+  "opening_state": {},
+  "closing_state": {}
+ },
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr002_ep01",
+   "path": "episodes/ep01/episode.json",
+   "title": "群英会",
+   "duration_sec": 120,
+   "status": "parsing",
+   "hash": "h1",
+   "continuity_from": null
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr002_ep02",
+   "path": "episodes/ep02/episode.json",
+   "title": "火烧连营",
+   "duration_sec": 130,
+   "status": "parsing",
+   "hash": "h2",
+   "continuity_from": "sr002_ep01"
+  }
+ ]
+}

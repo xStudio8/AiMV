@@ -1,0 +1,41 @@
+{
+  "mood_ref": "mv_001_neon",
+  "white_balance": {
+    "temp": -0.15,
+    "tint": 0.05
+  },
+  "global": {
+    "gain": [
+      1.02,
+      0.99,
+      1.06
+    ],
+    "gamma": [
+      1.0,
+      0.98,
+      1.03
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.01
+    ]
+  },
+  "shadows": {
+    "gain": [
+      0.9,
+      0.95,
+      1.15
+    ]
+  },
+  "highlights": {
+    "gain": [
+      1.08,
+      1.0,
+      0.92
+    ]
+  },
+  "saturation": 1.12,
+  "lut": null,
+  "note": "项目内无 LUT_NeonNight 资产；不写编造路径，调色用 color_grade 参数"
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_10",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "挺不错的工作",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc03_sh10"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

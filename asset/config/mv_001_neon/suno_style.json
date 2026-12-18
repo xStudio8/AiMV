@@ -1,0 +1,55 @@
+{
+  "song_id": "mv_001_neon",
+  "title": "霓虹初影",
+  "bpm": 120,
+  "duration_sec": 184.5,
+  "style_tags": [
+    "synthwave",
+    "neon",
+    "night_city",
+    "emotional"
+  ],
+  "audio_file": "Config/audio/mv_001_neon.wav",
+  "lyrics": [
+    {
+      "t": 0.0,
+      "line": "城市在夜色里亮起来"
+    },
+    {
+      "t": 8.5,
+      "line": "霓虹替我说出那句话"
+    },
+    {
+      "t": 32.0,
+      "line": "副歌起，光全部打开"
+    }
+  ],
+  "mood_curve": [
+    [
+      0,
+      0.3
+    ],
+    [
+      8.5,
+      0.45
+    ],
+    [
+      32,
+      0.8
+    ],
+    [
+      64,
+      0.6
+    ],
+    [
+      96,
+      0.5
+    ],
+    [
+      160,
+      0.9
+    ]
+  ],
+  "human_reviewed": true,
+  "fps": 30
+}

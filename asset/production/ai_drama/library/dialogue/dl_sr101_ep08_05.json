@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_yuhiko",
+   "speaker_raw": "友彦回",
+   "verb": "答",
+   "line": "是。",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc75_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

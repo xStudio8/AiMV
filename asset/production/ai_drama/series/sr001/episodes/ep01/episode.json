@@ -1,0 +1,22 @@
+{
+  "series_id": "sr001", "ep": 1, "episode_id": "sr001_ep01", "title": "雪中救狐",
+  "duration_sec": 90, "fps": 24,
+  "continuity_from": null,
+  "continuity_state": {
+    "inherited": {},
+    "outgoing": { "ch_xuehu": { "variant": "ch_xuehu_v_injured", "location": "loc_temple", "relation_to_langshen": "saved" } }
+  },
+  "cast_in_episode": [
+    { "char_id": "ch_xuehu", "variant": "ch_xuehu_v_fox" },
+    { "char_id": "ch_langshen", "variant": "base" }
+  ],
+  "scenes": [
+    { "scene_id": "sr001_ep01_sc01", "location": "loc_snowmountain", "time": "blizzard", "shots": [
+      { "shot_id": "sr001_ep01_sc01_sh01", "duration_sec": 5.0, "camera": { "type": "wide", "move": "tracking_shot", "focal_mm": 35 },
+        "characters": ["ch_langshen"], "action_id": "act_trek_snow", "dialogue_id": null, "hash": "s1_sh01" },
+      { "shot_id": "sr001_ep01_sc01_sh02", "duration_sec": 4.0, "camera": { "type": "close_up", "move": "push_in", "focal_mm": 85 },
+        "characters": ["ch_xuehu"], "action_id": "act_fox_trapped", "dialogue_id": null, "hash": "s1_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr001_ep01"
+}

@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="zh"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三国演义 · 剧本（第 1–3 集）</title>
+<style>
+:root{
+  --paper:#eceded; --panel:#f5f6f5; --side:#e4e6e3; --ink:#191d21; --ink-2:#5b636a; --ink-3:#8c9298;
+  --rule:#d2d5d0; --rule-2:#c2c6bf; --seal:#8a3324; --seal-2:#c56a4e; --seal-soft:#8a332412; --ok:#3d6b4f;
+  --band:#3d6b4f22;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+.page{max-width:1600px;margin:0 auto;padding:24px 32px 90px}
+h1,h2,h3{margin:0;font-weight:400}
+
+.hd{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px}
+.hd h1{font:400 28px/1.1 var(--serif);letter-spacing:.06em}
+.hd .sub{font-size:13px;color:var(--ink-2)}
+.hd .right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.gatepill{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--sans);border-radius:99px;padding:6px 12px}
+.gatepill.pass{color:var(--ok);border:1px solid var(--ok)}
+.gatepill.fail{color:var(--seal);border:1px solid var(--seal);background:var(--seal-soft)}
+.expo{font:500 11px/1 var(--sans);color:var(--ink-2);background:var(--panel);
+  border:1px solid var(--rule-2);border-radius:2px;padding:7px 11px;cursor:pointer;transition:.15s}
+.expo:hover{border-color:var(--seal);color:var(--seal)}
+.expo:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0 6px}
+@media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:11px 14px 9px}
+.kpi .l{font:500 10px/1 var(--sans);letter-spacing:.18em;color:var(--ink-3)}
+.kpi .v{font:400 28px/1.15 var(--serif);margin-top:5px}
+.kpi .v small{font:400 14px var(--serif);color:var(--ink-2)}
+.kpi .d{font-size:11px;color:var(--ink-2);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kpi.accent{border-top:2px solid var(--seal)}
+.galert{margin:14px 0 0;border:1px solid var(--seal);background:var(--seal-soft);border-radius:2px;
+  padding:10px 14px;font-size:13px}
+.galert b{color:var(--seal)}
+.galert span{display:block;font-size:12px;color:var(--ink-2)}
+
+section.top-sec{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule-2);padding-bottom:8px;margin-bottom:16px}
+.sec-h .no{font:500 12px/1 var(--mono);color:var(--seal)}
+.sec-h h2{font:400 20px/1.2 var(--serif);letter-spacing:.05em}
+.sec-h .note{margin-left:auto;font-size:12px;color:var(--ink-3)}
+
+/* duration gauge */
+.timing{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:16px 20px 10px}
+.trow{display:grid;grid-template-columns:44px minmax(0,1fr) 220px;gap:12px;align-items:center;padding:5px 0}
+.tep{font:500 12px/1 var(--mono);color:var(--ink-2)}
+.track{position:relative;height:18px;background:var(--paper);border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+.band{position:absolute;top:0;bottom:0;background:var(--band)}
+.fill{position:absolute;top:2px;bottom:2px;border-radius:1px}
+.fill.dlg{left:0;background:var(--seal)}
+.fill.act{background:var(--seal-2)}
+.tval{font:500 12px/1.5 var(--sans);color:var(--ink-2)}
+.tval.okc{color:var(--ok)}
+.tval .over{color:var(--seal);font-weight:600}
+.legend{display:flex;gap:18px;font-size:12px;color:var(--ink-2);margin:8px 0 2px}
+.legend i{font-style:normal;display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+
+/* episode scripts: two per row; scene area clips at 300px with a fade, expandable */
+.eps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.eps.solo{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1100px){.eps{grid-template-columns:minmax(0,1fr)}}
+.ep{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:18px 22px}
+.scenes{position:relative}
+.scenes.clip{max-height:300px;overflow:hidden}
+.scenes.clip::after{content:'';position:absolute;left:0;right:0;bottom:0;height:70px;
+  background:linear-gradient(180deg,transparent,var(--panel));pointer-events:none}
+.scmore{display:block;width:100%;margin-top:8px;font:500 11.5px/1 var(--sans);letter-spacing:.06em;
+  color:var(--ink-2);background:var(--paper);border:1px solid var(--rule-2);border-radius:2px;
+  padding:7px 0;cursor:pointer;transition:.15s}
+.scmore:hover{border-color:var(--seal);color:var(--seal)}
+.scmore:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.ep-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule-2);padding-bottom:10px}
+.ep-n{font:400 22px/1 var(--serif);letter-spacing:.04em;color:var(--seal)}
+.ep-est{font-size:12.5px;color:var(--ink-2)}
+.bt{font-style:normal;font-size:11px;padding:2px 8px;border:1px solid var(--seal);border-radius:99px;color:var(--seal)}
+.hk{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px;font-size:13px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.hk.cliff{border-bottom:0;border-top:1px solid var(--rule)}
+.hk b{font:500 11px/1.9 var(--sans);letter-spacing:.14em;color:var(--seal);white-space:nowrap}
+.scene-blk{margin-top:14px}
+.scene-h{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-bottom:8px}
+.scene-h b{font:500 13px var(--serif);letter-spacing:.06em}
+.chip{font:400 10.5px/1.6 var(--mono);border:1px solid var(--rule-2);border-radius:2px;
+  padding:0 6px;background:var(--paper);color:var(--ink-2)}
+.chip.lite{border-color:var(--seal-2);color:var(--seal-2)}
+.chip.prop{border-color:var(--seal);color:var(--seal)}
+.act-line{margin:8px 0;font:400 13.5px/1.9 var(--sans);color:var(--ink-2)}
+.act-line.hooked,.dlg-line.hooked{border-left:2px solid var(--seal);padding-left:10px;background:var(--seal-soft)}
+.hookat{font-style:normal;font-size:11px;padding:1px 8px;border:1px solid var(--seal);border-radius:99px;color:var(--seal);margin-left:8px;white-space:nowrap}
+.dlg-line{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:5px 0 5px 10px;border-left:2px solid var(--rule-2)}
+.dlg-line:hover{border-left-color:var(--seal)}
+.who{font:500 13px/1.6 var(--serif)}
+.who i{display:block;font:400 11px var(--sans);color:var(--ink-3);font-style:normal}
+.said{font:400 14.5px/1.8 var(--serif)}
+.dlg-line .copy{opacity:0;transition:.15s}
+.dlg-line:hover .copy{opacity:1}
+
+/* tables */
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--rule);font-size:13px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font:500 11px/1 var(--sans);letter-spacing:.1em;color:var(--ink-3);background:var(--side)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+
+/* line book: two per row; lists capped at 6 rows, scroll vertically */
+.casts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+@media(max-width:1100px){.casts{grid-template-columns:minmax(0,1fr)}}
+.cast-blk{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:14px 18px}
+.cast-h{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule-2);padding-bottom:8px}
+.cast-h b{font:400 17px/1.2 var(--serif);letter-spacing:.04em}
+.cast-meta{font-size:12px;color:var(--ink-2)}
+.cast-h .copy{margin-left:auto}
+.cast-lines{margin:8px 0 0;padding:0 6px 0 0;list-style:none;max-height:186px;overflow-y:auto;
+  scrollbar-width:thin;scrollbar-color:var(--rule-2) transparent}
+.cast-lines::-webkit-scrollbar{width:6px}
+.cast-lines::-webkit-scrollbar-thumb{background:var(--rule-2);border-radius:3px}
+.cast-lines li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:4.5px 0;border-top:1px solid var(--rule);font-size:13px}
+.cast-lines li:first-child{border-top:0}
+.cast-lines i{font:400 11px/1.8 var(--mono);color:var(--ink-3);font-style:normal}
+.cast-lines span{font-family:var(--serif)}
+.cast-lines em{font-style:normal;font-size:11.5px;color:var(--ink-3)}
+
+.copy{flex:none;font:500 11px/1 var(--sans);color:var(--ink-2);background:var(--paper);
+  border:1px solid var(--rule-2);border-radius:2px;padding:4px 10px;cursor:pointer;transition:.15s}
+.copy:hover{border-color:var(--seal);color:var(--seal)}
+.copy:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.copy[data-done]{border-color:var(--seal);color:var(--seal)}
+.copy.mini{padding:2px 7px;font-size:10.5px}
+
+.gate{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 28px}
+@media(max-width:900px){.gate{grid-template-columns:1fr}}
+.gate li{display:flex;gap:8px;padding:5px 0;font-size:12.5px;line-height:1.55}
+.gate .m{flex:none;font-weight:700}
+.gate li.ok .m{color:var(--ok)}
+.gate li.bad .m{color:var(--seal)}
+.gate li.bad{background:var(--seal-soft);border-radius:2px;padding-left:6px}
+.gate small{display:block;color:var(--ink-3)}
+.gsum{margin:10px 0 0;font-size:12px;color:var(--ink-2)}
+.gsum b{color:var(--seal)}
+
+.foot{margin-top:40px;font-size:11px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{
+  .expo,.copy,.scmore{display:none!important}
+  .scenes.clip{max-height:none}
+  .scenes.clip::after{display:none}
+  .cast-lines{max-height:none;overflow:visible}
+  .eps,.casts{grid-template-columns:minmax(0,1fr)}
+  .page{max-width:none;padding:0}
+  section.top-sec,.ep,.cast-blk{page-break-inside:avoid}
+  body{background:#fff}
+}
+</style></head><body>
+<div class="page">
+
+<header class="hd">
+  <h1>三国演义</h1>
+  <span class="sub">剧本 · 第 1–3 集</span>
+  <span class="right">
+    <span class="gatepill fail">✗ 质量门 6 / 10</span>
+    <button class="expo" data-name="三国演义-script.json">导出 JSON</button>
+  </span>
+</header>
+
+<div class="kpis">
+  <div class="kpi accent"><div class="l">集数</div><div class="v">3</div><div class="d">6 场戏</div></div>
+  <div class="kpi"><div class="l">预估总时长</div><div class="v">2 分 56 秒</div><div class="d">目标 6 分 0 秒</div></div>
+  <div class="kpi"><div class="l">台词</div><div class="v">28 <small>句</small></div><div class="d">约 91.1 秒对白</div></div>
+  <div class="kpi"><div class="l">台词占比</div><div class="v">52<small>%</small></div><div class="d">其余是画面与动作</div></div>
+  <div class="kpi"><div class="l">平均每场</div><div class="v">29.4 <small>秒</small></div><div class="d">换景是统计不是门——AI 换景不要钱</div></div>
+</div>
+<div class="galert"><b>✗ 4 项未过</b><span>每集时长在目标 ±15% 内 — 第 1 集欠 20.3 秒（估 81.7s / 目标 120s）；第 2 集欠 48.3 秒（估 53.7s / 目标 120s）；第 3 集欠 61.3 秒（估 40.7s / 目标 120s）</span><span>说话人在本场人物里，或明确标画外音 VO — 第 2 集 S14 的「C02」不在本场人物里；第 2 集 S14 的「C17」不在本场人物里；第 2 集 S14 的「C06」不在本场人物里；第 2 集 S14 的「C01」不在本场人物里</span><span>动作描述叙述体，台词只进 dialogue 字段 — 第 2 集 S14</span><span>场景／光照／道具对账美术设定 — 第 1 集 S06 的光照「黄昏桃林」没在美术设定里登记；第 1 集 S06 的光照「黄昏桃林」没在美术设定里登记；第 1 集 S09 的光照「秋日战场」没在美术设定里登记；第 2 集 S09 的光照「秋日战场」没在美术设定里登记；第 2 集 S14 的光照「围城灰日」没在美术设定里登记；第 3 集 S05 的光照「雷雨煮酒」没在美术设定里登记</span></div>
+
+<section class="top-sec" id="sec-timing">
+  <div class="sec-h"><span class="no">01</span><h2>时长仪表</h2><span class="note">绿带 = 目标 ±15%；台词按语速折算，动作按节拍估时</span></div>
+  <div class="timing">
+    <div class="legend">
+      <i><span class="sw" style="background:var(--seal)"></span>台词</i>
+      <i><span class="sw" style="background:var(--seal-2)"></span>动作</i>
+      <i><span class="sw" style="background:var(--band)"></span>目标区间</i>
+    </div>
+<div class="trow">
+  <span class="tep">E01</span>
+  <div class="track">
+    <span class="band" style="left:68.4%;width:24.2%"></span>
+    <span class="fill dlg" style="width:29.7%"></span>
+    <span class="fill act" style="left:29.7%;width:25.2%"></span>
+  </div>
+  <span class="tval">81.7s / 120s <b class="over">欠 20.3 秒</b></span>
+</div>
+<div class="trow">
+  <span class="tep">E02</span>
+  <div class="track">
+    <span class="band" style="left:68.4%;width:24.2%"></span>
+    <span class="fill dlg" style="width:19.3%"></span>
+    <span class="fill act" style="left:19.3%;width:16.8%"></span>
+  </div>
+  <span class="tval">53.7s / 120s <b class="over">欠 48.3 秒</b></span>
+</div>
+<div class="trow">
+  <span class="tep">E03</span>
+  <div class="track">
+    <span class="band" style="left:68.4%;width:24.2%"></span>
+    <span class="fill dlg" style="width:12.2%"></span>
+    <span class="fill act" style="left:12.2%;width:15.1%"></span>
+  </div>
+  <span class="tval">40.7s / 120s <b class="over">欠 61.3 秒</b></span>
+</div>
+  </div>
+</section>
+
+<section class="top-sec" id="sec-script">
+  <div class="sec-h"><span class="no">02</span><h2>分集剧本</h2><span class="note">一排两集 · 场次信息超高自动截断，点开看全部</span></div>
+  <div class="eps">
+<article class="ep" id="ep-1">
+  <header class="ep-h">
+    <span class="ep-n">E01</span>
+    <span class="ep-est">预估 81.7 秒 / 目标 120 秒</span>
+    <i class="bt">爽点</i>
+  </header>
+  <div class="hk"><b>开场钩子</b><span>桃园花落，三人焚香跪地 <i class="hookat">第 1 场第 1 拍兑现</i></span></div>
+  <div class="scenes clip">
+  <section class="scene-blk">
+  <header class="scene-h">
+    <b>第 1 场</b>
+    <span class="chip">S06 新野</span>
+    <span class="chip lite">光照 · 黄昏桃林</span>
+    <span class="chip">刘备</span><span class="chip">关羽</span><span class="chip">张飞</span>
+    <span class="chip prop">刀</span><span class="chip prop">剑</span>
+  </header>
+  <p class="act-line hooked" title="开场钩子">冷开场：桃林花落如雪。一张榜文被风刮到泥地里，鲜红的官印朝上。</p>
+<div class="dlg-line"><span class="who">张飞<i>炸雷般从背后吼来</i></span><span class="said">大丈夫不与国家出力，何故长叹！</span><button class="copy mini" data-copy="大丈夫不与国家出力，何故长叹！">复制</button></div>
+<p class="act-line">刘备回头：燕颔虎须的壮汉横着眼瞪他，身后酒旗乱晃。</p>
+<div class="dlg-line"><span class="who">刘备<i>叹气，却站直了</i></span><span class="said">我乃汉室宗亲，有心破贼安民，恨力不能。</span><button class="copy mini" data-copy="我乃汉室宗亲，有心破贼安民，恨力不能。">复制</button></div>
+<div class="dlg-line"><span class="who">关羽<i>声沉如钟，凤眼不抬</i></span><span class="said">（推门而入）适才看榜，何不与我同举大事？</span><button class="copy mini" data-copy="（推门而入）适才看榜，何不与我同举大事？">复制</button></div>
+<p class="act-line">三人入店，酒过数巡。张飞把碗一顿，震得桌上酒樽乱响。</p>
+<div class="dlg-line"><span class="who">张飞<i>拍案，眼睛发亮</i></span><span class="said">我庄后有桃园，花开正盛。明日祭告天地，结为兄弟如何？</span><button class="copy mini" data-copy="我庄后有桃园，花开正盛。明日祭告天地，结为兄弟如何？">复制</button></div>
+<div class="dlg-line"><span class="who">刘备<i>起身整衣，郑重一揖</i></span><span class="said">如此，则社稷之幸。</span><button class="copy mini" data-copy="如此，则社稷之幸。">复制</button></div>
+</section>
+<section class="scene-blk">
+  <header class="scene-h">
+    <b>第 2 场</b>
+    <span class="chip">S06 新野</span>
+    <span class="chip lite">光照 · 黄昏桃林</span>
+    <span class="chip">刘备</span><span class="chip">关羽</span><span class="chip">张飞</span>
+    <span class="chip prop">刀</span><span class="chip prop">剑</span>
+  </header>
+  <p class="act-line">桃园设香案：乌牛白马，花落满地。三人焚香再拜，誓同生死。</p>
+<div class="dlg-line"><span class="who">刘备<i>一字一顿，哽住一次</i></span><span class="said">念刘备、关羽、张飞，虽然异姓，既结为兄弟，则同心协力，救困扶危！</span><button class="copy mini" data-copy="念刘备、关羽、张飞，虽然异姓，既结为兄弟，则同心协力，救困扶危！">复制</button></div>
+<p class="act-line">拜毕，鼓声自远处滚来——黄巾已到涿郡。三人拔剑上马，桃花被马蹄踏进泥里。</p>
+</section>
+<section class="scene-blk">
+  <header class="scene-h">
+    <b>第 3 场</b>
+    <span class="chip">S09 徐州</span>
+    <span class="chip lite">光照 · 秋日战场</span>
+    <span class="chip">刘备</span><span class="chip">关羽</span><span class="chip">张飞</span>
+    <span class="chip prop">刀</span><span class="chip prop">剑</span>
+  </header>
+  <p class="act-line">战场首功：关羽刀起，程远志落马；张飞矛出，副将贯胸。刘备双股剑挑开黄巾。</p>
+<p class="act-line">得胜回城，却见城门紧闭。守门禁卒一句：无钱无势，谁来赏你。</p>
+<div class="dlg-line"><span class="who">张飞<i>攥矛欲砸门，被刘备按住</i></span><span class="said">早知如此，不如放他一马！</span><button class="copy mini" data-copy="早知如此，不如放他一马！">复制</button></div>
+<div class="dlg-line"><span class="who">刘备<i>按住他的手，声音低下去</i></span><span class="said">三弟——功名不在一日。</span><button class="copy mini" data-copy="三弟——功名不在一日。">复制</button></div>
+<p class="act-line">镜头拉远：三骑背影没入暮色，城头旗不动。（本集终）</p>
+<p class="act-line">特写：榜文上的鲜红官印被泥水漫开，桃花瓣落上去。</p>
+<div class="dlg-line"><span class="who">张飞<i>眉毛挑着，半信半疑</i></span><span class="said">你说破了黄巾能有官做，这话当真？</span><button class="copy mini" data-copy="你说破了黄巾能有官做，这话当真？">复制</button></div>
+<div class="dlg-line"><span class="who">关羽<i>目光不离榜文</i></span><span class="said">朝廷榜文在此，谁敢欺君。</span><button class="copy mini" data-copy="朝廷榜文在此，谁敢欺君。">复制</button></div>
+<p class="act-line">祭天毕，三人按年齿拜：刘备为兄，关羽次之，张飞为弟。鼓声骤起，探马报黄巾来犯。</p>
+<div class="dlg-line"><span class="who">刘备<i>声音压得很低，却一字一顿</i></span><span class="said">今日为兄弟，他日同为国死。</span><button class="copy mini" data-copy="今日为兄弟，他日同为国死。">复制</button></div>
+<p class="act-line">首战：关羽一刀劈落程远志，张飞挺矛刺副将落马，刘备双股剑左右格开。黄巾旗倒。</p>
+<p class="act-line">得胜回城，城门紧闭。守门官隔着门缝丢下一句：白身无荐，无功可赏。</p>
+<div class="dlg-line"><span class="who">张飞<i>把矛往地上一顿，虎须倒竖</i></span><span class="said">拼了命换不来一碗饭，这世道！</span><button class="copy mini" data-copy="拼了命换不来一碗饭，这世道！">复制</button></div>
+<p class="act-line">刘备望着城头，伸手按住张飞肩膀。三骑转身，没入暮色。字幕：第一份军功，无人来赏。</p>
+<p class="act-line">闪回半拍：香案青烟未散，镜头叠化到城门紧闭的铁叶。</p>
+<p class="act-line">三骑出城，回头望，城楼旗影渐小，风卷尘沙封住画面。</p>
+</section>
+  </div>
+  <button class="scmore">▾ 展开全部场次</button>
+  <div class="hk cliff"><b>结尾悬念</b><span>军功到手，却无人赏</span></div>
+</article>
+<article class="ep" id="ep-2">
+  <header class="ep-h">
+    <span class="ep-n">E02</span>
+    <span class="ep-est">预估 53.7 秒 / 目标 120 秒</span>
+    <i class="bt">爽点</i>
+  </header>
+  <div class="hk"><b>开场钩子</b><span>驿馆门外，督邮高坐索贿 <i class="hookat">第 1 场第 1 拍兑现</i></span></div>
+  <div class="scenes clip">
+  <section class="scene-blk">
+  <header class="scene-h">
+    <b>第 1 场</b>
+    <span class="chip">S09 徐州</span>
+    <span class="chip lite">光照 · 秋日战场</span>
+    <span class="chip">刘备</span><span class="chip">关羽</span><span class="chip">张飞</span>
+    <span class="chip prop">剑</span>
+  </header>
+  <p class="act-line hooked" title="开场钩子">接上集：三人在徐州、下邳之间辗转。袁绍轻慢刘备，关羽按刀不语。</p>
+<div class="dlg-line"><span class="who">张飞<i>咬牙</i></span><span class="said">他袁本初四世三公，便看不起我等白身？</span><button class="copy mini" data-copy="他袁本初四世三公，便看不起我等白身？">复制</button></div>
+<div class="dlg-line"><span class="who">关羽<i>凤眼一垂，手指扣紧刀柄</i></span><span class="said">二哥且忍。</span><button class="copy mini" data-copy="二哥且忍。">复制</button></div>
+</section>
+<section class="scene-blk">
+  <header class="scene-h">
+    <b>第 2 场</b>
+    <span class="chip">S14 下邳</span>
+    <span class="chip lite">光照 · 围城灰日</span>
+    <span class="chip">关羽</span><span class="chip">吕布</span>
+    <span class="chip prop">刀</span><span class="chip prop">印绶</span>
+  </header>
+  <p class="act-line">下邳被围，土山四面，箭如雨下。关羽困于土山，张辽下山说三事。</p>
+<div class="dlg-line"><span class="who">关羽<i>三条约法，一字一顿</i></span><span class="said">一者，降汉不降曹；二者，供养二嫂；三者，但知兄长去向，千里必往。</span><button class="copy mini" data-copy="一者，降汉不降曹；二者，供养二嫂；三者，但知兄长去向，千里必往。">复制</button></div>
+<p class="act-line">曹操笑而许之。关羽携二嫂入许都，封侯赐金，青龙刀却始终不离身。</p>
+<p class="act-line">接上集：三骑在风沙中赶路，刘备回头望城，城影已没。</p>
+<div class="dlg-line"><span class="who">刘备<i>回过头，语气沉稳</i></span><span class="said">兄弟在，便有根基。</span><button class="copy mini" data-copy="兄弟在，便有根基。">复制</button></div>
+<p class="act-line">徐州城外，袁绍大纛猎猎。入帐，袁绍高坐不动，只抬了抬下巴。</p>
+<div class="dlg-line"><span class="who">袁绍<i>眼皮都不抬，敷衍</i></span><span class="said">刘玄德？久仰。且候着吧。</span><button class="copy mini" data-copy="刘玄德？久仰。且候着吧。">复制</button></div>
+<div class="dlg-line"><span class="who">张飞<i>要发作，被关羽一把攥住胳膊</i></span><span class="said">我兄长救过你……</span><button class="copy mini" data-copy="我兄长救过你……">复制</button></div>
+<p class="act-line">关羽按刀不语，凤眼一垂，转身护着两位嫂嫂出帐。当夜下邳被围，土山上箭如雨下。</p>
+<div class="dlg-line"><span class="who">关羽<i>用身体挡住流矢，声音平稳</i></span><span class="said">我死不足惜，二嫂受惊，才是我的罪。</span><button class="copy mini" data-copy="我死不足惜，二嫂受惊，才是我的罪。">复制</button></div>
+<p class="act-line">张辽单骑上山，提出三事。关羽沉吟片刻，抬头。</p>
+<div class="dlg-line"><span class="who">关羽<i>盯住张辽，一字千钧</i></span><span class="said">若主公知兄长去向，必当辞去。</span><button class="copy mini" data-copy="若主公知兄长去向，必当辞去。">复制</button></div>
+<p class="act-line">曹操在城头远远看见，抚须而笑。镜头拉远：下邳城水困，白门楼在暮色里立着。（本集终）</p>
+<p class="act-line">张辽回城复命，曹操把玩酒樽，听到“三事”二字，停下手指。</p>
+<div class="dlg-line"><span class="who">曹操<i>似笑非笑</i></span><span class="said">降要讲三个条件？倒有些骨气。</span><button class="copy mini" data-copy="降要讲三个条件？倒有些骨气。">复制</button></div>
+<p class="act-line">赤兔马被牵来，关羽抚过马鬃，抬头望向下邳方向。</p>
+</section>
+  </div>
+  <button class="scmore">▾ 展开全部场次</button>
+  <div class="hk cliff"><b>结尾悬念</b><span>权阉与外戚的死局已开</span></div>
+</article>
+<article class="ep" id="ep-3">
+  <header class="ep-h">
+    <span class="ep-n">E03</span>
+    <span class="ep-est">预估 40.7 秒 / 目标 120 秒</span>
+    <i class="bt">爽点</i>
+  </header>
+  <div class="hk"><b>开场钩子</b><span>温明园中董卓按剑叱丁原 <i class="hookat">第 1 场第 1 拍兑现</i></span></div>
+  <div class="scenes clip">
+  <section class="scene-blk">
+  <header class="scene-h">
+    <b>第 1 场</b>
+    <span class="chip">S05 许都</span>
+    <span class="chip lite">光照 · 雷雨煮酒</span>
+    <span class="chip">曹操</span><span class="chip">刘备</span>
+    <span class="chip prop">酒</span><span class="chip prop">剑</span>
+  </header>
+  <p class="act-line hooked" title="开场钩子">梅林小亭：青梅煮酒，盘置樽杓。天边阴云如山，雨将至。</p>
+<div class="dlg-line"><span class="who">曹操<i>眯眼盯住刘备，笑意不达眼底</i></span><span class="said">今天下英雄，惟使君与操耳。</span><button class="copy mini" data-copy="今天下英雄，惟使君与操耳。">复制</button></div>
+<p class="act-line">刘备手中竹箸啪地落地——恰一声惊雷滚过檐角。</p>
+<div class="dlg-line"><span class="who">刘备<i>俯身拾箸，借雷声把失态圆过去</i></span><span class="said">一震之威，乃至于此。</span><button class="copy mini" data-copy="一震之威，乃至于此。">复制</button></div>
+<p class="act-line">曹操大笑，疑心暂时放下。雨打竹叶，两人对坐，各怀心事。（本集终）</p>
+<p class="act-line">梅林小亭，盘置青梅，一樽煮酒。阴云如墨，自天边压来。</p>
+<div class="dlg-line"><span class="who">刘备<i>故作从容，举樽遮住半张脸</i></span><span class="said">淮南之役，袁术僭号，不过冢中枯骨。</span><button class="copy mini" data-copy="淮南之役，袁术僭号，不过冢中枯骨。">复制</button></div>
+<div class="dlg-line"><span class="who">曹操<i>仰面先笑，笑声一收，眼神陡然盯来</i></span><span class="said">袁术冢中枯骨，吾早晚必擒之。</span><button class="copy mini" data-copy="袁术冢中枯骨，吾早晚必擒之。">复制</button></div>
+<p class="act-line">闪电划过竹梢。刘备手中竹箸落地，恰被雷声盖住。</p>
+<p class="act-line">刘备俯身拾箸，指节微颤，抬脸时已换上一副惶恐神色。</p>
+<div class="dlg-line"><span class="who">曹操<i>眯眼细看，半信半疑</i></span><span class="said">丈夫亦畏雷乎？</span><button class="copy mini" data-copy="丈夫亦畏雷乎？">复制</button></div>
+<p class="act-line">曹操大笑，疑心渐消。亭外大雨如注。当晚，关羽挂印封金，赤兔马踏碎月色。（本集终）</p>
+<p class="act-line">曹操整顿衣冠，隔着亭栏又唤：再来一樽。</p>
+<div class="dlg-line"><span class="who">曹操<i>一字一字，缓缓压来</i></span><span class="said">天下英雄，惟使君与操耳。</span><button class="copy mini" data-copy="天下英雄，惟使君与操耳。">复制</button></div>
+<p class="act-line">刘备长揖告辞，出亭才把掌心冷汗在袍上抹去。许田围场方向，鼓声隐隐。</p>
+<div class="dlg-line"><span class="who">刘备<i>低声自语，四下无人</i></span><span class="said">备差点就命丧此地。</span><button class="copy mini" data-copy="备差点就命丧此地。">复制</button></div>
+</section>
+  </div>
+  <button class="scmore">▾ 展开全部场次</button>
+  <div class="hk cliff"><b>结尾悬念</b><span>并州兵易主，朝堂再无制衡</span></div>
+</article>
+  </div>
+</section>
+
+<section class="top-sec" id="sec-scenes">
+  <div class="sec-h"><span class="no">03</span><h2>场次总表</h2><span class="note">自动汇总 · 模型不写</span></div>
+  <table><thead><tr><th>集</th><th>场</th><th>场景</th><th>光照</th><th>人物</th><th>台词句数</th><th>估秒</th></tr></thead>
+<tbody><tr><td>1</td><td>1</td><td>S06 新野</td><td>黄昏桃林</td><td>刘备、关羽、张飞</td><td>5</td><td>27.3</td></tr>
+<tr><td>1</td><td>2</td><td>S06 新野</td><td>黄昏桃林</td><td>刘备、关羽、张飞</td><td>1</td><td>12.1</td></tr>
+<tr><td>1</td><td>3</td><td>S09 徐州</td><td>秋日战场</td><td>刘备、关羽、张飞</td><td>6</td><td>42.3</td></tr>
+<tr><td>2</td><td>1</td><td>S09 徐州</td><td>秋日战场</td><td>刘备、关羽、张飞</td><td>2</td><td>7.6</td></tr>
+<tr><td>2</td><td>2</td><td>S14 下邳</td><td>围城灰日</td><td>关羽、吕布</td><td>7</td><td>46.1</td></tr>
+<tr><td>3</td><td>1</td><td>S05 许都</td><td>雷雨煮酒</td><td>曹操、刘备</td><td>7</td><td>40.7</td></tr></tbody></table>
+</section>
+
+<section class="top-sec" id="sec-cast">
+  <div class="sec-h"><span class="no">04</span><h2>台词本</h2><span class="note">按角色聚合 · 列表最多显示 6 行可滚动 · 直接对接 TTS 批量生成</span></div>
+  <div class="casts">
+<section class="cast-blk">
+  <header class="cast-h">
+    <b>刘备</b>
+    <span class="cast-meta">9 句 · 129 字 · 约 28.7 秒</span>
+    
+    <button class="copy" data-copy="我乃汉室宗亲，有心破贼安民，恨力不能。
+如此，则社稷之幸。
+念刘备、关羽、张飞，虽然异姓，既结为兄弟，则同心协力，救困扶危！
+三弟——功名不在一日。
+今日为兄弟，他日同为国死。
+兄弟在，便有根基。
+一震之威，乃至于此。
+淮南之役，袁术僭号，不过冢中枯骨。
+备差点就命丧此地。">复制全部台词</button>
+  </header>
+  <ol class="cast-lines"><li><i>E01 第 1 场</i><span>我乃汉室宗亲，有心破贼安民，恨力不能。</span><em>叹气，却站直了</em></li><li><i>E01 第 1 场</i><span>如此，则社稷之幸。</span><em>起身整衣，郑重一揖</em></li><li><i>E01 第 2 场</i><span>念刘备、关羽、张飞，虽然异姓，既结为兄弟，则同心协力，救困扶危！</span><em>一字一顿，哽住一次</em></li><li><i>E01 第 3 场</i><span>三弟——功名不在一日。</span><em>按住他的手，声音低下去</em></li><li><i>E01 第 3 场</i><span>今日为兄弟，他日同为国死。</span><em>声音压得很低，却一字一顿</em></li><li><i>E02 第 2 场</i><span>兄弟在，便有根基。</span><em>回过头，语气沉稳</em></li><li><i>E03 第 1 场</i><span>一震之威，乃至于此。</span><em>俯身拾箸，借雷声把失态圆过去</em></li><li><i>E03 第 1 场</i><span>淮南之役，袁术僭号，不过冢中枯骨。</span><em>故作从容，举樽遮住半张脸</em></li><li><i>E03 第 1 场</i><span>备差点就命丧此地。</span><em>低声自语，四下无人</em></li></ol>
+</section>
+<section class="cast-blk">
+  <header class="cast-h">
+    <b>张飞</b>
+    <span class="cast-meta">7 句 · 109 字 · 约 24.2 秒</span>
+    
+    <button class="copy" data-copy="大丈夫不与国家出力，何故长叹！
+我庄后有桃园，花开正盛。明日祭告天地，结为兄弟如何？
+早知如此，不如放他一马！
+你说破了黄巾能有官做，这话当真？
+拼了命换不来一碗饭，这世道！
+他袁本初四世三公，便看不起我等白身？
+我兄长救过你……">复制全部台词</button>
+  </header>
+  <ol class="cast-lines"><li><i>E01 第 1 场</i><span>大丈夫不与国家出力，何故长叹！</span><em>炸雷般从背后吼来</em></li><li><i>E01 第 1 场</i><span>我庄后有桃园，花开正盛。明日祭告天地，结为兄弟如何？</span><em>拍案，眼睛发亮</em></li><li><i>E01 第 3 场</i><span>早知如此，不如放他一马！</span><em>攥矛欲砸门，被刘备按住</em></li><li><i>E01 第 3 场</i><span>你说破了黄巾能有官做，这话当真？</span><em>眉毛挑着，半信半疑</em></li><li><i>E01 第 3 场</i><span>拼了命换不来一碗饭，这世道！</span><em>把矛往地上一顿，虎须倒竖</em></li><li><i>E02 第 1 场</i><span>他袁本初四世三公，便看不起我等白身？</span><em>咬牙</em></li><li><i>E02 第 2 场</i><span>我兄长救过你……</span><em>要发作，被关羽一把攥住胳膊</em></li></ol>
+</section>
+<section class="cast-blk">
+  <header class="cast-h">
+    <b>关羽</b>
+    <span class="cast-meta">6 句 · 100 字 · 约 22.2 秒</span>
+    
+    <button class="copy" data-copy="（推门而入）适才看榜，何不与我同举大事？
+朝廷榜文在此，谁敢欺君。
+二哥且忍。
+一者，降汉不降曹；二者，供养二嫂；三者，但知兄长去向，千里必往。
+我死不足惜，二嫂受惊，才是我的罪。
+若主公知兄长去向，必当辞去。">复制全部台词</button>
+  </header>
+  <ol class="cast-lines"><li><i>E01 第 1 场</i><span>（推门而入）适才看榜，何不与我同举大事？</span><em>声沉如钟，凤眼不抬</em></li><li><i>E01 第 3 场</i><span>朝廷榜文在此，谁敢欺君。</span><em>目光不离榜文</em></li><li><i>E02 第 1 场</i><span>二哥且忍。</span><em>凤眼一垂，手指扣紧刀柄</em></li><li><i>E02 第 2 场</i><span>一者，降汉不降曹；二者，供养二嫂；三者，但知兄长去向，千里必往。</span><em>三条约法，一字一顿</em></li><li><i>E02 第 2 场</i><span>我死不足惜，二嫂受惊，才是我的罪。</span><em>用身体挡住流矢，声音平稳</em></li><li><i>E02 第 2 场</i><span>若主公知兄长去向，必当辞去。</span><em>盯住张辽，一字千钧</em></li></ol>
+</section>
+<section class="cast-blk">
+  <header class="cast-h">
+    <b>曹操</b>
+    <span class="cast-meta">5 句 · 60 字 · 约 13.3 秒</span>
+    
+    <button class="copy" data-copy="降要讲三个条件？倒有些骨气。
+今天下英雄，惟使君与操耳。
+袁术冢中枯骨，吾早晚必擒之。
+丈夫亦畏雷乎？
+天下英雄，惟使君与操耳。">复制全部台词</button>
+  </header>
+  <ol class="cast-lines"><li><i>E02 第 2 场</i><span>降要讲三个条件？倒有些骨气。</span><em>似笑非笑</em></li><li><i>E03 第 1 场</i><span>今天下英雄，惟使君与操耳。</span><em>眯眼盯住刘备，笑意不达眼底</em></li><li><i>E03 第 1 场</i><span>袁术冢中枯骨，吾早晚必擒之。</span><em>仰面先笑，笑声一收，眼神陡然盯来</em></li><li><i>E03 第 1 场</i><span>丈夫亦畏雷乎？</span><em>眯眼细看，半信半疑</em></li><li><i>E03 第 1 场</i><span>天下英雄，惟使君与操耳。</span><em>一字一字，缓缓压来</em></li></ol>
+</section>
+<section class="cast-blk">
+  <header class="cast-h">
+    <b>袁绍</b>
+    <span class="cast-meta">1 句 · 12 字 · 约 2.7 秒</span>
+    
+    <button class="copy" data-copy="刘玄德？久仰。且候着吧。">复制全部台词</button>
+  </header>
+  <ol class="cast-lines"><li><i>E02 第 2 场</i><span>刘玄德？久仰。且候着吧。</span><em>眼皮都不抬，敷衍</em></li></ol>
+</section>
+  </div>
+</section>
+
+<section class="top-sec" id="sec-gates">
+  <div class="sec-h"><span class="no">05</span><h2>质量门</h2></div>
+  <ul class="gate">
+  <li class="bad"><span class="m">✗</span><span>每集时长在目标 ±15% 内<small>第 1 集欠 20.3 秒（估 81.7s / 目标 120s）；第 2 集欠 48.3 秒（估 53.7s / 目标 120s）；第 3 集欠 61.3 秒（估 40.7s / 目标 120s）</small></span></li>
+  <li class="ok"><span class="m">✓</span><span>单句台词 ≤ 35 字</span></li>
+  <li class="bad"><span class="m">✗</span><span>说话人在本场人物里，或明确标画外音 VO<small>第 2 集 S14 的「C02」不在本场人物里；第 2 集 S14 的「C17」不在本场人物里；第 2 集 S14 的「C06」不在本场人物里；第 2 集 S14 的「C01」不在本场人物里</small></span></li>
+  <li class="ok"><span class="m">✓</span><span>每集开场钩子与结尾悬念都落在纸面</span></li>
+  <li class="ok"><span class="m">✓</span><span>钩子的具象在全集前 3 拍内兑现（hookBeat 认领）</span></li>
+  <li class="ok"><span class="m">✓</span><span>每场至少一个动作节拍——纯对白的场是广播剧</span></li>
+  <li class="bad"><span class="m">✗</span><span>动作描述叙述体，台词只进 dialogue 字段<small>第 2 集 S14</small></span></li>
+  <li class="ok"><span class="m">✓</span><span>大纲爽点逐集认领</span></li>
+  <li class="ok"><span class="m">✓</span><span>角色引用对账大纲</span></li>
+  <li class="bad"><span class="m">✗</span><span>场景／光照／道具对账美术设定<small>第 1 集 S06 的光照「黄昏桃林」没在美术设定里登记；第 1 集 S06 的光照「黄昏桃林」没在美术设定里登记；第 1 集 S09 的光照「秋日战场」没在美术设定里登记；第 2 集 S09 的光照「秋日战场」没在美术设定里登记；第 2 集 S14 的光照「围城灰日」没在美术设定里登记；第 3 集 S05 的光照「雷雨煮酒」没在美术设定里登记</small></span></li>
+</ul>
+  <p class="gsum"><b>4 项未过</b></p>
+</section>
+
+<p class="foot">剧本由模型依据大纲与美术设定生成，时长与引用由脚本确定性检查。分镜与首帧提示词是下一层的事，不在本报告里。</p>
+</div>
+
+<script type="application/json" id="script-data">{"source":"三国演义","episodes":[{"ep":1,"targetSeconds":120,"hook":"桃园花落，三人焚香跪地","cliff":"军功到手，却无人赏","beatsClaimed":["爽点"],"scenes":[{"sceneId":"S06","lighting":"黄昏桃林","characters":["C02","C04","C06"],"props":["P02","P06"],"flow":[{"action":"冷开场：桃林花落如雪。一张榜文被风刮到泥地里，鲜红的官印朝上。"},{"speaker":"C06","line":"大丈夫不与国家出力，何故长叹！","delivery":"炸雷般从背后吼来"},{"action":"刘备回头：燕颔虎须的壮汉横着眼瞪他，身后酒旗乱晃。"},{"speaker":"C02","line":"我乃汉室宗亲，有心破贼安民，恨力不能。","delivery":"叹气，却站直了"},{"speaker":"C04","line":"（推门而入）适才看榜，何不与我同举大事？","delivery":"声沉如钟，凤眼不抬"},{"action":"三人入店，酒过数巡。张飞把碗一顿，震得桌上酒樽乱响。"},{"speaker":"C06","line":"我庄后有桃园，花开正盛。明日祭告天地，结为兄弟如何？","delivery":"拍案，眼睛发亮"},{"speaker":"C02","line":"如此，则社稷之幸。","delivery":"起身整衣，郑重一揖"}]},{"sceneId":"S06","lighting":"黄昏桃林","characters":["C02","C04","C06"],"props":["P02","P06"],"flow":[{"action":"桃园设香案：乌牛白马，花落满地。三人焚香再拜，誓同生死。"},{"speaker":"C02","line":"念刘备、关羽、张飞，虽然异姓，既结为兄弟，则同心协力，救困扶危！","delivery":"一字一顿，哽住一次"},{"action":"拜毕，鼓声自远处滚来——黄巾已到涿郡。三人拔剑上马，桃花被马蹄踏进泥里。"}]},{"sceneId":"S09","lighting":"秋日战场","characters":["C02","C04","C06"],"props":["P02","P06"],"flow":[{"action":"战场首功：关羽刀起，程远志落马；张飞矛出，副将贯胸。刘备双股剑挑开黄巾。"},{"action":"得胜回城，却见城门紧闭。守门禁卒一句：无钱无势，谁来赏你。"},{"speaker":"C06","line":"早知如此，不如放他一马！","delivery":"攥矛欲砸门，被刘备按住"},{"speaker":"C02","line":"三弟——功名不在一日。","delivery":"按住他的手，声音低下去"},{"action":"镜头拉远：三骑背影没入暮色，城头旗不动。（本集终）"},{"action":"特写：榜文上的鲜红官印被泥水漫开，桃花瓣落上去。"},{"speaker":"C06","line":"你说破了黄巾能有官做，这话当真？","delivery":"眉毛挑着，半信半疑"},{"speaker":"C04","line":"朝廷榜文在此，谁敢欺君。","delivery":"目光不离榜文"},{"action":"祭天毕，三人按年齿拜：刘备为兄，关羽次之，张飞为弟。鼓声骤起，探马报黄巾来犯。"},{"speaker":"C02","line":"今日为兄弟，他日同为国死。","delivery":"声音压得很低，却一字一顿"},{"action":"首战：关羽一刀劈落程远志，张飞挺矛刺副将落马，刘备双股剑左右格开。黄巾旗倒。"},{"action":"得胜回城，城门紧闭。守门官隔着门缝丢下一句：白身无荐，无功可赏。"},{"speaker":"C06","line":"拼了命换不来一碗饭，这世道！","delivery":"把矛往地上一顿，虎须倒竖"},{"action":"刘备望着城头，伸手按住张飞肩膀。三骑转身，没入暮色。字幕：第一份军功，无人来赏。"},{"action":"闪回半拍：香案青烟未散，镜头叠化到城门紧闭的铁叶。"},{"action":"三骑出城，回头望，城楼旗影渐小，风卷尘沙封住画面。"}]}],"seedNote":"大纲梗概：乱世中三名无根之人以结义结成最早的信任共同体，并在黄巾之战中拿到第一份军功。　候选场景：S01　人物：C02、C04、C06、C18","hookBeat":[1,1]},{"ep":2,"targetSeconds":120,"hook":"驿馆门外，督邮高坐索贿","cliff":"权阉与外戚的死局已开","beatsClaimed":["爽点"],"scenes":[{"sceneId":"S09","lighting":"秋日战场","characters":["C02","C04","C06"],"props":["P06"],"flow":[{"action":"接上集：三人在徐州、下邳之间辗转。袁绍轻慢刘备，关羽按刀不语。"},{"speaker":"C06","line":"他袁本初四世三公，便看不起我等白身？","delivery":"咬牙"},{"speaker":"C04","line":"二哥且忍。","delivery":"凤眼一垂，手指扣紧刀柄"}]},{"sceneId":"S14","lighting":"围城灰日","characters":["C04","C10"],"props":["P02","P03"],"flow":[{"action":"下邳被围，土山四面，箭如雨下。关羽困于土山，张辽下山说三事。"},{"speaker":"C04","line":"一者，降汉不降曹；二者，供养二嫂；三者，但知兄长去向，千里必往。","delivery":"三条约法，一字一顿"},{"action":"曹操笑而许之。关羽携二嫂入许都，封侯赐金，青龙刀却始终不离身。"},{"action":"接上集：三骑在风沙中赶路，刘备回头望城，城影已没。"},{"speaker":"C02","line":"兄弟在，便有根基。","delivery":"回过头，语气沉稳"},{"action":"徐州城外，袁绍大纛猎猎。入帐，袁绍高坐不动，只抬了抬下巴。"},{"speaker":"C17","line":"刘玄德？久仰。且候着吧。","delivery":"眼皮都不抬，敷衍"},{"speaker":"C06","line":"我兄长救过你……","delivery":"要发作，被关羽一把攥住胳膊"},{"action":"关羽按刀不语，凤眼一垂，转身护着两位嫂嫂出帐。当夜下邳被围，土山上箭如雨下。"},{"speaker":"C04","line":"我死不足惜，二嫂受惊，才是我的罪。","delivery":"用身体挡住流矢，声音平稳"},{"action":"张辽单骑上山，提出三事。关羽沉吟片刻，抬头。"},{"speaker":"C04","line":"若主公知兄长去向，必当辞去。","delivery":"盯住张辽，一字千钧"},{"action":"曹操在城头远远看见，抚须而笑。镜头拉远：下邳城水困，白门楼在暮色里立着。（本集终）"},{"action":"张辽回城复命，曹操把玩酒樽，听到“三事”二字，停下手指。"},{"speaker":"C01","line":"降要讲三个条件？倒有些骨气。","delivery":"似笑非笑"},{"action":"赤兔马被牵来，关羽抚过马鬃，抬头望向下邳方向。"}]}],"seedNote":"大纲梗概：清官无钱贿赂被索，张飞的暴力解决了问题也毁掉了仕途，逼三人重回草莽。　候选场景：S01　人物：C02、C06","hookBeat":[1,1]},{"ep":3,"targetSeconds":120,"hook":"温明园中董卓按剑叱丁原","cliff":"并州兵易主，朝堂再无制衡","beatsClaimed":["爽点"],"scenes":[{"sceneId":"S05","lighting":"雷雨煮酒","characters":["C01","C02"],"props":["P01","P06"],"flow":[{"action":"梅林小亭：青梅煮酒，盘置樽杓。天边阴云如山，雨将至。"},{"speaker":"C01","line":"今天下英雄，惟使君与操耳。","delivery":"眯眼盯住刘备，笑意不达眼底"},{"action":"刘备手中竹箸啪地落地——恰一声惊雷滚过檐角。"},{"speaker":"C02","line":"一震之威，乃至于此。","delivery":"俯身拾箸，借雷声把失态圆过去"},{"action":"曹操大笑，疑心暂时放下。雨打竹叶，两人对坐，各怀心事。（本集终）"},{"action":"梅林小亭，盘置青梅，一樽煮酒。阴云如墨，自天边压来。"},{"speaker":"C02","line":"淮南之役，袁术僭号，不过冢中枯骨。","delivery":"故作从容，举樽遮住半张脸"},{"speaker":"C01","line":"袁术冢中枯骨，吾早晚必擒之。","delivery":"仰面先笑，笑声一收，眼神陡然盯来"},{"action":"闪电划过竹梢。刘备手中竹箸落地，恰被雷声盖住。"},{"action":"刘备俯身拾箸，指节微颤，抬脸时已换上一副惶恐神色。"},{"speaker":"C01","line":"丈夫亦畏雷乎？","delivery":"眯眼细看，半信半疑"},{"action":"曹操大笑，疑心渐消。亭外大雨如注。当晚，关羽挂印封金，赤兔马踏碎月色。（本集终）"},{"action":"曹操整顿衣冠，隔着亭栏又唤：再来一樽。"},{"speaker":"C01","line":"天下英雄，惟使君与操耳。","delivery":"一字一字，缓缓压来"},{"action":"刘备长揖告辞，出亭才把掌心冷汗在袍上抹去。许田围场方向，鼓声隐隐。"},{"speaker":"C02","line":"备差点就命丧此地。","delivery":"低声自语，四下无人"}]}],"seedNote":"大纲梗概：权力的真空由最无底线者填补，董卓以一匹赤兔马买断并州劲旅。　候选场景：S01　人物：C18、C10","hookBeat":[1,1]}]}</script>
+<script>
+const L = {"copied":"已复制","failed":"复制失败","show":"▾ 展开全部场次","hide":"▴ 收起场次"};
+
+// episode scripts: scene areas clip at 300px; short ones unclip, tall ones toggle
+document.querySelectorAll('.scmore').forEach((btn) => {
+  const zone = btn.previousElementSibling;
+  if (zone.scrollHeight <= 320) {
+    zone.classList.remove('clip');
+    btn.remove();
+    return;
+  }
+  btn.addEventListener('click', () => {
+    const clipped = zone.classList.toggle('clip');
+    btn.textContent = clipped ? L.show : L.hide;
+    if (clipped) zone.closest('.ep').scrollIntoView({ block: 'nearest' });
+  });
+});
+
+// copy buttons (a single line / a character's whole line book)
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  e.preventDefault();
+  const label = btn.textContent;
+  try {
+    await navigator.clipboard.writeText(btn.dataset.copy);
+    btn.textContent = L.copied;
+    btn.dataset.done = '1';
+  } catch {
+    btn.textContent = L.failed;
+  }
+  setTimeout(() => { btn.textContent = label; delete btn.dataset.done; }, 1600);
+});
+
+// export: the report carries the full script.json; the download is it verbatim
+document.querySelector('.expo').addEventListener('click', (e) => {
+  const btn = e.currentTarget;
+  const url = URL.createObjectURL(
+    new Blob([document.getElementById('script-data').textContent], { type: 'application/json' }),
+  );
+  const a = Object.assign(document.createElement('a'), { href: url, download: btn.dataset.name });
+  a.click();
+  // don't revoke right away — Safari kills the blob before the download finishes reading it
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+});
+</script>
+</body></html>

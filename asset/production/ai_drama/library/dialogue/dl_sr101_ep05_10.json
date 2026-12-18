@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_10",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "他喃喃地",
+   "speaker_raw": "他喃喃地",
+   "verb": "说",
+   "line": "真是惊人。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc36_sh10"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

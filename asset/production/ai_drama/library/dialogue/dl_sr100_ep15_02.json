@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep15_02",
+ "line": "我记得此处叫做蛇盘山鹰愁涧，想必是涧里水响。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 15,
+ "shot_id": "sr100_ep15_sc01_sh02",
+ "status": "parsed"
+}

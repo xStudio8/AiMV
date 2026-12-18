@@ -1,0 +1,19 @@
+{
+  "fx": [
+    {
+      "slot": "A",
+      "demand": "霓虹招牌辉光溢出",
+      "attach": "SM_Set_Neon_01"
+    },
+    {
+      "slot": "B",
+      "demand": "地面湿滑反射水花",
+      "attach": "SM_Set_Road_01"
+    },
+    {
+      "slot": "C",
+      "demand": "副歌节拍闪光",
+      "attach": "BP_MVChar_Lead"
+    }
+  ]
+}

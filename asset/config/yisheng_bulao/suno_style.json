@@ -1,0 +1,42 @@
+{
+  "song_id": "yisheng_bulao",
+  "title": "国风-一生有你，此生不老-合唱",
+  "bpm": 120,
+  "duration_sec": 228.02,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic",
+    "chorus"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\星河长歌\\国风-一生有你，此生不老-合唱.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      25.08,
+      0.5
+    ],
+    [
+      100.33,
+      0.92
+    ],
+    [
+      175.58,
+      0.85
+    ],
+    [
+      228.02,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.133,
+  "bpm_confidence_low": true
+}

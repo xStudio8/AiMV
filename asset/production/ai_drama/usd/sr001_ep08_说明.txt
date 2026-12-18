@@ -1,0 +1,2 @@
+合成顺序: sr001_ep08_layer1_parsing.usd(解析层,弱) <- sr001_ep08_layer2_render.usd(渲染层,强)
+打开 sr001_ep08.usd 即得最终场景。改渲染只动 layer2，契约 layer1 永不污染。

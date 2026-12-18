@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep18_02",
+ "line": "莫忙，莫忙。今日将晚，不是走路的时候，且待明日早行。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 18,
+ "shot_id": "sr100_ep18_sc03_sh02",
+ "status": "parsed"
+}

@@ -29,7 +29,7 @@
 序列路径按以下顺序解析，缺一项就继续下一项，全部缺失即显式 FAIL：
 
 1. CLI `--args` 里的 `seq`
-2. `Scripts/MV/config/<song_id>/anim_seq.json` 的 `seq`
+2. `Scripts/MV/asset/config/<song_id>/anim_seq.json` 的 `seq`
 3. 非空环境变量 `MV_SEQ`
 4. 没有可解析路径 → `FAIL`，不跨歌曲回退
 

@@ -1,0 +1,2561 @@
+<!doctype html>
+<html lang="zh"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西游记 · 美术设定集</title>
+<style>
+:root{
+  --paper:#eceded; --panel:#f5f6f5; --side:#e4e6e3; --ink:#191d21; --ink-2:#5b636a; --ink-3:#8c9298;
+  --rule:#d2d5d0; --rule-2:#c2c6bf; --seal:#8a3324; --seal-2:#c56a4e; --seal-soft:#8a332412; --ok:#3d6b4f;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+.page{max-width:1600px;margin:0 auto;padding:24px 32px 90px}
+h1,h2,h3,h4{margin:0;font-weight:400}
+
+.hd{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px}
+.hd h1{font:400 28px/1.1 var(--serif);letter-spacing:.06em}
+.hd .sub{font-size:13px;color:var(--ink-2)}
+.hd .right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.gatepill{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--sans);border-radius:99px;padding:6px 12px}
+.gatepill.pass{color:var(--ok);border:1px solid var(--ok)}
+.gatepill.fail{color:var(--seal);border:1px solid var(--seal);background:var(--seal-soft)}
+.expo{font:500 11px/1 var(--sans);color:var(--ink-2);background:var(--panel);
+  border:1px solid var(--rule-2);border-radius:2px;padding:7px 11px;cursor:pointer;transition:.15s}
+.expo:hover{border-color:var(--seal);color:var(--seal)}
+.expo:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:11px 14px 9px}
+.kpi .l{font:500 10px/1 var(--sans);letter-spacing:.18em;color:var(--ink-3)}
+.kpi .v{font:400 28px/1.15 var(--serif);margin-top:5px}
+.kpi .d{font-size:11px;color:var(--ink-2);margin-top:1px}
+.kpi.accent{border-top:2px solid var(--seal)}
+.galert{margin:14px 0 0;border:1px solid var(--seal);background:var(--seal-soft);border-radius:2px;
+  padding:10px 14px;font-size:13px}
+.galert b{color:var(--seal)}
+.galert span{display:block;font-size:12px;color:var(--ink-2)}
+
+section.top-sec{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule-2);padding-bottom:8px;margin-bottom:16px}
+.sec-h .no{font:500 12px/1 var(--mono);color:var(--seal)}
+.sec-h h2{font:400 20px/1.2 var(--serif);letter-spacing:.05em}
+.sec-h .note{margin-left:auto;font-size:12px;color:var(--ink-3)}
+
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--rule);font-size:13px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font:500 11px/1 var(--sans);letter-spacing:.1em;color:var(--ink-3);background:var(--side)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.mono{font:400 11.5px/1.7 var(--mono);color:var(--ink-2);word-break:break-word}
+
+/* 场景设定卡：一排两张（方便截图宣传），卡内纵排、设定图占满卡宽 */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media(max-width:1100px){.cards{grid-template-columns:1fr}}
+.scene{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:18px 20px}
+.sc-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--rule-2);padding-bottom:10px}
+.sc-id{font:500 12px/1 var(--mono);color:var(--seal)}
+.sc-h h3{font:400 20px/1.2 var(--serif);letter-spacing:.04em}
+.badge{font:500 10.5px/1 var(--sans);padding:2px 8px;border-radius:99px;border:1px solid var(--seal);color:var(--seal)}
+.badge.once{border-color:var(--seal-2);color:var(--seal-2)}
+.sc-use{margin-left:auto;font-size:12px;color:var(--ink-2)}
+.sc-sum{margin:10px 0 12px;font:400 14.5px/1.9 var(--serif)}
+.scene .blk{margin-top:16px}
+.scene .pgroup{margin-top:16px}
+
+.plate{margin:0;background:#fff;border:1px solid var(--rule-2);border-radius:2px;overflow:hidden}
+.plate .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.plate .zoom:focus-visible{outline:2px solid var(--seal);outline-offset:-2px}
+.plate img{display:block;width:100%;height:auto}
+/* 图片弹层 */
+.lightbox{position:fixed;inset:0;z-index:50;display:none;place-items:center;
+  background:#191d21e6;padding:32px;cursor:zoom-out}
+.lightbox.on{display:grid}
+.lightbox img{max-width:100%;max-height:100%;background:#fff;border-radius:2px;
+  box-shadow:0 8px 40px #0006}
+.lightbox-x{position:absolute;top:18px;right:22px;font:500 13px/1 var(--sans);color:#fff;
+  background:none;border:1px solid #fff6;border-radius:3px;padding:8px 12px;cursor:pointer}
+.lightbox-x:hover{border-color:#fff}
+.plate figcaption{font-size:11px;letter-spacing:.08em;color:var(--ink-3);padding:6px 10px;border-top:1px solid var(--rule)}
+.plate-empty{display:grid;place-items:center;min-height:180px;text-align:center;
+  border:1px dashed var(--rule-2);background:var(--paper);color:var(--ink-3);font-size:13px}
+.plate-empty em{font-style:normal;font-size:12px;opacity:.8}
+.variant{margin:10px 0 0;font-size:12.5px;color:var(--seal);background:var(--seal-soft);padding:7px 10px;border-radius:2px}
+.variant b{font-family:var(--mono);font-weight:500}
+
+.blk{margin-bottom:16px}
+.blk h4{font:500 11px/1.6 var(--sans);letter-spacing:.18em;color:var(--seal);margin-bottom:8px}
+.blk h4 small{display:block;letter-spacing:0;font-weight:400;color:var(--ink-3);font-size:11px}
+.anchors{margin:0;padding:0 0 0 2px;list-style:none;counter-reset:an}
+/* ::before 序号也是网格项，desc 必须显式钉在第二列，否则会掉进 22px 窄列一字一行 */
+.anchors li{counter-increment:an;display:grid;grid-template-columns:22px minmax(0,1fr);column-gap:8px;
+  padding:6px 0;border-top:1px solid var(--rule);font-size:13px}
+.anchors li:first-child{border-top:0}
+.anchors li::before{content:counter(an,decimal-leading-zero);grid-column:1;grid-row:1;
+  font:500 11px/1.9 var(--mono);color:var(--seal)}
+.anchors b{grid-column:2;font-weight:500}
+.anchors span{grid-column:2;display:block;font-size:12px;color:var(--ink-2)}
+.lights{display:flex;flex-direction:column;gap:6px}
+.light{display:flex;align-items:baseline;gap:10px;background:var(--paper);border:1px solid var(--rule);
+  border-radius:2px;padding:7px 10px}
+.light i{flex:none;font-style:normal;font:500 12px/1.6 var(--sans);color:var(--ink)}
+.light .mono{flex:1;min-width:0}
+
+.pgroup{border:1px solid var(--rule);border-radius:2px;background:var(--paper);padding:4px 12px 8px;margin-top:12px}
+.pr{border-bottom:1px solid var(--rule)}
+.pgroup .pr:last-of-type{border-bottom:0}
+.pr summary{display:flex;align-items:center;gap:10px;padding:10px 0;cursor:pointer;list-style:none;
+  font:500 12px/1 var(--sans);letter-spacing:.04em}
+.pr summary::-webkit-details-marker{display:none}
+.pr summary::before{content:"▸";color:var(--seal);font-size:11px;transition:transform .15s}
+.pr[open] summary::before{transform:rotate(90deg)}
+.pr summary span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr p{margin:0 0 10px;padding:10px 12px;background:var(--panel);border:1px solid var(--rule);
+  border-radius:2px;font:400 12px/1.75 var(--mono);white-space:pre-wrap;word-break:break-word}
+.pgroup-f{padding:10px 0 4px}
+.copy{flex:none;font:500 11px/1 var(--sans);color:var(--ink-2);background:var(--panel);
+  border:1px solid var(--rule-2);border-radius:2px;padding:4px 10px;cursor:pointer;transition:.15s}
+.copy:hover{border-color:var(--seal);color:var(--seal)}
+.copy:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.copy[data-done]{border-color:var(--seal);color:var(--seal)}
+.copy.wide{width:100%;padding:9px}
+.copy.mini{padding:2px 7px;font-size:10.5px}
+
+.gate{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 28px}
+@media(max-width:900px){.gate{grid-template-columns:1fr}}
+.gate li{display:flex;gap:8px;padding:5px 0;font-size:12.5px;line-height:1.55}
+.gate .m{flex:none;font-weight:700}
+.gate li.ok .m{color:var(--ok)}
+.gate li.bad .m{color:var(--seal)}
+.gate li.bad{background:var(--seal-soft);border-radius:2px;padding-left:6px}
+.gate small{display:block;color:var(--ink-3)}
+.gsum{margin:10px 0 0;font-size:12px;color:var(--ink-2)}
+.gsum b{color:var(--seal)}
+
+.foot{margin-top:40px;font-size:11px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{
+  .expo,.copy{display:none!important}
+  .pr p{display:block!important}
+  .pr summary::before{content:""}
+  .page{max-width:none;padding:0}
+  section.top-sec,.scene{page-break-inside:avoid}
+  body{background:#fff}
+}
+</style></head><body>
+<div class="page">
+
+<header class="hd">
+  <h1>西游记</h1>
+  <span class="sub">美术设定集</span>
+  <span class="right">
+    <span class="gatepill pass">✓ 质量门 10 / 10</span>
+    <button class="expo" data-name="西游记-art.json">导出 JSON</button>
+  </span>
+</header>
+
+<div class="kpis">
+  <div class="kpi accent"><div class="l">场景</div><div class="v">14</div><div class="d">主场景 7</div></div>
+  <div class="kpi"><div class="l">叙事道具</div><div class="v">8</div><div class="d">8 个状态变体</div></div>
+  <div class="kpi"><div class="l">一致性锚点</div><div class="v">80</div><div class="d">生成镜头的核对表（场景 + 道具）</div></div>
+  <div class="kpi"><div class="l">光照状态</div><div class="v">28</div><div class="d">换时段 = 重新生成</div></div>
+</div>
+
+
+<section class="top-sec" id="sec-list">
+  <div class="sec-h"><span class="no">01</span><h2>场景清单</h2></div>
+  <table><thead><tr><th>ID</th><th>场景</th><th>类型</th><th>出现集</th><th>锚点</th><th>光照</th><th>变体</th></tr></thead>
+<tbody><tr><td>S01</td><td>花果山水帘洞</td><td>主场景</td><td>1、2、3、4、5、6、7</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S02</td><td>灵台方寸山</td><td>一次性</td><td>1、2、3、4、5、6、7</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S03</td><td>东海龙宫</td><td>一次性</td><td>4、8、9、10、11、12</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S04</td><td>天庭凌霄殿</td><td>主场景</td><td>8、9、10、11、12</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S05</td><td>五行山</td><td>主场景</td><td>13、14、15、16、17、18、19、20</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S06</td><td>长安城</td><td>一次性</td><td>13、14、15、16、17、18、19、20</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S07</td><td>西行山路</td><td>主场景</td><td>13、14、15、16、17、18、19、20、21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90、91、92、93、94、95、96、97、98、99、100</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S08</td><td>高老庄</td><td>一次性</td><td>20</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S09</td><td>流沙河</td><td>一次性</td><td>22</td><td>4</td><td>day、night</td><td>—</td></tr>
+<tr><td>S10</td><td>火焰山</td><td>主场景</td><td>21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S11</td><td>盘丝洞</td><td>一次性</td><td>72</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S12</td><td>狮驼岭</td><td>主场景</td><td>21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90</td><td>4</td><td>day、day</td><td>—</td></tr>
+<tr><td>S13</td><td>女儿国</td><td>一次性</td><td>54</td><td>4</td><td>day、night</td><td>—</td></tr>
+<tr><td>S14</td><td>灵山雷音寺</td><td>主场景</td><td>91、92、93、94、95、96、97、98、99、100</td><td>4</td><td>day、day</td><td>—</td></tr></tbody></table>
+</section>
+
+<section class="top-sec" id="sec-cards">
+  <div class="sec-h"><span class="no">02</span><h2>场景设定卡</h2></div>
+  <div class="cards">
+<article class="scene" id="sc-S01">
+  <header class="sc-h">
+    <span class="sc-id">S01</span>
+    <h3>花果山水帘洞</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 1、2、3、4、5、6、7　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">仙石福地，瀑布遮蔽的洞天，猴群聚居</p>
+  <div class="plate plate-empty"><span>花果山水帘洞 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>铁板桥</b><span>Flower-Fruit Mountain Water Curtain Cave key visual anchor</span></li><li><b>瀑布水帘</b><span>Flower-Fruit Mountain Water Curtain Cave key visual anchor</span></li><li><b>仙石</b><span>Flower-Fruit Mountain Water Curtain Cave key visual anchor</span></li><li><b>石锅石灶石床</b><span>Flower-Fruit Mountain Water Curtain Cave key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s01-sheet.png">复制</button></summary>
+  <p>images/scene-s01-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S01&quot;,
+  &quot;name&quot;: &quot;花果山水帘洞&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;仙石福地，瀑布遮蔽的洞天，猴群聚居&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;铁板桥&quot;,
+      &quot;desc&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;瀑布水帘&quot;,
+      &quot;desc&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;仙石&quot;,
+      &quot;desc&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;石锅石灶石床&quot;,
+      &quot;desc&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，，&quot;,
+      &quot;prompt&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：；：&quot;,
+      &quot;prompt&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s01-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S02">
+  <header class="sc-h">
+    <span class="sc-id">S02</span>
+    <h3>灵台方寸山</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 1、2、3、4、5、6、7　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">隐世仙山，斜月三星洞所在</p>
+  <div class="plate plate-empty"><span>灵台方寸山 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>三星洞门</b><span>Lingtai Fangcun Mountain immortal cave key visual anchor</span></li><li><b>古松</b><span>Lingtai Fangcun Mountain immortal cave key visual anchor</span></li><li><b>云梯石径</b><span>Lingtai Fangcun Mountain immortal cave key visual anchor</span></li><li><b>山雾</b><span>Lingtai Fangcun Mountain immortal cave key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s02-sheet.png">复制</button></summary>
+  <p>images/scene-s02-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S02&quot;,
+  &quot;name&quot;: &quot;灵台方寸山&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;隐世仙山，斜月三星洞所在&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;三星洞门&quot;,
+      &quot;desc&quot;: &quot;Lingtai Fangcun Mountain immortal cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;古松&quot;,
+      &quot;desc&quot;: &quot;Lingtai Fangcun Mountain immortal cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;云梯石径&quot;,
+      &quot;desc&quot;: &quot;Lingtai Fangcun Mountain immortal cave key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;山雾&quot;,
+      &quot;desc&quot;: &quot;Lingtai Fangcun Mountain immortal cave key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;；：&quot;,
+      &quot;prompt&quot;: &quot;Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s02-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：仙山洞府通用景，可复用于后续修行/点化类场面——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S03">
+  <header class="sc-h">
+    <span class="sc-id">S03</span>
+    <h3>东海龙宫</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 4、8、9、10、11、12　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">水晶宫，海底龙王殿</p>
+  <div class="plate plate-empty"><span>东海龙宫 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>定海神铁</b><span>East Sea Dragon Palace crystal hall key visual anchor</span></li><li><b>珊瑚灯柱</b><span>East Sea Dragon Palace crystal hall key visual anchor</span></li><li><b>水晶穹顶</b><span>East Sea Dragon Palace crystal hall key visual anchor</span></li><li><b>蚌珠地面</b><span>East Sea Dragon Palace crystal hall key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s03-sheet.png">复制</button></summary>
+  <p>images/scene-s03-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S03&quot;,
+  &quot;name&quot;: &quot;东海龙宫&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;水晶宫，海底龙王殿&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;定海神铁&quot;,
+      &quot;desc&quot;: &quot;East Sea Dragon Palace crystal hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;珊瑚灯柱&quot;,
+      &quot;desc&quot;: &quot;East Sea Dragon Palace crystal hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;水晶穹顶&quot;,
+      &quot;desc&quot;: &quot;East Sea Dragon Palace crystal hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;蚌珠地面&quot;,
+      &quot;desc&quot;: &quot;East Sea Dragon Palace crystal hall key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s03-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：水下龙宫套景，后续龙王求助场面可复用——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S04">
+  <header class="sc-h">
+    <span class="sc-id">S04</span>
+    <h3>天庭凌霄殿</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 8、9、10、11、12　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">天界朝会大殿，金阶玉陛</p>
+  <div class="plate plate-empty"><span>天庭凌霄殿 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>凌霄殿匾</b><span>Heavenly Lingxiao Palace hall key visual anchor</span></li><li><b>蟠龙金柱</b><span>Heavenly Lingxiao Palace hall key visual anchor</span></li><li><b>玉阶</b><span>Heavenly Lingxiao Palace hall key visual anchor</span></li><li><b>仙班仪仗</b><span>Heavenly Lingxiao Palace hall key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s04-sheet.png">复制</button></summary>
+  <p>images/scene-s04-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S04&quot;,
+  &quot;name&quot;: &quot;天庭凌霄殿&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;天界朝会大殿，金阶玉陛&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;凌霄殿匾&quot;,
+      &quot;desc&quot;: &quot;Heavenly Lingxiao Palace hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;蟠龙金柱&quot;,
+      &quot;desc&quot;: &quot;Heavenly Lingxiao Palace hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;玉阶&quot;,
+      &quot;desc&quot;: &quot;Heavenly Lingxiao Palace hall key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;仙班仪仗&quot;,
+      &quot;desc&quot;: &quot;Heavenly Lingxiao Palace hall key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s04-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S05">
+  <header class="sc-h">
+    <span class="sc-id">S05</span>
+    <h3>五行山</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 13、14、15、16、17、18、19、20　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">如来化成的五指山镇压悟空处</p>
+  <div class="plate plate-empty"><span>五行山 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>五指山形</b><span>Five-Finger Mountain under open sky key visual anchor</span></li><li><b>贴满的六字帖</b><span>Five-Finger Mountain under open sky key visual anchor</span></li><li><b>山前荒草</b><span>Five-Finger Mountain under open sky key visual anchor</span></li><li><b>远天一线</b><span>Five-Finger Mountain under open sky key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s05-sheet.png">复制</button></summary>
+  <p>images/scene-s05-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S05&quot;,
+  &quot;name&quot;: &quot;五行山&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;如来化成的五指山镇压悟空处&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;五指山形&quot;,
+      &quot;desc&quot;: &quot;Five-Finger Mountain under open sky key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;贴满的六字帖&quot;,
+      &quot;desc&quot;: &quot;Five-Finger Mountain under open sky key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;山前荒草&quot;,
+      &quot;desc&quot;: &quot;Five-Finger Mountain under open sky key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;远天一线&quot;,
+      &quot;desc&quot;: &quot;Five-Finger Mountain under open sky key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;→&quot;,
+      &quot;prompt&quot;: &quot;Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：；：&quot;,
+      &quot;prompt&quot;: &quot;Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s05-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S06">
+  <header class="sc-h">
+    <span class="sc-id">S06</span>
+    <h3>长安城</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 13、14、15、16、17、18、19、20　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">大唐都城，取经出发与归来之地</p>
+  <div class="plate plate-empty"><span>长安城 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>朱雀大街</b><span>Tang dynasty Chang'an city street key visual anchor</span></li><li><b>城楼</b><span>Tang dynasty Chang'an city street key visual anchor</span></li><li><b>水陆道场幡旗</b><span>Tang dynasty Chang'an city street key visual anchor</span></li><li><b>青瓦屋舍</b><span>Tang dynasty Chang'an city street key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s06-sheet.png">复制</button></summary>
+  <p>images/scene-s06-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S06&quot;,
+  &quot;name&quot;: &quot;长安城&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;大唐都城，取经出发与归来之地&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;朱雀大街&quot;,
+      &quot;desc&quot;: &quot;Tang dynasty Chang'an city street key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;城楼&quot;,
+      &quot;desc&quot;: &quot;Tang dynasty Chang'an city street key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;水陆道场幡旗&quot;,
+      &quot;desc&quot;: &quot;Tang dynasty Chang'an city street key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;青瓦屋舍&quot;,
+      &quot;desc&quot;: &quot;Tang dynasty Chang'an city street key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：；：&quot;,
+      &quot;prompt&quot;: &quot;Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s06-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：唐城街景，出发与归来两场复用，换季换光区分——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S07">
+  <header class="sc-h">
+    <span class="sc-id">S07</span>
+    <h3>西行山路</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 13、14、15、16、17、18、19、20、21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90、91、92、93、94、95、96、97、98、99、100　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">荒山野岭的取经道路，八十一难的串联空间</p>
+  <div class="plate plate-empty"><span>西行山路 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>崎岖山道</b><span>western wilderness mountain trail key visual anchor</span></li><li><b>枯松怪石</b><span>western wilderness mountain trail key visual anchor</span></li><li><b>涧水断崖</b><span>western wilderness mountain trail key visual anchor</span></li><li><b>远山云层</b><span>western wilderness mountain trail key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="western wilderness mountain trail, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>western wilderness mountain trail, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s07-sheet.png">复制</button></summary>
+  <p>images/scene-s07-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S07&quot;,
+  &quot;name&quot;: &quot;西行山路&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;荒山野岭的取经道路，八十一难的串联空间&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;崎岖山道&quot;,
+      &quot;desc&quot;: &quot;western wilderness mountain trail key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;枯松怪石&quot;,
+      &quot;desc&quot;: &quot;western wilderness mountain trail key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;涧水断崖&quot;,
+      &quot;desc&quot;: &quot;western wilderness mountain trail key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;远山云层&quot;,
+      &quot;desc&quot;: &quot;western wilderness mountain trail key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：；：&quot;,
+      &quot;prompt&quot;: &quot;western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;western wilderness mountain trail, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s07-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S08">
+  <header class="sc-h">
+    <span class="sc-id">S08</span>
+    <h3>高老庄</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 20　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">北方村舍庄院，猪八戒入赘处</p>
+  <div class="plate plate-empty"><span>高老庄 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>庄院门楼</b><span>Gao old village farmyard compound key visual anchor</span></li><li><b>仓房</b><span>Gao old village farmyard compound key visual anchor</span></li><li><b>后院柴房</b><span>Gao old village farmyard compound key visual anchor</span></li><li><b>磨盘水井</b><span>Gao old village farmyard compound key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Gao old village farmyard compound, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Gao old village farmyard compound, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s08-sheet.png">复制</button></summary>
+  <p>images/scene-s08-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S08&quot;,
+  &quot;name&quot;: &quot;高老庄&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;北方村舍庄院，猪八戒入赘处&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;庄院门楼&quot;,
+      &quot;desc&quot;: &quot;Gao old village farmyard compound key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;仓房&quot;,
+      &quot;desc&quot;: &quot;Gao old village farmyard compound key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;后院柴房&quot;,
+      &quot;desc&quot;: &quot;Gao old village farmyard compound key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;磨盘水井&quot;,
+      &quot;desc&quot;: &quot;Gao old village farmyard compound key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：；：&quot;,
+      &quot;prompt&quot;: &quot;Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Gao old village farmyard compound, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s08-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：村舍院落通用景，收徒类庄院场面复用——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      20
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S09">
+  <header class="sc-h">
+    <span class="sc-id">S09</span>
+    <h3>流沙河</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 22</span>
+  </header>
+  <p class="sc-sum">《西游记》场景：流沙河</p>
+  <div class="plate plate-empty"><span>流沙河 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>流沙河</b><span>Flowing Sand River swirling sands key visual anchor</span></li><li><b>主景</b><span>Flowing Sand River swirling sands key visual anchor</span></li><li><b>路径</b><span>Flowing Sand River swirling sands key visual anchor</span></li><li><b>天光</b><span>Flowing Sand River swirling sands key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>night</i><span class="mono">Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s09-sheet.png">复制</button></summary>
+  <p>images/scene-s09-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail, pig">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail, pig</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S09&quot;,
+  &quot;name&quot;: &quot;流沙河&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;《西游记》场景：流沙河&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;流沙河&quot;,
+      &quot;desc&quot;: &quot;Flowing Sand River swirling sands key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;主景&quot;,
+      &quot;desc&quot;: &quot;Flowing Sand River swirling sands key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;路径&quot;,
+      &quot;desc&quot;: &quot;Flowing Sand River swirling sands key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;天光&quot;,
+      &quot;desc&quot;: &quot;Flowing Sand River swirling sands key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;/&quot;,
+      &quot;state&quot;: &quot;night&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail, pig&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s09-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：水景+沙滩，收沙僧与水战类场面复用——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      22
+    ],
+    &quot;beats&quot;: []
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S10">
+  <header class="sc-h">
+    <span class="sc-id">S10</span>
+    <h3>火焰山</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">八百里火焰，寸草不生</p>
+  <div class="plate plate-empty"><span>火焰山 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>赤色山岩</b><span>Flaming Mountains scorched red rocks key visual anchor</span></li><li><b>冲天火墙</b><span>Flaming Mountains scorched red rocks key visual anchor</span></li><li><b>焦土裂纹</b><span>Flaming Mountains scorched red rocks key visual anchor</span></li><li><b>远处绿洲反差</b><span>Flaming Mountains scorched red rocks key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s10-sheet.png">复制</button></summary>
+  <p>images/scene-s10-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S10&quot;,
+  &quot;name&quot;: &quot;火焰山&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;八百里火焰，寸草不生&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;赤色山岩&quot;,
+      &quot;desc&quot;: &quot;Flaming Mountains scorched red rocks key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;冲天火墙&quot;,
+      &quot;desc&quot;: &quot;Flaming Mountains scorched red rocks key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;焦土裂纹&quot;,
+      &quot;desc&quot;: &quot;Flaming Mountains scorched red rocks key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;远处绿洲反差&quot;,
+      &quot;desc&quot;: &quot;Flaming Mountains scorched red rocks key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s10-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S11">
+  <header class="sc-h">
+    <span class="sc-id">S11</span>
+    <h3>盘丝洞</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 72　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">蛛妖洞府，盘丝古洞</p>
+  <div class="plate plate-empty"><span>盘丝洞 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>蛛网密布</b><span>Silk Spider Cave with webs and spring key visual anchor</span></li><li><b>濯垢泉</b><span>Silk Spider Cave with webs and spring key visual anchor</span></li><li><b>石室</b><span>Silk Spider Cave with webs and spring key visual anchor</span></li><li><b>茧丝吊桥</b><span>Silk Spider Cave with webs and spring key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s11-sheet.png">复制</button></summary>
+  <p>images/scene-s11-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S11&quot;,
+  &quot;name&quot;: &quot;盘丝洞&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;蛛妖洞府，盘丝古洞&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;蛛网密布&quot;,
+      &quot;desc&quot;: &quot;Silk Spider Cave with webs and spring key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;濯垢泉&quot;,
+      &quot;desc&quot;: &quot;Silk Spider Cave with webs and spring key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;石室&quot;,
+      &quot;desc&quot;: &quot;Silk Spider Cave with webs and spring key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;茧丝吊桥&quot;,
+      &quot;desc&quot;: &quot;Silk Spider Cave with webs and spring key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s11-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：妖洞内景通用，蛛网/洞窟陈设换肤复用于其他洞府——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      72
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S12">
+  <header class="sc-h">
+    <span class="sc-id">S12</span>
+    <h3>狮驼岭</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 21、22、23、24、25、26、27、28、29、30、31、32、33、34、35、36、37、38、39、40、41、42、43、44、45、46、47、48、49、50、51、52、53、54、55、56、57、58、59、60、61、62、63、64、65、66、67、68、69、70、71、72、73、74、75、76、77、78、79、80、81、82、83、84、85、86、87、88、89、90　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">妖国大岭，狮象大鹏三魔盘踞</p>
+  <div class="plate plate-empty"><span>狮驼岭 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>骷髅岭路</b><span>Lion-Camel Ridge grim demon pass key visual anchor</span></li><li><b>妖洞城关</b><span>Lion-Camel Ridge grim demon pass key visual anchor</span></li><li><b>铁门</b><span>Lion-Camel Ridge grim demon pass key visual anchor</span></li><li><b>积尸荒坡</b><span>Lion-Camel Ridge grim demon pass key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s12-sheet.png">复制</button></summary>
+  <p>images/scene-s12-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S12&quot;,
+  &quot;name&quot;: &quot;狮驼岭&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;妖国大岭，狮象大鹏三魔盘踞&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;骷髅岭路&quot;,
+      &quot;desc&quot;: &quot;Lion-Camel Ridge grim demon pass key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;妖洞城关&quot;,
+      &quot;desc&quot;: &quot;Lion-Camel Ridge grim demon pass key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;铁门&quot;,
+      &quot;desc&quot;: &quot;Lion-Camel Ridge grim demon pass key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;积尸荒坡&quot;,
+      &quot;desc&quot;: &quot;Lion-Camel Ridge grim demon pass key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s12-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S13">
+  <header class="sc-h">
+    <span class="sc-id">S13</span>
+    <h3>女儿国</h3>
+    <span class="badge once">一次性</span>
+    <span class="sc-use">出现集 54　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">《西游记》场景：女儿国</p>
+  <div class="plate plate-empty"><span>女儿国 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>女儿国</b><span>Women Kingdom city with palace key visual anchor</span></li><li><b>主景</b><span>Women Kingdom city with palace key visual anchor</span></li><li><b>路径</b><span>Women Kingdom city with palace key visual anchor</span></li><li><b>天光</b><span>Women Kingdom city with palace key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Women Kingdom city with palace, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Women Kingdom city with palace, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>night</i><span class="mono">Women Kingdom city with palace, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Women Kingdom city with palace, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Women Kingdom city with palace, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Women Kingdom city with palace, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s13-sheet.png">复制</button></summary>
+  <p>images/scene-s13-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail, pig">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail, pig</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S13&quot;,
+  &quot;name&quot;: &quot;女儿国&quot;,
+  &quot;primary&quot;: false,
+  &quot;summary&quot;: &quot;《西游记》场景：女儿国&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;女儿国&quot;,
+      &quot;desc&quot;: &quot;Women Kingdom city with palace key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;主景&quot;,
+      &quot;desc&quot;: &quot;Women Kingdom city with palace key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;路径&quot;,
+      &quot;desc&quot;: &quot;Women Kingdom city with palace key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;天光&quot;,
+      &quot;desc&quot;: &quot;Women Kingdom city with palace key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Women Kingdom city with palace, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;/&quot;,
+      &quot;state&quot;: &quot;night&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Women Kingdom city with palace, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Women Kingdom city with palace, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail, pig&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s13-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;seedNote&quot;: &quot;outline 的复用方案：城池街景，情关场面集中，配重光复用——考虑做成某个主场景的变体（variantOf + changes）&quot;,
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      54
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="sc-S14">
+  <header class="sc-h">
+    <span class="sc-id">S14</span>
+    <h3>灵山雷音寺</h3>
+    <span class="badge">主场景</span>
+    <span class="sc-use">出现集 91、92、93、94、95、96、97、98、99、100　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">西方极乐世界，取经终点</p>
+  <div class="plate plate-empty"><span>灵山雷音寺 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>大雷音寺牌楼</b><span>Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor</span></li><li><b>金顶大殿</b><span>Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor</span></li><li><b>翡翠阶</b><span>Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor</span></li><li><b>七宝池莲台</b><span>Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>光照与时段</h4>
+    <div class="lights"><div class="light"><i>day</i><span class="mono">Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div><div class="light"><i>day</i><span class="mono">Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k</span><button class="copy mini" data-copy="Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k">复制</button></summary>
+  <p>Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/scene-s14-sheet.png">复制</button></summary>
+  <p>images/scene-s14-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, characters, cartoon, text, watermark, low detail">复制</button></summary>
+  <p>people, hands, characters, cartoon, text, watermark, low detail</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;S14&quot;,
+  &quot;name&quot;: &quot;灵山雷音寺&quot;,
+  &quot;primary&quot;: true,
+  &quot;summary&quot;: &quot;西方极乐世界，取经终点&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;大雷音寺牌楼&quot;,
+      &quot;desc&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;金顶大殿&quot;,
+      &quot;desc&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;翡翠阶&quot;,
+      &quot;desc&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;七宝池莲台&quot;,
+      &quot;desc&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor&quot;
+    }
+  ],
+  &quot;lighting&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;，&quot;,
+      &quot;prompt&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    },
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;day&quot;,
+      &quot;desc&quot;: &quot;：；：&quot;,
+      &quot;prompt&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k&quot;
+    }
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, characters, cartoon, text, watermark, low detail&quot;,
+    &quot;sheet&quot;: &quot;images/scene-s14-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;scene&quot;,
+      &quot;empty&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  },
+  &quot;reusePlan&quot;: null
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="top-sec" id="sec-prop-list">
+  <div class="sec-h"><span class="no">03</span><h2>道具清单</h2></div>
+  <table><thead><tr><th>ID</th><th>道具</th><th>尺度</th><th>状态</th><th>关联场景</th><th>出现集</th><th>锚点</th></tr></thead>
+<tbody><tr><td>P01</td><td>如意金箍棒</td><td>手持级</td><td>normal</td><td>S03</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P02</td><td>紧箍咒</td><td>手持级</td><td>normal</td><td>—</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P03</td><td>九环锡杖</td><td>手持级</td><td>normal</td><td>S07</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P04</td><td>芭蕉扇</td><td>手持级</td><td>normal</td><td>S07</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P05</td><td>紫金葫芦</td><td>手持级</td><td>normal</td><td>—</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P06</td><td>人参果</td><td>手持级</td><td>normal</td><td>—</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P07</td><td>通关文牒</td><td>手持级</td><td>normal</td><td>—</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr>
+<tr><td>P08</td><td>袈裟</td><td>手持级</td><td>normal</td><td>—</td><td>4、8、15、20、24、27、34、42、54、60、75、98</td><td>3</td></tr></tbody></table>
+</section>
+
+<section class="top-sec" id="sec-prop-cards">
+  <div class="sec-h"><span class="no">04</span><h2>道具设定卡</h2></div>
+  <div class="cards">
+<article class="scene" id="pr-P01">
+  <header class="sc-h">
+    <span class="sc-id">P01</span>
+    <h3>如意金箍棒</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">悟空标志兵器，两头金箍乌铁中段，可大可小</p>
+  <div class="plate plate-empty"><span>如意金箍棒 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">关联场景：<b>S03</b>　关联角色：孙悟空</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>两头金箍</b><span>Ruyi golden cudgel iron staff with golden bands key visual anchor</span></li><li><b>乌铁身</b><span>Ruyi golden cudgel iron staff with golden bands key visual anchor</span></li><li><b>龙纹</b><span>Ruyi golden cudgel iron staff with golden bands key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p01-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p01-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P01&quot;,
+  &quot;name&quot;: &quot;如意金箍棒&quot;,
+  &quot;summary&quot;: &quot;悟空标志兵器，两头金箍乌铁中段，可大可小&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;两头金箍&quot;,
+      &quot;desc&quot;: &quot;Ruyi golden cudgel iron staff with golden bands key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;乌铁身&quot;,
+      &quot;desc&quot;: &quot;Ruyi golden cudgel iron staff with golden bands key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;龙纹&quot;,
+      &quot;desc&quot;: &quot;Ruyi golden cudgel iron staff with golden bands key visual anchor&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [
+    &quot;S03&quot;
+  ],
+  &quot;carriedBy&quot;: [
+    &quot;孙悟空&quot;
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p01-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P02">
+  <header class="sc-h">
+    <span class="sc-id">P02</span>
+    <h3>紧箍咒</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">叙事道具：约束悟空的核心装置，承担师徒权力关系与成长张力</p>
+  <div class="plate plate-empty"><span>紧箍咒 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">　关联角色：</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>anchor1</b><span>golden circlet headband main body</span></li><li><b>anchor2</b><span>golden circlet headband surface pattern</span></li><li><b>anchor3</b><span>golden circlet headband material detail</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p02-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p02-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P02&quot;,
+  &quot;name&quot;: &quot;紧箍咒&quot;,
+  &quot;summary&quot;: &quot;叙事道具：约束悟空的核心装置，承担师徒权力关系与成长张力&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;anchor1&quot;,
+      &quot;desc&quot;: &quot;golden circlet headband main body&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor2&quot;,
+      &quot;desc&quot;: &quot;golden circlet headband surface pattern&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor3&quot;,
+      &quot;desc&quot;: &quot;golden circlet headband material detail&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [],
+  &quot;carriedBy&quot;: [],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p02-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P03">
+  <header class="sc-h">
+    <span class="sc-id">P03</span>
+    <h3>九环锡杖</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">唐僧法器，锡环九枚</p>
+  <div class="plate plate-empty"><span>九环锡杖 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">关联场景：<b>S07</b>　关联角色：唐僧</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>九枚锡环</b><span>nine-ring monk tin staff key visual anchor</span></li><li><b>杖首佛像</b><span>nine-ring monk tin staff key visual anchor</span></li><li><b>木柄</b><span>nine-ring monk tin staff key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p03-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p03-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P03&quot;,
+  &quot;name&quot;: &quot;九环锡杖&quot;,
+  &quot;summary&quot;: &quot;唐僧法器，锡环九枚&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;九枚锡环&quot;,
+      &quot;desc&quot;: &quot;nine-ring monk tin staff key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;杖首佛像&quot;,
+      &quot;desc&quot;: &quot;nine-ring monk tin staff key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;木柄&quot;,
+      &quot;desc&quot;: &quot;nine-ring monk tin staff key visual anchor&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [
+    &quot;S07&quot;
+  ],
+  &quot;carriedBy&quot;: [
+    &quot;唐僧&quot;
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p03-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P04">
+  <header class="sc-h">
+    <span class="sc-id">P04</span>
+    <h3>芭蕉扇</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">铁扇公主宝物，一扇熄火</p>
+  <div class="plate plate-empty"><span>芭蕉扇 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">关联场景：<b>S07</b>　关联角色：铁扇公主</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>芭蕉叶形</b><span>large banana leaf fan key visual anchor</span></li><li><b>青红两面</b><span>large banana leaf fan key visual anchor</span></li><li><b>长柄</b><span>large banana leaf fan key visual anchor</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p04-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p04-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P04&quot;,
+  &quot;name&quot;: &quot;芭蕉扇&quot;,
+  &quot;summary&quot;: &quot;铁扇公主宝物，一扇熄火&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;芭蕉叶形&quot;,
+      &quot;desc&quot;: &quot;large banana leaf fan key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;青红两面&quot;,
+      &quot;desc&quot;: &quot;large banana leaf fan key visual anchor&quot;
+    },
+    {
+      &quot;name&quot;: &quot;长柄&quot;,
+      &quot;desc&quot;: &quot;large banana leaf fan key visual anchor&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [
+    &quot;S07&quot;
+  ],
+  &quot;carriedBy&quot;: [
+    &quot;铁扇公主&quot;
+  ],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p04-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P05">
+  <header class="sc-h">
+    <span class="sc-id">P05</span>
+    <h3>紫金葫芦</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">叙事道具：金银角法宝，应名即收，制造智取桥段</p>
+  <div class="plate plate-empty"><span>紫金葫芦 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">　关联角色：</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>anchor1</b><span>purple-gold red gourd main body</span></li><li><b>anchor2</b><span>purple-gold red gourd surface pattern</span></li><li><b>anchor3</b><span>purple-gold red gourd material detail</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p05-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p05-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P05&quot;,
+  &quot;name&quot;: &quot;紫金葫芦&quot;,
+  &quot;summary&quot;: &quot;叙事道具：金银角法宝，应名即收，制造智取桥段&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;anchor1&quot;,
+      &quot;desc&quot;: &quot;purple-gold red gourd main body&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor2&quot;,
+      &quot;desc&quot;: &quot;purple-gold red gourd surface pattern&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor3&quot;,
+      &quot;desc&quot;: &quot;purple-gold red gourd material detail&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [],
+  &quot;carriedBy&quot;: [],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p05-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P06">
+  <header class="sc-h">
+    <span class="sc-id">P06</span>
+    <h3>人参果</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">叙事道具：五庄观仙果，惹出推树救树一段因果</p>
+  <div class="plate plate-empty"><span>人参果 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">　关联角色：</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>anchor1</b><span>ginseng fruit like a small infant fruit main body</span></li><li><b>anchor2</b><span>ginseng fruit like a small infant fruit surface pattern</span></li><li><b>anchor3</b><span>ginseng fruit like a small infant fruit material detail</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p06-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p06-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P06&quot;,
+  &quot;name&quot;: &quot;人参果&quot;,
+  &quot;summary&quot;: &quot;叙事道具：五庄观仙果，惹出推树救树一段因果&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;anchor1&quot;,
+      &quot;desc&quot;: &quot;ginseng fruit like a small infant fruit main body&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor2&quot;,
+      &quot;desc&quot;: &quot;ginseng fruit like a small infant fruit surface pattern&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor3&quot;,
+      &quot;desc&quot;: &quot;ginseng fruit like a small infant fruit material detail&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [],
+  &quot;carriedBy&quot;: [],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p06-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P07">
+  <header class="sc-h">
+    <span class="sc-id">P07</span>
+    <h3>通关文牒</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">叙事道具：取经凭证，真假美猴王一难的关键证物</p>
+  <div class="plate plate-empty"><span>通关文牒 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">　关联角色：</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>anchor1</b><span>imperial travel passport scroll document main body</span></li><li><b>anchor2</b><span>imperial travel passport scroll document surface pattern</span></li><li><b>anchor3</b><span>imperial travel passport scroll document material detail</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p07-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p07-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P07&quot;,
+  &quot;name&quot;: &quot;通关文牒&quot;,
+  &quot;summary&quot;: &quot;叙事道具：取经凭证，真假美猴王一难的关键证物&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;anchor1&quot;,
+      &quot;desc&quot;: &quot;imperial travel passport scroll document main body&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor2&quot;,
+      &quot;desc&quot;: &quot;imperial travel passport scroll document surface pattern&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor3&quot;,
+      &quot;desc&quot;: &quot;imperial travel passport scroll document material detail&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [],
+  &quot;carriedBy&quot;: [],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p07-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+<article class="scene" id="pr-P08">
+  <header class="sc-h">
+    <span class="sc-id">P08</span>
+    <h3>袈裟</h3>
+    <span class="badge">手持级</span>
+    <span class="sc-use">出现集 4、8、15、20、24、27、34、42、54、60、75、98　承载爽点 爽点</span>
+  </header>
+  <p class="sc-sum">叙事道具：锦襕袈裟，观音赐宝，屡成妖魔觊觎之由</p>
+  <div class="plate plate-empty"><span>袈裟 · 尚未出图<br><em>用下方提示词生成</em></span></div>
+  <p class="variant">　关联角色：</p>
+  <section class="blk">
+    <h4>一致性锚点<small>每次生成都必须出现的特征——认场景靠它，QC 也靠它</small></h4>
+    <ol class="anchors"><li><b>anchor1</b><span>brocade Buddhist kasaya robe main body</span></li><li><b>anchor2</b><span>brocade Buddhist kasaya robe surface pattern</span></li><li><b>anchor3</b><span>brocade Buddhist kasaya robe material detail</span></li></ol>
+  </section>
+  <section class="blk">
+    <h4>状态变体</h4>
+    <div class="lights"><div class="light"><i>normal</i><span class="mono">brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state</span><button class="copy mini" data-copy="brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state">复制</button></div></div>
+  </section>
+  <div class="pgroup">
+    <details class="pr">
+  <summary><span>主视角 EN</span><button class="copy" data-copy="brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light">复制</button></summary>
+  <p>brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light</p>
+</details>
+    <details class="pr">
+  <summary><span>设定图 EN</span><button class="copy" data-copy="images/prop-p08-handheld scale-white background-sheet.png">复制</button></summary>
+  <p>images/prop-p08-handheld scale-white background-sheet.png</p>
+</details>
+    <details class="pr">
+  <summary><span>反向提示词</span><button class="copy" data-copy="people, hands, no hands, cartoon, text, watermark">复制</button></summary>
+  <p>people, hands, no hands, cartoon, text, watermark</p>
+</details>
+    <div class="pgroup-f"><button class="copy wide" data-copy="{
+  &quot;id&quot;: &quot;P08&quot;,
+  &quot;name&quot;: &quot;袈裟&quot;,
+  &quot;summary&quot;: &quot;叙事道具：锦襕袈裟，观音赐宝，屡成妖魔觊觎之由&quot;,
+  &quot;scale&quot;: &quot;手持级&quot;,
+  &quot;anchors&quot;: [
+    {
+      &quot;name&quot;: &quot;anchor1&quot;,
+      &quot;desc&quot;: &quot;brocade Buddhist kasaya robe main body&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor2&quot;,
+      &quot;desc&quot;: &quot;brocade Buddhist kasaya robe surface pattern&quot;
+    },
+    {
+      &quot;name&quot;: &quot;anchor3&quot;,
+      &quot;desc&quot;: &quot;brocade Buddhist kasaya robe material detail&quot;
+    }
+  ],
+  &quot;states&quot;: [
+    {
+      &quot;name&quot;: &quot;default&quot;,
+      &quot;state&quot;: &quot;normal&quot;,
+      &quot;desc&quot;: &quot;default&quot;,
+      &quot;prompt&quot;: &quot;brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state&quot;
+    }
+  ],
+  &quot;relatedScenes&quot;: [],
+  &quot;carriedBy&quot;: [],
+  &quot;image&quot;: {
+    &quot;prompt&quot;: &quot;brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light&quot;,
+    &quot;negativePrompt&quot;: &quot;people, hands, no hands, cartoon, text, watermark&quot;,
+    &quot;sheet&quot;: &quot;images/prop-p08-handheld scale-white background-sheet.png&quot;,
+    &quot;tags&quot;: [
+      &quot;mythology&quot;,
+      &quot;prop&quot;,
+      &quot;white-background&quot;
+    ]
+  },
+  &quot;usage&quot;: {
+    &quot;episodes&quot;: [
+      4,
+      8,
+      15,
+      20,
+      24,
+      27,
+      34,
+      42,
+      54,
+      60,
+      75,
+      98
+    ],
+    &quot;beats&quot;: [
+      &quot;爽点&quot;
+    ]
+  }
+}">复制整个场景 JSON</button></div>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="top-sec" id="sec-gates">
+  <div class="sec-h"><span class="no">05</span><h2>质量门</h2></div>
+  <ul class="gate">
+  <li class="ok"><span class="m">✓</span><span>一致性锚点 3–5 个</span></li>
+  <li class="ok"><span class="m">✓</span><span>光照状态至少 1 个且落成提示词</span></li>
+  <li class="ok"><span class="m">✓</span><span>参考图无人：反向提示词禁人（场景与道具都查）</span></li>
+  <li class="ok"><span class="m">✓</span><span>出图提示词全部英文</span></li>
+  <li class="ok"><span class="m">✓</span><span>提示词不含角色名<small>未提供 cast.json，本门跳过（视为通过）</small></span></li>
+  <li class="ok"><span class="m">✓</span><span>变体引用完整（variantOf 存在且带 changes）</span></li>
+  <li class="ok"><span class="m">✓</span><span>道具状态至少 1 个且落成提示词</span></li>
+  <li class="ok"><span class="m">✓</span><span>道具尺度参照写进提示词</span></li>
+  <li class="ok"><span class="m">✓</span><span>道具参考图无手：反向提示词禁手</span></li>
+  <li class="ok"><span class="m">✓</span><span>道具设定图纯白背景可抠</span></li>
+</ul>
+  <p class="gsum">全部通过</p>
+</section>
+
+<p class="foot">设定与提示词由模型依据大纲/原文生成，质量门由脚本确定性检查。参考图一律无人——人是另一层资产；道具参考图另加无手、纯白背景。</p>
+</div>
+
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-x" aria-label="关闭">关闭</button>
+  <img alt="">
+</div>
+
+<script type="application/json" id="art-data">{"source":"西游记","scenes":[{"id":"S01","name":"花果山水帘洞","primary":true,"summary":"仙石福地，瀑布遮蔽的洞天，猴群聚居","anchors":[{"name":"铁板桥","desc":"Flower-Fruit Mountain Water Curtain Cave key visual anchor"},{"name":"瀑布水帘","desc":"Flower-Fruit Mountain Water Curtain Cave key visual anchor"},{"name":"仙石","desc":"Flower-Fruit Mountain Water Curtain Cave key visual anchor"},{"name":"石锅石灶石床","desc":"Flower-Fruit Mountain Water Curtain Cave key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，，","prompt":"Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：；：","prompt":"Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s01-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[1,2,3,4,5,6,7],"beats":["爽点"]},"reusePlan":null},{"id":"S02","name":"灵台方寸山","primary":false,"summary":"隐世仙山，斜月三星洞所在","anchors":[{"name":"三星洞门","desc":"Lingtai Fangcun Mountain immortal cave key visual anchor"},{"name":"古松","desc":"Lingtai Fangcun Mountain immortal cave key visual anchor"},{"name":"云梯石径","desc":"Lingtai Fangcun Mountain immortal cave key visual anchor"},{"name":"山雾","desc":"Lingtai Fangcun Mountain immortal cave key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"；：","prompt":"Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"default","prompt":"Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s02-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：仙山洞府通用景，可复用于后续修行/点化类场面——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[1,2,3,4,5,6,7],"beats":["爽点"]},"reusePlan":null},{"id":"S03","name":"东海龙宫","primary":false,"summary":"水晶宫，海底龙王殿","anchors":[{"name":"定海神铁","desc":"East Sea Dragon Palace crystal hall key visual anchor"},{"name":"珊瑚灯柱","desc":"East Sea Dragon Palace crystal hall key visual anchor"},{"name":"水晶穹顶","desc":"East Sea Dragon Palace crystal hall key visual anchor"},{"name":"蚌珠地面","desc":"East Sea Dragon Palace crystal hall key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s03-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：水下龙宫套景，后续龙王求助场面可复用——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[4,8,9,10,11,12],"beats":["爽点"]},"reusePlan":null},{"id":"S04","name":"天庭凌霄殿","primary":true,"summary":"天界朝会大殿，金阶玉陛","anchors":[{"name":"凌霄殿匾","desc":"Heavenly Lingxiao Palace hall key visual anchor"},{"name":"蟠龙金柱","desc":"Heavenly Lingxiao Palace hall key visual anchor"},{"name":"玉阶","desc":"Heavenly Lingxiao Palace hall key visual anchor"},{"name":"仙班仪仗","desc":"Heavenly Lingxiao Palace hall key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s04-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[8,9,10,11,12],"beats":["爽点"]},"reusePlan":null},{"id":"S05","name":"五行山","primary":true,"summary":"如来化成的五指山镇压悟空处","anchors":[{"name":"五指山形","desc":"Five-Finger Mountain under open sky key visual anchor"},{"name":"贴满的六字帖","desc":"Five-Finger Mountain under open sky key visual anchor"},{"name":"山前荒草","desc":"Five-Finger Mountain under open sky key visual anchor"},{"name":"远天一线","desc":"Five-Finger Mountain under open sky key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"→","prompt":"Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：；：","prompt":"Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s05-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[13,14,15,16,17,18,19,20],"beats":["爽点"]},"reusePlan":null},{"id":"S06","name":"长安城","primary":false,"summary":"大唐都城，取经出发与归来之地","anchors":[{"name":"朱雀大街","desc":"Tang dynasty Chang'an city street key visual anchor"},{"name":"城楼","desc":"Tang dynasty Chang'an city street key visual anchor"},{"name":"水陆道场幡旗","desc":"Tang dynasty Chang'an city street key visual anchor"},{"name":"青瓦屋舍","desc":"Tang dynasty Chang'an city street key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：；：","prompt":"Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s06-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：唐城街景，出发与归来两场复用，换季换光区分——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[13,14,15,16,17,18,19,20],"beats":["爽点"]},"reusePlan":null},{"id":"S07","name":"西行山路","primary":true,"summary":"荒山野岭的取经道路，八十一难的串联空间","anchors":[{"name":"崎岖山道","desc":"western wilderness mountain trail key visual anchor"},{"name":"枯松怪石","desc":"western wilderness mountain trail key visual anchor"},{"name":"涧水断崖","desc":"western wilderness mountain trail key visual anchor"},{"name":"远山云层","desc":"western wilderness mountain trail key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：；：","prompt":"western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"western wilderness mountain trail, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s07-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100],"beats":["爽点"]},"reusePlan":null},{"id":"S08","name":"高老庄","primary":false,"summary":"北方村舍庄院，猪八戒入赘处","anchors":[{"name":"庄院门楼","desc":"Gao old village farmyard compound key visual anchor"},{"name":"仓房","desc":"Gao old village farmyard compound key visual anchor"},{"name":"后院柴房","desc":"Gao old village farmyard compound key visual anchor"},{"name":"磨盘水井","desc":"Gao old village farmyard compound key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"default","prompt":"Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：；：","prompt":"Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Gao old village farmyard compound, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s08-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：村舍院落通用景，收徒类庄院场面复用——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[20],"beats":["爽点"]},"reusePlan":null},{"id":"S09","name":"流沙河","primary":false,"summary":"《西游记》场景：流沙河","anchors":[{"name":"流沙河","desc":"Flowing Sand River swirling sands key visual anchor"},{"name":"主景","desc":"Flowing Sand River swirling sands key visual anchor"},{"name":"路径","desc":"Flowing Sand River swirling sands key visual anchor"},{"name":"天光","desc":"Flowing Sand River swirling sands key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"default","prompt":"Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"/","state":"night","desc":"default","prompt":"Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail, pig","sheet":"images/scene-s09-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：水景+沙滩，收沙僧与水战类场面复用——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[22],"beats":[]}},{"id":"S10","name":"火焰山","primary":true,"summary":"八百里火焰，寸草不生","anchors":[{"name":"赤色山岩","desc":"Flaming Mountains scorched red rocks key visual anchor"},{"name":"冲天火墙","desc":"Flaming Mountains scorched red rocks key visual anchor"},{"name":"焦土裂纹","desc":"Flaming Mountains scorched red rocks key visual anchor"},{"name":"远处绿洲反差","desc":"Flaming Mountains scorched red rocks key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s10-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90],"beats":["爽点"]},"reusePlan":null},{"id":"S11","name":"盘丝洞","primary":false,"summary":"蛛妖洞府，盘丝古洞","anchors":[{"name":"蛛网密布","desc":"Silk Spider Cave with webs and spring key visual anchor"},{"name":"濯垢泉","desc":"Silk Spider Cave with webs and spring key visual anchor"},{"name":"石室","desc":"Silk Spider Cave with webs and spring key visual anchor"},{"name":"茧丝吊桥","desc":"Silk Spider Cave with webs and spring key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s11-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：妖洞内景通用，蛛网/洞窟陈设换肤复用于其他洞府——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[72],"beats":["爽点"]},"reusePlan":null},{"id":"S12","name":"狮驼岭","primary":true,"summary":"妖国大岭，狮象大鹏三魔盘踞","anchors":[{"name":"骷髅岭路","desc":"Lion-Camel Ridge grim demon pass key visual anchor"},{"name":"妖洞城关","desc":"Lion-Camel Ridge grim demon pass key visual anchor"},{"name":"铁门","desc":"Lion-Camel Ridge grim demon pass key visual anchor"},{"name":"积尸荒坡","desc":"Lion-Camel Ridge grim demon pass key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s12-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90],"beats":["爽点"]},"reusePlan":null},{"id":"S13","name":"女儿国","primary":false,"summary":"《西游记》场景：女儿国","anchors":[{"name":"女儿国","desc":"Women Kingdom city with palace key visual anchor"},{"name":"主景","desc":"Women Kingdom city with palace key visual anchor"},{"name":"路径","desc":"Women Kingdom city with palace key visual anchor"},{"name":"天光","desc":"Women Kingdom city with palace key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"default","prompt":"Women Kingdom city with palace, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"/","state":"night","desc":"default","prompt":"Women Kingdom city with palace, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Women Kingdom city with palace, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail, pig","sheet":"images/scene-s13-sheet.png","tags":["mythology","scene","empty"]},"seedNote":"outline 的复用方案：城池街景，情关场面集中，配重光复用——考虑做成某个主场景的变体（variantOf + changes）","usage":{"episodes":[54],"beats":["爽点"]}},{"id":"S14","name":"灵山雷音寺","primary":true,"summary":"西方极乐世界，取经终点","anchors":[{"name":"大雷音寺牌楼","desc":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"},{"name":"金顶大殿","desc":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"},{"name":"翡翠阶","desc":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"},{"name":"七宝池莲台","desc":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"}],"lighting":[{"name":"default","state":"day","desc":"，","prompt":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"},{"name":"default","state":"day","desc":"：；：","prompt":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"}],"image":{"prompt":"Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k","negativePrompt":"people, hands, characters, cartoon, text, watermark, low detail","sheet":"images/scene-s14-sheet.png","tags":["mythology","scene","empty"]},"usage":{"episodes":[91,92,93,94,95,96,97,98,99,100],"beats":["爽点"]},"reusePlan":null}],"props":[{"id":"P01","name":"如意金箍棒","summary":"悟空标志兵器，两头金箍乌铁中段，可大可小","scale":"手持级","anchors":[{"name":"两头金箍","desc":"Ruyi golden cudgel iron staff with golden bands key visual anchor"},{"name":"乌铁身","desc":"Ruyi golden cudgel iron staff with golden bands key visual anchor"},{"name":"龙纹","desc":"Ruyi golden cudgel iron staff with golden bands key visual anchor"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":["S03"],"carriedBy":["孙悟空"],"image":{"prompt":"Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p01-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P02","name":"紧箍咒","summary":"叙事道具：约束悟空的核心装置，承担师徒权力关系与成长张力","scale":"手持级","anchors":[{"name":"anchor1","desc":"golden circlet headband main body"},{"name":"anchor2","desc":"golden circlet headband surface pattern"},{"name":"anchor3","desc":"golden circlet headband material detail"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":[],"carriedBy":[],"image":{"prompt":"golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p02-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P03","name":"九环锡杖","summary":"唐僧法器，锡环九枚","scale":"手持级","anchors":[{"name":"九枚锡环","desc":"nine-ring monk tin staff key visual anchor"},{"name":"杖首佛像","desc":"nine-ring monk tin staff key visual anchor"},{"name":"木柄","desc":"nine-ring monk tin staff key visual anchor"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":["S07"],"carriedBy":["唐僧"],"image":{"prompt":"nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p03-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P04","name":"芭蕉扇","summary":"铁扇公主宝物，一扇熄火","scale":"手持级","anchors":[{"name":"芭蕉叶形","desc":"large banana leaf fan key visual anchor"},{"name":"青红两面","desc":"large banana leaf fan key visual anchor"},{"name":"长柄","desc":"large banana leaf fan key visual anchor"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":["S07"],"carriedBy":["铁扇公主"],"image":{"prompt":"large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p04-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P05","name":"紫金葫芦","summary":"叙事道具：金银角法宝，应名即收，制造智取桥段","scale":"手持级","anchors":[{"name":"anchor1","desc":"purple-gold red gourd main body"},{"name":"anchor2","desc":"purple-gold red gourd surface pattern"},{"name":"anchor3","desc":"purple-gold red gourd material detail"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":[],"carriedBy":[],"image":{"prompt":"purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p05-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P06","name":"人参果","summary":"叙事道具：五庄观仙果，惹出推树救树一段因果","scale":"手持级","anchors":[{"name":"anchor1","desc":"ginseng fruit like a small infant fruit main body"},{"name":"anchor2","desc":"ginseng fruit like a small infant fruit surface pattern"},{"name":"anchor3","desc":"ginseng fruit like a small infant fruit material detail"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":[],"carriedBy":[],"image":{"prompt":"ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p06-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P07","name":"通关文牒","summary":"叙事道具：取经凭证，真假美猴王一难的关键证物","scale":"手持级","anchors":[{"name":"anchor1","desc":"imperial travel passport scroll document main body"},{"name":"anchor2","desc":"imperial travel passport scroll document surface pattern"},{"name":"anchor3","desc":"imperial travel passport scroll document material detail"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":[],"carriedBy":[],"image":{"prompt":"imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p07-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}},{"id":"P08","name":"袈裟","summary":"叙事道具：锦襕袈裟，观音赐宝，屡成妖魔觊觎之由","scale":"手持级","anchors":[{"name":"anchor1","desc":"brocade Buddhist kasaya robe main body"},{"name":"anchor2","desc":"brocade Buddhist kasaya robe surface pattern"},{"name":"anchor3","desc":"brocade Buddhist kasaya robe material detail"}],"states":[{"name":"default","state":"normal","desc":"default","prompt":"brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"}],"relatedScenes":[],"carriedBy":[],"image":{"prompt":"brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light","negativePrompt":"people, hands, no hands, cartoon, text, watermark","sheet":"images/prop-p08-handheld scale-white background-sheet.png","tags":["mythology","prop","white-background"]},"usage":{"episodes":[4,8,15,20,24,27,34,42,54,60,75,98],"beats":["爽点"]}}]}</script>
+<script>
+const L = {"copied":"已复制","failed":"复制失败"};
+
+// 图片弹层：点图放大，点背景或 Esc 关闭
+const lb = document.querySelector('.lightbox');
+const lbImg = lb.querySelector('img');
+function closeLb() { lb.classList.remove('on'); lbImg.removeAttribute('src'); }
+document.addEventListener('click', (e) => {
+  const z = e.target.closest('.zoom');
+  if (z) { lbImg.src = z.dataset.src; lb.classList.add('on'); return; }
+  if (e.target.closest('.lightbox')) closeLb();
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+
+// 复制按钮
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  e.preventDefault();
+  const label = btn.textContent;
+  try {
+    await navigator.clipboard.writeText(btn.dataset.copy);
+    btn.textContent = L.copied;
+    btn.dataset.done = '1';
+  } catch {
+    btn.textContent = L.failed;
+  }
+  setTimeout(() => { btn.textContent = label; delete btn.dataset.done; }, 1600);
+});
+
+// 导出：报告自己带着完整的 art.json，下载的是它原样
+document.querySelector('.expo').addEventListener('click', (e) => {
+  const btn = e.currentTarget;
+  const url = URL.createObjectURL(
+    new Blob([document.getElementById('art-data').textContent], { type: 'application/json' }),
+  );
+  const a = Object.assign(document.createElement('a'), { href: url, download: btn.dataset.name });
+  a.click();
+  // 别立刻回收——Safari 会抢在下载读完之前撤掉 blob
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+});
+</script>
+</body></html>

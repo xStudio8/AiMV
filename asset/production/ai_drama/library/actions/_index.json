@@ -1,0 +1,254 @@
+{
+ "count": 38,
+ "entries": [
+  {
+   "action_id": "act_idle",
+   "name": "静止/陈述",
+   "ref_count": 2101
+  },
+  {
+   "action_id": "act_move",
+   "name": "移动走位",
+   "ref_count": 4301
+  },
+  {
+   "action_id": "act_see",
+   "name": "观看",
+   "ref_count": 565
+  },
+  {
+   "action_id": "act_fight",
+   "name": "打斗",
+   "ref_count": 1952
+  },
+  {
+   "action_id": "act_speak",
+   "name": "说话",
+   "ref_count": 2729
+  },
+  {
+   "action_id": "act_transform",
+   "name": "变化法术",
+   "ref_count": 48
+  },
+  {
+   "action_id": "act_eat",
+   "name": "饮食",
+   "ref_count": 130
+  },
+  {
+   "action_id": "act_cloud",
+   "name": "腾云驾雾",
+   "ref_count": 67
+  },
+  {
+   "action_id": "act_kowtow",
+   "name": "行礼拜见",
+   "ref_count": 64
+  },
+  {
+   "action_id": "act_check_phone",
+   "name": "check phone",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_dialogue",
+   "name": "dialogue",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_eyes",
+   "name": "eyes",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_eyes_glow",
+   "name": "eyes glow",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_farewell",
+   "name": "farewell",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_fleet_advance",
+   "name": "fleet advance",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_fox_transform",
+   "name": "fox transform",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_fox_trapped",
+   "name": "fox trapped",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_hand_cloth",
+   "name": "hand cloth",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_hand_over",
+   "name": "hand over",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_hold_line",
+   "name": "hold line",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_liftoff",
+   "name": "liftoff",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_mecha_standup",
+   "name": "mecha standup",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_order_fire",
+   "name": "order fire",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_rally",
+   "name": "rally",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_reappear",
+   "name": "reappear",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_ride_scooter",
+   "name": "ride scooter",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_scan_periscope",
+   "name": "scan periscope",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_search",
+   "name": "search",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_shock",
+   "name": "shock",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_signal_attack",
+   "name": "signal attack",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_smile",
+   "name": "smile",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_standoff",
+   "name": "standoff",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_survey_fleet",
+   "name": "survey fleet",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_tend_wound",
+   "name": "tend wound",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_together",
+   "name": "together",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_trek_snow",
+   "name": "trek snow",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_walk_town",
+   "name": "walk town",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_watch_fire",
+   "name": "watch fire",
+   "source": "hand_authored",
+   "note": "手写剧占位,待细化"
+  },
+  {
+   "action_id": "act_surveil",
+   "name": "跟踪调查",
+   "ref_count": 239,
+   "source": "urban_baiyexing"
+  },
+  {
+   "action_id": "act_call",
+   "name": "打电话",
+   "ref_count": 232,
+   "source": "urban_baiyexing"
+  },
+  {
+   "action_id": "act_think",
+   "name": "思忖回忆",
+   "ref_count": 177,
+   "source": "urban_baiyexing"
+  },
+  {
+   "action_id": "act_read",
+   "name": "阅读查阅",
+   "ref_count": 101,
+   "source": "urban_baiyexing"
+  },
+  {
+   "action_id": "act_drive",
+   "name": "驾车",
+   "ref_count": 59,
+   "source": "urban_baiyexing"
+  }
+ ]
+}

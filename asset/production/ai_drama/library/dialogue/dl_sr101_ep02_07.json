@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "警察",
+   "speaker_raw": "警察",
+   "verb": "问",
+   "line": "是同一个人吗？",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc48_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

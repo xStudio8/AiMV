@@ -1,0 +1,13 @@
+{
+ "action_id": "act_fight",
+ "name": "打斗",
+ "ref_count": 1952,
+ "sample_shots": [
+  "sr100_ep01_sc08_sh04",
+  "sr100_ep01_sc09_sh02",
+  "sr100_ep01_sc17_sh02",
+  "sr100_ep01_sc30_sh02",
+  "sr100_ep01_sc36_sh01"
+ ],
+ "status": "parsed"
+}

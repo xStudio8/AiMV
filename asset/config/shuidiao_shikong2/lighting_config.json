@@ -1,0 +1,30 @@
+{
+  "mood_ref": "shuidiao_shikong2",
+  "preset": "red_lantern",
+  "directional_light": {
+    "rot": [
+      -35,
+      120,
+      0
+    ],
+    "intensity": 0.6,
+    "color": [
+      1.0,
+      0.4,
+      0.3
+    ]
+  },
+  "sky_light": {
+    "intensity": 0.8,
+    "source": "SLS_CAPTURED_SCENE"
+  },
+  "fog": {
+    "density": 0.04,
+    "color": [
+      0.25,
+      0.1,
+      0.12
+    ]
+  },
+  "ppv_light_granding": false
+}

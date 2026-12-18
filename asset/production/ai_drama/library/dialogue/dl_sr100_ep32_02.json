@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep32_02",
+ "line": "徒弟们仔细，前遇山高，恐有虎狼阻挡。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧",
+ "verb": "道",
+ "ep": 32,
+ "shot_id": "sr100_ep32_sc02_sh02",
+ "status": "parsed"
+}

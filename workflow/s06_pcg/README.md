@@ -18,7 +18,7 @@ https://dev.epicgames.com/documentation/unreal-engine/pcg-development-guides?lan
 
 ## 配置契约
 
-- 落点：`Scripts/MV/config/<song_id>/proc_config.json`（唯一事实源，不写 `Saved/`）
+- 落点：`Scripts/MV/asset/config/<song_id>/proc_config.json`（唯一事实源，不写 `Saved/`）
 - schema：`mv-pcg/v1`
 
 | 字段 | 约束 |
@@ -57,7 +57,7 @@ https://dev.epicgames.com/documentation/unreal-engine/pcg-development-guides?lan
 
 ```bash
 python -m unittest tests.test_s06_pcg_config -v
-python -m unittest discover -s Scripts/MV/tests -t Scripts/MV
+python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV
 ```
 
 ## 已知限制

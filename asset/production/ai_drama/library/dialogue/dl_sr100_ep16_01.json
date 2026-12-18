@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep16_01",
+ "line": "我弟子乃东土钦差，上雷音寺拜佛求经。至此处天色将晚，欲借上刹一宵。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏",
+ "verb": "道",
+ "ep": 16,
+ "shot_id": "sr100_ep16_sc04_sh01",
+ "status": "parsed"
+}

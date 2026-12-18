@@ -1,0 +1,17 @@
+{
+ "source": "三国演义",
+ "episodes": [
+  {
+   "ep": 1,
+   "scenes": [
+    {
+     "sceneId": "S06",
+     "lighting": "黄昏桃林",
+     "blocking": "刘备背对镜头立于榜文前，张飞自右后景入画，关羽自左侧酒旗边推门而出；三人成三角站位，香案在画面中轴。",
+     "readFrom": "script/script.json",
+     "note": "novel-staging 无可执行脚本，本文件按 SKILL.md 与 examples/渡口-staging.json 手工产出"
+    }
+   ]
+  }
+ ]
+}

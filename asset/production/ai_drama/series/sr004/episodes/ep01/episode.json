@@ -1,0 +1,16 @@
+{
+  "series_id": "sr004", "ep": 1, "episode_id": "sr004_ep01", "title": "前沿阵地",
+  "duration_sec": 110, "fps": 24,
+  "continuity_from": null,
+  "continuity_state": { "inherited": {}, "outgoing": { "ch_zhangdui": { "variant": "ch_zhangdui_v_wounded" } } },
+  "cast_in_episode": [ { "char_id": "ch_zhangdui", "variant": "base" } ],
+  "scenes": [
+    { "scene_id": "sr004_ep01_sc01", "location": "loc_trench", "time": "dawn", "shots": [
+      { "shot_id": "sr004_ep01_sc01_sh01", "duration_sec": 4.0, "camera": { "type": "medium", "move": "handheld", "focal_mm": 35 },
+        "characters": ["ch_zhangdui"], "action_id": "act_scan_periscope", "dialogue_id": null, "hash": "m_sh01" },
+      { "shot_id": "sr004_ep01_sc01_sh02", "duration_sec": 3.0, "camera": { "type": "low_angle", "move": "slowmo", "focal_mm": 50 },
+        "characters": ["ch_zhangdui"], "action_id": "act_signal_attack", "dialogue_id": "dlg_sr004_001", "hash": "m_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr004_ep01"
+}

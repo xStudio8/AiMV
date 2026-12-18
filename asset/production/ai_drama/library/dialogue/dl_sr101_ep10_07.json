@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_naoki",
+   "speaker_raw": "千都留",
+   "verb": "问",
+   "line": "练习结束啦？",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc22_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

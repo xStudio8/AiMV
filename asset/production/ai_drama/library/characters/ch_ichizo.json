@@ -1,0 +1,24 @@
+{
+ "char_id": "ch_ichizo",
+ "name": "西本诚",
+ "aliases": [
+  "西本诚",
+  "西本"
+ ],
+ "is_main": false,
+ "appearance_seed": 15469,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "西本诚",
+  "aliases": [
+   "西本诚",
+   "西本"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

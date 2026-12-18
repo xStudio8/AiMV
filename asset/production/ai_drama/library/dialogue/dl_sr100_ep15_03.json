@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep15_03",
+ "line": "师父莫要这等脓包形么！你坐着，坐着！等老孙去寻着那厮，教他还我马匹便了。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "发声喊",
+ "verb": "道",
+ "ep": 15,
+ "shot_id": "sr100_ep15_sc05_sh03",
+ "status": "parsed"
+}

@@ -1,0 +1,61 @@
+{
+ "ep": 2,
+ "global_ep": 10,
+ "season_no": 2,
+ "episode_id": "sr001_ep10",
+ "title": "前缘再续",
+ "duration_sec": 112,
+ "status": "parsing",
+ "hash": "s2e2",
+ "continuity_from": "sr001_ep09",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "reunited"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "bonded"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep10_sc01",
+   "location": "loc_temple",
+   "time": "night",
+   "shots": [
+    {
+     "shot_id": "sr001_ep10_sc01_sh01",
+     "duration_sec": 6.0,
+     "camera": {
+      "type": "medium",
+      "move": "push_in",
+      "focal_mm": 50
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_dialogue",
+     "hash": "s2e2s01"
+    }
+   ]
+  }
+ ]
+}

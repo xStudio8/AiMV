@@ -1,0 +1,30 @@
+{
+  "schema": "mv-pcg/v1",
+  "song_id": "xiaoyao_jianxian",
+  "budget": 20000,
+  "total_instances": 25,
+  "scatters": [
+    {
+      "count": 1,
+      "seed": 66724,
+      "bounds": [
+        -800,
+        800
+      ],
+      "id": "NS_StageLightFlare",
+      "bounds_ref": "stage_bounds"
+    },
+    {
+      "count": 24,
+      "seed": 19911,
+      "bounds": [
+        -800,
+        800
+      ],
+      "id": "Crowd_Outer",
+      "bounds_ref": "stage_bounds"
+    }
+  ],
+  "valid": true,
+  "errors": []
+}

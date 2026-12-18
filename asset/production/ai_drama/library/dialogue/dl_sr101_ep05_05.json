@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_kazunari",
+   "speaker_raw": "她母亲",
+   "verb": "说",
+   "line": "她出去了。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc57_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

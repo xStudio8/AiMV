@@ -1,0 +1,27 @@
+{
+  "song_ref": "mv_001_neon",
+  "lip_sync": {
+    "source": "Audio2Face",
+    "curve_scale": 1.0
+  },
+  "look_at": {
+    "target": "camera",
+    "weight": 0.8
+  },
+  "body": [
+    {
+      "t": 0.0,
+      "locomotion": "idle_sway"
+    },
+    {
+      "t": 32.0,
+      "pose": "hero_front"
+    },
+    {
+      "t": 96.0,
+      "locomotion": "walk_cycle"
+    }
+  ],
+  "hand_keyed": false,
+  "seq": "/Game/MV/Sequences/最初的声音/MV_Master_Chuying"
+}

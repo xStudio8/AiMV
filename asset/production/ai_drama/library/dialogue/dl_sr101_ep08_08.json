@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "那我等他好了",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc47_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

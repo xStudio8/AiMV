@@ -5,7 +5,7 @@
 只读工具：不修改任何文件；纯 Python，不 import unreal/bpy（宪章原则 II）。
 
 用法（仓库根运行）：
-    python Scripts/MV/qa/verify_docs.py [--root <repo>] [--report <path.json>]
+    python Scripts/MV/pipelines/qa/verify_docs.py [--root <repo>] [--report <path.json>]
 
 扫描范围：根 AGENTS.md + Scripts/**/*.md（.specify/ 等治理/历史区不做断链判定）。
 exit：0=PASS（无断链）  1=FAIL（存在断链）  2=用法错误
@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 SCHEMA = "mv-doc-audit/v1"
 KNOWN_EXT = (".py", ".ps1", ".bat", ".cmd", ".json", ".md", ".fbx", ".blend", ".uproject")
 SCOPE_ROOTS = ["AGENTS.md", "Scripts"]
-EXCLUDED = ["Assets", "Content", "Saved", "Tools", "Plugins", "vendor", ".specify", "__pycache__", ".tmp"]
+EXCLUDED = ["Assets", "Content", "Saved", "Tools", "Plugins", "vendor", ".specify", "__pycache__", ".tmp", "cutscene"]
 # 历史/备份/冻结归档区：不做断链判定（引用为历史事实；宪章原则 IV 保留内容，不删除）
 ARCHIVE_ZONES = ["Scripts/Docs", "Saved/MV/_Bak", "Scripts/MV/legacy"]
 # 每目录惯例名（不同目录下的 README/AGENTS 不是"重复文档"）
@@ -225,7 +225,7 @@ def audit(root):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    default_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    default_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
     ap.add_argument("--root", default=default_root, help="仓库根（默认：工具自身位置推导）")
     ap.add_argument("--report", default=None, help="JSON 报告落盘路径（可选）")
     args = ap.parse_args(argv)

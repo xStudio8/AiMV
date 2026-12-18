@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "哦，没什么大不了的。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc32_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

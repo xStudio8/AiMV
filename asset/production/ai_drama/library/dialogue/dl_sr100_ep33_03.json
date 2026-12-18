@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep33_03",
+ "line": "唐僧来了。",
+ "speaker": "二魔",
+ "speaker_raw": "二魔",
+ "verb": "道",
+ "ep": 33,
+ "shot_id": "sr100_ep33_sc04_sh03",
+ "status": "parsed"
+}

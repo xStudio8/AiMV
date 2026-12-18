@@ -1,0 +1,1795 @@
+{
+  "bones": [
+    {
+      "name": "操作中心",
+      "parent": ""
+    },
+    {
+      "name": "全ての親",
+      "parent": ""
+    },
+    {
+      "name": "センター",
+      "parent": "全ての親"
+    },
+    {
+      "name": "グルーブ",
+      "parent": "センター"
+    },
+    {
+      "name": "腰",
+      "parent": "グルーブ"
+    },
+    {
+      "name": "上半身",
+      "parent": "腰"
+    },
+    {
+      "name": "上半身2",
+      "parent": "上半身"
+    },
+    {
+      "name": "首",
+      "parent": "上半身2"
+    },
+    {
+      "name": "頭",
+      "parent": "首"
+    },
+    {
+      "name": "yts__1",
+      "parent": "頭"
+    },
+    {
+      "name": "yts__2",
+      "parent": "yts__1"
+    },
+    {
+      "name": "yts__3",
+      "parent": "yts__2"
+    },
+    {
+      "name": "yts__4",
+      "parent": "yts__3"
+    },
+    {
+      "name": "yts__5",
+      "parent": "yts__4"
+    },
+    {
+      "name": "yts__6",
+      "parent": "yts__5"
+    },
+    {
+      "name": "yts__7",
+      "parent": "yts__6"
+    },
+    {
+      "name": "yfs1",
+      "parent": "頭"
+    },
+    {
+      "name": "zts_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "zts_1_1",
+      "parent": "zts_0_1"
+    },
+    {
+      "name": "zts_2_1",
+      "parent": "zts_1_1"
+    },
+    {
+      "name": "zts_3_1",
+      "parent": "zts_2_1"
+    },
+    {
+      "name": "zts_4_1",
+      "parent": "zts_3_1"
+    },
+    {
+      "name": "zts_5_1",
+      "parent": "zts_4_1"
+    },
+    {
+      "name": "zts_6_1",
+      "parent": "zts_5_1"
+    },
+    {
+      "name": "zfs",
+      "parent": "頭"
+    },
+    {
+      "name": "目.R",
+      "parent": "頭"
+    },
+    {
+      "name": "目戻.R",
+      "parent": "目.R"
+    },
+    {
+      "name": "目.L",
+      "parent": "頭"
+    },
+    {
+      "name": "目戻.L",
+      "parent": "目.L"
+    },
+    {
+      "name": "両目",
+      "parent": "頭"
+    },
+    {
+      "name": "_dummy_目.R",
+      "parent": "両目"
+    },
+    {
+      "name": "_dummy_目.L",
+      "parent": "両目"
+    },
+    {
+      "name": "メガネ",
+      "parent": "頭"
+    },
+    {
+      "name": "Bone_hair_01",
+      "parent": "頭"
+    },
+    {
+      "name": "Bone_hair_02",
+      "parent": "頭"
+    },
+    {
+      "name": "yb_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "yb_1_1",
+      "parent": "yb_0_1"
+    },
+    {
+      "name": "yb_2_1",
+      "parent": "yb_1_1"
+    },
+    {
+      "name": "yb_3_1",
+      "parent": "yb_2_1"
+    },
+    {
+      "name": "yb_4_1",
+      "parent": "yb_3_1"
+    },
+    {
+      "name": "yb_5_1",
+      "parent": "yb_4_1"
+    },
+    {
+      "name": "yb_6_1",
+      "parent": "yb_5_1"
+    },
+    {
+      "name": "yb_7_1",
+      "parent": "yb_6_1"
+    },
+    {
+      "name": "yb_8_1",
+      "parent": "yb_7_1"
+    },
+    {
+      "name": "yb_9_1",
+      "parent": "yb_8_1"
+    },
+    {
+      "name": "ye_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "ye_1_1",
+      "parent": "ye_0_1"
+    },
+    {
+      "name": "ye_2_1",
+      "parent": "ye_1_1"
+    },
+    {
+      "name": "ye_3_1",
+      "parent": "ye_2_1"
+    },
+    {
+      "name": "ye_4_1",
+      "parent": "ye_3_1"
+    },
+    {
+      "name": "zb_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "zb_1_1",
+      "parent": "zb_0_1"
+    },
+    {
+      "name": "zb_2_1",
+      "parent": "zb_1_1"
+    },
+    {
+      "name": "zb_3_1",
+      "parent": "zb_2_1"
+    },
+    {
+      "name": "zb_4_1",
+      "parent": "zb_3_1"
+    },
+    {
+      "name": "zb_5_1",
+      "parent": "zb_4_1"
+    },
+    {
+      "name": "zb_6_1",
+      "parent": "zb_5_1"
+    },
+    {
+      "name": "zb_7_1",
+      "parent": "zb_6_1"
+    },
+    {
+      "name": "zb_8_1",
+      "parent": "zb_7_1"
+    },
+    {
+      "name": "zb_9_1",
+      "parent": "zb_8_1"
+    },
+    {
+      "name": "ze_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "ze_1_1",
+      "parent": "ze_0_1"
+    },
+    {
+      "name": "ze_2_1",
+      "parent": "ze_1_1"
+    },
+    {
+      "name": "ze_3_1",
+      "parent": "ze_2_1"
+    },
+    {
+      "name": "ze_4_1",
+      "parent": "ze_3_1"
+    },
+    {
+      "name": "ze_5_1",
+      "parent": "ze_4_1"
+    },
+    {
+      "name": "yqe_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "yqe_1_1",
+      "parent": "yqe_0_1"
+    },
+    {
+      "name": "yqe_2_1",
+      "parent": "yqe_1_1"
+    },
+    {
+      "name": "yqe_3_1",
+      "parent": "yqe_2_1"
+    },
+    {
+      "name": "zqe_0_1",
+      "parent": "頭"
+    },
+    {
+      "name": "zqe_1_1",
+      "parent": "zqe_0_1"
+    },
+    {
+      "name": "zqe_2_1",
+      "parent": "zqe_1_1"
+    },
+    {
+      "name": "zqe_3_1",
+      "parent": "zqe_2_1"
+    },
+    {
+      "name": "_shadow_目.R",
+      "parent": "頭"
+    },
+    {
+      "name": "_shadow_目.L",
+      "parent": "頭"
+    },
+    {
+      "name": "肩P.R",
+      "parent": "上半身2"
+    },
+    {
+      "name": "肩.R",
+      "parent": "肩P.R"
+    },
+    {
+      "name": "肩C.R",
+      "parent": "肩.R"
+    },
+    {
+      "name": "腕.R",
+      "parent": "肩C.R"
+    },
+    {
+      "name": "腕捩.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "ひじ.R",
+      "parent": "腕捩.R"
+    },
+    {
+      "name": "手捩.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "手首.R",
+      "parent": "手捩.R"
+    },
+    {
+      "name": "ダミー.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "手先.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "親指０.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "親指１.R",
+      "parent": "親指０.R"
+    },
+    {
+      "name": "親指２.R",
+      "parent": "親指１.R"
+    },
+    {
+      "name": "人指１.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "人指２.R",
+      "parent": "人指１.R"
+    },
+    {
+      "name": "人指３.R",
+      "parent": "人指２.R"
+    },
+    {
+      "name": "中指１.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "中指２.R",
+      "parent": "中指１.R"
+    },
+    {
+      "name": "中指３.R",
+      "parent": "中指２.R"
+    },
+    {
+      "name": "薬指１.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "薬指２.R",
+      "parent": "薬指１.R"
+    },
+    {
+      "name": "薬指３.R",
+      "parent": "薬指２.R"
+    },
+    {
+      "name": "小指１.R",
+      "parent": "手首.R"
+    },
+    {
+      "name": "小指２.R",
+      "parent": "小指１.R"
+    },
+    {
+      "name": "小指３.R",
+      "parent": "小指２.R"
+    },
+    {
+      "name": "_dummy_手捩1.R",
+      "parent": "手捩.R"
+    },
+    {
+      "name": "_dummy_手捩2.R",
+      "parent": "手捩.R"
+    },
+    {
+      "name": "_dummy_手捩3.R",
+      "parent": "手捩.R"
+    },
+    {
+      "name": "手捩1.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "手捩2.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "手捩3.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "_shadow_手捩1.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "_shadow_手捩2.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "_shadow_手捩3.R",
+      "parent": "ひじ.R"
+    },
+    {
+      "name": "_dummy_腕捩1.R",
+      "parent": "腕捩.R"
+    },
+    {
+      "name": "_dummy_腕捩2.R",
+      "parent": "腕捩.R"
+    },
+    {
+      "name": "_dummy_腕捩3.R",
+      "parent": "腕捩.R"
+    },
+    {
+      "name": "腕捩1.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "腕捩2.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "腕捩3.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "ひじ補助.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "+ひじ補助.R",
+      "parent": "ひじ補助.R"
+    },
+    {
+      "name": "_shadow_腕捩1.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "_shadow_腕捩2.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "_shadow_腕捩3.R",
+      "parent": "腕.R"
+    },
+    {
+      "name": "_dummy_肩C.R",
+      "parent": "肩P.R"
+    },
+    {
+      "name": "肩P.L",
+      "parent": "上半身2"
+    },
+    {
+      "name": "肩.L",
+      "parent": "肩P.L"
+    },
+    {
+      "name": "肩C.L",
+      "parent": "肩.L"
+    },
+    {
+      "name": "腕.L",
+      "parent": "肩C.L"
+    },
+    {
+      "name": "腕捩.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "ひじ.L",
+      "parent": "腕捩.L"
+    },
+    {
+      "name": "手捩.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "手首.L",
+      "parent": "手捩.L"
+    },
+    {
+      "name": "ダミー.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "手先.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "親指０.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "親指１.L",
+      "parent": "親指０.L"
+    },
+    {
+      "name": "親指２.L",
+      "parent": "親指１.L"
+    },
+    {
+      "name": "人指１.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "人指２.L",
+      "parent": "人指１.L"
+    },
+    {
+      "name": "人指３.L",
+      "parent": "人指２.L"
+    },
+    {
+      "name": "中指１.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "中指２.L",
+      "parent": "中指１.L"
+    },
+    {
+      "name": "中指３.L",
+      "parent": "中指２.L"
+    },
+    {
+      "name": "薬指１.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "薬指２.L",
+      "parent": "薬指１.L"
+    },
+    {
+      "name": "薬指３.L",
+      "parent": "薬指２.L"
+    },
+    {
+      "name": "小指１.L",
+      "parent": "手首.L"
+    },
+    {
+      "name": "小指２.L",
+      "parent": "小指１.L"
+    },
+    {
+      "name": "小指３.L",
+      "parent": "小指２.L"
+    },
+    {
+      "name": "_dummy_手捩1.L",
+      "parent": "手捩.L"
+    },
+    {
+      "name": "_dummy_手捩2.L",
+      "parent": "手捩.L"
+    },
+    {
+      "name": "_dummy_手捩3.L",
+      "parent": "手捩.L"
+    },
+    {
+      "name": "手捩1.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "手捩2.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "手捩3.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "_shadow_手捩1.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "_shadow_手捩2.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "_shadow_手捩3.L",
+      "parent": "ひじ.L"
+    },
+    {
+      "name": "_dummy_腕捩1.L",
+      "parent": "腕捩.L"
+    },
+    {
+      "name": "_dummy_腕捩2.L",
+      "parent": "腕捩.L"
+    },
+    {
+      "name": "_dummy_腕捩3.L",
+      "parent": "腕捩.L"
+    },
+    {
+      "name": "腕捩1.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "腕捩2.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "腕捩3.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "ひじ補助.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "+ひじ補助.L",
+      "parent": "ひじ補助.L"
+    },
+    {
+      "name": "_shadow_腕捩1.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "_shadow_腕捩2.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "_shadow_腕捩3.L",
+      "parent": "腕.L"
+    },
+    {
+      "name": "_dummy_肩C.L",
+      "parent": "肩P.L"
+    },
+    {
+      "name": "胸上2.L",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸上2.R",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸変形.L",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸変形.R",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸.R",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸先.R",
+      "parent": "胸.R"
+    },
+    {
+      "name": "胸.L",
+      "parent": "上半身2"
+    },
+    {
+      "name": "胸先.L",
+      "parent": "胸.L"
+    },
+    {
+      "name": "bs_0_1",
+      "parent": "上半身2"
+    },
+    {
+      "name": "bs_1_1",
+      "parent": "bs_0_1"
+    },
+    {
+      "name": "bs_2_1",
+      "parent": "bs_1_1"
+    },
+    {
+      "name": "bs_3_1",
+      "parent": "bs_2_1"
+    },
+    {
+      "name": "bs_4_1",
+      "parent": "bs_3_1"
+    },
+    {
+      "name": "bs_5_1",
+      "parent": "bs_4_1"
+    },
+    {
+      "name": "bs_6_1",
+      "parent": "bs_5_1"
+    },
+    {
+      "name": "yxs_0_1",
+      "parent": "上半身2"
+    },
+    {
+      "name": "yxs_1_1",
+      "parent": "yxs_0_1"
+    },
+    {
+      "name": "yxs_2_1",
+      "parent": "yxs_1_1"
+    },
+    {
+      "name": "yxs_3_1",
+      "parent": "yxs_2_1"
+    },
+    {
+      "name": "yxs_4_1",
+      "parent": "yxs_3_1"
+    },
+    {
+      "name": "yxs_5_1",
+      "parent": "yxs_4_1"
+    },
+    {
+      "name": "yxs_6_1",
+      "parent": "yxs_5_1"
+    },
+    {
+      "name": "zxs_0_1",
+      "parent": "上半身2"
+    },
+    {
+      "name": "zxs_1_1",
+      "parent": "zxs_0_1"
+    },
+    {
+      "name": "zxs_2_1",
+      "parent": "zxs_1_1"
+    },
+    {
+      "name": "zxs_3_1",
+      "parent": "zxs_2_1"
+    },
+    {
+      "name": "zxs_4_1",
+      "parent": "zxs_3_1"
+    },
+    {
+      "name": "zxs_5_1",
+      "parent": "zxs_4_1"
+    },
+    {
+      "name": "zxs_6_1",
+      "parent": "zxs_5_1"
+    },
+    {
+      "name": "qq_0_0",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_0",
+      "parent": "qq_0_0"
+    },
+    {
+      "name": "qq_2_0",
+      "parent": "qq_1_0"
+    },
+    {
+      "name": "qq_3_0",
+      "parent": "qq_2_0"
+    },
+    {
+      "name": "qq_4_0",
+      "parent": "qq_3_0"
+    },
+    {
+      "name": "qq_5_0",
+      "parent": "qq_4_0"
+    },
+    {
+      "name": "qq_6_0",
+      "parent": "qq_5_0"
+    },
+    {
+      "name": "qq_7_0",
+      "parent": "qq_6_0"
+    },
+    {
+      "name": "qq_8_0",
+      "parent": "qq_7_0"
+    },
+    {
+      "name": "qq_9_0",
+      "parent": "qq_8_0"
+    },
+    {
+      "name": "qq_10_0",
+      "parent": "qq_9_0"
+    },
+    {
+      "name": "qq_11_0",
+      "parent": "qq_10_0"
+    },
+    {
+      "name": "qq_0_1",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_1",
+      "parent": "qq_0_1"
+    },
+    {
+      "name": "qq_2_1",
+      "parent": "qq_1_1"
+    },
+    {
+      "name": "qq_3_1",
+      "parent": "qq_2_1"
+    },
+    {
+      "name": "qq_4_1",
+      "parent": "qq_3_1"
+    },
+    {
+      "name": "qq_5_1",
+      "parent": "qq_4_1"
+    },
+    {
+      "name": "qq_6_1",
+      "parent": "qq_5_1"
+    },
+    {
+      "name": "qq_7_1",
+      "parent": "qq_6_1"
+    },
+    {
+      "name": "qq_8_1",
+      "parent": "qq_7_1"
+    },
+    {
+      "name": "qq_9_1",
+      "parent": "qq_8_1"
+    },
+    {
+      "name": "qq_10_1",
+      "parent": "qq_9_1"
+    },
+    {
+      "name": "qq_11_1",
+      "parent": "qq_10_1"
+    },
+    {
+      "name": "qq_0_2",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_2",
+      "parent": "qq_0_2"
+    },
+    {
+      "name": "qq_2_2",
+      "parent": "qq_1_2"
+    },
+    {
+      "name": "qq_3_2",
+      "parent": "qq_2_2"
+    },
+    {
+      "name": "qq_4_2",
+      "parent": "qq_3_2"
+    },
+    {
+      "name": "qq_5_2",
+      "parent": "qq_4_2"
+    },
+    {
+      "name": "qq_6_2",
+      "parent": "qq_5_2"
+    },
+    {
+      "name": "qq_7_2",
+      "parent": "qq_6_2"
+    },
+    {
+      "name": "qq_8_2",
+      "parent": "qq_7_2"
+    },
+    {
+      "name": "qq_9_2",
+      "parent": "qq_8_2"
+    },
+    {
+      "name": "qq_10_2",
+      "parent": "qq_9_2"
+    },
+    {
+      "name": "qq_11_2",
+      "parent": "qq_10_2"
+    },
+    {
+      "name": "qq_0_3",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_3",
+      "parent": "qq_0_3"
+    },
+    {
+      "name": "qq_2_3",
+      "parent": "qq_1_3"
+    },
+    {
+      "name": "qq_3_3",
+      "parent": "qq_2_3"
+    },
+    {
+      "name": "qq_4_3",
+      "parent": "qq_3_3"
+    },
+    {
+      "name": "qq_5_3",
+      "parent": "qq_4_3"
+    },
+    {
+      "name": "qq_6_3",
+      "parent": "qq_5_3"
+    },
+    {
+      "name": "qq_7_3",
+      "parent": "qq_6_3"
+    },
+    {
+      "name": "qq_8_3",
+      "parent": "qq_7_3"
+    },
+    {
+      "name": "qq_9_3",
+      "parent": "qq_8_3"
+    },
+    {
+      "name": "qq_10_3",
+      "parent": "qq_9_3"
+    },
+    {
+      "name": "qq_11_3",
+      "parent": "qq_10_3"
+    },
+    {
+      "name": "qq_0_4",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_4",
+      "parent": "qq_0_4"
+    },
+    {
+      "name": "qq_2_4",
+      "parent": "qq_1_4"
+    },
+    {
+      "name": "qq_3_4",
+      "parent": "qq_2_4"
+    },
+    {
+      "name": "qq_4_4",
+      "parent": "qq_3_4"
+    },
+    {
+      "name": "qq_5_4",
+      "parent": "qq_4_4"
+    },
+    {
+      "name": "qq_6_4",
+      "parent": "qq_5_4"
+    },
+    {
+      "name": "qq_7_4",
+      "parent": "qq_6_4"
+    },
+    {
+      "name": "qq_8_4",
+      "parent": "qq_7_4"
+    },
+    {
+      "name": "qq_9_4",
+      "parent": "qq_8_4"
+    },
+    {
+      "name": "qq_10_4",
+      "parent": "qq_9_4"
+    },
+    {
+      "name": "qq_11_4",
+      "parent": "qq_10_4"
+    },
+    {
+      "name": "qq_0_5",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_5",
+      "parent": "qq_0_5"
+    },
+    {
+      "name": "qq_2_5",
+      "parent": "qq_1_5"
+    },
+    {
+      "name": "qq_3_5",
+      "parent": "qq_2_5"
+    },
+    {
+      "name": "qq_4_5",
+      "parent": "qq_3_5"
+    },
+    {
+      "name": "qq_5_5",
+      "parent": "qq_4_5"
+    },
+    {
+      "name": "qq_6_5",
+      "parent": "qq_5_5"
+    },
+    {
+      "name": "qq_7_5",
+      "parent": "qq_6_5"
+    },
+    {
+      "name": "qq_8_5",
+      "parent": "qq_7_5"
+    },
+    {
+      "name": "qq_9_5",
+      "parent": "qq_8_5"
+    },
+    {
+      "name": "qq_10_5",
+      "parent": "qq_9_5"
+    },
+    {
+      "name": "qq_11_5",
+      "parent": "qq_10_5"
+    },
+    {
+      "name": "qq_0_6",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_6",
+      "parent": "qq_0_6"
+    },
+    {
+      "name": "qq_2_6",
+      "parent": "qq_1_6"
+    },
+    {
+      "name": "qq_3_6",
+      "parent": "qq_2_6"
+    },
+    {
+      "name": "qq_4_6",
+      "parent": "qq_3_6"
+    },
+    {
+      "name": "qq_5_6",
+      "parent": "qq_4_6"
+    },
+    {
+      "name": "qq_6_6",
+      "parent": "qq_5_6"
+    },
+    {
+      "name": "qq_7_6",
+      "parent": "qq_6_6"
+    },
+    {
+      "name": "qq_8_6",
+      "parent": "qq_7_6"
+    },
+    {
+      "name": "qq_9_6",
+      "parent": "qq_8_6"
+    },
+    {
+      "name": "qq_10_6",
+      "parent": "qq_9_6"
+    },
+    {
+      "name": "qq_11_6",
+      "parent": "qq_10_6"
+    },
+    {
+      "name": "qq_0_7",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_7",
+      "parent": "qq_0_7"
+    },
+    {
+      "name": "qq_2_7",
+      "parent": "qq_1_7"
+    },
+    {
+      "name": "qq_3_7",
+      "parent": "qq_2_7"
+    },
+    {
+      "name": "qq_4_7",
+      "parent": "qq_3_7"
+    },
+    {
+      "name": "qq_5_7",
+      "parent": "qq_4_7"
+    },
+    {
+      "name": "qq_6_7",
+      "parent": "qq_5_7"
+    },
+    {
+      "name": "qq_7_7",
+      "parent": "qq_6_7"
+    },
+    {
+      "name": "qq_8_7",
+      "parent": "qq_7_7"
+    },
+    {
+      "name": "qq_9_7",
+      "parent": "qq_8_7"
+    },
+    {
+      "name": "qq_10_7",
+      "parent": "qq_9_7"
+    },
+    {
+      "name": "qq_11_7",
+      "parent": "qq_10_7"
+    },
+    {
+      "name": "qq_0_8",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_8",
+      "parent": "qq_0_8"
+    },
+    {
+      "name": "qq_2_8",
+      "parent": "qq_1_8"
+    },
+    {
+      "name": "qq_3_8",
+      "parent": "qq_2_8"
+    },
+    {
+      "name": "qq_4_8",
+      "parent": "qq_3_8"
+    },
+    {
+      "name": "qq_5_8",
+      "parent": "qq_4_8"
+    },
+    {
+      "name": "qq_6_8",
+      "parent": "qq_5_8"
+    },
+    {
+      "name": "qq_7_8",
+      "parent": "qq_6_8"
+    },
+    {
+      "name": "qq_8_8",
+      "parent": "qq_7_8"
+    },
+    {
+      "name": "qq_9_8",
+      "parent": "qq_8_8"
+    },
+    {
+      "name": "qq_10_8",
+      "parent": "qq_9_8"
+    },
+    {
+      "name": "qq_11_8",
+      "parent": "qq_10_8"
+    },
+    {
+      "name": "qq_0_9",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_9",
+      "parent": "qq_0_9"
+    },
+    {
+      "name": "qq_2_9",
+      "parent": "qq_1_9"
+    },
+    {
+      "name": "qq_3_9",
+      "parent": "qq_2_9"
+    },
+    {
+      "name": "qq_4_9",
+      "parent": "qq_3_9"
+    },
+    {
+      "name": "qq_5_9",
+      "parent": "qq_4_9"
+    },
+    {
+      "name": "qq_6_9",
+      "parent": "qq_5_9"
+    },
+    {
+      "name": "qq_7_9",
+      "parent": "qq_6_9"
+    },
+    {
+      "name": "qq_8_9",
+      "parent": "qq_7_9"
+    },
+    {
+      "name": "qq_9_9",
+      "parent": "qq_8_9"
+    },
+    {
+      "name": "qq_10_9",
+      "parent": "qq_9_9"
+    },
+    {
+      "name": "qq_11_9",
+      "parent": "qq_10_9"
+    },
+    {
+      "name": "qq_0_10",
+      "parent": "上半身2"
+    },
+    {
+      "name": "qq_1_10",
+      "parent": "qq_0_10"
+    },
+    {
+      "name": "qq_2_10",
+      "parent": "qq_1_10"
+    },
+    {
+      "name": "qq_3_10",
+      "parent": "qq_2_10"
+    },
+    {
+      "name": "qq_4_10",
+      "parent": "qq_3_10"
+    },
+    {
+      "name": "qq_5_10",
+      "parent": "qq_4_10"
+    },
+    {
+      "name": "qq_6_10",
+      "parent": "qq_5_10"
+    },
+    {
+      "name": "qq_7_10",
+      "parent": "qq_6_10"
+    },
+    {
+      "name": "qq_8_10",
+      "parent": "qq_7_10"
+    },
+    {
+      "name": "qq_9_10",
+      "parent": "qq_8_10"
+    },
+    {
+      "name": "qq_10_10",
+      "parent": "qq_9_10"
+    },
+    {
+      "name": "qq_11_10",
+      "parent": "qq_10_10"
+    },
+    {
+      "name": "_shadow_肩C.R",
+      "parent": "上半身2"
+    },
+    {
+      "name": "_shadow_肩C.L",
+      "parent": "上半身2"
+    },
+    {
+      "name": "下半身",
+      "parent": "腰"
+    },
+    {
+      "name": "腰キャンセル.R",
+      "parent": "下半身"
+    },
+    {
+      "name": "足.R",
+      "parent": "腰キャンセル.R"
+    },
+    {
+      "name": "ひざ.R",
+      "parent": "足.R"
+    },
+    {
+      "name": "足首.R",
+      "parent": "ひざ.R"
+    },
+    {
+      "name": "つま先.R",
+      "parent": "足首.R"
+    },
+    {
+      "name": "_dummy_足首D.R",
+      "parent": "足首.R"
+    },
+    {
+      "name": "_dummy_ひざD.R",
+      "parent": "ひざ.R"
+    },
+    {
+      "name": "_shadow_足首D.R",
+      "parent": "ひざ.R"
+    },
+    {
+      "name": "_dummy_足D.R",
+      "parent": "足.R"
+    },
+    {
+      "name": "_shadow_ひざD.R",
+      "parent": "足.R"
+    },
+    {
+      "name": "足D.R",
+      "parent": "腰キャンセル.R"
+    },
+    {
+      "name": "ひざD.R",
+      "parent": "足D.R"
+    },
+    {
+      "name": "足首D.R",
+      "parent": "ひざD.R"
+    },
+    {
+      "name": "足先EX.R",
+      "parent": "足首D.R"
+    },
+    {
+      "name": "_shadow_足D.R",
+      "parent": "腰キャンセル.R"
+    },
+    {
+      "name": "腰キャンセル.L",
+      "parent": "下半身"
+    },
+    {
+      "name": "足.L",
+      "parent": "腰キャンセル.L"
+    },
+    {
+      "name": "ひざ.L",
+      "parent": "足.L"
+    },
+    {
+      "name": "足首.L",
+      "parent": "ひざ.L"
+    },
+    {
+      "name": "つま先.L",
+      "parent": "足首.L"
+    },
+    {
+      "name": "_dummy_足首D.L",
+      "parent": "足首.L"
+    },
+    {
+      "name": "_dummy_ひざD.L",
+      "parent": "ひざ.L"
+    },
+    {
+      "name": "_shadow_足首D.L",
+      "parent": "ひざ.L"
+    },
+    {
+      "name": "_dummy_足D.L",
+      "parent": "足.L"
+    },
+    {
+      "name": "_shadow_ひざD.L",
+      "parent": "足.L"
+    },
+    {
+      "name": "足D.L",
+      "parent": "腰キャンセル.L"
+    },
+    {
+      "name": "ひざD.L",
+      "parent": "足D.L"
+    },
+    {
+      "name": "足首D.L",
+      "parent": "ひざD.L"
+    },
+    {
+      "name": "足先EX.L",
+      "parent": "足首D.L"
+    },
+    {
+      "name": "_shadow_足D.L",
+      "parent": "腰キャンセル.L"
+    },
+    {
+      "name": "腰パーツ親",
+      "parent": "下半身"
+    },
+    {
+      "name": "zqzh_0_1",
+      "parent": "下半身"
+    },
+    {
+      "name": "zqzh_1_1",
+      "parent": "zqzh_0_1"
+    },
+    {
+      "name": "zqzh_2_1",
+      "parent": "zqzh_1_1"
+    },
+    {
+      "name": "zqzh_3_1",
+      "parent": "zqzh_2_1"
+    },
+    {
+      "name": "zqzh_4_1",
+      "parent": "zqzh_3_1"
+    },
+    {
+      "name": "zqzh_5_1",
+      "parent": "zqzh_4_1"
+    },
+    {
+      "name": "zqzh_6_1",
+      "parent": "zqzh_5_1"
+    },
+    {
+      "name": "zqzh_7_1",
+      "parent": "zqzh_6_1"
+    },
+    {
+      "name": "zqzh_8_1",
+      "parent": "zqzh_7_1"
+    },
+    {
+      "name": "zqzh_9_1",
+      "parent": "zqzh_8_1"
+    },
+    {
+      "name": "zqzh_10_1",
+      "parent": "zqzh_9_1"
+    },
+    {
+      "name": "zqzh_11_1",
+      "parent": "zqzh_10_1"
+    },
+    {
+      "name": "zqzh_12_1",
+      "parent": "zqzh_11_1"
+    },
+    {
+      "name": "yqzh_0_1",
+      "parent": "下半身"
+    },
+    {
+      "name": "yqzh_1_1",
+      "parent": "yqzh_0_1"
+    },
+    {
+      "name": "yqzh_2_1",
+      "parent": "yqzh_1_1"
+    },
+    {
+      "name": "yqzh_3_1",
+      "parent": "yqzh_2_1"
+    },
+    {
+      "name": "yqzh_4_1",
+      "parent": "yqzh_3_1"
+    },
+    {
+      "name": "yqzh_5_1",
+      "parent": "yqzh_4_1"
+    },
+    {
+      "name": "yqzh_6_1",
+      "parent": "yqzh_5_1"
+    },
+    {
+      "name": "yqzh_7_1",
+      "parent": "yqzh_6_1"
+    },
+    {
+      "name": "yqzh_8_1",
+      "parent": "yqzh_7_1"
+    },
+    {
+      "name": "yqzh_9_1",
+      "parent": "yqzh_8_1"
+    },
+    {
+      "name": "yqzh_10_1",
+      "parent": "yqzh_9_1"
+    },
+    {
+      "name": "yqzh_11_1",
+      "parent": "yqzh_10_1"
+    },
+    {
+      "name": "yqzh_12_1",
+      "parent": "yqzh_11_1"
+    },
+    {
+      "name": "_dummy_腰キャンセル.R",
+      "parent": "腰"
+    },
+    {
+      "name": "_dummy_腰キャンセル.L",
+      "parent": "腰"
+    },
+    {
+      "name": "_shadow_腰キャンセル.R",
+      "parent": "グルーブ"
+    },
+    {
+      "name": "_shadow_腰キャンセル.L",
+      "parent": "グルーブ"
+    },
+    {
+      "name": "足IK親.R",
+      "parent": "全ての親"
+    },
+    {
+      "name": "足ＩＫ.R",
+      "parent": "足IK親.R"
+    },
+    {
+      "name": "つま先ＩＫ.R",
+      "parent": "足ＩＫ.R"
+    },
+    {
+      "name": "足IK親.L",
+      "parent": "全ての親"
+    },
+    {
+      "name": "足ＩＫ.L",
+      "parent": "足IK親.L"
+    },
+    {
+      "name": "つま先ＩＫ.L",
+      "parent": "足ＩＫ.L"
+    }
+  ],
+  "source_fbx": "D:\\Unreal\\VirtualStudio\\Assets\\mmd\\pmx\\Fritia-fbx\\Fritia.fbx",
+  "mesh": "Fritia_mesh",
+  "vertices": 43052,
+  "polygons": 58441,
+  "bone_count": 399,
+  "materials": [
+    {
+      "index": 0,
+      "name": "FBX_000_鞋子",
+      "polygons": 822
+    },
+    {
+      "index": 1,
+      "name": "FBX_001_鞋子饰",
+      "polygons": 972
+    },
+    {
+      "index": 2,
+      "name": "FBX_002_腿环",
+      "polygons": 485
+    },
+    {
+      "index": 3,
+      "name": "FBX_003_腿环饰",
+      "polygons": 459
+    },
+    {
+      "index": 4,
+      "name": "FBX_004_腰饰",
+      "polygons": 1014
+    },
+    {
+      "index": 5,
+      "name": "FBX_005_腰带",
+      "polygons": 160
+    },
+    {
+      "index": 6,
+      "name": "FBX_006_腰带饰",
+      "polygons": 768
+    },
+    {
+      "index": 7,
+      "name": "FBX_007_头饰带",
+      "polygons": 802
+    },
+    {
+      "index": 8,
+      "name": "FBX_008_头饰",
+      "polygons": 1588
+    },
+    {
+      "index": 9,
+      "name": "FBX_009_头饰1",
+      "polygons": 480
+    },
+    {
+      "index": 10,
+      "name": "FBX_010_袜子",
+      "polygons": 2121
+    },
+    {
+      "index": 11,
+      "name": "FBX_011_衣服",
+      "polygons": 5481
+    },
+    {
+      "index": 12,
+      "name": "FBX_012_衣服饰",
+      "polygons": 1456
+    },
+    {
+      "index": 13,
+      "name": "FBX_013_衣服1",
+      "polygons": 1596
+    },
+    {
+      "index": 14,
+      "name": "FBX_014_护腕",
+      "polygons": 1390
+    },
+    {
+      "index": 15,
+      "name": "FBX_015_护腕饰",
+      "polygons": 456
+    },
+    {
+      "index": 16,
+      "name": "FBX_016_皮肤2",
+      "polygons": 14211
+    },
+    {
+      "index": 17,
+      "name": "FBX_017_袖子",
+      "polygons": 2392
+    },
+    {
+      "index": 18,
+      "name": "FBX_018_袖子饰",
+      "polygons": 1549
+    },
+    {
+      "index": 19,
+      "name": "FBX_019_衣饰透明",
+      "polygons": 112
+    },
+    {
+      "index": 20,
+      "name": "FBX_020_袜子透明",
+      "polygons": 2596
+    },
+    {
+      "index": 21,
+      "name": "FBX_021_脸",
+      "polygons": 2466
+    },
+    {
+      "index": 22,
+      "name": "FBX_022_眉毛",
+      "polygons": 888
+    },
+    {
+      "index": 23,
+      "name": "FBX_023_牙齿",
+      "polygons": 171
+    },
+    {
+      "index": 24,
+      "name": "FBX_024_口腔",
+      "polygons": 355
+    },
+    {
+      "index": 25,
+      "name": "FBX_025_舌头",
+      "polygons": 166
+    },
+    {
+      "index": 26,
+      "name": "FBX_026_眼白",
+      "polygons": 570
+    },
+    {
+      "index": 27,
+      "name": "FBX_027_眼睛",
+      "polygons": 642
+    },
+    {
+      "index": 28,
+      "name": "FBX_028_表情",
+      "polygons": 442
+    },
+    {
+      "index": 29,
+      "name": "FBX_029_头发",
+      "polygons": 11586
+    },
+    {
+      "index": 30,
+      "name": "FBX_030_头发1",
+      "polygons": 245
+    }
+  ],
+  "morphs": [
+    "Basis",
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お",
+    "じと目",
+    "なごみ",
+    "にこり",
+    "はぅ",
+    "はちゅ目",
+    "びっくり",
+    "まばたき",
+    "ウィンク",
+    "ウィンク右",
+    "ウィンク２",
+    "上",
+    "下",
+    "口横広げ",
+    "口角上げ",
+    "口角下げ",
+    "困る",
+    "怒り",
+    "恐ろしい子！",
+    "照れ",
+    "真面目",
+    "瞳小",
+    "瞳縦潰れ",
+    "笑い",
+    "胸部变大",
+    "ｳｨﾝｸ２右"
+  ]
+}

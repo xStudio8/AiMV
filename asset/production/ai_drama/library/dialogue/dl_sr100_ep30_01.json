@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep30_01",
+ "line": "是唐僧第二个徒弟沙和尚。",
+ "speaker": "老妖",
+ "speaker_raw": "老妖",
+ "verb": "道",
+ "ep": 30,
+ "shot_id": "sr100_ep30_sc04_sh01",
+ "status": "parsed"
+}

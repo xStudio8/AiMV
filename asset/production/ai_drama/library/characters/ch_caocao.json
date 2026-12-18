@@ -1,0 +1,12 @@
+{
+  "char_id": "ch_caocao", "name": "曹操", "aliases": ["孟德","丞相"],
+  "base": {
+    "species": "human", "model_ref": "ue:/Game/Chars/Sanguo/SK_Caocao", "seed": 30299,
+    "appearance": { "height_cm": 178, "costume": "wei_lord_armor", "beard": "long", "hair": "bald_topknot" },
+    "voice_id": "vo_male_deep"
+  },
+  "variants": {
+    "ch_caocao_v_fleet": { "desc": "楼船点兵", "diff": { "appearance": { "costume": "wei_lord_armor_full", "cloak": true } } }
+  },
+  "used_in": ["sr002"]
+}

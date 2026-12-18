@@ -1,0 +1,75 @@
+{
+ "series_id": "sr001",
+ "ep": 4,
+ "episode_id": "sr001_ep04",
+ "title": "狐族追兵",
+ "duration_sec": 98,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep03",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "bonded"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "companion"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep04_sc01",
+   "location": "loc_snowmountain",
+   "time": "night",
+   "shots": [
+    {
+     "shot_id": "sr001_ep04_sc01_sh01",
+     "duration_sec": 5.0,
+     "camera": {
+      "type": "extreme_wide",
+      "move": "crane_up",
+      "focal_mm": 24
+     },
+     "characters": [
+      "ch_langshen"
+     ],
+     "action_id": "act_standoff",
+     "hash": "e4s01"
+    },
+    {
+     "shot_id": "sr001_ep04_sc01_sh02",
+     "duration_sec": 4.0,
+     "camera": {
+      "type": "low_angle",
+      "move": "static",
+      "focal_mm": 35
+     },
+     "characters": [
+      "ch_xuehu"
+     ],
+     "action_id": "act_fox_transform",
+     "hash": "e4s02"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "ep_sr001_ep04",
+ "status": "parsing"
+}

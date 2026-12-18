@@ -1,0 +1,19 @@
+{
+  "base_asset": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+  "body": {
+    "morphs": {}
+  },
+  "face": {},
+  "groom": [],
+  "materials": [],
+  "outfit": {},
+  "preset_id": "rainbow",
+  "preset_sha256": "",
+  "provenance": {
+    "tool": "migration-from-outfit_map",
+    "version": 1
+  },
+  "slots": [],
+  "source": "metahuman",
+  "version": 1
+}

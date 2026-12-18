@@ -1,0 +1,2193 @@
+{
+ "series_id": "sr100",
+ "ep": 87,
+ "episode_id": "sr100_ep87",
+ "title": "第八十七回 凤仙郡冒天止雨孙大圣劝善施霖",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep86",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_liujing",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep87_sc01",
+   "location": "知者寿同山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "凤仙郡冒天止雨孙大圣劝善施霖大道幽深，如何消息，说破鬼神惊骇。挟藏宇宙，剖判玄光，真乐世间无赛。灵鹫峰前，宝珠拈出，明映五般光彩。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "照乾坤上下群生，知者寿同山海。却说三藏师徒四众，别樵子下了隐雾山，奔上大路。行经数日，忽见一座城池相近。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "三藏道：“悟空，你看那前面城池，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc02",
+   "location": "天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "可是天竺国么？"
+    },
+    {
+     "shot_id": "sr100_ep87_sc02_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "行者摇手道：“不是，不是！如来处虽称极乐，却没有城池，乃是一座大山，山中有楼台殿阁，唤做灵山大雷音寺。就到了天竺国，也不是如来住处。天竺国还不知离灵山有多少路哩。那城想是天竺之外郡。到边前方知明白。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者摇手",
+       "verb": "道",
+       "line": "不是，不是！如来处虽称极乐，却没有城池，乃是一座大山，山中有楼台殿阁，唤做灵山大雷音寺。就到了天竺国，也不是如来住处。天竺国还不知离灵山有多少路哩。那城想是天竺之外郡。到边前方知明白。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc02_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc02_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三藏下马，入到三层门里，见那民事荒凉，街"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc03",
+   "location": "让路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "衢冷落。又到市口之间，见许多穿青衣者，左右摆列，有几个冠带者，立于房檐之下。他四众顺街行走，那些人更不逊避。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc03_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "叫道：“让路，让路！”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "让路，让路！",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc03_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc04",
+   "location": "天竺国大雷音寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "乃东土大唐驾下拜天竺国大雷音寺佛祖求经者。路过宝方，一则不知地名，二则未落人家，才进城甚失回避，望列公恕罪。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "那官人却才施礼道：“此处乃天竺外郡，地名凤仙郡。连年干旱，郡侯差我等在此出榜，招求法师祈雨救民也。”",
+     "_dialogue": [
+      {
+       "speaker": "那官人却才施礼",
+       "speaker_raw": "那官人却才施礼",
+       "verb": "道",
+       "line": "此处乃天竺外郡，地名凤仙郡。连年干旱，郡侯差我等在此出榜，招求法师祈雨救民也。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc04_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc05",
+   "location": "着——大天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "开，挂在檐下。行者四众上前同看。榜上写着——大天竺国凤仙郡郡侯上官，为榜聘明师，招求大法事。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "兹因郡土宽弘，军民殷实，连年亢旱，累岁干荒，民田藺而军地薄，河道浅而沟浍空。井中无水，泉底无津。富室聊以全生，穷民难以活命。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc05_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "斗粟百金之价，束薪五两之资。十岁女易米三升，五岁男随人"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc06",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc06_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "带去。城中惧法，典衣当物以存身；乡下欺公，打劫吃人而顾命。为此出给榜文，仰望十方贤哲，褥雨救民，恩当重报。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc06_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "愿以千金奉谢，决不虚言。须至榜者。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc06_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_03",
+     "_text": "对众官道：“郡侯上官何也？”",
+     "_dialogue": [
+      {
+       "speaker": "对众官",
+       "speaker_raw": "对众官",
+       "verb": "道",
+       "line": "郡侯上官何也？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc06_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc07",
+   "location": "担山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc07_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "行者道：“祈雨有甚难事！我老孙翻江搅海，换斗移星，踢天弄井，吐雾喷云，担山赶月，唤雨呼风，那一件儿不是幼年耍子的勾当！何为稀罕！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "祈雨有甚难事！我老孙翻江搅海，换斗移星，踢天弄井，吐雾喷云，担山赶月，唤雨呼风，那一件儿不是幼年耍子的勾当！何为稀罕！",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc07_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc08",
+   "location": "大唐差往天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc08_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "那官道：“今日领榜，方至市口张挂，即有四个和尚，称东土大唐差往天竺国大雷音拜佛求经者，见榜即道能祈甘雨，特来报知。”",
+     "_dialogue": [
+      {
+       "speaker": "那官",
+       "speaker_raw": "那官",
+       "verb": "道",
+       "line": "今日领榜，方至市口张挂，即有四个和尚，称东土大唐差往天竺国大雷音拜佛求经者，见榜即道能祈甘雨，特来报知。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc08_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc08_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "忽有人报道：“郡侯老爷来了。”",
+     "_dialogue": [
+      {
+       "speaker": "忽有人报",
+       "speaker_raw": "忽有人报",
+       "verb": "道",
+       "line": "郡侯老爷来了。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc08_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc08_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那郡侯一见唐僧，不怕他徒弟丑恶，当街心倒身下拜道：“下官乃凤仙郡郡侯上"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc09",
+   "location": "侍贫僧到那寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "官氏，熏沐拜请老师祈雨救民。望师大舍慈悲，运神功，拔济，拔济！"
+    },
+    {
+     "shot_id": "sr100_ep87_sc09_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "三藏答礼道：“此间不是讲话处。侍贫僧到那寺观，却好行事。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏答礼",
+       "verb": "道",
+       "line": "此间不是讲话处。侍贫僧到那寺观，却好行事。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc09_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc09_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "郡侯即命看茶摆斋。少顷斋至，那八戒放量舌餐，如同饿虎。唬得那些捧盘的心惊胆战，一往一来，添汤添饭，就如走马灯儿一般，刚刚供上，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc10",
+   "location": "敝地大邦天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "直吃得饱满方休。斋毕，唐僧谢了斋，却问：“郡侯大人，贵处干旱几时了？”郡侯道：敝地大邦天竺国，风仙外郡吾司牧。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一连三载遇干荒，草子不生绝五谷。大小人家买卖难，十门九户俱啼哭。三停饿死二停人，一停还似风中烛。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc11",
+   "location": "幸遇真僧来我国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "下官出榜遍求贤，幸遇真僧来我国。若施寸雨济黎民，愿奉千金酬厚德！"
+    },
+    {
+     "shot_id": "sr100_ep87_sc11_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "呵呵的笑道：“莫说，莫说！若说千金为谢，半点甘雨全无。但论积功累德，老孙送你一场大雨。”",
+     "_dialogue": [
+      {
+       "speaker": "呵呵的",
+       "speaker_raw": "呵呵的",
+       "verb": "笑道",
+       "line": "莫说，莫说！若说千金为谢，半点甘雨全无。但论积功累德，老孙送你一场大雨。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc11_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc12",
+   "location": "乃是东海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "莫讲话，请起。但烦你好生看着我师父，等老孙行事。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "沙僧道：“哥哥，怎么行事？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "哥哥，怎么行事？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc12_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc12_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "三个人都在堂下。郡侯焚香礼拜。三藏坐着念经。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc12_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者念动真言，诵动咒语，即时见正东上，一朵乌云，渐渐落至堂前，乃是东海老龙王敖广。那敖广收了云脚，化作人形，走"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc13",
+   "location": "者道：“我因路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc13_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "对行者躬身施礼道：“大圣唤小龙来，那方使用？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "对行者躬身施礼",
+       "verb": "道",
+       "line": "大圣唤小龙来，那方使用？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc13_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc14",
+   "location": "烦大圣到天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "如何推托？"
+    },
+    {
+     "shot_id": "sr100_ep87_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "龙王道：“岂敢推托？但大圣念真言呼唤，不敢不来。一则未奉上天御旨，二则未曾带得行雨神将，怎么动得雨部？大圣既有拔济之心，容小龙回海点兵，烦大圣到天宫奏准，请一道降雨的圣旨，请水官放出龙来，我却好照旨意",
+     "_dialogue": [
+      {
+       "speaker": "龙王",
+       "speaker_raw": "龙王",
+       "verb": "道",
+       "line": "岂敢推托？但大圣念真言呼唤，不敢不来。一则未奉上天御旨，二则未曾带得行雨神将，怎么动得雨部？大圣既有拔济之心，容小龙回海点兵，烦大圣到天宫奏准，请一道降雨的圣旨，请水官放出龙来，我却好照旨意数目下雨。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc14_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc14_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他即跳出罡"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc15",
+   "location": "教满城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc15_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "斗，对唐僧备言龙王之事。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "唐僧道：“既然如此，你去为之，切莫打诳语。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧",
+       "verb": "道",
+       "line": "既然如此，你去为之，切莫打诳语。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc15_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc15_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep87_03",
+     "_text": "那郡侯胆战心惊道：“孙老爷那里去了？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "那郡侯胆战心惊",
+       "verb": "道",
+       "line": "孙老爷那里去了？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc15_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc16",
+   "location": "早见护国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "等，家家供养龙王牌位，门设清水缸，缸插杨柳枝，侍奉香火，拜天不题。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "力士上前迎接道：“大圣，取经之事完乎？”",
+     "_dialogue": [
+      {
+       "speaker": "力士上前迎接",
+       "speaker_raw": "力士上前迎接",
+       "verb": "道",
+       "line": "大圣，取经之事完乎？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc17",
+   "location": "立有米山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "旨，不敢私自为之，特来朝见玉帝请旨。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "天王道：“那壁厢敢是不该下雨哩。我向时闻得说：那郡侯撒泼，冒犯天地，上帝见罪，立有米山、面山、黄金大锁，直等此三事倒断，才该下雨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_liujing",
+       "speaker_raw": "天王",
+       "verb": "道",
+       "line": "那壁厢敢是不该下雨哩。我向时闻得说：那郡侯撒泼，冒犯天地，上帝见罪，立有米山、面山、黄金大锁，直等此三事倒断，才该下雨。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc17_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "天王不敢拦阻，让他进去。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc17_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_04",
+     "_text": "又见四大天师迎道：“大圣到此何干？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_liujing",
+       "speaker_raw": "又见四大天师迎",
+       "verb": "道",
+       "line": "大圣到此何干？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc17_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc18",
+   "location": "路至天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc18_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "行者道：“因保唐僧，路至天竺国界，凤仙郡无雨，郡侯召师祈雨。老孙呼得龙王，意命降雨，他说未奉玉帝旨意，不敢擅行，特来求旨，以苏民困。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "因保唐僧，路至天竺国界，凤仙郡无雨，郡侯召师祈雨。老孙呼得龙王，意命降雨，他说未奉玉帝旨意，不敢擅行，特来求旨，以苏民困。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc18_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc19",
+   "location": "悟空路至天竺国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc19_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "启奏道：“万岁，有孙悟空路至天竺国凤仙郡，欲与求雨，特来请旨。”",
+     "_dialogue": [
+      {
+       "speaker": "启",
+       "speaker_raw": "启",
+       "verb": "奏道",
+       "line": "万岁，有孙悟空路至天竺国凤仙郡，欲与求雨，特来请旨。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc19_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc20",
+   "location": "米山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "即降旨与他；如不倒断，且休管闲事。”四天师即引行者至披香殿里看时，见有一座米山，约有十丈高下；一座面山，约有二十丈高下。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc20_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "米山边有一只拳大之鸡，在那里紧一嘴，慢一嘴，嗛那米吃。面山边有一只金毛哈巴狗儿，在那里长一舌，短一舌，饣舌那面吃。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc20_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "左边悬一座铁架子，架上挂一把金锁，约有一尺三四寸长短，锁梃有指头粗细，下面有一盏明灯，灯焰儿燎"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc21",
+   "location": "面山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "着那锁梃。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "天师道：“那厮触犯了上天，玉帝立此三事，直等鸡嗛了米尽，狗饣舌得面尽，灯焰燎断锁梃，那方才该下雨哩。”",
+     "_dialogue": [
+      {
+       "speaker": "天师",
+       "speaker_raw": "天师",
+       "verb": "道",
+       "line": "那厮触犯了上天，玉帝立此三事，直等鸡嗛了米尽，狗饣舌得面尽，灯焰燎断锁梃，那方才该下雨哩。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc21_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "走出殿，满面含羞。四大天师笑道：“大圣不必烦恼，这事只宜作善可解。若有一念善慈，惊动上天，那米、面山即时就倒，锁梃即时就断。你去劝他归善，福"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc22",
+   "location": "”行者将米山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "自来矣。”行者依言，不上灵霄辞玉帝，径来下界复凡夫。须臾，到西天门，又见护国天王。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "天王道：“请旨如何？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_liujing",
+       "speaker_raw": "天王",
+       "verb": "道",
+       "line": "请旨如何？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc22_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc22_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那郡侯同三藏、八戒、沙僧、大小官员人等接着，都簇簇"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "攒攒来问。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "行者将郡侯喝了一声道：“只因你这厮三年前十二月二十五日冒犯了天地，致令黎民有难，如今不肯降雨！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者将郡侯喝了一声",
+       "verb": "道",
+       "line": "只因你这厮三年前十二月二十五日冒犯了天地，致令黎民有难，如今不肯降雨！",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc23_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc24",
+   "location": "香殿立一座米山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "素馔，果是唤狗来吃了。这两年忆念在心，神思恍惚，无处可以解释。不知上天见罪，遗害黎民。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "今遇老师降临，万望明示，上界怎么样计较。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc24_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_03",
+     "_text": "行者道：“那一日正是玉皇下界之日。见你将斋供喂狗，又口出秽言，玉帝即立三事记汝。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "那一日正是玉皇下界之日。见你将斋供喂狗，又口出秽言，玉帝即立三事记汝。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc24_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc25",
+   "location": "高下；一座面山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "高下；一座面山，约有二十丈高下。米山边有拳大的一只小鸡，在那里紧一嘴，慢一嘴的嗛那米吃；面山边有一个金毛哈巴狗儿，在那里长一舌，短一舌的饣舌那面吃。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "左边又一座铁架子，架上挂一把黄金大锁，锁梃儿有指头粗细，下面有一盏明灯，灯焰儿燎着那锁梃。直等那鸡蛕米尽，狗饣舌面尽，灯燎断锁梃，他这里方才该下雨哩。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc25_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”八戒笑道：“不打紧，不打紧！哥肯"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc26",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "带我去，变出法身来，一顿把他的米面都吃了，锁梃弄断了，管取下雨。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc26_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "行者道：“呆子莫胡说！此乃上天所设之计，你怎么得见？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "呆子莫胡说！此乃上天所设之计，你怎么得见？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc26_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc27",
+   "location": "教城里城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "汝若仍前不改，我亦不能解释，不久天即诛之，性命不能保矣。”那郡侯磕头礼拜，誓愿皈依。当时召请本处僧道，启建道场，各各写发文书，申奏三天。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "郡侯领众拈香瞻拜，答天谢地，引罪自责。三藏也与他念经。一壁厢又出飞报，教城里城外大家小户，不论男女人等，都要烧香念佛。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "自此时，一片善声盈耳。行者却才欢喜。对八戒、沙僧道：“你两个好生护持师父，等"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc28",
+   "location": "还遇着护国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "老孙再与他去去来。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc28_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "八戒道：“哥哥，又往那里去？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥哥，又往那里去？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc28_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "还遇着护国天王。天王"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc29",
+   "location": "“直送至通明殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc29_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "行者道：“那郡侯已归善矣。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "那郡侯已归善矣。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc29_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc29_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "正说处，早见直符使者，捧定了道家文书，僧家关牒，到天门外传递。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc29_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_03",
+     "_text": "施礼道：“此意乃大圣劝善之功。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "施礼",
+       "verb": "道",
+       "line": "此意乃大圣劝善之功。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc29_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc30",
+   "location": "护国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你先行，我当随后面去。”那符使入天门去了。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "护国天王道：“大圣，不消见玉帝了。你只往九天应元府下，借点雷神，径自声雷掣电，还他就有雨下也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_liujing",
+       "speaker_raw": "护国天王",
+       "verb": "道",
+       "line": "大圣，不消见玉帝了。你只往九天应元府下，借点雷神，径自声雷掣电，还他就有雨下也。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "天尊随下九凤"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc31",
+   "location": "师引我去披香殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "丹霞之兇，整衣出迎。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc31_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "行者道：“有一事特来奉求。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "有一事特来奉求。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc31_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc32",
+   "location": "乃是米山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "看那三事，乃是米山、面山、金锁。只要三事倒断，方该下雨。我愁难得倒断，天师教我劝化郡侯等众作善，以为人有善念，天必从之。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc32_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "庶几可以回天心，解灾难也。今已善念顿生，善声盈耳。适间直符使者已将改行从善的文牒奏上玉帝去了，老孙因特造尊府，告借雷部官将相助相助。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”天尊道：“既如此，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc33",
+   "location": "霹雳崩山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "差邓、辛、张、陶，帅领闪电娘子，即随大圣下降风仙郡声雷。”那四将同大圣，不多时，至于风仙境界。即于半空中作起法来。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc33_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "只听得唿鲁鲁的雷声，又见那淅淅沥沥的闪电。真个是——电掣紫金蛇，雷轰群蛰哄。荧煌飞火光，霹雳崩山洞。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "列缺满天明，震惊连地纵。红销一闪发萌芽，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc34",
+   "location": "万里江山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "万里江山都撼动。那凤仙郡，城里城外，大小官员，军民人等，整三年不曾听见雷电。今日见有雷声霍闪，一齐跪下，头顶着香炉，有的手拈着柳枝，都念“南无阿弥陀佛！南无阿弥陀佛！”这一声善念，果然惊动上天。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc34_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "正是那古诗云：人心生一念，天地悉皆知。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc35",
+   "location": "：“所立米面山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc35_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "善恶若无报，乾坤必有私。且不说孙大圣指挥雷将、掣电轰雷于凤仙郡，人人归善。却说那上界直符使者，将僧道两家的文牒，送至通明殿，四天师传奏灵霄殿。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_yudi"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "玉帝见了道：“那厮们既有善念，看三事如何。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_yudi",
+       "speaker_raw": "玉帝见了",
+       "verb": "道",
+       "line": "那厮们既有善念，看三事如何。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc36",
+   "location": "本郡郡主并满城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc36_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_01",
+     "_text": "社令等神齐来拜奏道：“本郡郡主并满城大小黎庶之家，无一家一人不皈依善果，礼佛敬天。今启垂慈，普降甘雨，求济黎民。”",
+     "_dialogue": [
+      {
+       "speaker": "社令等神齐来拜",
+       "speaker_raw": "社令等神齐来拜",
+       "verb": "奏道",
+       "line": "本郡郡主并满城大小黎庶之家，无一家一人不皈依善果，礼佛敬天。今启垂慈，普降甘雨，求济黎民。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc36_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc36_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者正与邓、辛、张、"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc37",
+   "location": "万里江山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "陶，令闪电娘子在空中调弄，只见众神都到，合会一天。那其间风云际会，甘雨滂沱。好雨——漠漠浓云，蒙蒙黑雾。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "雷车轰轰，闪电灼灼。滚滚狂风，淙淙骤雨。所谓一念回天，万民满望。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "全亏大圣施元远，万里江山处处阴。好雨倾河倒海，蔽野迷空。檐前垂瀑布，窗外响玲珑。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc37_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "万户千门人念佛，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc38",
+   "location": "东西河",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "六街三市水流洪。东西河道条条满，南北溪湾处处通。槁苗得润，枯木回生。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "田畴麻麦盛，村堡豆粮升。客旅喜通贩卖，农夫爱尔耘耕。从今黍稷多条畅，自然稼穑得丰登。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc38_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "风调雨顺民安乐，海晏河清享太平。一日雨下足了三尺零四十二点。众神祗渐渐收回。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc38_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "孙大圣厉声高叫道：“那四部众神，且暂停云从，待老孙去叫郡侯拜谢列"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "位。列位可拨开云雾，各现真身，与这凡夫亲眼看看，他才信心供奉也。”众神听说，只得都停在空中。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这行者按落云头，径至郡里。早见三藏、八戒、沙僧，都来迎接。那郡侯一步一拜来谢。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_03",
+     "_text": "行者道：“且慢谢我。我已留住四部神祗，你可传召多人同此拜谢，教他向后好来降雨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "且慢谢我。我已留住四部神祗，你可传召多人同此拜谢，教他向后好来降雨。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc39_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc39_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "只见那四部神祗，开明云雾，各现真"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "身。四部者，乃雨部、雷部、云部、风部。只见那——龙王显像，雷将舒身。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "云童出现，风伯垂真。龙王显像，银须苍貌世无双。雷将舒身，钩嘴威颜诚莫比。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc40_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "云童出现，谁如玉面金冠；风伯垂真，曾似燥眉环眼。齐齐显露青霄上，各各挨排现圣仪。凤仙郡界人才信，顶礼拈香恶性回。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc40_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "今日仰朝天上将，洗心向"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc41",
+   "location": "可收拾走路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "善尽皈依。众神祗宁待了一个时辰，人民拜之不已。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc41_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "对众作礼道：“有劳，有劳！请列位各归本部。老孙还都郡界中人家，供养高真，遇时节醮谢。列位从此后，五日一风，十日一雨，还来拯救拯救。”",
+     "_dialogue": [
+      {
+       "speaker": "对众作礼",
+       "speaker_raw": "对众作礼",
+       "verb": "道",
+       "line": "有劳，有劳！请列位各归本部。老孙还都郡界中人家，供养高真，遇时节醮谢。列位从此后，五日一风，十日一雨，还来拯救拯救。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc41_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "却说大圣坠落云头，与三藏道：“事毕民安，可收拾走路"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc42",
+   "location": "与老爷起建寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "矣。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "急忙行礼道：“孙老爷说那里话！今此一场，乃无量无边之恩德。下官这里差人办备小宴，奉答厚恩。仍买治民间田地，与老爷起建寺院，立老爷生祠，勒碑刻名，四时享祀。虽刻骨镂心，难报万一，怎么就说走路的话！”",
+     "_dialogue": [
+      {
+       "speaker": "急忙行礼",
+       "speaker_raw": "急忙行礼",
+       "verb": "道",
+       "line": "孙老爷说那里话！今此一场，乃无量无边之恩德。下官这里差人办备小宴，奉答厚恩。仍买治民间田地，与老爷起建寺院，立老爷生祠，勒碑刻名，四时享祀。虽刻骨镂心，难报万一，怎么就说走路的话！",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc42_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc42_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "连夜差多人治"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc43",
+   "location": "多蒙大圣上天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc43_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "办酒席，起盖祠宇。次日，大开佳宴，请唐僧高坐；孙大圣与八戒、沙僧列坐。郡侯同本郡大小官员部臣把杯献馔，细吹细打，款待了一日。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc43_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "这场果是欣然。有诗为证：田畴久旱逢甘雨，河道经商处处通。深感神僧来郡界，多蒙大圣上天宫。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "解除三事从前恶，一念皈依善果弘。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc44",
+   "location": "只等寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "此后愿如尧舜世，五风十雨万年丰。一日筵，二日宴；今日酬，明日谢；扳留将有半月，只等寺院生祠完备。一日，郡侯请四众往观。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "唐僧惊讶道：“功程浩大，何成之如此速耶？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧惊讶",
+       "verb": "道",
+       "line": "功程浩大，何成之如此速耶？",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc44_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "见那殿阁巍峨，山门壮丽，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc45",
+   "location": "者请师父留一寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "俱称赞不已。行者请师父留一寺名。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep87_02",
+     "_text": "三藏道：“有，留名当唤做‘甘霖普济寺’ 。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "有，留名当唤做‘甘霖普济寺’ 。",
+       "ep": 87,
+       "shot_id": "sr100_ep87_sc45_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep87_sc45_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "殿左边立起四众生祠，每年四时祭祀；又起盖雷神、龙神等庙，以答神功。看毕，即命趱行。那一郡人民，知久留不住，各备赆仪，分文不受。"
+    },
+    {
+     "shot_id": "sr100_ep87_sc45_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "因此，合郡官员人等，盛张鼓乐，大展旌幢，送有三十里远近，犹不忍别，遂掩泪目"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep87_sc46",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep87_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "送，直至望不见方回。这正是：硕德神僧留普济，齐天大圣广施恩。毕竟不知此去还有几日方见如来，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 46,
+  "shot_count": 124,
+  "char_count": 7,
+  "dialogue_count": 36
+ }
+}

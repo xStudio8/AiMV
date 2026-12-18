@@ -1,0 +1,12 @@
+{
+  "char_id": "ch_langshen", "name": "郎慎", "aliases": ["郎公子"],
+  "base": {
+    "species": "human", "model_ref": "ue:/Game/Chars/Xianxia/SK_Langshen", "seed": 45712,
+    "appearance": { "height_cm": 183, "costume": "swordsman_blue", "hair": "ponytail", "weapon": "jian_sword" },
+    "voice_id": "vo_male_warm"
+  },
+  "variants": {
+    "ch_langshen_v_bloody": { "desc": "浴血", "diff": { "appearance": { "costume": "swordsman_torn", "bloodied": true } } }
+  },
+  "used_in": ["sr001"]
+}

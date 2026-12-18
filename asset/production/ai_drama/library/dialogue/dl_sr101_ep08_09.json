@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_09",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "男人终于",
+   "speaker_raw": "男人终于",
+   "verb": "开口",
+   "line": "没有游戏吗？",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc28_sh09"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

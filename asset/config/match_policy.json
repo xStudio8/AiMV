@@ -1,0 +1,169 @@
+{
+  "schema": "mv-match-policy/v1",
+  "weights": {
+    "genre": 3,
+    "mood": 2,
+    "energy": 3,
+    "section": 3
+  },
+  "hard_filters": {
+    "vocal": [
+      "female",
+      "male"
+    ],
+    "energy_min": 0.2,
+    "play_rate_min": 0.85,
+    "play_rate_max": 1.15
+  },
+  "defaults": {
+    "character": "/Game/Characters/NPR/Fritia/Fritia",
+    "stage_level": "/Game/MV/Maps/MV_Stage",
+    "light": "/Game/MV/Maps/MV_Stage",
+    "fx": "/Game/AnimationSample/Assets/VFX/Dust/NS_DustMotes_V"
+  },
+  "rules": {
+    "camera": {
+      "pool": [
+        "Wide",
+        "Medium",
+        "Close",
+        "RAIL_PushIn",
+        "RAIL_Orbit",
+        "Low"
+      ],
+      "fallback": {
+        "sizes": [
+          4,
+          2
+        ],
+        "cams": [
+          "Medium",
+          "Wide"
+        ]
+      },
+      "sections": {
+        "Intro": {
+          "sizes": [
+            4
+          ],
+          "cams": [
+            "Wide",
+            "RAIL_PushIn"
+          ]
+        },
+        "Outro": {
+          "sizes": [
+            4
+          ],
+          "cams": [
+            "Wide",
+            "RAIL_PushIn"
+          ]
+        },
+        "Verse": {
+          "sizes": [
+            4,
+            2
+          ],
+          "cams": [
+            "Medium",
+            "Wide"
+          ]
+        },
+        "PreChorus": {
+          "sizes": [
+            2
+          ],
+          "cams": [
+            "RAIL_PushIn",
+            "Low"
+          ]
+        },
+        "Chorus": {
+          "sizes": [
+            2,
+            1
+          ],
+          "cams": [
+            "Close",
+            "RAIL_Orbit",
+            "Low"
+          ]
+        },
+        "Drop": {
+          "sizes": [
+            2,
+            1
+          ],
+          "cams": [
+            "Close",
+            "RAIL_Orbit",
+            "Low"
+          ]
+        },
+        "Bridge": {
+          "sizes": [
+            2
+          ],
+          "cams": [],
+          "unused": true
+        }
+      }
+    },
+    "fx": {
+      "max_per_section": 2,
+      "energy_tolerance": 1,
+      "sections": {
+        "Intro": [
+          "DustMotes"
+        ],
+        "Outro": [
+          "DustMotes"
+        ],
+        "Verse": [],
+        "PreChorus": [],
+        "Chorus": [
+          "DebrisGlass"
+        ],
+        "Drop": [
+          "DebrisGlass"
+        ],
+        "Bridge": []
+      }
+    },
+    "light": {
+      "sections": {
+        "Intro": "low",
+        "Outro": "low",
+        "Verse": "mid",
+        "PreChorus": "mid",
+        "Chorus": "high",
+        "Drop": "high",
+        "Bridge": "mid"
+      },
+      "energy_tiers": {
+        "low": {
+          "energy": 1,
+          "moods": [
+            "dreamy",
+            "night"
+          ]
+        },
+        "mid": {
+          "energy": 3,
+          "moods": [
+            "dreamy",
+            "night"
+          ]
+        },
+        "high": {
+          "energy": 5,
+          "moods": [
+            "aggressive"
+          ]
+        }
+      }
+    }
+  },
+  "trace": true
+}

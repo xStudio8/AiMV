@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_yuhiko",
+   "speaker_raw": "友彦",
+   "verb": "道",
+   "line": "但愿她能顺利逃脱。",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc75_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

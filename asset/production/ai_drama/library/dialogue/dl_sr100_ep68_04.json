@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep68_04",
+ "line": "西房里有干净锅灶，柴火方便，请自去做饭。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "管事的",
+ "verb": "道",
+ "ep": 68,
+ "shot_id": "sr100_ep68_sc09_sh04",
+ "status": "parsed"
+}

@@ -1,0 +1,17 @@
+{
+  "series_id": "sr002", "ep": 2, "episode_id": "sr002_ep02", "title": "火起",
+  "duration_sec": 120, "fps": 24,
+  "continuity_from": "sr002_ep01",
+  "continuity_state": { "inherited": { "ch_zhouyu": { "variant": "ch_zhouyu_v_command", "location": "loc_warship_deck" } },
+                         "outgoing": { "ch_zhouyu": { "variant": "ch_zhouyu_v_command", "location": "loc_warship_deck" } } },
+  "cast_in_episode": [ { "char_id": "ch_zhouyu", "variant": "ch_zhouyu_v_command" } ],
+  "scenes": [
+    { "scene_id": "sr002_ep02_sc01", "location": "loc_warship_deck", "time": "night", "shots": [
+      { "shot_id": "sr002_ep02_sc01_sh01", "duration_sec": 5.0, "camera": { "type": "wide", "move": "crane", "focal_mm": 35 },
+        "characters": ["ch_zhouyu"], "action_id": "act_fleet_advance", "dialogue_id": null, "hash": "h_s2e2_sh01" },
+      { "shot_id": "sr002_ep02_sc01_sh02", "duration_sec": 4.0, "camera": { "type": "close_up", "move": "static", "focal_mm": 85 },
+        "characters": ["ch_zhouyu"], "action_id": "act_watch_fire", "dialogue_id": "dlg_sr002_002", "hash": "h_s2e2_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr002_ep02"
+}

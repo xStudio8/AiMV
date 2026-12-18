@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "嗯，有我在你身边，什么都不用怕。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc82_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

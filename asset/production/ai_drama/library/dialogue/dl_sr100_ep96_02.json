@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep96_02",
+ "line": "徒弟，此又是什么去处！",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏",
+ "verb": "问道",
+ "ep": 96,
+ "shot_id": "sr100_ep96_sc03_sh02",
+ "status": "parsed"
+}

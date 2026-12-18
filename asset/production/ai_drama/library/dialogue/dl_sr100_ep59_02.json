@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep59_02",
+ "line": "哥啊，据你说，不是日落之处，为何这等酷热？",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 59,
+ "shot_id": "sr100_ep59_sc04_sh02",
+ "status": "parsed"
+}

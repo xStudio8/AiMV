@@ -1,0 +1,17 @@
+{
+  "series_id": "sr003", "ep": 2, "episode_id": "sr003_ep02", "title": "送达",
+  "duration_sec": 120, "fps": 24,
+  "continuity_from": "sr003_ep01",
+  "continuity_state": { "inherited": { "ch_xiaoma": { "variant": "ch_xiaoma_v_rain", "location": "loc_city_street" } },
+                         "outgoing": { "ch_xiaoma": { "variant": "ch_xiaoma_v_clear", "location": "loc_city_street" } } },
+  "cast_in_episode": [ { "char_id": "ch_xiaoma", "variant": "ch_xiaoma_v_rain" } ],
+  "scenes": [
+    { "scene_id": "sr003_ep02_sc01", "location": "loc_city_street", "time": "night", "shots": [
+      { "shot_id": "sr003_ep02_sc01_sh01", "duration_sec": 4.0, "camera": { "type": "medium", "move": "track", "focal_mm": 50 },
+        "characters": ["ch_xiaoma"], "action_id": "act_hand_over", "dialogue_id": null, "hash": "h_s3e2_sh01" },
+      { "shot_id": "sr003_ep02_sc01_sh02", "duration_sec": 3.5, "camera": { "type": "close_up", "move": "static", "focal_mm": 85 },
+        "characters": ["ch_xiaoma"], "action_id": "act_smile", "dialogue_id": "dlg_sr003_002", "hash": "h_s3e2_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr003_ep02"
+}

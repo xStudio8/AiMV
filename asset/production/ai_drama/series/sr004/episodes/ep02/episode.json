@@ -1,0 +1,17 @@
+{
+  "series_id": "sr004", "ep": 2, "episode_id": "sr004_ep02", "title": "坚守",
+  "duration_sec": 120, "fps": 24,
+  "continuity_from": "sr004_ep01",
+  "continuity_state": { "inherited": { "ch_zhangdui": { "variant": "ch_zhangdui_v_wounded", "location": "loc_trench" } },
+                         "outgoing": { "ch_zhangdui": { "variant": "ch_zhangdui_v_wounded", "location": "loc_trench", "status": "holding" } } },
+  "cast_in_episode": [ { "char_id": "ch_zhangdui", "variant": "ch_zhangdui_v_wounded" } ],
+  "scenes": [
+    { "scene_id": "sr004_ep02_sc01", "location": "loc_trench", "time": "dawn", "shots": [
+      { "shot_id": "sr004_ep02_sc01_sh01", "duration_sec": 5.0, "camera": { "type": "low_angle", "move": "slowmo", "focal_mm": 35 },
+        "characters": ["ch_zhangdui"], "action_id": "act_hold_line", "dialogue_id": null, "hash": "h_s4e2_sh01" },
+      { "shot_id": "sr004_ep02_sc01_sh02", "duration_sec": 4.0, "camera": { "type": "medium", "move": "handheld", "focal_mm": 50 },
+        "characters": ["ch_zhangdui"], "action_id": "act_rally", "dialogue_id": "dlg_sr004_002", "hash": "h_s4e2_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr004_ep02"
+}

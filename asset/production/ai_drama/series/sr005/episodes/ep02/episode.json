@@ -1,0 +1,17 @@
+{
+  "series_id": "sr005", "ep": 2, "episode_id": "sr005_ep02", "title": "升空",
+  "duration_sec": 120, "fps": 24,
+  "continuity_from": "sr005_ep01",
+  "continuity_state": { "inherited": { "ch_kaito": { "variant": "ch_kaito_v_cockpit", "location": "loc_hangar" } },
+                         "outgoing": { "ch_kaito": { "variant": "ch_kaito_v_cockpit", "location": "loc_sky" } } },
+  "cast_in_episode": [ { "char_id": "ch_kaito", "variant": "ch_kaito_v_cockpit" } ],
+  "scenes": [
+    { "scene_id": "sr005_ep02_sc01", "location": "loc_hangar", "time": "day", "shots": [
+      { "shot_id": "sr005_ep02_sc01_sh01", "duration_sec": 4.0, "camera": { "type": "wide", "move": "crane_up", "focal_mm": 24 },
+        "characters": ["ch_kaito"], "action_id": "act_liftoff", "dialogue_id": null, "hash": "h_s5e2_sh01" },
+      { "shot_id": "sr005_ep02_sc01_sh02", "duration_sec": 3.5, "camera": { "type": "close_up", "move": "static", "focal_mm": 85 },
+        "characters": ["ch_kaito"], "action_id": "act_eyes", "dialogue_id": "dlg_sr005_002", "hash": "h_s5e2_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr005_ep02"
+}

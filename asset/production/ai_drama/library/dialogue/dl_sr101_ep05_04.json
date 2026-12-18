@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "啊，请她进来。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc78_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

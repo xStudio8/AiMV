@@ -1,0 +1,15 @@
+{
+ "char_id": "ch_guanyin",
+ "name": "观音",
+ "role": "supporting",
+ "appearance_seed": 39577,
+ "aliases": [
+  "观世音菩萨",
+  "观音菩萨",
+  "观世音",
+  "观音",
+  "大士",
+  "菩萨"
+ ],
+ "note": "阶段一基线：妖怪/配角，按需出现"
+}

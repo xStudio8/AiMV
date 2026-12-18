@@ -1,0 +1,16 @@
+{
+  "series_id": "sr005", "ep": 1, "episode_id": "sr005_ep01", "title": "初次启动",
+  "duration_sec": 100, "fps": 24,
+  "continuity_from": null,
+  "continuity_state": { "inherited": {}, "outgoing": { "ch_kaito": { "variant": "ch_kaito_v_cockpit" } } },
+  "cast_in_episode": [ { "char_id": "ch_kaito", "variant": "ch_kaito_v_cockpit" } ],
+  "scenes": [
+    { "scene_id": "sr005_ep01_sc01", "location": "loc_hangar", "time": "day", "shots": [
+      { "shot_id": "sr005_ep01_sc01_sh01", "duration_sec": 5.0, "camera": { "type": "low_angle", "move": "crane_up", "focal_mm": 24 },
+        "characters": ["ch_kaito"], "action_id": "act_mecha_standup", "dialogue_id": null, "hash": "an_sh01" },
+      { "shot_id": "sr005_ep01_sc01_sh02", "duration_sec": 3.5, "camera": { "type": "close_up", "move": "push_in", "focal_mm": 85 },
+        "characters": ["ch_kaito"], "action_id": "act_eyes_glow", "dialogue_id": "dlg_sr005_001", "hash": "an_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr005_ep01"
+}

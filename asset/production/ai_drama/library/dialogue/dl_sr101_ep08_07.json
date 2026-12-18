@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "事情到底是怎样？",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc49_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

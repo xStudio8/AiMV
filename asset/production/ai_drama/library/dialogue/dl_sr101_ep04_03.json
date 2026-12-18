@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "是呀。这个，那时候也串了家里的钥匙。可是偏偏就在那一天，我放在家里忘了带。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc69_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

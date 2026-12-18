@@ -1,0 +1,58 @@
+{
+  "mood_ref": "rainbow",
+  "song": "彩虹节拍",
+  "source": "Saved/MV/pp_settings.json",
+  "color_ref": "color_grade.json",
+  "merged": {
+    "white_temp": 5600.0,
+    "white_tint": 3.0,
+    "color_saturation": [
+      1.06,
+      1.01,
+      0.95,
+      1.0
+    ],
+    "color_contrast": [
+      1.04,
+      1.02,
+      1.0,
+      1.0
+    ],
+    "color_gain": [
+      1.05,
+      1.0,
+      0.96,
+      1.0
+    ],
+    "scene_color_tint": [
+      1.03,
+      1.0,
+      0.96,
+      1.0
+    ],
+    "film_slope": 0.88,
+    "ambient_occlusion_intensity": 0.6,
+    "ambient_occlusion_radius": 120.0,
+    "screen_space_reflection_intensity": 60.0,
+    "vignette_intensity": 0.35,
+    "depth_of_field_fstop": 8.0,
+    "depth_of_field_focal_distance": 500.0,
+    "depth_of_field_sensor_width": 30.0,
+    "bloom_intensity": 0.71,
+    "bloom_threshold": 0.9,
+    "motion_blur_amount": 0.5
+  },
+  "bloom": {
+    "intensity": 0.71,
+    "threshold": 0.9
+  },
+  "dof": {
+    "fstop": 8.0,
+    "focal_distance": 500.0,
+    "sensor_width": 30.0
+  },
+  "motion_blur": {
+    "amount": 0.5
+  },
+  "_note": "参数逐项取自 Saved/MV/pp_settings.json 的 merged 段（s11 已生成并写入 MV_Stage 的 PPV）；未改动 Saved/MV/pp_settings.json。"
+}

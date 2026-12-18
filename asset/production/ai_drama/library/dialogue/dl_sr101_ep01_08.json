@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "古贺",
+   "speaker_raw": "古贺",
+   "verb": "说",
+   "line": "嘿，出来了。",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc105_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

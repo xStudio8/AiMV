@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_yuhiko",
+   "speaker_raw": "友彦",
+   "verb": "说",
+   "line": "到了那边要联系啊。",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc74_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

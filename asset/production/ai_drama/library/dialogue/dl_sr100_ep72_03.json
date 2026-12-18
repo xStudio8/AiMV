@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep72_03",
+ "line": "师父，这条路平坦无邪，因何不走？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "问道",
+ "ep": 72,
+ "shot_id": "sr100_ep72_sc01_sh03",
+ "status": "parsed"
+}

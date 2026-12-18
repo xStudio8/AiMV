@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_yuhiko",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "嗯。",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc74_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

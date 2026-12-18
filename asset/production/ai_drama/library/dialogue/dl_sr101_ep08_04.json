@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "男子问",
+   "speaker_raw": "男子问",
+   "verb": "道",
+   "line": "你是这里的负责人？",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc75_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

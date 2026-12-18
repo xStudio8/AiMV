@@ -1,0 +1,70 @@
+{
+  "_doc": "MV 渲染歌曲清单（单一事实源）。所有帧数经 UE 探测实测 2026-11-17。改歌只改这里。",
+  "_fps": 30,
+  "_map": "MV_Stage",
+  "_frame_dir_pattern": "{seqname}",
+  "_png_pattern": "{seqname}.%04d.png",
+  "songs": {
+    "彩虹节拍": {
+      "seq": "/Game/MV/Sequences/彩虹节拍/MV_Master_lanruo",
+      "seqname": "MV_Master_lanruo",
+      "music_asset": "/Game/MV/Music/彩虹节拍音频",
+      "audio_wav": "Content/MV/Music/彩虹节拍音频.wav",
+      "duration_sec": 214.18,
+      "end_frame": 6425,
+      "bpm": 120,
+      "structure": "Scripts/MV/suno/examples/sections.json"
+    },
+    "最初的声音": {
+      "seq": "/Game/MV/FirstSound/Sequences/FIRST_Master",
+      "seqname": "FIRST_Master",
+      "music_asset": "/Game/MV/Music/最初的声音音频",
+      "audio_wav": "MV/pro/production/render/最初的声音_audio.wav",
+      "duration_sec": 181.91,
+      "end_frame": 5456,
+      "bpm": 80,
+      "structure": "Docs/MV/FirstSound_歌曲结构表.md"
+    },
+    "最初的翅膀": {
+      "seq": "/Game/MV/Sequences/最初的翅膀/Sections/MV_Master_Fritia",
+      "seqname": "MV_Master_Fritia",
+      "music_asset": "/Game/MV/Music/最初的翅膀音频",
+      "audio_wav": "MV/Music/情-亲情-友情/最初的翅膀.wav",
+      "duration_sec": 248.01,
+      "end_frame": 7440,
+      "bpm": null,
+      "structure": "Scripts/MV/suno/examples/最初的翅膀.json"
+    },
+    "秦王破阵歌": {
+      "seq": "/Game/MV/Sequences/秦王破阵歌/Sections/MV_Master_Fritia",
+      "seqname": "MV_Master_Fritia",
+      "music_asset": "/Game/MV/Music/秦王破阵歌音频",
+      "audio_wav": "MV/Music/儒-古曲今唱/秦王破阵/国潮-秦王破阵歌-男声-战歌.wav",
+      "duration_sec": 191.68,
+      "end_frame": 5750,
+      "bpm": null,
+      "structure": "Scripts/MV/suno/examples/秦王破阵歌.json"
+    },
+    "青云之恋": {
+      "seq": "/Game/MV/Sequences/青云之恋/Sections/MV_Master_Fritia",
+      "seqname": "MV_Master_Fritia",
+      "music_asset": "/Game/MV/Music/青云之恋音频",
+      "audio_wav": "MV/Music/情-爱情/梦幻诛仙-青云之恋-爱情甜歌-男.wav",
+      "duration_sec": 262.01,
+      "end_frame": 7860,
+      "bpm": null,
+      "structure": "Scripts/MV/suno/examples/青云之恋.json"
+    },
+    "书剑长歌": {
+      "seq": null,
+      "seqname": null,
+      "music_asset": "/Game/MV/Music/书剑长歌/书剑长歌_书生志",
+      "audio_wav": "MV/Music/军事-书剑长歌/书剑长歌.书生志.wav",
+      "duration_sec": 159.99,
+      "end_frame": 4798,
+      "bpm": 89,
+      "structure": "Scripts/MV/workflow/s01_preprod/examples/书剑长歌.json",
+      "_note": "无 Master 序列，需先构建。bpm=178.11(conf 0.07)倍频取半=89；sections.json 已做小节吸附修正(beat_snap.py, 边界移±35帧内)，网格相位仍需渲样张对拍验证"
+    }
+  }
+}

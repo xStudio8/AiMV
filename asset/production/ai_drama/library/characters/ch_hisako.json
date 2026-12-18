@@ -1,0 +1,24 @@
+{
+ "char_id": "ch_hisako",
+ "name": "栗原典子",
+ "aliases": [
+  "栗原典子",
+  "典子"
+ ],
+ "is_main": false,
+ "appearance_seed": 58242,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "栗原典子",
+  "aliases": [
+   "栗原典子",
+   "典子"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

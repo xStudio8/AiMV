@@ -1,0 +1,1537 @@
+{
+ "source": "三国演义",
+ "scenes": [
+  {
+   "id": "S01",
+   "name": "洛阳",
+   "primary": true,
+   "summary": "东汉都城，权力中心：宫阙、街市、何进府、传国玉玺易手之地。乱世从这里点燃，也从这里被重新收拢。",
+   "anchors": [
+    {
+     "name": "朱雀阙",
+     "desc": "双阙对峙，阙身朱漆剥落，鸽群栖于檐角"
+    },
+    {
+     "name": "铜驼街",
+     "desc": "御道两侧铜驼倾侧，半埋尘土"
+    },
+    {
+     "name": "焚余焦木",
+     "desc": "董卓焚都后残留的焦黑梁柱与瓦砾"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "洛阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "洛阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "洛阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "洛阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "洛阳, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "Vermilion palace gate towers of imperial Luoyang in the late Han dynasty, twin watchtowers with peeling red lacquer, a pigeon flock on the eaves, bronze camel statues half-buried in dust along the imperial avenue, burnt black beams and rubble at the roadside, dusty hazy sunlight. Wide establishing shot, symmetric composition, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 洛阳. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "洛阳"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     13,
+     14,
+     27,
+     77,
+     78,
+     91,
+     105,
+     106,
+     107,
+     109,
+     112,
+     119
+    ],
+    "beats": [
+     "爽点",
+     "悬念钩"
+    ]
+   }
+  },
+  {
+   "id": "S02",
+   "name": "成都",
+   "primary": true,
+   "summary": "蜀汉都城，天府之国：宫殿简朴、街市繁华偏安逸，是理想主义政权的home base与终局的投降之地。",
+   "anchors": [
+    {
+     "name": "锦官城门",
+     "desc": "青灰城砖，门额刻锦官二字，门前老榕垂须"
+    },
+    {
+     "name": "盆地薄雾",
+     "desc": "常年低云薄雾，日光偏柔"
+    },
+    {
+     "name": "丞相府柏树",
+     "desc": "古柏两株，枝干虬曲"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "成都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "成都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "成都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "成都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "成都, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "Chengdu city gate of the Shu Han kingdom, grey-blue brick wall with an engraved lintel, old banyan trees with hanging aerial roots, tiled roofs fading into low basin mist, two gnarled cypress trees by a modest mansion, soft diffused light. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 成都. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "成都"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     69,
+     79,
+     81,
+     85,
+     86,
+     87,
+     91,
+     105,
+     108,
+     110,
+     115,
+     117,
+     118,
+     119
+    ],
+    "beats": [
+     "爽点",
+     "悬念钩"
+    ]
+   }
+  },
+  {
+   "id": "S03",
+   "name": "荆州",
+   "primary": true,
+   "summary": "荆州治所，孙刘联盟的焦点与裂痕所在：城楼、江岸、单刀会的酒席都在这里。",
+   "anchors": [
+    {
+     "name": "临江城楼",
+     "desc": "木石城楼，望楼下即长江"
+    },
+    {
+     "name": "关羽帅旗",
+     "desc": "绣有汉寿亭侯的红旗"
+    },
+    {
+     "name": "议事酒案",
+     "desc": "单刀会上只设一案两席，刀架在案侧"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "荆州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "荆州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "荆州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "荆州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "荆州, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "Jingzhou fortress wall and river gate by the Yangtze in the Three Kingdoms era, timber-and-stone watchtower above wooden piers, a red banner with large black characters, a single low wine table with two mats inside the gatehouse, mist over the river. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 荆州. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "荆州"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     31,
+     36,
+     37,
+     49,
+     50,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     59,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     76,
+     82,
+     83,
+     84,
+     120
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S04",
+   "name": "祁山",
+   "primary": true,
+   "summary": "北伐前沿，祁山渭滨的营垒与对阵之地：五丈原秋风、上方谷大雨都归这一带。",
+   "anchors": [
+    {
+     "name": "木牛流马",
+     "desc": "木制运输器械，停于营门外"
+    },
+    {
+     "name": "八卦阵旗",
+     "desc": "八色牙旗按方位插立"
+    },
+    {
+     "name": "五丈原则",
+     "desc": "黄土高台，渭水在望"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "祁山, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "祁山, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "祁山, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "祁山, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "祁山, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "A Shu Han army encampment on the loess plateau near Qishan, wooden transport ox-carts outside the camp gate, eight coloured banners planted by direction, a high yellow-earth plain with the Wei River in the distance, dry autumn dust in the air. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 祁山. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "祁山"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     89,
+     92,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     111,
+     113,
+     114
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S05",
+   "name": "许都",
+   "primary": true,
+   "summary": "曹操霸业根基：司空府、许田围场、煮酒青梅处。汉室最后的体面在这里被一寸寸收走。",
+   "anchors": [
+    {
+     "name": "梅林小亭",
+     "desc": "竹亭一隅，石案上置青梅与酒樽"
+    },
+    {
+     "name": "相府戟门",
+     "desc": "门前列戟，门内深院"
+    },
+    {
+     "name": "许田围场",
+     "desc": "鹿苑草坡，御弓与金鈚箭"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "许都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "A small bamboo pavilion in a walled manor at Xudu, a stone table with green plums and bronze wine vessels, a gate with a rack of halberds leading to a deep courtyard, late Han architecture, overcast stormy sky with a distant lightning glow. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 许都. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "许都"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     14,
+     15,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     30,
+     32,
+     33,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     54,
+     64,
+     78,
+     80
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S06",
+   "name": "新野",
+   "primary": true,
+   "summary": "刘备寄寓与起势的小城，三顾茅庐的出发点：草庐、新野火烧后的焦土。",
+   "anchors": [
+    {
+     "name": "卧龙冈草庐",
+     "desc": "茅草屋三间，柴门竹篱，门外有田"
+    },
+    {
+     "name": "隆中棋石",
+     "desc": "石案棋局，苔痕半覆"
+    },
+    {
+     "name": "火余断壁",
+     "desc": "火烧新野后的焦梁碎瓦"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "新野, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "新野, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "新野, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "新野, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "新野, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "A thatched hut of three rooms on Longzhong hill, brushwood gate and bamboo fence, a small field outside, a mossy stone chess table under an old tree, light snow falling, distant misty hills. Wide establishing shot, tranquil scholar-recluse atmosphere, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 新野. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "新野"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     35,
+     36,
+     37,
+     38,
+     60
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S07",
+   "name": "樊城",
+   "primary": true,
+   "summary": "樊城与襄阳隔汉水相望，关羽水淹七军与吕蒙白衣渡江的舞台。",
+   "anchors": [
+    {
+     "name": "汉水堤岸",
+     "desc": "夯土大堤，水位线浸至堤腰"
+    },
+    {
+     "name": "七军营寨",
+     "desc": "低洼处连营，旗杆半倒"
+    },
+    {
+     "name": "城头白旗",
+     "desc": "吕蒙取荆州后城头竖白旗"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "樊城, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "樊城, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "樊城, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "樊城, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "樊城, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "The Han River embankment near Fancheng, rammed-earth dike with the waterline at mid-height, submerged army camps in the lowlands with half-fallen flagpoles, grey autumn flood sky over brown water. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 樊城. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "樊城"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     35,
+     60,
+     73,
+     74,
+     75
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S08",
+   "name": "汉中",
+   "primary": true,
+   "summary": "汉中之争与蜀汉北门户：定军山、武侯庙、阳安关。刘备称王、诸葛亮归葬皆在此。",
+   "anchors": [
+    {
+     "name": "定军山旗",
+     "desc": "山巅汉字大旗"
+    },
+    {
+     "name": "武侯庙柏",
+     "desc": "庙前古柏，风过如涛"
+    },
+    {
+     "name": "沔水渡口",
+     "desc": "木栈渡口，军粮船泊"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "汉中, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "汉中, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "汉中, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "汉中, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "汉中, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "Mount Dingjun in Hanzhong, a large Han-character banner on the summit, layered mountains with a sea of clouds in the valleys, an old cypress in front of a modest memorial temple, a wooden ferry pier on the Mian River with grain boats. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 汉中. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "汉中"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     71,
+     73,
+     96,
+     115,
+     116
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S09",
+   "name": "徐州",
+   "primary": true,
+   "summary": "徐州，四战之地：陶谦让徐州、三让徐州、吕布袭取，刘备最早的立足点。",
+   "anchors": [
+    {
+     "name": "牌楼城门",
+     "desc": "青石牌楼，市集烟火"
+    },
+    {
+     "name": "州牧大堂",
+     "desc": "素面木案，印绶置于案上"
+    },
+    {
+     "name": "城壕吊桥",
+     "desc": "浅壕木桥，两侧芦苇"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "徐州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "徐州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "徐州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "徐州, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "徐州, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "Xuzhou city gate with a grey-stone memorial archway, a small market with stalls, a shallow moat with a wooden drawbridge and reeds, plain wooden tables visible in the governor's hall, warm dusty autumn light. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 徐州. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "徐州"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     10,
+     14,
+     22,
+     24
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "name": "小沛",
+   "primary": true,
+   "summary": "小沛，刘备两次屈身之地：辕门射戟、吕布夺城，小城的辕门与土墙。",
+   "anchors": [
+    {
+     "name": "辕门",
+     "desc": "两戟交叉立于营门"
+    },
+    {
+     "name": "土城墙",
+     "desc": "低矮夯土墙，墙根野草"
+    },
+    {
+     "name": "射戟柳",
+     "desc": "辕门外老柳，柳枝垂地"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "小沛, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "小沛, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "小沛, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "小沛, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "小沛, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "A small rammed-earth town wall of Xiaopei, a camp gate formed by two crossed halberds, an old willow with branches hanging to the ground, wild grass at the wall foot, clear hard daylight. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 小沛. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "小沛"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     12,
+     16,
+     17,
+     18
+    ],
+    "beats": [
+     "爽点",
+     "悬念钩"
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "name": "许都宫",
+   "primary": true,
+   "summary": "汉宫正殿与禁中：衣带诏、伏后之死、献帝的囚笼。金碧辉煌与血腥并存。",
+   "anchors": [
+    {
+     "name": "玉座金阶",
+     "desc": "空悬的御座，阶前铜鹤"
+    },
+    {
+     "name": "衣带血诏",
+     "desc": "玉带夹层中露出血书一角"
+    },
+    {
+     "name": "殿门铁锁",
+     "desc": "宫门加铁锁，禁卒持戟"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "许都宫, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都宫, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都宫, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都宫, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "许都宫, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "The inner hall of the Han imperial palace, an empty throne on a gold-veined stone staircase, bronze cranes by the steps, iron-locked palace doors with guards' halberds, narrow light shafts through lattice windows, dim cold atmosphere. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 许都宫. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "许都宫"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     20,
+     24,
+     70,
+     72
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "name": "襄阳",
+   "primary": true,
+   "summary": "襄阳及隆中近郊，水镜庄、蔡瑁设宴、跃马过檀溪之地。",
+   "anchors": [
+    {
+     "name": "檀溪",
+     "desc": "宽约数丈的溪流，乱石激水"
+    },
+    {
+     "name": "水镜庄门",
+     "desc": "柴门竹篱，檐悬药葫芦"
+    },
+    {
+     "name": "宴席回廊",
+     "desc": "蔡府回廊，屏风曲折"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "襄阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "襄阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "襄阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "襄阳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "襄阳, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "The Tan stream near Xiangyang, a fast muddy stream about ten metres wide over rocky rapids, a brushwood gate with a hanging gourd by a thatched cottage, a curving mansion corridor with folding screens, overcast humid sky. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 襄阳. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "襄阳"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     31,
+     34,
+     59,
+     73
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S13",
+   "name": "泸水",
+   "primary": true,
+   "summary": "泸水与南中瘴地：渡泸、藤甲军、七擒七纵的荒远战场。",
+   "anchors": [
+    {
+     "name": "泸水毒雾",
+     "desc": "水面浮白色瘴雾"
+    },
+    {
+     "name": "藤甲寨",
+     "desc": "藤甲悬挂于寨栅"
+    },
+    {
+     "name": "驱兽阵",
+     "desc": "虎豹木笼置于阵前"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "泸水, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "泸水, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "泸水, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "泸水, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "泸水, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "The Lu River in the southern wilds, white toxic mist floating over the water, wooden stockade with rattan armour hanging on the fence, wooden beast cages, dense jungle and misty mountains, sickly green-grey light. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 泸水. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "泸水"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     87,
+     88,
+     90,
+     91
+    ],
+    "beats": [
+     "爽点",
+     "悬念钩"
+    ]
+   }
+  },
+  {
+   "id": "S14",
+   "name": "下邳",
+   "primary": true,
+   "summary": "下邳，白门楼与围城水困：吕布的最后一座城。",
+   "anchors": [
+    {
+     "name": "白门城楼",
+     "desc": "白垩城楼，楼栏朽裂"
+    },
+    {
+     "name": "井水氾溢",
+     "desc": "街巷积水，水井喷涌"
+    },
+    {
+     "name": "绑将柱",
+     "desc": "庭中立柱，绳痕犹在"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "下邳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "下邳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "下邳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "下邳, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "下邳, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "The whitewashed gate tower of Xiapi with rotting wooden rails, flooded streets with water gushing from a well, a stout binding post in a courtyard, oppressive grey overcast sky, wet reflective ground. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 下邳. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "下邳"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     14,
+     18,
+     19
+    ],
+    "beats": [
+     "悬念钩",
+     "爽点"
+    ]
+   }
+  },
+  {
+   "id": "S15",
+   "name": "寿春",
+   "primary": true,
+   "summary": "淮南寿春，袁术僭号与仲氏败亡之地：称帝的闹剧与军粮尽绝的饥营。",
+   "anchors": [
+    {
+     "name": "僭号祭坛",
+     "desc": "土筑高坛，五色旗"
+    },
+    {
+     "name": "空粮仓",
+     "desc": "仓门大开，仓底仅余麸糠"
+    },
+    {
+     "name": "清浅淮水",
+     "desc": "淮水岸边，军士取水解渴"
+    }
+   ],
+   "lighting": [
+    {
+     "state": "state",
+     "prompt": "寿春, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "寿春, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "寿春, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "寿春, state, prompt"
+    },
+    {
+     "state": "state",
+     "prompt": "寿春, state, prompt"
+    }
+   ],
+   "image": {
+    "prompt": "A rammed-earth altar with five-coloured flags at Shouchun, open empty granaries with only chaff on the floor, the shallow Huai River bank with clay jars, bleached harsh midday sunlight. Wide establishing shot, realistic Chinese historical drama style, no people, no hands.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "sheet": "Environment reference sheet on ONE 16:9 landscape canvas, thin hairline rules between panels. LEFT large panel: wide establishing shot of 寿春. TOP RIGHT: three lighting-variant thumbnails of the same space (day / night / severe weather). BOTTOM RIGHT: three detail close-ups of key set-dressing anchors. Consistent architecture, materials and colour palette across panels. No people. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "场景",
+     "寿春"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     17,
+     111,
+     112
+    ],
+    "beats": [
+     "爽点"
+    ]
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "P01",
+   "name": "酒",
+   "summary": "煮酒论英雄与庆功宴的中枢道具：一杯一箸之间定君臣生死。",
+   "scale": "手持级",
+   "anchors": [
+    {
+     "name": "青铜酒樽",
+     "desc": "三足圆腹，饕餮纹，边缘一撞痕"
+    },
+    {
+     "name": "失手落箸",
+     "desc": "竹箸一双，落地成八字"
+    },
+    {
+     "name": "温酒残温",
+     "desc": "小樽尚带热气"
+    }
+   ],
+   "states": [
+    {
+     "state": "满樽",
+     "prompt": "a bronze wine vessel filled to the brim, steam rising, three legs and taotie patterns"
+    },
+    {
+     "state": "落箸",
+     "prompt": "a pair of chopsticks fallen on the wooden floor forming a V shape, wine vessel tipped"
+    }
+   ],
+   "relatedScenes": [
+    "S05",
+    "S01"
+   ],
+   "carriedBy": [
+    "C01",
+    "C02"
+   ],
+   "image": {
+    "prompt": "a bronze wine vessel filled to the brim, steam rising, three legs and taotie patterns handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "酒"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     44,
+     45,
+     55,
+     57,
+     58,
+     64,
+     75,
+     81,
+     88,
+     108
+    ],
+    "beats": [
+     "爽点"
+    ]
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 酒 at 手持级 scale with proportion scale bar. RIGHT: state variants stacked — 满樽; 落箸. Thin hairline rules. Consistent shape and material. 手持级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P02",
+   "name": "刀",
+   "summary": "关羽的青龙偃月刀：本剧义的最高符号，从温酒斩华雄到走麦城不离身。",
+   "scale": "长柄级",
+   "anchors": [
+    {
+     "name": "青龙吞口",
+     "desc": "刀头近柄处青龙首吞口，鳞纹清晰"
+    },
+    {
+     "name": "冷艳锯刃",
+     "desc": "月牙形刀刃，刃口一处缺口（麦城后）"
+    },
+    {
+     "name": "缠柄旧皮",
+     "desc": "柄缠黑皮，被手汗浸得发亮"
+    }
+   ],
+   "states": [
+    {
+     "state": "出鞘",
+     "prompt": "the Green Dragon crescent-moon guandao held upright, cold blue-steel blade, dragon-head collar at the socket"
+    },
+    {
+     "state": "血战",
+     "prompt": "the blade stained and nicked after battle, wrapped handle dark with sweat"
+    }
+   ],
+   "relatedScenes": [
+    "S03",
+    "S07",
+    "S14"
+   ],
+   "carriedBy": [
+    "C04"
+   ],
+   "image": {
+    "prompt": "the Green Dragon crescent-moon guandao held upright, cold blue-steel blade, dragon-head collar at the socket handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "刀"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     68,
+     75,
+     76,
+     97,
+     104,
+     112,
+     116,
+     117
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 刀 at 长柄级 scale with proportion scale bar. RIGHT: state variants stacked — 出鞘; 血战. Thin hairline rules. Consistent shape and material. 长柄级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P03",
+   "name": "印绶",
+   "summary": "玉玺与印绶：权力合法性的实体，孙坚得玺、关羽挂印皆系于此。",
+   "scale": "手持级",
+   "anchors": [
+    {
+     "name": "螭虎纽",
+     "desc": "玉玺纽为螭虎，一角磕缺"
+    },
+    {
+     "name": "受命于天印文",
+     "desc": "印文小篆，朱砂残痕"
+    },
+    {
+     "name": "旧印悬梁",
+     "desc": "关羽封还的印绶悬于梁上，绶带垂落"
+    }
+   ],
+   "states": [
+    {
+     "state": "玉玺",
+     "prompt": "an imperial jade seal with a hornless-dragon-and-tiger knob, small seal-script characters, a chipped corner, red cinnabar residue"
+    },
+    {
+     "state": "印绶",
+     "prompt": "a bronze official seal hung on a beam with a faded purple ribbon"
+    }
+   ],
+   "relatedScenes": [
+    "S01",
+    "S11",
+    "S03"
+   ],
+   "carriedBy": [
+    "C04",
+    "C01"
+   ],
+   "image": {
+    "prompt": "an imperial jade seal with a hornless-dragon-and-tiger knob, small seal-script characters, a chipped corner, red cinnabar residue handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "印绶"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     2,
+     49,
+     69,
+     85,
+     91,
+     106
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 印绶 at 手持级 scale with proportion scale bar. RIGHT: state variants stacked — 玉玺; 印绶. Thin hairline rules. Consistent shape and material. 手持级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P04",
+   "name": "火把",
+   "summary": "火把与火种：火烧赤壁、火烧连营、上方谷火起，火是本剧最贵的视觉特效。",
+   "scale": "手持级",
+   "anchors": [
+    {
+     "name": "松脂火把",
+     "desc": "松木捆扎，顶端松脂焦黑"
+    },
+    {
+     "name": "硫黄硝石罐",
+     "desc": "火油罐贴黄纸标"
+    },
+    {
+     "name": "风旗定风向",
+     "desc": "小风旗猎猎，旗指东南"
+    }
+   ],
+   "states": [
+    {
+     "state": "点燃",
+     "prompt": "a lit pine torch with flame and sparks, burning tar top"
+    },
+    {
+     "state": "燃尽",
+     "prompt": "a burnt-out torch smoking, blackened stub"
+    }
+   ],
+   "relatedScenes": [
+    "S05",
+    "S06",
+    "S04",
+    "S07"
+   ],
+   "carriedBy": [
+    "C22",
+    "C03"
+   ],
+   "image": {
+    "prompt": "a lit pine torch with flame and sparks, burning tar top handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "火把"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     11,
+     24,
+     30,
+     36,
+     59,
+     84
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 火把 at 手持级 scale with proportion scale bar. RIGHT: state variants stacked — 点燃; 燃尽. Thin hairline rules. Consistent shape and material. 手持级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P05",
+   "name": "降表",
+   "summary": "降表与劝进表：文字比刀更能定天下归属。",
+   "scale": "纸册级",
+   "anchors": [
+    {
+     "name": "绢本墨书",
+     "desc": "绢本墨书，字工整"
+    },
+    {
+     "name": "骑缝押印",
+     "desc": "骑缝处官印半露"
+    },
+    {
+     "name": "折角",
+     "desc": "右下角一处折痕"
+    }
+   ],
+   "states": [
+    {
+     "state": "展开",
+     "prompt": "an unrolled silk surrender memorial with neat clerical script, a half-visible official seal"
+    },
+    {
+     "state": "卷起",
+     "prompt": "a rolled-up silk memorial tied with a string"
+    }
+   ],
+   "relatedScenes": [
+    "S01",
+    "S11",
+    "S02"
+   ],
+   "carriedBy": [
+    "C19",
+    "C01"
+   ],
+   "image": {
+    "prompt": "an unrolled silk surrender memorial with neat clerical script, a half-visible official seal handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "降表"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     30,
+     69,
+     107,
+     117,
+     118,
+     120
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 降表 at 纸册级 scale with proportion scale bar. RIGHT: state variants stacked — 展开; 卷起. Thin hairline rules. Consistent shape and material. 纸册级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P06",
+   "name": "剑",
+   "summary": "剑：七星剑、青釭剑、倚天剑，刺董、长坂、跏履失仪皆由剑起。",
+   "scale": "手持级",
+   "anchors": [
+    {
+     "name": "剑镡旧纹",
+     "desc": "铜镡云纹，磨损发亮"
+    },
+    {
+     "name": "剑穗",
+     "desc": "青色剑穗，末端散线"
+    },
+    {
+     "name": "鞘上血痕",
+     "desc": "鞘侧暗色陈血"
+    }
+   ],
+   "states": [
+    {
+     "state": "出鞘",
+     "prompt": "a straight Han Jian sword drawn from its scabbard, patterned bronze guard, blue tassel, cold steel sheen"
+    },
+    {
+     "state": "入鞘",
+     "prompt": "the sword sheathed at the belt, hand resting on the hilt"
+    }
+   ],
+   "relatedScenes": [
+    "S01",
+    "S11",
+    "S05"
+   ],
+   "carriedBy": [
+    "C01",
+    "C05"
+   ],
+   "image": {
+    "prompt": "a straight Han Jian sword drawn from its scabbard, patterned bronze guard, blue tassel, cold steel sheen handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "剑"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     35,
+     45,
+     54,
+     59,
+     114,
+     118
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 剑 at 手持级 scale with proportion scale bar. RIGHT: state variants stacked — 出鞘; 入鞘. Thin hairline rules. Consistent shape and material. 手持级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P07",
+   "name": "降书",
+   "summary": "密信与降书：诈降书、衣带诏、蒋干盗书，信息差决定胜负。",
+   "scale": "纸册级",
+   "anchors": [
+    {
+     "name": "蜡丸密书",
+     "desc": "蜡丸剖开，内藏绢条"
+    },
+    {
+     "name": "血书",
+     "desc": "衣带玉版血字，字迹淋漓"
+    },
+    {
+     "name": "伪笔迹",
+     "desc": "模仿笔迹，收笔略迟疑"
+    }
+   ],
+   "states": [
+    {
+     "state": "蜡丸",
+     "prompt": "a cracked open wax pill with a thin silk strip inside"
+    },
+    {
+     "state": "血诏",
+     "prompt": "a blood-written silk strip hidden under a jade belt, smeared characters"
+    }
+   ],
+   "relatedScenes": [
+    "S11",
+    "S07",
+    "S14"
+   ],
+   "carriedBy": [
+    "C19",
+    "C22"
+   ],
+   "image": {
+    "prompt": "a cracked open wax pill with a thin silk strip inside handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "降书"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     37,
+     43,
+     44,
+     56,
+     57,
+     92
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 降书 at 纸册级 scale with proportion scale bar. RIGHT: state variants stacked — 蜡丸; 血诏. Thin hairline rules. Consistent shape and material. 纸册级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  },
+  {
+   "id": "P08",
+   "name": "诏书",
+   "summary": "诏书与节钺：挟天子以令诸侯的合法性外壳。",
+   "scale": "卷轴级",
+   "anchors": [
+    {
+     "name": "黄麻纸",
+     "desc": "诏用黄麻纸，边有虫蛀"
+    },
+    {
+     "name": "御印朱红",
+     "desc": "御玺朱印端方"
+    },
+    {
+     "name": "使节旄",
+     "desc": "持节使者的旄节，旄毛半脱"
+    }
+   ],
+   "states": [
+    {
+     "state": "宣读",
+     "prompt": "an imperial edict unrolled on a lacquer tray, yellow hemp paper with a red imperial seal"
+    },
+    {
+     "state": "收卷",
+     "prompt": "a rolled edict tied with a yellow ribbon"
+    }
+   ],
+   "relatedScenes": [
+    "S11",
+    "S01",
+    "S05"
+   ],
+   "carriedBy": [
+    "C19",
+    "C01"
+   ],
+   "image": {
+    "prompt": "an imperial edict unrolled on a lacquer tray, yellow hemp paper with a red imperial seal handheld scale.",
+    "negativePrompt": "people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature",
+    "tags": [
+     "三国",
+     "道具",
+     "诏书"
+    ]
+   },
+   "usage": {
+    "episodes": [
+     2,
+     9,
+     13,
+     109,
+     115
+    ],
+    "beats": []
+   },
+   "sheet": "Prop model sheet on ONE 16:9 landscape canvas, pure white background, no people no hands. LEFT: hero 3/4 view of 诏书 at 卷轴级 scale with proportion scale bar. RIGHT: state variants stacked — 宣读; 收卷. Thin hairline rules. Consistent shape and material. 卷轴级 scale, handheld scale, isolated on white background. Realistic Chinese historical drama style. people, human figures, characters, crowds, silhouettes of people, hands, fingers, plastic CG look, oversaturated colours, warped perspective, text, watermark, signature"
+  }
+ ]
+}

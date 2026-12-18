@@ -1,0 +1,2238 @@
+{
+ "series_id": "sr100",
+ "ep": 69,
+ "episode_id": "sr100_ep69",
+ "title": "第六十九回 心主夜间修药物君王筵上论妖邪",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep68",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep69_sc01",
+   "location": "请国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "心主夜间修药物君王筵上论妖邪话表孙大圣同近侍宦官，到于皇宫内院，直至寝宫门外立定，将三条金线与宦官拿入里面，吩咐：“教内宫妃后，或近侍太监，先系在圣躬左手腕下，按寸关尺三部上，却将线头从窗棂儿穿出与我"
+    },
+    {
+     "shot_id": "sr100_ep69_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者接了线头，以自"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc02",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "己右手大指先托着食指，看了寸脉；次将中指按大指，看了关脉；又将大指托定无名指，看了尺脉；调停自家呼吸，分定四气五郁、七表八里九候、浮中沉、沉中浮，辨明了虚实之端。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "又教解下左手，依前系在右手腕下部位。行者即以左手指，一一从头诊视毕，却将身抖了一抖，把金线收上身来，厉声高呼道：“陛下左手寸脉强而紧，关脉涩而缓，尺脉芤且沉；右手"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc03",
+   "location": "”那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "寸脉浮而滑，关脉迟而结，尺脉数而牢。夫左寸强而紧者，中虚心痛也；关涩而缓者，汗出肌麻也；尺芤而沉者，小便赤而大便带血也。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "右手寸脉浮而滑者，内结经闭也；关迟而结者，宿食留饮也；尺数而牢者，烦满虚寒相持也。诊此贵恙是一个惊恐忧思，号为双鸟失群之证。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc03_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "”那国王在内闻言满心欢"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc04",
+   "location": "圣却才缓步出宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc04_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "打起精神高声应道：“指下明白，指下明白！果是此疾！请出外面用药来也。”",
+     "_dialogue": [
+      {
+       "speaker": "打起精神高声",
+       "speaker_raw": "打起精神高声",
+       "verb": "应道",
+       "line": "指下明白，指下明白！果是此疾！请出外面用药来也。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc04_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc04_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "早有在旁听见的太监，已先对众报知。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "行者道：“诊了脉，如今对证制药哩。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "诊了脉，如今对证制药哩。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc04_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc05",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "乃想雄，雄亦想雌：这不是双鸟失群也？"
+    },
+    {
+     "shot_id": "sr100_ep69_sc05_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "齐声喝采道：“真是神僧，真是神医！”",
+     "_dialogue": [
+      {
+       "speaker": "齐声喝采",
+       "speaker_raw": "齐声喝采",
+       "verb": "道",
+       "line": "真是神僧，真是神医！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc05_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc05_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "当有太医官问道：“病势已看出矣，但不知用何药治之？”",
+     "_dialogue": [
+      {
+       "speaker": "当有太医官",
+       "speaker_raw": "当有太医官",
+       "verb": "问道",
+       "line": "病势已看出矣，但不知用何药治之？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc05_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc06",
+   "location": "遍晓满城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "也。”那医官不复再言，即出朝门之外，差本衙当值之人，遍晓满城生熟药铺，即将药品，每味各办三斤，送与行者。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“此间不是制药处，可将诸药之数并制药一应器皿，都送入会同馆，交与我师弟二人收下。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "此间不是制药处，可将诸药之数并制药一应器皿，都送入会同馆，交与我师弟二人收下。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc06_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc07",
+   "location": "老孙自有医国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者往殿上请师父同至馆中制药。那长老正自起身，忽见内宫传旨，教阁下留住法师，同宿文华殿，待明朝服药之后，病痊酬谢，倒换关文送行。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "三藏大惊道：“徒弟啊，此意是留我做当头哩。若医得好，欢喜起送；若医不好，我命休矣。你须仔细上心，精虔制度也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏大惊",
+       "verb": "道",
+       "line": "徒弟啊，此意是留我做当头哩。若医得好，欢喜起送；若医不好，我命休矣。你须仔细上心，精虔制度也！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc07_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc08",
+   "location": "医好国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "好大圣，别了三藏，辞了众臣，径至馆中。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc08_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒迎着笑道：“师兄，我知道你了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒迎着",
+       "verb": "笑道",
+       "line": "师兄，我知道你了。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc08_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc09",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "三斤，共计二千四百二十四斤，只医一人，能用多少？不知多少年代方吃得了哩！"
+    },
+    {
+     "shot_id": "sr100_ep69_sc09_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“那里用得许多？他那太医院官都是些愚盲之辈，所以取这许多药品，教他没处捉摸，不知我用的是那几味，难识我神妙之方也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "那里用得许多？他那太医院官都是些愚盲之辈，所以取这许多药品，教他没处捉摸，不知我用的是那几味，难识我神妙之方也。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc09_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc10",
+   "location": "老爷江山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc10_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "馆使叩头道：“老爷来时，下官有眼无珠，不识尊颜。今闻老爷大展三折之肱，治我一国之主，若主上病愈，老爷江山有分，我辈皆臣子也，礼当拜请。”",
+     "_dialogue": [
+      {
+       "speaker": "馆使叩头",
+       "speaker_raw": "馆使叩头",
+       "verb": "道",
+       "line": "老爷来时，下官有眼无珠，不识尊颜。今闻老爷大展三折之肱，治我一国之主，若主上病愈，老爷江山有分，我辈皆臣子也，礼当拜请。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc10_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc10_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "沙僧便问道：“师兄，师父在那里哩？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧便",
+       "verb": "问道",
+       "line": "师兄，师父在那里哩？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc10_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc11",
+   "location": "”行者道：“国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "方才酬谢送行。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc11_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“国王岂无受用！我来时，他已有三个阁老陪侍左右，请入文华殿去也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "国王岂无受用！我来时，他已有三个阁老陪侍左右，请入文华殿去也。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc11_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc11_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "天色已晚，行者叫馆使：“收了家火，多办些油蜡，我等"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc12",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "到夜静时方好制药。”馆使果送若干油蜡，各命散讫。至半夜，天街人静，万籁无声。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒道：“哥哥，制何药？赶早干事。我瞌睡了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥哥，制何药？赶早干事。我瞌睡了。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc13",
+   "location": "利水谷之道路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "药利痰顺气，荡肚中凝滞之寒热。你莫管我，你去取一两巴豆，去壳去膜，捶去油毒，碾为细末来。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒道：“巴豆味辛，性热有毒，削坚积，荡肺腑之沉寒，通闭塞，利水谷之道路，乃斩关夺门之将，不可轻用。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "巴豆味辛，性热有毒，削坚积，荡肺腑之沉寒，通闭塞，利水谷之道路，乃斩关夺门之将，不可轻用。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc13_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc14",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc14_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "行者道：“不用了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "不用了。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc14_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc14_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者又将盏子，递与他道："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc15",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc15_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "八戒道：“要他怎的？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "要他怎的？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc15_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "海龙身。若得他肯去便溺，凭你何疾，服之即愈，但急不可得耳。”八戒闻言，真个去到马边。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc16_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那马斜伏地下睡哩，呆子一顿脚踢起，衬在肚下，等了半会，全不见撒尿。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc16_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "行者笑道：“我和你去。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "我和你去。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc16_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc17",
+   "location": "食了成龙；过山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc17_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "厉声高叫道：“师兄，你岂不知？我本是西海飞龙，因为犯了天条，观音菩萨救了我，将我锯了角，退了鳞，变作马，驮师父往西天取经，将功折罪。我若过水撒尿，水中游鱼食了成龙；过山撒尿，山中草头得味，变作灵芝，仙",
+     "_dialogue": [
+      {
+       "speaker": "厉声",
+       "speaker_raw": "厉声",
+       "verb": "高叫道",
+       "line": "师兄，你岂不知？我本是西海飞龙，因为犯了天条，观音菩萨救了我，将我锯了角，退了鳞，变作马，驮师父往西天取经，将功折罪。我若过水撒尿，水中游鱼食了成龙；过山撒尿，山中草头得味，变作灵芝，仙僮采去长寿。我怎肯在此尘俗之处轻抛却也？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc17_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "国之王治病哩。医得好时，大家光辉，不然，恐惧不得善离此地也。”那马才叫声“等着！”你看他往前扑了一扑，往后蹲了一蹲，咬得那满口牙龁支支的响亮，仅努出几点儿，将身立起。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc18_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒道：“这个亡人！就是金汁子，再撒些儿也罢！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "这个亡人！就是金汁子，再撒些儿也罢！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc18_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc18_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三人回至厅上，把前项药饵搅和一处，搓了三个大丸子。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc19",
+   "location": "却说那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc19_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "行者道：“兄弟，忒大了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "兄弟，忒大了。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc19_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "兄弟们连衣睡下，一夜无词。早是天晓，却说那国王耽病设朝，请唐僧见了，即命众官快往会同馆参拜神僧孙长老取药去。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc19_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "对行者拜伏于地道：“我王特命臣等拜领妙剂。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "对行者拜伏于地",
+       "verb": "道",
+       "line": "我王特命臣等拜领妙剂。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc19_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc20",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "揭开盖子，递与多官。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“此名乌金丹。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "此名乌金丹。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc20_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc21",
+   "location": "或河",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "君炉里炼丹灰，玉皇戴破的头巾要三块，还要五根困龙须：六物煎汤送此药，你王忧病等时除。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "多官闻言道：“此物乃世间所无者，请问那一般引子是何？”",
+     "_dialogue": [
+      {
+       "speaker": "多官闻言",
+       "speaker_raw": "多官闻言",
+       "verb": "道",
+       "line": "此物乃世间所无者，请问那一般引子是何？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc21_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc22",
+   "location": "者道：“井中河",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "下，舀了水急转步，更不落地，亦不回头，到家与病人吃药便是。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“井中河内之水，俱是有根的。我这无根水，非此之论，乃是天上落下者，不沾地就吃，才叫做无根水。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "井中河内之水，俱是有根的。我这无根水，非此之论，乃是天上落下者，不沾地就吃，才叫做无根水。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc22_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc22_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "国王大喜，即命近侍接上来。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc23",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc23_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "看了道：“此是什么丸子？”",
+     "_dialogue": [
+      {
+       "speaker": "看了",
+       "speaker_raw": "看了",
+       "verb": "道",
+       "line": "此是什么丸子？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc23_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc23_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "众官遵依出榜不题。却说行者在会同馆厅上叫猪八戒道：“适间允他天落之水，才可用药，此时急忙，怎么得个雨水？我看这王，倒也是个大"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc24",
+   "location": "东海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "贤大德之君，我与你助他些儿雨下药，如何？"
+    },
+    {
+     "shot_id": "sr100_ep69_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒道：“怎么样助？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "怎么样助？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc24_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc24_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "叫道：“大圣，东海龙王敖广来见。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "大圣，东海龙王敖广来见。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc24_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc25",
+   "location": "助些无根水与国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc25_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "龙王道：“大圣呼唤时，不曾说用水，小龙只身来了，不曾带得雨器，亦未有风云雷电，怎生降雨？”",
+     "_dialogue": [
+      {
+       "speaker": "龙王",
+       "speaker_raw": "龙王",
+       "verb": "道",
+       "line": "大圣呼唤时，不曾说用水，小龙只身来了，不曾带得雨器，亦未有风云雷电，怎生降雨？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc25_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc26",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "渐渐低下乌云，直至皇宫之上，隐身潜象，豿一口津唾，遂化作甘霖。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc26_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "那满朝官齐声喝采道：“我主万千之喜！天公降下甘雨来也！”",
+     "_dialogue": [
+      {
+       "speaker": "那满朝官齐声喝采",
+       "speaker_raw": "那满朝官齐声喝采",
+       "verb": "道",
+       "line": "我主万千之喜！天公降下甘雨来也！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc26_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那老龙在半空，运化津涎，不离了王宫前后，将有"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc27",
+   "location": "那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "一个时辰，龙王辞了大圣回海。众臣将杯盂碗盏收来，也有等着一点两点者，也有等着三点五点者，也有一点不曾等着者，共合一处，约有三盏之多，总献至御案。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "真个是异香满袭金銮殿，佳味熏飘天子庭！那国王辞了法师，将着乌金丹并甘雨至宫中，先吞了一丸，吃了一盏甘雨；再吞了一丸，又饮了一盏甘雨；三次，三丸俱"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc28",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "吞了，三盏甘雨俱送下。不多时，腹中作响，如辘轳之声不绝，即取净桶，连行了三五次，服了些米饮，敧倒在龙床之上。有两个妃子，将净桶捡看，说不尽那秽污痰涎，内有糯米饭块一团。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "妃子近龙床前来报：“病根都行下来也！”国王闻此言甚喜，又进一次米饭。少顷，渐觉心胸宽泰，气血调和，就精神抖擞，脚力强健。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "下了龙床，穿上朝服，即登宝殿见了唐僧，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc29",
+   "location": "正是国家有倒山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "辄倒身下拜。那长老忙忙还礼。拜毕以御手搀着，便教阁下：“快具简帖，帖上写朕再拜顿首字样，差官奉请法师高徒三位。一壁厢大开东阁，光禄寺排宴酬谢。”多官领旨，具简的具简，排宴的排宴，正是国家有倒山之力，霎"
+    },
+    {
+     "shot_id": "sr100_ep69_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "喜不自胜道：“哥啊，果是好妙药！今来酬谢，乃兄长之功。”",
+     "_dialogue": [
+      {
+       "speaker": "喜不自胜",
+       "speaker_raw": "喜不自胜",
+       "verb": "道",
+       "line": "哥啊，果是好妙药！今来酬谢，乃兄长之功。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一人有福，带挈一屋。我们在此合药，俱是有功之人，只管受用去，再休多话。”咦！"
+    },
+    {
+     "shot_id": "sr100_ep69_sc30_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你看他弟兄们俱欢欢喜喜，径入朝来。众官接引，上了东阁，早见唐僧、国王、阁老，已都在那里安排筵宴哩。这行者与八戒、沙僧，对师父唱了个喏，随后众官都至，只见那上面有四张素桌面，都是吃一看十的筵席；前面有一"
+    },
+    {
+     "shot_id": "sr100_ep69_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "左右有四五百张单桌面，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc31",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真个排得齐整——古云珍馐百味，美禄千钟。琼膏酥酪，锦缕肥红。宝妆花彩艳，果品味香浓。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc31_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "斗糖龙缠列狮仙，饼锭拖炉摆凤侣。荤有猪羊鸡鹅鱼鸭般般肉，素有蔬肴笋芽木耳并蘑菇。几样香汤饼，数次透酥糖。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc31_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "滑软黄粱饭，清新菇米糊。色色粉汤香又辣，般般添换美还甜。君臣举盏方安席，名分品级慢传壶。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc32",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那国王御手擎杯，先与唐僧安坐。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "三藏道：“贫僧不会饮酒。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "贫僧不会饮酒。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc32_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者接了酒，对众礼毕，吃了一杯。国王见他"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc33",
+   "location": "忍得他口国口国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "吃得爽利，又奉一杯。行者不辞，又吃了。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "国王笑道：“吃个三宝钟儿。”",
+     "_dialogue": [
+      {
+       "speaker": "国王",
+       "speaker_raw": "国王",
+       "verb": "笑道",
+       "line": "吃个三宝钟儿。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc33_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc33_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "他就叫将起来道：“陛下，吃的药也亏了我，那药里有马——”",
+     "_dialogue": [
+      {
+       "speaker": "他就叫将起来",
+       "speaker_raw": "他就叫将起来",
+       "verb": "道",
+       "line": "陛下，吃的药也亏了我，那药里有马——",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc33_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc34",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "戒。八戒接着就吃，却不言语。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "国王问道：“神僧说药里有马，是什么马？”",
+     "_dialogue": [
+      {
+       "speaker": "国王",
+       "speaker_raw": "国王",
+       "verb": "问道",
+       "line": "神僧说药里有马，是什么马？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc34_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc35",
+   "location": "“神僧恩重如山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "通气最能除血蛊，补虚宁嗽又宽中。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "国王笑道：“用得当，用得当！猪长老再饮一杯。”",
+     "_dialogue": [
+      {
+       "speaker": "国王",
+       "speaker_raw": "国王",
+       "verb": "笑道",
+       "line": "用得当，用得当！猪长老再饮一杯。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc35_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc35_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "国王又递了沙僧酒，也吃了三杯，却俱叙坐。饮宴多时，国王又擎大爵奉与行者。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc35_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_04",
+     "_text": "行者道：“陛下请坐，老孙依巡痛饮，决不敢推辞。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "陛下请坐，老孙依巡痛饮，决不敢推辞。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc35_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc36",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "人酬谢不尽，好歹进此一巨觥，朕有话说。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“有甚话说了，老孙好饮。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "有甚话说了，老孙好饮。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc37",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "个邦国？"
+    },
+    {
+     "shot_id": "sr100_ep69_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“经有五六处。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "经有五六处。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc37_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc38",
+   "location": "说他在麒麟山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "年矣。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“向那厢去了？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "向那厢去了？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc38_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc39",
+   "location": "朕却忧国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "朕快早送出。如若三声不献出来，就要先吃寡人，后吃众臣，将满城黎民，尽皆吃绝。那时节，朕却忧国忧民，无奈将金圣宫推出海榴亭外，被那妖响一声摄将去了。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "寡人为此着了惊恐，把那粽子凝滞在内，况又昼夜忧思不息，所以成此苦疾三年。今得神僧灵丹服后，行了数次，尽是那三年前积滞之物，所以这会体健身轻，精神如旧。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "今日之命，皆是神僧所赐，岂但如"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc40",
+   "location": "泰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "泰山之重而已乎！"
+    },
+    {
+     "shot_id": "sr100_ep69_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "那国王滴泪道：“朕切切思思，无昼无夜，但只是没一个能获得妖精的。岂有不要他回国之理！”",
+     "_dialogue": [
+      {
+       "speaker": "那国王滴泪",
+       "speaker_raw": "那国王滴泪",
+       "verb": "道",
+       "line": "朕切切思思，无昼无夜，但只是没一个能获得妖精的。岂有不要他回国之理！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc40_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc41",
+   "location": "将一国江山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc41_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "忍不住呵呵大笑道：“这皇帝失了体统！怎么为老婆就不要江山，跪着和尚？”",
+     "_dialogue": [
+      {
+       "speaker": "忍不住呵呵大",
+       "speaker_raw": "忍不住呵呵大",
+       "verb": "笑道",
+       "line": "这皇帝失了体统！怎么为老婆就不要江山，跪着和尚？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc41_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc42",
+   "location": "”国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "至十月间来，要取两个宫娥，是说伏侍娘娘，朕即献出两个。至旧年三月间，又来要两个宫娥；七月间，又要去两个；今年二月里，又要去两个；不知到几时又要来也。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“似他这等频来，你们可怕他么？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "似他这等频来，你们可怕他么？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc42_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc43",
+   "location": "那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc43_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "行者道：“陛下不弃，可携老孙去看那避妖楼一番，何如？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "陛下不弃，可携老孙去看那避妖楼一番，何如？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc43_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "猪八戒道：“哥哥，你不达理！这般御酒不吃，摇席破坐的，且去看什么哩？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "猪八戒",
+       "verb": "道",
+       "line": "哥哥，你不达理！这般御酒不吃，摇席破坐的，且去看什么哩？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc43_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc43_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "同师父沙僧笑道：“翻席去也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "同师父沙僧",
+       "verb": "笑道",
+       "line": "翻席去也。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc43_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc44",
+   "location": "更不见楼台殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "了御花园后，更不见楼台殿阁。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“避妖楼何在？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "避妖楼何在？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc44_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_03",
+     "_text": "国王道：“此间便是。这底下有三丈多深，穵成的九间朝殿，内有四个大缸，缸内满注清油，点着灯火，昼夜不息。寡人听得风响，就入里边躲避，外面着人盖上石板。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "国王",
+       "verb": "道",
+       "line": "此间便是。这底下有三丈多深，穵成的九间朝殿，内有四个大缸，缸内满注清油，点着灯火，昼夜不息。寡人听得风响，就入里边躲避，外面着人盖上石板。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc44_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc45",
+   "location": "”慌得那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc45_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep69_01",
+     "_text": "唬得那多官齐声报怨道：“这和尚盐酱口，讲起什么妖精，妖精就来了！”",
+     "_dialogue": [
+      {
+       "speaker": "唬得那多官齐声报怨",
+       "speaker_raw": "唬得那多官齐声报怨",
+       "verb": "道",
+       "line": "这和尚盐酱口，讲起什么妖精，妖精就来了！",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc45_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者左右手扯住他两个道：“兄弟们，不要怕得，我和你认他一认，看是个什么妖精。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者左右手扯住他两个",
+       "verb": "道",
+       "line": "兄弟们，不要怕得，我和你认他一认，看是个什么妖精。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc45_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc46",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "国王避了，我们不去了罢，炫的是那家世！”那呆子左挣右挣，挣不得脱手，被行者拿定多时，只见那半空里闪出一个妖精。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc46_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "你看他怎生模样——九尺长身多恶狞，一双环眼闪金灯。两轮查耳如撑扇，四个钢牙似插钉。鬓绕红毛眉竖焰，鼻垂糟准孔开明。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc47",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "髭髯几缕朱砂线，颧骨肞□满面青。两臂红筋蓝靛手，十条尖爪把枪擎。豹皮裙子腰间系，赤脚蓬头若鬼形。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者见了道：“沙僧，你可认得他？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者见了",
+       "verb": "道",
+       "line": "沙僧，你可认得他？",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc47_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc48",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc48_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "得他！"
+    },
+    {
+     "shot_id": "sr100_ep69_sc48_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "行者道：“他却象东岳天齐手下把门的那个醮面金睛鬼。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "他却象东岳天齐手下把门的那个醮面金睛鬼。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc48_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep69_sc49",
+   "location": "好与国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep69_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "两个护持在此，等老孙去问他个名号，好与国王救取金圣宫来朝。"
+    },
+    {
+     "shot_id": "sr100_ep69_sc49_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep69_02",
+     "_text": "八戒道：“你去自去，切莫供出我们来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "你去自去，切莫供出我们来。",
+       "ep": 69,
+       "shot_id": "sr100_ep69_sc49_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep69_sc49_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "咦！正是：安邦先却君王病，守道须除爱恶心。毕竟不知此去，到于空中，胜败如何，怎么擒得妖怪，救得金圣宫，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 49,
+  "shot_count": 115,
+  "char_count": 5,
+  "dialogue_count": 51
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "song_ref": "rainbow",
+  "song": "彩虹节拍",
+  "seq": "/Game/MV/Sequences/彩虹节拍/MV_Master_Fritia",
+  "master_seq": "/Game/MV/Sequences/彩虹节拍/MV_Master_Fritia",
+  "fps": 30,
+  "frame_range": [
+    0,
+    6426
+  ],
+  "sections": [
+    "Intro",
+    "Verse1",
+    "PreChorus",
+    "Chorus1",
+    "Verse2",
+    "Chorus2",
+    "Outro"
+  ],
+  "body_anims": [
+    "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Anim"
+  ],
+  "source": "资产实测：Retargeted_GASP_To_Fritia 目录 2 支动画；帧范围 Saved/MV/fix_master_range_result.json",
+  "dance": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Anim",
+  "dance_length_sec": 181.86666870117188,
+  "play_rate": 0.84905,
+  "bind_script": "Scripts/MV/pipelines/bindings/bind_rainbow_sourmiku_dance.py（须在 GUI 编辑器执行）"
+}

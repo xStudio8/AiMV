@@ -1,0 +1,2176 @@
+{
+ "series_id": "sr100",
+ "ep": 83,
+ "episode_id": "sr100_ep83",
+ "title": "第八十三回 心猿识得丹头姹女还归本性",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep82",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_liujing",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_longma",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_nezha",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_taibai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_taishang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep83_sc01",
+   "location": "藏着妖精送出洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc01_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "八戒道：“他有算计，必定贴换师父出来也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "他有算计，必定贴换师父出来也。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc01_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者变得小小的，珮在"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc02",
+   "location": "两个在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc02_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "咽喉之内，正欲出来，又恐他无理来咬，即将铁棒取出，吹口仙气，叫：“变！”变作个枣核钉儿，撑住他的上腭子，把身一纵跳出口外，就把铁棒顺手带出，把腰一躬，还是原身法象，举起棒来就打。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc02_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那妖精也随手取出两口宝剑，丁当架住。两个在山头上这场好杀——双舞剑飞当面架，金箍棒起照头来。一个是天生"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc03",
+   "location": "地动山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc03_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "猴属心猿体，一个是地产精灵姹女骸。他两个，恨冲怀，喜处生仇大会垓。那个要取元阳成配偶，这个要战纯阴结圣胎。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc03_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "棒举一天寒雾漫，剑迎满地黑尘筛。因长老，拜如来，恨苦相争显大才，水火不投母道损，阴阳难合各分开。两家斗罢多时节，地动山摇树木摧。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc03_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "八戒见他们赌斗，口里絮絮叨叨，返恨行者，转身对沙僧"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc04",
+   "location": "也亏了师兄深洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc04_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "沙僧道：“正是，却也亏了师兄深洞中救出师父，返又与妖精厮战。且请师父自家坐着，我和你各持兵器，助助大哥，打倒妖精去来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "正是，却也亏了师兄深洞中救出师父，返又与妖精厮战。且请师父自家坐着，我和你各持兵器，助助大哥，打倒妖精去来。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc04_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc05",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc05_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "都是大家有益之事，虽说不济，却也放屁添风。”那呆子一时兴发，掣了钉钯，叫声：“去来！”他两个不顾师父，一拥驾风赶上，举钉钯，使宝杖，望妖精乱打。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc05_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那妖精战行者一个已是不能，又见他二人，怎生抵敌，急回头抽身就走。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc05_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "行者喝道：“兄弟们赶上！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "喝道",
+       "line": "兄弟们赶上！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc05_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc06",
+   "location": "未退：他到了洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc06_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "变作本身模样，使两口剑舞将来，将身一幌，化一阵清风，径直回去。这番也只说战他们不过，顾命而回，岂知又有这般样事！"
+    },
+    {
+     "shot_id": "sr100_ep83_sc06_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "也是三藏灾星未退：他到了洞门前牌楼下，却见唐僧在那里独坐，他就近前一把抱住，抢了行李，咬断缰绳，连人和马，复又摄将进去不题。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc06_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "且说八戒闪个空，一钯把妖精打落地，乃是一只花鞋。行"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc07",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc07_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "者看见道：“你这两个呆子！看着师父罢了，谁要你来帮什么功！”",
+     "_dialogue": [
+      {
+       "speaker": "者看见",
+       "speaker_raw": "者看见",
+       "verb": "道",
+       "line": "你这两个呆子！看着师父罢了，谁要你来帮什么功！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc07_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "慌得个八戒两头乱跑，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc08",
+   "location": "又被妖精摄进洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "沙僧前后跟寻，孙大圣亦心焦性燥。正寻觅处，只见那路旁边斜身单着半截儿缰绳。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc08_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "放声叫道：“师父啊！我去时辞别人和马，回来只见这些绳！”",
+     "_dialogue": [
+      {
+       "speaker": "放声",
+       "speaker_raw": "放声",
+       "verb": "叫道",
+       "line": "师父啊！我去时辞别人和马，回来只见这些绳！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc08_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc08_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "八戒见他垂泪，忍不住仰天大笑。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc08_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_04",
+     "_text": "行者骂道：“你这个夯货！又是要散火哩！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "骂道",
+       "line": "你这个夯货！又是要散火哩！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc08_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc09",
+   "location": "你进洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三不成，你进洞两遭了，再进去一遭，管情救出师父来也。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc09_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者揩了眼泪道：“也罢，到此地位，势不容己，我还进去。你两个没了行李马匹耽心，却好生把守洞口。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者揩了眼泪",
+       "verb": "道",
+       "line": "也罢，到此地位，势不容己，我还进去。你两个没了行李马匹耽心，却好生把守洞口。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc09_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc09_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真个是——古怪别腮心里强，自小为怪神力壮。高低面赛马鞍鞒，眼放金光如火亮。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc10",
+   "location": "复来洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc10_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "浑身毛硬似钢针，虎皮裙系明花响。上天撞散万云飞，下海混起千层浪。当天倚力打天王，挡退十万八千将。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc10_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "官封大圣美猴精，手中惯使金箍棒。今日西天任显能，复来洞内扶三藏。你看他停住云光，径到了妖精宅外，见那门楼门关了，不分好"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc11",
+   "location": "原来他的洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc11_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "歹，轮铁棒一下打开，闯将进去。那里边静悄悄，全无人迹，东廊下不见唐僧，亭子上桌椅与各处家火，一件也无。原来他的洞里周围有三百余里，妖精窠穴甚多。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc11_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "前番摄唐僧在此，被行者寻着，今番摄了，又怕行者来寻，当时搬了，不知去向。恼得这行者跌脚捶胸，放声高叫道：“师父啊！你是个晦气转成的唐三藏，灾殃铸就的取经僧！噫！这条路且是走熟了，如"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc12",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "何不在？却教老孙那里寻找也！"
+    },
+    {
+     "shot_id": "sr100_ep83_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "他回了性道：“这香烟是从后面飘出，想是在后头哩。”",
+     "_dialogue": [
+      {
+       "speaker": "他回了性",
+       "speaker_raw": "他回了性",
+       "verb": "道",
+       "line": "这香烟是从后面飘出，想是在后头哩。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc12_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc12_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing",
+      "ch_nezha"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "只见有三间倒坐儿，近后壁却铺一张龙吞口雕漆供桌，桌上有一个大流金香炉，炉内有香烟馥郁。那上面供养着一个大金字牌，牌上写着“尊父李天王之位”，略次些儿写着“尊兄哪吒"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc13",
+   "location": "至洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc13_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "三太子位”。行者见了满心欢喜，也不去搜妖怪找唐僧，把铁棒捻作个绣花针儿，揌在耳朵里，轮开手，把那牌子并香炉拿将起来，返云光，径出门去。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "至洞口，唏唏哈哈，笑声不绝。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc13_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "迎着行者道：“哥哥这等欢喜，想是救出师父也？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "迎着行者",
+       "verb": "道",
+       "line": "哥哥这等欢喜，想是救出师父也？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc13_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc14",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "怎么问他要人？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者放在地下道：“你们看！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者放在地下",
+       "verb": "道",
+       "line": "你们看！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc14_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc14_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "沙僧道：“此意何也？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "此意何也？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc14_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc15",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_liujing"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "帝前告个御状，教天王爷儿们还我师父。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "八戒道：“哥啊，常言道，告人死罪得死罪，须是理顺，方可为之。况御状又岂是可轻易告的？你且与我说，怎的告他？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥啊，常言道，告人死罪得死罪，须是理顺，方可为之。况御状又岂是可轻易告的？你且与我说，怎的告他？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc15_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc16",
+   "location": "在下方陷空山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing",
+      "ch_tangmonk",
+      "ch_nezha"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "僧唐三藏徒弟。告为假妖摄陷人口事。今有托塔天王李靖同男哪吒太子，闺门不谨，走出亲女，在下方陷空山无底洞变化妖邪，迷害人命无数。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc16_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "今将吾师摄陷曲邃之所，渺无寻处。若不状告，切思伊父子不仁，故纵女氏成精害众。伏乞怜准，行拘至案，收邪救师，明正其罪，深为恩便。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc16_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "有此上告。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc17",
+   "location": "大力天王与护国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc17_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "十分欢喜道：“哥啊，告的有理，必得上风。切须早来，稍迟恐妖精伤了师父性命。”",
+     "_dialogue": [
+      {
+       "speaker": "十分欢",
+       "speaker_raw": "十分欢",
+       "verb": "喜道",
+       "line": "哥啊，告的有理，必得上风。切须早来，稍迟恐妖精伤了师父性命。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc17_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "时有把天门的大力天王与护国天王见了行者，一个个都控"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc18",
+   "location": "直至通明殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "背躬身，不敢拦阻，让他进去。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc18_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "许邱四大天师迎面作礼道：“大圣何来？”",
+     "_dialogue": [
+      {
+       "speaker": "许邱四大天师迎面作礼",
+       "speaker_raw": "许邱四大天师迎面作礼",
+       "verb": "道",
+       "line": "大圣何来？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc18_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc18_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi",
+      "ch_taibai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "蒙旨宣进，行者将牌位香炉放下，朝上礼毕，将状子呈上。葛仙翁接了，铺在御案。玉帝从头看了，见这等这等，即将原状批作圣旨，宣西方长庚太白金"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc19",
+   "location": "星领旨到云楼宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "星领旨到云楼宫宣托塔李天王见驾。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者上前奏道：“望天主好生惩治，不然，又别生事端。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者上前",
+       "verb": "奏道",
+       "line": "望天主好生惩治，不然，又别生事端。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc19_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc19_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_taibai",
+      "ch_liujing"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "原来是天王住宅，号云楼宫。金星见宫门首有个童子侍立，那童子"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc20",
+   "location": "年行者大闹天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc20_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "即入里报道：“太白金星老爷来了，”",
+     "_dialogue": [
+      {
+       "speaker": "即入里报",
+       "speaker_raw": "即入里报",
+       "verb": "道",
+       "line": "太白金星老爷来了，",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc20_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc20_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi",
+      "ch_nezha",
+      "ch_liujing"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "及转身，又见行者跟入，天王即又作怒。你道他作怒为何？当年行者大闹天宫时，玉帝曾封天王为降魔大元帅，封哪吒太子为三坛海会之神，帅领天兵，收降行者，屡战不能取胜。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc20_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "还是五百年前败阵的仇气，有些恼他，故此作怒。他且忍不住道：“老长庚，你赍得是什么"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc21",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "旨意？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“是孙大圣告你的状子。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "是孙大圣告你的状子。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc21_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "恨得他手扑着香案道：“这个猴头！他也错告我了！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "恨得他手扑着香案",
+       "verb": "道",
+       "line": "这个猴头！他也错告我了！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc21_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc22",
+   "location": "在南海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_rulai",
+      "ch_nezha",
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "证，说是你亲女哩。”天王道：“我止有三个儿子，一个女儿。大小儿名金吒，侍奉如来，做前部护法。二小儿名木叉，在南海随观世音做徒弟。三小儿得名哪吒，在我身边，早晚随朝护驾。一女年方七岁，名贞英，人事尚未省"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "加三等。”叫手下：“将缚妖索把这猴头捆了！”那庭下摆列着巨灵神、鱼肚将、药叉雄帅，一拥上前，把行者捆了。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“李天王莫闯祸啊！我在御前同他领旨意来宣你的人。你那索儿颇重，一时捆坏他，阁气。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "李天王莫闯祸啊！我在御前同他领旨意来宣你的人。你那索儿颇重，一时捆坏他，阁气。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc23_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc24",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc24_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "者道：“你干事差了，御状可是轻易告的？你也不访的实，似这般乱弄，伤其性命，怎生是好？”",
+     "_dialogue": [
+      {
+       "speaker": "者",
+       "speaker_raw": "者",
+       "verb": "道",
+       "line": "你干事差了，御状可是轻易告的？你也不访的实，似这般乱弄，伤其性命，怎生是好？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc24_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "叫道：“父王息怒。”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "父王息怒。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc24_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc25",
+   "location": "踏倒水晶宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "噫！父见子以剑架刀，就当喝退，怎么返大惊失色？原来天王生此子时，他左手掌上有个“哪”字，右手掌上有个“吒”字，故名哪吒。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc25_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_liujing"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这太子三朝儿就下海净身闯祸，踏倒水晶宫，捉住蛟龙要抽筋为绦子。天王知道，恐生后患，欲杀之。哪吒奋怒，将刀在手，割肉还母，剔骨还父，还了父精母血，一点灵魂，径到西方极乐世界告佛。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc25_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "佛正与众菩萨讲经，只闻得幢幡宝盖"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc26",
+   "location": "法降九十六洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc26_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "有人叫道：“救命！”",
+     "_dialogue": [
+      {
+       "speaker": "有人",
+       "speaker_raw": "有人",
+       "verb": "叫道",
+       "line": "救命！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc26_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc26_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_rulai",
+      "ch_liujing"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "运用神力，法降九十六洞妖魔，神通广大，后来要杀天王，报那剔骨之仇。天王无奈，告求我佛如来。如来以和为尚，赐他一座玲珑剔透舍利子如意黄金宝塔，那塔上层层有佛，艳艳光明。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing",
+      "ch_nezha"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "唤哪吒以佛为父，解释了冤仇。所以称为托塔李天王者，此也。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc27",
+   "location": "在灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_nezha"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "今日因闲在家，未曾托着那塔，恐哪吒有报仇之意，故吓个大惊失色。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc27_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_nezha"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "托在手间问哪吒道：“孩儿，你以剑架住我刀，有何话说？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_nezha",
+       "speaker_raw": "托在手间问哪吒",
+       "verb": "道",
+       "line": "孩儿，你以剑架住我刀，有何话说？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc27_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc28",
+   "location": "深山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc28_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "如来差我父子天兵，将他拿住。拿住时，只该打死，如来吩咐道，积水养鱼终不钓，深山喂鹿望长生，当时饶了他性命。积此恩念，拜父王为父，拜孩儿为兄，在下方供设牌位，侍奉香火。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "不期他又成精，陷害唐僧，却被孙行者搜寻到巢穴之间，将牌位拿来，就做名告了御状。此是结拜之恩女，非我同胞之亲妹也。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "”"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc29",
+   "location": "改名唤做半截观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc29_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "悚然惊讶道：“孩儿，我实忘了，他叫做什么名字？”",
+     "_dialogue": [
+      {
+       "speaker": "悚然惊讶",
+       "speaker_raw": "悚然惊讶",
+       "verb": "道",
+       "line": "孩儿，我实忘了，他叫做什么名字？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc29_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者就放起刁来道：“那个敢解我！要便连绳儿抬去见驾，老孙的官事才赢！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者就放起刁来",
+       "verb": "道",
+       "line": "那个敢解我！要便连绳儿抬去见驾，老孙的官事才赢！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc30_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_taibai",
+      "ch_liujing"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "众家将委委而退。那大圣打滚撒赖，只要天王去见驾。天王无计可施，哀求金星说个方便。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“古人云，万事从宽。你干事忒紧了些儿，就把他捆住，又要杀他。这猴子是个有名的赖皮，你如今教我怎的处！若论你令郎讲起来，虽是恩女，不是亲女，却也晚亲义重，不拘怎生折辨，你也有个罪名。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "古人云，万事从宽。你干事忒紧了些儿，就把他捆住，又要杀他。这猴子是个有名的赖皮，你如今教我怎的处！若论你令郎讲起来，虽是恩女，不是亲女，却也晚亲义重，不拘怎生折辨，你也有个罪名。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc30_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc31",
+   "location": "一路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "和解你们，却只是无情可说。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc31_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "天王笑道：“你把那奏招安授官衔的事说说，他也罢了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_liujing",
+       "speaker_raw": "天王",
+       "verb": "笑道",
+       "line": "你把那奏招安授官衔的事说说，他也罢了。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc31_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc32",
+   "location": "花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "花果山为怪，伏虎降龙，强消死籍，聚群妖大肆猖狂，上天欲要擒你，是老身力奏，降旨招安，把你宣上天堂，封你做弼马温。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc32_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_yudi",
+      "ch_taishang"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "你吃了玉帝仙酒，后又招安，也是老身力奏，封你做齐天大圣。你又不守本分，偷桃盗酒，窃老君之丹，如此如此，才得个无灭无生。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "若不是我，你如何得到今日？”行者道：“古人说得好，死了莫与老头儿同墓，干净会揭挑人！我也只是做"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc33",
+   "location": "闹天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "弼马温，闹天宫罢了，再无甚大事。也罢，也罢，看你老人家面皮，还教他自己来解。”天王才敢向前，解了缚，请行者着衣上坐，一一上前施礼。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者朝了金星道：“老官儿，何如？我说先输后赢，买卖儿原是这等做。快催他去见驾，莫误了我的师父。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者朝了金星",
+       "verb": "道",
+       "line": "老官儿，何如？我说先输后赢，买卖儿原是这等做。快催他去见驾，莫误了我的师父。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc33_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc34",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "茶，受他的私，卖放犯人，轻慢圣旨，你得何罪？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“不吃茶，不吃茶！连我也赖将起来了！李天王，快走，快走！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "不吃茶，不吃茶！连我也赖将起来了！李天王，快走，快走！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc34_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc34_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "金星道：“我有一句话儿，你可依我？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "我有一句话儿，你可依我？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc34_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc35",
+   "location": "把你师父陷在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "不好，莫怪。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“一日官事十日打，你告了御状，说妖精是天王的女儿，天王说不是，你两个只管在御前折辨，反复不已，我说天上一日，下界就是一年。这一年之间，那妖精把你师父陷在洞中，莫说成亲，若有个喜花下儿子，也生了",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "一日官事十日打，你告了御状，说妖精是天王的女儿，天王说不是，你两个只管在御前折辨，反复不已，我说天上一日，下界就是一年。这一年之间，那妖精把你师父陷在洞中，莫说成亲，若有个喜花下儿子，也生了一个小和尚儿，却不误了大事？",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "却不迟了？老官儿，既依你说，这旨意如何回缴？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_taibai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "金星道：“教李天王点兵，同你下去降妖，我去回旨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_taibai",
+       "speaker_raw": "金星",
+       "verb": "道",
+       "line": "教李天王点兵，同你下去降妖，我去回旨。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "么样人？我也是个大丈夫！一言既出，驷马难追，岂又有污言顶你？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_taibai",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”天王即谢了行者，行者与金星回旨。天王点起本部天兵，径出南天门外。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc37_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "金星与行者回见玉帝道：“陷唐僧者，乃金鼻白毛老鼠成精，假设天王父子牌位。天王知之，已点兵收怪去了，望天尊赦罪。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "金星与行者回见玉帝",
+       "verb": "道",
+       "line": "陷唐僧者，乃金鼻白毛老鼠成精，假设天王父子牌位。天王知之，已点兵收怪去了，望天尊赦罪。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc37_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc37_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_liujing"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者即返云光，到南天门外，见天王、太子，布列天兵等候。噫！那"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc38",
+   "location": "早到了陷空山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "些神将，风滚滚，雾腾腾，接住大圣，一齐坠下云头，早到了陷空山上。八戒沙僧眼巴巴正等，只见天兵与行者来了。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "呆子迎着天王施礼道：“累及，累及！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "呆子迎着天王施礼",
+       "verb": "道",
+       "line": "累及，累及！",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc38_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc39",
+   "location": "只是这个洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc39_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_01",
+     "_text": "者道：“我这条路且是走熟了。只是这个洞叫做个无底洞，周围有三百余里，妖精窠穴甚多。前番我师父在那两滴水的门楼里，今番静悄悄，鬼影也没个，不知又搬在何处去也。”",
+     "_dialogue": [
+      {
+       "speaker": "者",
+       "speaker_raw": "者",
+       "verb": "道",
+       "line": "我这条路且是走熟了。只是这个洞叫做个无底洞，周围有三百余里，妖精窠穴甚多。前番我师父在那两滴水的门楼里，今番静悄悄，鬼影也没个，不知又搬在何处去也。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc39_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "咦，约有十余里，就到了那大石边。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_03",
+     "_text": "行者指那缸口大的门儿道：“兀的便是也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者指那缸口大的门儿",
+       "verb": "道",
+       "line": "兀的便是也。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc39_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc40",
+   "location": "教他上天无路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "安得虎子！"
+    },
+    {
+     "shot_id": "sr100_ep83_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "行者道：“我当先。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "我当先。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc40_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc41",
+   "location": "照般一望山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_wukong"
+     ],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "声“是”。你看那行者和三太子，领了兵将，望洞里只是一溜。驾起云光，闪闪烁烁，抬头一望，果然好个洞啊——依旧双轮日月，照般一望山川。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "珠渊玉井暖韬烟，更有许多堪羡。迭迭朱楼画阁，嶷嶷赤壁青田。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc42",
+   "location": "兀的洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三春杨柳九秋莲，兀的洞天罕见。顷刻间，停住了云光，径到那妖精旧宅。挨门儿搜寻，吆吆喝喝，一重又一重，一处又一处，把那三百里地草都踏光了，那见个妖精？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那见个三藏？都只说：“这孽畜一定是早出了这洞，远远去哩。”那晓得在那东南黑角落上，望下去，另有个"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc43",
+   "location": "小洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "小洞。洞里一重小小门，一间矮矮屋，盆栽了几种花，檐傍着数竿竹，黑气氲氲，暗香馥馥，老怪摄了三藏，搬在这里逼住成亲，只说行者再也找不着。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc43_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "谁知他命合该休，那些小怪在里面，一个个哜哜嘈嘈，挨挨簇簇。中间有个大胆些的，伸起颈来，望洞外略看一看，一头撞着个天兵，一声嚷道：“在这里！"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc44",
+   "location": "做出了寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc44_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”那行者恼起性来，捻着金箍棒，一下闯将进去，那里边窄小，窝着一窟妖精。三太子纵起天兵，一齐拥上，一个个那里去躲？"
+    },
+    {
+     "shot_id": "sr100_ep83_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_longma",
+      "ch_nezha"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者寻着唐僧，和那龙马，和那行李。那老怪寻思无路，看着哪吒太子，只是磕头求命。太子道：“这是玉旨来拿你，不当小可。我父子只为受了一炷香。险些儿和尚拖木头，做出了寺！"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc45",
+   "location": "一齐出洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”啈声：“天兵，取下缚妖索，把那些妖精都捆了！”老怪也少不得吃场苦楚。返云光，一齐出洞。行者口里嘻嘻嗄嗄。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep83_02",
+     "_text": "迎着行者道：“今番却见你师父也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "迎着行者",
+       "verb": "道",
+       "line": "今番却见你师父也。",
+       "ep": 83,
+       "shot_id": "sr100_ep83_sc45_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep83_sc45_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_shaseng",
+      "ch_liujing"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "沙僧八戒只是要碎剐那老精，天王道：“他是奉玉旨拿的，轻易不得。我们还要去"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep83_sc46",
+   "location": "割断丝萝干金海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep83_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_nezha",
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "回旨哩。”一边天王同三太子领着天兵神将，押住妖精，去奏天曹，听候发落；一边行者拥着唐僧，沙僧收拾行李，八戒拢马，请唐僧骑马，齐上大路。"
+    },
+    {
+     "shot_id": "sr100_ep83_sc46_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这正是：割断丝萝干金海，打开玉锁出樊笼。毕竟不知前去何如，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 46,
+  "shot_count": 113,
+  "char_count": 12,
+  "dialogue_count": 38
+ }
+}

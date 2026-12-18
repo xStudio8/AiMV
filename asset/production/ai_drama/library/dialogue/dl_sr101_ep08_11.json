@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_11",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "去招呼一下",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc01_sh11"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

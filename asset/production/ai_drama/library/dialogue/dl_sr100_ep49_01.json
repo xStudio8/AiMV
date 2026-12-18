@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep49_01",
+ "line": "哥啊，我两个手段不见怎的，还得你先下水。",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 49,
+ "shot_id": "sr100_ep49_sc01_sh01",
+ "status": "parsed"
+}

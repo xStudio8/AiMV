@@ -1,0 +1,11 @@
+{
+  "character_ref": "Lead",
+  "mesh": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+  "skeleton": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Skeleton",
+  "anim_bp": null,
+  "pre_bound": true,
+  "face_rig": false,
+  "issues": [],
+  "passed": true,
+  "source": "MV_Stage 实测 SourMiku_Dancer 组件"
+}

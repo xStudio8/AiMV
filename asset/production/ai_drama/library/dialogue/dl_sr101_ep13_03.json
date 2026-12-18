@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "弱的声音",
+   "speaker_raw": "弱的声音",
+   "verb": "说",
+   "line": "我是店长滨本。",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc186_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

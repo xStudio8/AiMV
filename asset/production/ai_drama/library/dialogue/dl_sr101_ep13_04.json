@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "叛徒",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc172_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

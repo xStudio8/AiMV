@@ -1,0 +1,41 @@
+{
+  "song_id": "xiaoyao_jianxian",
+  "title": "国潮抒情-逍遥.剑仙-男",
+  "bpm": 137,
+  "duration_sec": 199.95,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\国潮抒情-逍遥.剑仙-男.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      21.99,
+      0.5
+    ],
+    [
+      87.98,
+      0.92
+    ],
+    [
+      153.96,
+      0.85
+    ],
+    [
+      199.95,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.18,
+  "bpm_confidence_low": false
+}

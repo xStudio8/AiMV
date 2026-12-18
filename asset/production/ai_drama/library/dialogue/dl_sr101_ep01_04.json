@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "不在场证明",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc112_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

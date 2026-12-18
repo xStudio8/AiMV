@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep36_01",
+ "line": "哥哥不要扯谎，人间就有这般大门？",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 36,
+ "shot_id": "sr100_ep36_sc03_sh01",
+ "status": "parsed"
+}

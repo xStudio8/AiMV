@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep11_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_naoki",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "你一直在我的监视之下",
+   "ep": 11,
+   "shot_id": "sr101_ep11_sc59_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

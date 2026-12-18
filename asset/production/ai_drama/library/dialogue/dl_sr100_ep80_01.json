@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep80_01",
+ "line": "师父，我佛如来舍不得那三藏经，知我们要取去，想是搬了；不然，如何只管不到？",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 80,
+ "shot_id": "sr100_ep80_sc06_sh01",
+ "status": "parsed"
+}

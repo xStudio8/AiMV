@@ -1,0 +1,25 @@
+{
+  "base_asset": "/Game/CC5/CC3_Base_Plus/CC3_Base_Plus",
+  "body": {
+    "morphs": {
+      "browDownLeft": 0.1,
+      "browDownRight": 0.1,
+      "cheekSquintLeft": 0.1,
+      "cheekSquintRight": 0.1,
+      "jawWidth": 0.15
+    }
+  },
+  "face": {},
+  "groom": [],
+  "materials": [],
+  "outfit": {},
+  "preset_id": "qinwang",
+  "preset_sha256": "",
+  "provenance": {
+    "tool": "migration-from-outfit_map",
+    "version": 1
+  },
+  "slots": [],
+  "source": "cc5",
+  "version": 1
+}

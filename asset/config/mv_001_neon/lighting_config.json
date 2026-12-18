@@ -1,0 +1,30 @@
+{
+  "mood_ref": "mv_001_neon",
+  "preset": "city_night",
+  "directional_light": {
+    "rot": [
+      -35,
+      120,
+      0
+    ],
+    "intensity": 0.6,
+    "color": [
+      0.55,
+      0.6,
+      1.0
+    ]
+  },
+  "sky_light": {
+    "intensity": 1.1,
+    "source": "SLS_CAPTURED_SCENE"
+  },
+  "fog": {
+    "density": 0.035,
+    "color": [
+      0.15,
+      0.2,
+      0.45
+    ]
+  },
+  "ppv_light_granding": false
+}

@@ -5,7 +5,7 @@
 只读工具：唯一写操作是 --report 指定的报告；纯 Python，不 import unreal/bpy（宪章原则 II）。
 
 用法（仓库根运行）：
-    python Scripts/MV/qa/verify_iteration.py [--root <repo>] [--report <path.json>]
+    python Scripts/MV/pipelines/qa/verify_iteration.py [--root <repo>] [--report <path.json>]
 
 exit：0=PASS（无 finding）  1=FAIL（存在 finding）  2=用法/根目录错误
 """
@@ -183,7 +183,7 @@ def audit(root):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Spec-Kit 迭代审计（mv-iteration-audit/v1）")
     default_root = os.path.dirname(os.path.dirname(os.path.dirname(
-        os.path.dirname(os.path.abspath(__file__)))))
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
     ap.add_argument("--root", default=default_root, help="仓库根（默认：工具自身位置推导）")
     ap.add_argument("--report", default=None, help="JSON 报告落盘路径（可选）")
     args = ap.parse_args(argv)

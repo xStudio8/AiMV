@@ -18,20 +18,20 @@
 | `pipelines/orchestration/mv_pipeline_batch.py` | 多歌曲批量校验 S0..S4；检查项由 `contract/song_checks.json` 配置驱动 | `python Scripts/MV/pipelines/orchestration/mv_pipeline_batch.py [--songs 彩虹节拍,青云之恋] [--checks <json>] [--real] [--dry]` |
 | `render_mv.py` | 兼容 shim：`--mode preview` 短片像素验收，`--mode full` 60 帧分批 MRQ | `python Scripts/MV/render_mv.py --song-id <song_id> --mode preview --frames 0-299` |
 | `verify_mv_full.ps1` | 总门禁：handoff、`mv-report/v1`、短预览像素报告；FAIL/UNKNOWN/incomplete 均阻断 | `powershell -File Scripts/MV/verify_mv_full.ps1` |
-| `workflow/s01_preprod/analyze_song_library.py` | 只读歌曲库索引：音频/文档/成片/残留统计、配置关联、失效路径与风险标记 | `python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_library_index.json` |
-| `workflow/s01_preprod/verify_song_bindings.py` | 只读绑定对账：角色/主序列/舞台 MATCH/DRIFT/MISSING；负例自检 | `python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_binding_drift.json` |
-| `contract/SONG_MATCH_POLICY.md` | 歌曲匹配与舞美策略权威说明；机器可读事实源是 `config/match_policy.json` | 文档，不直接执行 |
+| `workflow/s01_preprod/analyze_song_library.py` | 只读歌曲库索引：音频/文档/成片/残留统计、配置关联、失效路径与风险标记 | `python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_library_index.json` |
+| `workflow/s01_preprod/verify_song_bindings.py` | 只读绑定对账：角色/主序列/舞台 MATCH/DRIFT/MISSING；负例自检 | `python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_binding_drift.json` |
+| `contract/SONG_MATCH_POLICY.md` | 歌曲匹配与舞美策略权威说明；机器可读事实源是 `asset/config/match_policy.json` | 文档，不直接执行 |
 
 入口实现分别在 `ue/pipeline.py`、`ue/stages/registry.py`、`ue/stages/assemble.py`、`ue/render_mv.py`、`workflow/s01_preprod/handoff_verify.py`、`workflow/s11_render/verify_render_frames.py`；旧调度器只在 `legacy/ue_pre_separation/` 归档。
 
 ## 歌曲匹配与舞美策略（只读分析）
 
-策略权威说明见 `contract/SONG_MATCH_POLICY.md`；机器可读唯一事实源是 `config/match_policy.json`。修改权重/硬过滤/默认回退只改这一个 JSON，不改 Python 常量。逐歌参数仍只在 `config/<song_id>/`。
+策略权威说明见 `contract/SONG_MATCH_POLICY.md`；机器可读唯一事实源是 `asset/config/match_policy.json`。修改权重/硬过滤/默认回退只改这一个 JSON，不改 Python 常量。逐歌参数仍只在 `asset/config/<song_id>/`。
 
 ```bash
-python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_library_index.json
+python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_library_index.json
 python Scripts/MV/pipelines/song/mv_song_match.py --song <song_analysis.json> --out <selection.json>
-python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_binding_drift.json
+python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_binding_drift.json
 python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --selftest-negative
 ```
 
@@ -43,7 +43,7 @@ python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --selftest-negati
 |---|---|---|
 | `acom/` | 官方 AnimationSample 换角/重定向/材质模板 + MRQ 渲染实验与生产脚本（86 文件 + 75 启动器 bat） | 报告统一走 `acom_common.write_report` |
 | `contract/` | 纯数据契约：paths/sections/beats/light_presets/handoff/character_preset/standards/mv_library/song_checks/match_policy（不 import unreal/bpy） | 策略权威说明见 `SONG_MATCH_POLICY.md` |
-| `dcc_blender/` | Blender DCC 根内核：分段子进程防 OOM、求值帧映射、灯光色板、.bak 备份 + write_handoff；`send2unreal/` 为 send2ue 无头自动推送角色到 UE | |
+| `tools/dcc_blender/` | Blender DCC 根内核：分段子进程防 OOM、求值帧映射、灯光色板、.bak 备份 + write_handoff；`send2unreal/` 为 send2ue 无头自动推送角色到 UE | |
 | `asset/` | 中间层资产库：风格匹配 `library_manifest.json`（fx/lighting/scenes/cameras）+ 可选 `drama_assets.duckdb` | 打分规则见 `mv_match.py`；README 有已核验说明 |
 | `pipelines/` | 编排实现：setup_mv_project、sections(+fill)(+batch)、mmd/ue 双管线、mv_song_workflow、ude/、wuwa/ | |
 | `qa/` | 只读验收：资产审计、交付标准、GASP 重定向检查、歌曲库索引、歌曲绑定对账、asset_audit/ 等 | 索引/对账报告落 `Saved/MV/Log/<日期>/`；不写来源文件 |
@@ -133,7 +133,7 @@ s11_render 下的 `PostProcess.py` 已删除（2026-11-27，空文件与 pp_conf
 
 ## 唯一入口：handoff 清单（Blender → UE 单向）
 
-Blender 侧导出器必须调用 `dcc_blender/write_handoff.py`，产出：
+Blender 侧导出器必须调用 `tools/dcc_blender/write_handoff.py`，产出：
 
 - `<导出目录>/handoff_manifest.json`（权威 v1 清单）
 - `<导出目录>/handoff.meta.json`（exporter / exported_at / fingerprint）
@@ -152,7 +152,7 @@ python Scripts/MV/ue/pipeline.py --manifest <导出目录>/handoff_manifest.json
 
 ## 标准用法
 1. **首次**搭建舞台 / 主序列：`pipelines/orchestration/setup_mv_project.py`
-2. 编辑唯一配置源 `Scripts/MV/config/<song_id>/`（`song.json` + `sections.json`），不再改 `mv_pipeline.py` 的 CONFIG 区
+2. 编辑唯一配置源 `Scripts/MV/asset/config/<song_id>/`（`song.json` + `sections.json`），不再改 `mv_pipeline.py` 的 CONFIG 区
 3. **无头装配**（先关闭 GUI 编辑器，避免 OOM；低内存启动器 `launch_editor.bat`（仓库根））：
    ```powershell
    python Scripts/MV/workflow/s01_preprod/handoff_verify.py <导出目录>/handoff_manifest.json
@@ -174,7 +174,7 @@ MMD 素材（PMX / VMD）先在 Blender 里矫正修复再导 FBX（UE 端无需
 
 **MCP 已配置**：`C:\Users\Admin\.codebuddy\mcp.json` 中 `BlenderMCP`（`uvx blender-mcp`，`disabled: false`）已启用。新加入的 MCP server 需**重开会话 / 重载 MCP** 才会出现在 AI 工具列表；在此之前按下面的手动步骤操作。
 
-Blender 侧功能（脚本 / 说明）统一放在 `workflow/s02_model/adapters/mmd/` 与 `dcc_blender/`，详见 `workflow/s02_model/adapters/mmd/README.md` 与 `dcc_blender/README.md`。
+Blender 侧功能（脚本 / 说明）统一放在 `workflow/s02_model/adapters/mmd/` 与 `tools/dcc_blender/`，详见 `workflow/s02_model/adapters/mmd/README.md` 与 `tools/dcc_blender/README.md`。
 
 **工程源**：MMD 源素材现按模型分目录存放于 `MV/pro/lib/char/mmd/pmx/<模型>/`（PMX + 贴图；VMD 动作/相机在同级 `vmd/` 目录）。旧单体工程 `mmd.blend`（旧位置 `Assets\mmd\` 目录，骨架 `lanruo_Apose_arm` + 网格 `lanruo_Apose_mesh`、动作 `侠客行-all_bone / _display / _facial`，30 fps / 1–7627 帧）已作废。
 

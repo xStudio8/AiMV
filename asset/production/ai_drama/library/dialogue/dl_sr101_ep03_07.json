@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "高中生在警察面前一副坦然无事的模样反而奇怪。",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc83_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

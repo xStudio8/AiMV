@@ -1,0 +1,61 @@
+{
+ "ep": 3,
+ "global_ep": 11,
+ "season_no": 2,
+ "episode_id": "sr001_ep11",
+ "title": "风雪同归（季终）",
+ "duration_sec": 125,
+ "status": "parsing",
+ "hash": "s2e3",
+ "continuity_from": "sr001_ep10",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "bonded"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "forever"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep11_sc01",
+   "location": "loc_snowmountain",
+   "time": "blizzard",
+   "shots": [
+    {
+     "shot_id": "sr001_ep11_sc01_sh01",
+     "duration_sec": 7.0,
+     "camera": {
+      "type": "extreme_wide",
+      "move": "crane_up",
+      "focal_mm": 24
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_together",
+     "hash": "s2e3s01"
+    }
+   ]
+  }
+ ]
+}

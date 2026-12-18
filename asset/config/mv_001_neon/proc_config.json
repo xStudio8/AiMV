@@ -1,0 +1,30 @@
+{
+  "schema": "mv-pcg/v1",
+  "song_id": "mv_001_neon",
+  "budget": 20000,
+  "total_instances": 25,
+  "scatters": [
+    {
+      "count": 1,
+      "seed": 69174,
+      "bounds": [
+        -800,
+        800
+      ],
+      "id": "NS_Rain",
+      "bounds_ref": "stage_bounds"
+    },
+    {
+      "count": 24,
+      "seed": 19911,
+      "bounds": [
+        -800,
+        800
+      ],
+      "id": "Crowd_Outer",
+      "bounds_ref": "stage_bounds"
+    }
+  ],
+  "valid": true,
+  "errors": []
+}

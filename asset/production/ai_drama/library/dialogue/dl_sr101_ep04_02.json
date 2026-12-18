@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "正晴",
+   "speaker_raw": "正晴",
+   "verb": "说",
+   "line": "好旧的钥匙圈啊。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc69_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

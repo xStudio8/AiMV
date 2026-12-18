@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep60_01",
+ "line": "这山本是牛魔王放的火，假名火焰山？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 60,
+ "shot_id": "sr100_ep60_sc01_sh01",
+ "status": "parsed"
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "xcc-poc/v2",
+  "engine": "5.8.4",
+  "layout": "unified",
+  "active_project": "main",
+  "_note": "XCC 已并入 VirtualStudio。xcc_project_root 指向保留的原工程，仅作授权源与回退对照，不参与运行。",
+  "layout_variants": {
+    "side-by-side": "旧布局：两个 uproject 平级共存，工具链留在 XCC 工程",
+    "unified": "当前布局：单一 uproject，插件 / 内容 / 工具链都在 VirtualStudio 内"
+  },
+  "roots": {
+    "workspace_root": "D:/Unreal",
+    "engine_root": "${workspace_root}/UE_5.8",
+    "main_project_root": "D:/Project/VirtualStudio",
+    "xcc_project_root": "${main_project_root}/XandraCharacterCreator",
+    "source_assets_root": "${main_project_root}/MV/pro/lib/char/mmd/pmx",
+    "main_tools_root": "${main_project_root}/Tools",
+    "tools_root": "${main_project_root}/Scripts/MV/ue/XCC_Standard",
+    "reference_root": "${tools_root}/Reference",
+    "exchange_root": "${tools_root}/PoC_Out",
+    "real_out_root": "${tools_root}/Real_Out",
+    "report_root": "${main_project_root}/Saved/XCC_Tools",
+    "blender_root": "F:/tool/art/BlenderNPR"
+  },
+  "active_uproject": "${main_uproject}",
+  "main_uproject": "${main_project_root}/VirtualStudio.uproject",
+  "uproject": "${active_uproject}",
+  "ue_cmd": "${engine_root}/Engine/Binaries/Win64/UnrealEditor-Cmd.exe",
+  "ue_editor": "${engine_root}/Engine/Binaries/Win64/UnrealEditor.exe",
+  "blender": "${blender_root}/blender.exe",
+  "project_root": "${main_project_root}",
+  "tools_dir": "${tools_root}",
+  "reference_dir": "${reference_root}",
+  "exchange_dir": "${exchange_root}",
+  "real_out_dir": "${real_out_root}",
+  "report_path": "${report_root}/poc_report.json",
+  "editor_log": "${main_project_root}/Saved/Logs/VirtualStudio.log",
+  "source_fbx": "${source_assets_root}/Fritia/Fritia-fbx/Fritia.fbx",
+  "ue_skeleton": "/Game/XANDRA/_Demo_ThirdPerson/Skeleton/SK_F4M4",
+  "reference_assets": [
+    {
+      "asset": "/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_FullBody",
+      "fbx": "XCC_F4_Reference.fbx"
+    },
+    {
+      "asset": "/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Head",
+      "fbx": "XCC_F4_Head_Reference.fbx"
+    }
+  ],
+  "wardrobe_dir": "/Game/XANDRA/Characters/_Master/WardrobeItems",
+  "template_table": "DT_Standard",
+  "poc_table": "DT_PoC_Modern",
+  "import_dest": "/Game/XANDRA/Imported/PoC",
+  "rows": [
+    {
+      "row_name": "PoC_Hair_A",
+      "slot": "Hair",
+      "template_row": "F4_Hair",
+      "asset_name": "SK_PoC_Hair_A",
+      "fbx": "SK_PoC_Hair_A.fbx",
+      "display_name": "PoC Hair A"
+    },
+    {
+      "row_name": "PoC_Torso_A",
+      "slot": "Torso",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_PoC_Torso_A",
+      "fbx": "SK_PoC_Torso_A.fbx",
+      "display_name": "PoC Torso A"
+    }
+  ],
+  "slot_map": {
+    "Hair": ["hair", "头发", "髪", "kami"],
+    "Hat": ["hat", "帽子", "帽", "headwear"],
+    "FaceMesh": ["face", "脸", "顔", "head", "頭"],
+    "Torso": ["torso", "shirt", "dress", "衣服", "上衣", "body"],
+    "Legs": ["legs", "pants", "skirt", "裤子", "裙", "腿"],
+    "Feet": ["shoes", "boots", "鞋子", "靴", "feet"],
+    "Hands": ["hands", "gloves", "手", "护腕"],
+    "Shoulders": ["shoulder", "肩", "袖"],
+    "Accessory": ["accessory", "饰", "アクセ"],
+    "Belt": ["belt", "腰带", "腰饰"],
+    "Fringe": ["fringe", "bangs", "刘海", "前髪"],
+    "Piercings": ["piercing", "耳饰", "ピアス"]
+  },
+  "bone_map_template": {
+    "note": "MMD -> XCC target bone names. Values are filled after exporting reference_bones.json from the XCC skeleton FBX; empty values are intentionally left for manual mapping.",
+    "センター": "",
+    "グルーブ": "",
+    "下半身": "",
+    "上半身": "",
+    "上半身2": "",
+    "首": "",
+    "頭": "",
+    "左腕": "",
+    "右腕": "",
+    "左ひじ": "",
+    "右ひじ": "",
+    "左足": "",
+    "右足": "",
+    "左ひざ": "",
+    "右ひざ": "",
+    "左足首": "",
+    "右足首": ""
+  }
+}

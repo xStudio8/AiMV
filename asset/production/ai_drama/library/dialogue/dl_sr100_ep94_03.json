@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep94_03",
+ "line": "徒弟啊，陛下问你来因，你即奏上。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "便起身",
+ "verb": "叫道",
+ "ep": 94,
+ "shot_id": "sr100_ep94_sc02_sh03",
+ "status": "parsed"
+}

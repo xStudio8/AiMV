@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep94_01",
+ "line": "师父，夜深了，有事明早再议，且睡，且睡！",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 94,
+ "shot_id": "sr100_ep94_sc15_sh01",
+ "status": "parsed"
+}

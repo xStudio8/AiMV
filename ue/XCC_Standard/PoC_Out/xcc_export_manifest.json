@@ -1,0 +1,27 @@
+{
+  "schema": "xcc-poc/v1",
+  "engine": "5.8.4",
+  "skeleton": "/Game/XANDRA/_Demo_ThirdPerson/Skeleton/SK_F4M4",
+  "import_dest": "/Game/XANDRA/Imported/PoC",
+  "wardrobe_dir": "/Game/XANDRA/Characters/_Master/WardrobeItems",
+  "template_table": "DT_Standard",
+  "poc_table": "DT_PoC_Modern",
+  "rows": [
+    {
+      "row_name": "PoC_Hair_A",
+      "slot": "Hair",
+      "template_row": "F4_Hair",
+      "asset_name": "SK_PoC_Hair_A",
+      "display_name": "PoC Hair A",
+      "fbx": "SK_PoC_Hair_A.fbx"
+    },
+    {
+      "row_name": "PoC_Torso_A",
+      "slot": "Torso",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_PoC_Torso_A",
+      "display_name": "PoC Torso A",
+      "fbx": "SK_PoC_Torso_A.fbx"
+    }
+  ]
+}

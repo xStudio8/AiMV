@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep93_02",
+ "line": "徒弟，虽然佛地不远。但前日那寺僧说，到天竺国都下有二千里，还不知是有多少路哩。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧",
+ "verb": "道",
+ "ep": 93,
+ "shot_id": "sr100_ep93_sc03_sh02",
+ "status": "parsed"
+}

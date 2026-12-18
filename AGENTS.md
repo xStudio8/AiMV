@@ -13,10 +13,10 @@ MV/
 ├─ verify_mv_pipeline.py          # 公开入口 3：总门禁（同上）
 ├─ pipelines/orchestration/mv_pipeline_song.py / mv_pipeline_batch.py  # 单歌 / 多歌编排（配置驱动）
 │
-├─ mv_*.py                        # 8 个兼容 shim（内核实现已迁到 contract/ ue/ dcc_blender/）
+├─ mv_*.py                        # 8 个兼容 shim（内核实现已迁到 contract/ ue/ tools/dcc_blender/）
 │
 ├─ contract/                      # 纯数据契约：handoff / paths / sections / outfit_map（不 import unreal / bpy）
-├─ dcc_blender/                   # core + write_handoff + send2unreal（send2ue 无头自动推送角色到 UE）
+├─ tools/dcc_blender/                   # core + write_handoff + send2unreal（send2ue 无头自动推送角色到 UE）
 ├─ ue/                            # report log common timeline spawnable preflight import_handoff pipeline render_mv；XCC_Standard（XCC 参考骨架标准化 PoC：骨骼映射 / 服装槽拆分 / FBX 导出，UE 专有）
 │   └─ stages/                    # STAGE 注册表 + 调度内核（registry.py / core.py）
 ├─ workflow/
@@ -48,7 +48,7 @@ MV/
 
 七个桶的准入规则，一句话各自：
 桶	能进什么	不能进什么
-根（3 入口 + 8 shim）	只有公开命令与一个发布周期的兼容 shim；实现分别在 contract/ ue/ dcc_blender/ workflow/	新业务代码
+根（3 入口 + 8 shim）	只有公开命令与一个发布周期的兼容 shim；实现分别在 contract/ ue/ tools/dcc_blender/ workflow/	新业务代码
 workflow/sNN/	只服务该阶段的实现与 step	跨阶段的装配逻辑
 pipelines/	按顺序调多个阶段的编排器	具体的建模/渲染实现
 vendor/	别人的代码原样放入（MCP server、MIT 材质库、DAW 工具）	我们改过的适配器（那属于 adapters/）
@@ -88,12 +88,12 @@ _debug/	tools/（在用 40 个）+ 其余已删除
 根目录 8 个 md	并入 Scripts/MV/README.md；重复的已删除
 blender/pipeline/（layout/breakdown/build/bindings/anim/cams/master/render/check）不用保留：它的十个模块正好是 s01/s02/s03/s04/s09/pipelines/s11/qa 的种子，按阶段拆掉。
 依赖方向
-contract/  ←  dcc_blender/  ue/  ←  workflow/  ←  pipelines/
+contract/  ←  tools/dcc_blender/  ue/  ←  workflow/  ←  pipelines/
    ↑              ↑                  ↑              ↑
    └────────────  qa  ───────────────┴──────────────┘        （qa 只读，谁都可以调）
 三条 import 规则：
 1. workflow/* 只 import contract/ 和本包内文件；阶段之间不互相 import。
-2. ue/ 不许 import bpy / 启动 blender.exe；dcc_blender/ 不许 import unreal；两边都要用的东西 → 提到 contract/。
+2. ue/ 不许 import bpy / 启动 blender.exe；tools/dcc_blender/ 不许 import unreal；两边都要用的东西 → 提到 contract/。
 3. pipelines/* 可以 import 任意层；阶段永远不知道编排者的存在。
 这条规则会立刻暴露几个越界点：three_point_light 被相机/渲染/预览脚本引用（说明那些脚本其实是 pipeline 或 preview），make_mv 被渲染脚本共用（渲染底座，归 s11 内部），fbx_contract 被 Blender 导出和 doctor 共用（所以上提到根）。
 对外命令面

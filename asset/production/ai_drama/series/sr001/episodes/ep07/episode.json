@@ -1,0 +1,61 @@
+{
+ "series_id": "sr001",
+ "ep": 7,
+ "episode_id": "sr001_ep07",
+ "title": "仇家现身",
+ "duration_sec": 110,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep06",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_city_street",
+    "relation_to_langshen": "trusted"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_city_street",
+    "relation_to_langshen": "protective"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep07_sc01",
+   "location": "loc_city_street",
+   "time": "day",
+   "shots": [
+    {
+     "shot_id": "sr001_ep07_sc01_sh01",
+     "duration_sec": 4.0,
+     "camera": {
+      "type": "close_up",
+      "move": "static",
+      "focal_mm": 85
+     },
+     "characters": [
+      "ch_xuehu"
+     ],
+     "action_id": "act_shock",
+     "hash": "e7s01"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "ep_sr001_ep07",
+ "status": "parsing"
+}

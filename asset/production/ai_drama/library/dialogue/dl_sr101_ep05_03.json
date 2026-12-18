@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "再见，我很快乐，谢谢你——这就是她要说的话。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc76_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

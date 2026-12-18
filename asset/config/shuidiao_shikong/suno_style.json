@@ -1,0 +1,41 @@
+{
+  "song_id": "shuidiao_shikong",
+  "title": "水调歌头·时空相随",
+  "bpm": 120,
+  "duration_sec": 237.12,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\星河长歌\\水调歌头·时空相随.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      26.08,
+      0.5
+    ],
+    [
+      104.33,
+      0.92
+    ],
+    [
+      182.58,
+      0.85
+    ],
+    [
+      237.12,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.095,
+  "bpm_confidence_low": true
+}

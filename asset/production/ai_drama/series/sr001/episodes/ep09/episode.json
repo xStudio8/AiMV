@@ -1,0 +1,74 @@
+{
+ "ep": 1,
+ "global_ep": 9,
+ "season_no": 2,
+ "episode_id": "sr001_ep09",
+ "title": "狐影重现",
+ "duration_sec": 108,
+ "status": "parsing",
+ "hash": "s2e1",
+ "continuity_from": "sr001_ep08",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_fox",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "parted"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "reunited"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep09_sc01",
+   "location": "loc_snowmountain",
+   "time": "dusk",
+   "shots": [
+    {
+     "shot_id": "sr001_ep09_sc01_sh01",
+     "duration_sec": 6.0,
+     "camera": {
+      "type": "extreme_wide",
+      "move": "crane_up",
+      "focal_mm": 24
+     },
+     "characters": [
+      "ch_langshen"
+     ],
+     "action_id": "act_search",
+     "hash": "s2e1s01"
+    },
+    {
+     "shot_id": "sr001_ep09_sc01_sh02",
+     "duration_sec": 4.0,
+     "camera": {
+      "type": "close_up",
+      "move": "push_in",
+      "focal_mm": 85
+     },
+     "characters": [
+      "ch_xuehu"
+     ],
+     "action_id": "act_reappear",
+     "hash": "s2e1s02"
+    }
+   ]
+  }
+ ]
+}

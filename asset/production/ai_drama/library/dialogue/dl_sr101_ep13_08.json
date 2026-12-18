@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "桐原现在还用秋吉雄一这个名字吗？",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc171_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

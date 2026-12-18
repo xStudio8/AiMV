@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep55_03",
+ "line": "沙僧，你只管看守行李马匹，等老猪去帮打帮打。",
+ "speaker": "ch_bajie",
+ "speaker_raw": "慌得八戒将白马牵过",
+ "verb": "道",
+ "ep": 55,
+ "shot_id": "sr100_ep55_sc11_sh03",
+ "status": "parsed"
+}

@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep20_01",
+ "line": "哥啊，似不得你这喝风呵烟的人。我从跟了师父这几日，长忍半肚饥，你可晓得？",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 20,
+ "shot_id": "sr100_ep20_sc05_sh01",
+ "status": "parsed"
+}

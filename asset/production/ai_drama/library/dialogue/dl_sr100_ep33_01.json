@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep33_01",
+ "line": "哥哥啊，拿将一个来了。",
+ "speaker": "ch_bajie",
+ "speaker_raw": "说那怪将八戒拿进洞去",
+ "verb": "道",
+ "ep": 33,
+ "shot_id": "sr100_ep33_sc01_sh01",
+ "status": "parsed"
+}

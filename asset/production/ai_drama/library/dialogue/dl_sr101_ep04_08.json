@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "雪穗真厉害，要参加英语辩论赛。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc13_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

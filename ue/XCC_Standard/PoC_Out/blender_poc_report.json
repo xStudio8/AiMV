@@ -1,0 +1,22 @@
+{
+  "errors": [],
+  "parts": [
+    {
+      "asset_name": "SK_PoC_Hair_A",
+      "slot": "Hair",
+      "fbx": "SK_PoC_Hair_A.fbx",
+      "exported": true,
+      "bytes": 9263532,
+      "polygons": 11353
+    },
+    {
+      "asset_name": "SK_PoC_Torso_A",
+      "slot": "Torso",
+      "fbx": "SK_PoC_Torso_A.fbx",
+      "exported": true,
+      "bytes": 1026124,
+      "polygons": 880
+    }
+  ],
+  "reference_bones": 341
+}

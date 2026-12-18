@@ -1,0 +1,36 @@
+{
+  "source": "西游记",
+  "episodes": [
+    {
+      "ep": 1,
+      "targetSeconds": 120,
+      "hook": "石猴纵身跃入瀑布飞泉",
+      "cliff": "洞天福地之后，寿命却有尽时",
+      "beatsClaimed": [
+        "爽点"
+      ],
+      "scenes": [],
+      "seedNote": "大纲梗概：仙石吸天地精华迸裂为石猴，勇闯水帘洞被群猴拥立为王。　候选场景：S01、S02　人物：C01、C10、C09"
+    },
+    {
+      "ep": 2,
+      "targetSeconds": 120,
+      "hook": "樵夫指路灵台方寸山",
+      "cliff": "祖师打他三下，是赶是传",
+      "beatsClaimed": [],
+      "scenes": [],
+      "seedNote": "大纲梗概：猴王为求长生，漂洋过海访道，拜菩提祖师门下。　候选场景：S01、S02　人物：C01、C10、C09"
+    },
+    {
+      "ep": 3,
+      "targetSeconds": 120,
+      "hook": "祖师三更开后门传道",
+      "cliff": "卖弄神通惹祸,被逐出师门",
+      "beatsClaimed": [
+        "爽点"
+      ],
+      "scenes": [],
+      "seedNote": "大纲梗概：三更秘传妙法，悟空习得七十二变与筋斗云。　候选场景：S01、S02　人物：C01、C10、C09"
+    }
+  ]
+}

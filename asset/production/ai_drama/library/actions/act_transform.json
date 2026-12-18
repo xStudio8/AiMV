@@ -1,0 +1,13 @@
+{
+ "action_id": "act_transform",
+ "name": "变化法术",
+ "ref_count": 48,
+ "sample_shots": [
+  "sr100_ep01_sc37_sh01",
+  "sr100_ep02_sc06_sh12",
+  "sr100_ep03_sc05_sh28",
+  "sr100_ep04_sc07_sh02",
+  "sr100_ep06_sc09_sh11"
+ ],
+ "status": "parsed"
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "除了你还有谁？",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc84_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

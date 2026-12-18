@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "老实说，说！",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc82_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

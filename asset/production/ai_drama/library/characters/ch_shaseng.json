@@ -1,0 +1,14 @@
+{
+ "char_id": "ch_shaseng",
+ "name": "沙僧",
+ "role": "main",
+ "appearance_seed": 104,
+ "aliases": [
+  "沙悟净",
+  "悟净",
+  "沙僧",
+  "沙和尚",
+  "刀圭"
+ ],
+ "note": "阶段一基线：外观描述待人工/多模态补全，seed锁定一致性"
+}

@@ -1,0 +1,35 @@
+{
+  "song_id": "rock_fushi",
+  "title": "摇滚-金属-浮世万象",
+  "bpm": 160,
+  "duration_sec": 288.02,
+  "style_tags": [
+    "rock",
+    "metal",
+    "dramatic",
+    "energetic"
+  ],
+  "audio_file": "MV/Music\\Rock\\摇滚少年\\摇滚-金属-浮世万象.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.4
+    ],
+    [
+      32,
+      0.6
+    ],
+    [
+      128,
+      0.95
+    ],
+    [
+      224,
+      0.5
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "由用户指令授权：以本歌曲做全管线端到端验证",
+  "fps": 30
+}

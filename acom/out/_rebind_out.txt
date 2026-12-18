@@ -1,0 +1,162 @@
+ACOM rebind | shots=['02_010_0055'] face_mode=keep
+============================================================
+[02_010_0055] /Game/AnimationSample/Episodes/02_intro_beta/02_010_0055 -> /Game/MV/Sequences/AnimationSample_Remake/02_010_0055
+  sequences=5
+  duplicated=5
+  02_010_0055_Seq                                relinked=4 mesh=0 anim=0 cr_kept=0 cr_removed=0 keep=[]
+  AnimWorkspace/02_010_0055_Seq_AnimWork         relinked=0 mesh=0 anim=0 cr_kept=0 cr_removed=0 keep=[]
+  SubLevels/02_010_0055_Seq_Animation            relinked=0 mesh=4 anim=4 cr_kept=0 cr_removed=0 keep=[]
+  SubLevels/02_010_0055_Seq_FX                   relinked=0 mesh=0 anim=0 cr_kept=0 cr_removed=0 keep=[]
+  SubLevels/02_010_0055_Seq_Lighting             relinked=0 mesh=0 anim=0 cr_kept=0 cr_removed=0 keep=[]
+  [verify] /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/SubLevels/02_010_0055_Seq_Animation control_rig_tracks=1
+    MI_Impact_27                               ch=-      mesh=-            anims=[]
+    MI_Impact_15                               ch=-      mesh=-            anims=[]
+    Anim_PrToothBrushSK_02_010_0055            ch=-      mesh=pr_tooth_brush_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_PrToothBrushSK_02_010_0055.Anim_PrToothBrushSK_02_010_0055']
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    Anim_Robot_01_02_010_0055                  ch=Robot  mesh=SKM_Manny    anims=['/Game/Characters/Motions/Retargeted_AnimationSample/Robot/Anim_Robot_01_02_010_0055.Anim_Robot_01_02_010_0055']
+    Anim_broken_pieces_E_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_E_SK_02_010_0055.Anim_broken_pieces_E_SK_02_010_0055']
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    MI_Impact_003                              ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    Crate_Big10                                ch=-      mesh=-            anims=[]
+    MI_Impact_29                               ch=-      mesh=-            anims=[]
+    MI_Impact_13                               ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_18                               ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_25                               ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_22                               ch=-      mesh=-            anims=[]
+    MI_Impact_23                               ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_K_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_K_SK_02_010_0055.Anim_broken_pieces_K_SK_02_010_0055']
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_14                               ch=-      mesh=-            anims=[]
+    MI_Impact_28                               ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_26                               ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_D_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_D_SK_02_010_0055.Anim_broken_pieces_D_SK_02_010_0055']
+    MI_Impact_001                              ch=-      mesh=-            anims=[]
+    MI_Impact_19                               ch=-      mesh=-            anims=[]
+    MI_Impact_17                               ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_A_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_A_SK_02_010_0055.Anim_broken_pieces_A_SK_02_010_0055']
+    Crate_Big9                                 ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_C_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_C_SK_02_010_0055.Anim_broken_pieces_C_SK_02_010_0055']
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_F_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_F_SK_02_010_0055.Anim_broken_pieces_F_SK_02_010_0055']
+    Anim_Beta_02_010_0055                      ch=Beta   mesh=SK_SchoolGirl_CasualOutfit anims=['/Game/Characters/Motions/Retargeted_AnimationSample/Beta_SG/Anim_Beta_02_010_0055.Anim_Beta_02_010_0055']
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    MI_Impact_33                               ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    MI_Impact_2                                ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_B_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_B_SK_02_010_0055.Anim_broken_pieces_B_SK_02_010_0055']
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    Anim_pr_door_piece_damaged_SK_02_010_0055  ch=-      mesh=pr_door_piece_damaged_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_pr_door_piece_damaged_SK_02_010_0055.Anim_pr_door_piece_damaged_SK_02_010_0055']
+    MI_Impact_16                               ch=-      mesh=-            anims=[]
+    Anim_pr_door_corridor_SK_02_010_0055       ch=-      mesh=pr_door_corridor_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_pr_door_corridor_SK_02_010_0055.Anim_pr_door_corridor_SK_02_010_0055']
+    MI_Impact_21                               ch=-      mesh=-            anims=[]
+    MI_Impact_32                               ch=-      mesh=-            anims=[]
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    Anim_Robot_03_02_010_0055                  ch=Robot  mesh=SKM_Manny    anims=['/Game/Characters/Motions/Retargeted_AnimationSample/Robot/Anim_Robot_03_02_010_0055.Anim_Robot_03_02_010_0055']
+    MI_Impact_24                               ch=-      mesh=-            anims=[]
+    MI_Impact_9                                ch=-      mesh=-            anims=[]
+    MI_Impact_34                               ch=-      mesh=-            anims=[]
+    MI_Impact_31                               ch=-      mesh=-            anims=[]
+    MI_Impact_30                               ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+    MI_Impact_11                               ch=-      mesh=-            anims=[]
+    Anim_broken_pieces_J_SK_02_010_0055        ch=-      mesh=broken_pieces_A_SK anims=['/Game/AnimationSample/Episodes/02_intro_beta/02_010_0055/AnimWorkspace/Anim_broken_pieces_J_SK_02_010_0055.Anim_broken_pieces_J_SK_02_010_0055']
+    Anim_Robot_02_02_010_0055                  ch=Robot  mesh=SKM_Manny    anims=['/Game/Characters/Motions/Retargeted_AnimationSample/Robot/Anim_Robot_02_02_010_0055.Anim_Robot_02_02_010_0055']
+    NewDecalComponent                          ch=-      mesh=-            anims=[]
+    MI_Impact_10                               ch=-      mesh=-            anims=[]
+    MI_Impact_20                               ch=-      mesh=-            anims=[]
+    MI_Impact_12                               ch=-      mesh=-            anims=[]
+    MI_Impact_6                                ch=-      mesh=-            anims=[]
+    SkeletalMeshComponent0                     ch=-      mesh=-            anims=[]
+  [verify] root sub-sections (5):
+    REMAKE active=True  /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/SubLevels/02_010_0055_Seq_FX
+    REMAKE active=True  /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/SubLevels/02_010_0055_Seq_Lighting
+    ORIG   active=True  /Game/AnimationSample/Episodes/02_intro_beta/Enviro/02_010_Seq_SetAnim
+    REMAKE active=True  /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/AnimWorkspace/02_010_0055_Seq_AnimWork
+    REMAKE active=True  /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/SubLevels/02_010_0055_Seq_Animation
+  [verify] root control_rig_tracks=0
+  [verify] /Game/MV/Sequences/AnimationSample_Remake/02_010_0055/AnimWorkspace/02_010_0055_Seq_AnimWork
+    MI_Impact_63                       mesh=-            cr=0
+    Robot_01                           mesh=Robot_SK     cr=1
+    MI_Impact_68                       mesh=-            cr=0
+    broken_pieces_K_SK                 mesh=broken_pieces_K_SK cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_72                       mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_60                       mesh=-            cr=0
+    MI_Impact_58                       mesh=-            cr=0
+    MI_Impact_55                       mesh=-            cr=0
+    MI_Impact_69                       mesh=-            cr=0
+    broken_pieces_E_SK                 mesh=broken_pieces_E_SK cr=0
+    Crate_Big10                        mesh=-            cr=0
+    MI_Impact_49                       mesh=-            cr=0
+    Robot_02                           mesh=Robot_SK     cr=1
+    NewDecalComponent                  mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    SKM Locator                        mesh=Locator_SK   cr=1
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_61                       mesh=-            cr=0
+    MI_Impact_66                       mesh=-            cr=0
+    pr_door_piece_damaged_SK           mesh=pr_door_piece_damaged_SK cr=2
+    MI_Impact_52                       mesh=-            cr=0
+    broken_pieces_D_SK                 mesh=broken_pieces_D_SK cr=0
+    MI_Impact_65                       mesh=-            cr=0
+    broken_pieces_J_SK                 mesh=broken_pieces_J_SK cr=0
+    MI_Impact_46                       mesh=-            cr=0
+    MI_Impact_47                       mesh=-            cr=0
+    MI_Impact_73                       mesh=-            cr=0
+    broken_pieces_F_SK                 mesh=broken_pieces_F_SK cr=0
+    MI_Impact_71                       mesh=-            cr=0
+    MI_Impact_50                       mesh=-            cr=0
+    FaceCAM                            mesh=-            cr=0
+    Pr Tooth Brush SK                  mesh=pr_tooth_brush_SK cr=1
+    MI_Impact_53                       mesh=-            cr=0
+    MI_Impact_67                       mesh=-            cr=0
+    Crate_Big_01                       mesh=-            cr=0
+    broken_pieces_C_SK                 mesh=broken_pieces_C_SK cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    Robot_03                           mesh=Robot_SK     cr=1
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_70                       mesh=-            cr=0
+    MI_Impact_75                       mesh=-            cr=0
+    broken_pieces_A_SK                 mesh=broken_pieces_A_SK cr=0
+    MI_Impact_51                       mesh=-            cr=0
+    broken_pieces_B_SK                 mesh=broken_pieces_B_SK cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    CameraComponent                    mesh=-            cr=0
+    MI_Impact_54                       mesh=-            cr=0
+    MI_Impact_74                       mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_59                       mesh=-            cr=0
+    MI_Impact_62                       mesh=-            cr=0
+    pr_door_corridor_SK                mesh=pr_door_corridor_SK cr=1
+    NewDecalComponent                  mesh=-            cr=0
+    Beta                               mesh=Beta_SK      cr=2
+    NewDecalComponent                  mesh=-            cr=0
+    MI_Impact_64                       mesh=-            cr=0
+    MI_Impact_48                       mesh=-            cr=0
+    MI_Impact_56                       mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    NewDecalComponent                  mesh=-            cr=0
+    Crate_Big9                         mesh=-            cr=0
+    Crate_Big_02                       mesh=-            cr=0
+    MI_Impact_57                       mesh=-            cr=0
+DONE

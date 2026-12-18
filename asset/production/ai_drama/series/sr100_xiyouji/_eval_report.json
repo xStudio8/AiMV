@@ -1,0 +1,177 @@
+{
+ "chapter": {
+  "count": 100,
+  "expect": 100,
+  "missing": [],
+  "dup": 0
+ },
+ "char_recog": {
+  "gold_hit": 10,
+  "gold_total": 10,
+  "precision_proxy": 1.0,
+  "false_positive_on_negative": 0,
+  "negative_total": 3,
+  "detail": [
+   {
+    "text": "那猴王整衣端肃，径来到菩提祖师窗下",
+    "gold": "ch_wukong",
+    "got": [
+     "ch_wukong"
+    ],
+    "ok": true
+   },
+   {
+    "text": "三藏见他意思实实要饭吃，只得叫徒弟们莫要争竞",
+    "gold": "ch_tangmonk",
+    "got": [
+     "ch_tangmonk"
+    ],
+    "ok": true
+   },
+   {
+    "text": "八戒道： \"  \"",
+    "gold": "ch_bajie",
+    "got": [
+     "ch_bajie"
+    ],
+    "ok": true
+   },
+   {
+    "text": "沙僧挑着担，行者牵着马",
+    "gold": "ch_shaseng",
+    "got": [
+     "ch_wukong",
+     "ch_shaseng"
+    ],
+    "ok": true
+   },
+   {
+    "text": "玉帝大恼，即差四大天王协同李天王并哪吒太子点十万天兵",
+    "gold": "ch_yudi",
+    "got": [
+     "ch_liujing",
+     "ch_yudi",
+     "ch_nezha"
+    ],
+    "ok": true
+   },
+   {
+    "text": "好猴王，双手举起金箍棒，望观音菩萨劈脸打来",
+    "gold": "ch_wukong",
+    "got": [
+     "ch_guanyin",
+     "ch_wukong"
+    ],
+    "ok": true
+   },
+   {
+    "text": "那怪原来是太上老君看金炉的童子",
+    "gold": "ch_taishang",
+    "got": [
+     "ch_taishang"
+    ],
+    "ok": true
+   },
+   {
+    "text": "罗刹女听说，即取扇子出来",
+    "gold": "ch_tieshan",
+    "got": [
+     "ch_tieshan"
+    ],
+    "ok": true
+   },
+   {
+    "text": "牛王被哪吒用风火轮儿挂在头上",
+    "gold": "ch_niuwang",
+    "got": [
+     "ch_nezha",
+     "ch_niuwang"
+    ],
+    "ok": true
+   },
+   {
+    "text": "红孩儿举起火尖枪就刺",
+    "gold": "ch_honghaier",
+    "got": [
+     "ch_honghaier"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ "char_mentions": {
+  "ch_wukong": 6729,
+  "ch_tangmonk": 4953,
+  "ch_bajie": 2343,
+  "ch_shaseng": 934,
+  "ch_guanyin": 856,
+  "ch_yudi": 416,
+  "ch_rulai": 296,
+  "ch_liujing": 217,
+  "ch_niuwang": 115,
+  "ch_taishang": 106,
+  "ch_erlang": 97,
+  "ch_nezha": 88,
+  "ch_taibai": 82,
+  "ch_tieshan": 37,
+  "ch_longma": 22,
+  "ch_honghaier": 22,
+  "ch_heiXiong": 21,
+  "ch_jinzijue": 16,
+  "ch_huangpao": 15,
+  "ch_huangfeng": 10,
+  "ch_baigujing": 3
+ },
+ "dialogue": {
+  "total": 3407,
+  "mapped_to_char": 1777,
+  "mapped_rate": 0.522,
+  "with_raw_speaker": 3407,
+  "unmapped_sample": [
+   "众猴都",
+   "又",
+   "打了两个呵呵",
+   "都",
+   "众猴慌忙罗",
+   "都",
+   "满心欢",
+   "那小妖慌忙传入",
+   "伯钦",
+   "夫妻们俱呵呵大",
+   "但",
+   "立于路下",
+   "只听得山脚下叫喊如雷",
+   "众家僮",
+   "乱招手",
+   "问",
+   "满心欢",
+   "回头央浼刘伯钦",
+   "叫",
+   "对那猴"
+  ],
+  "shot_with_speaker_ratio": 0.525,
+  "speaker_in_shot_chars": 1.0
+ },
+ "consistency": {
+  "main_seeds": {
+   "ch_tangmonk": 101,
+   "ch_wukong": 102,
+   "ch_bajie": 103,
+   "ch_shaseng": 104,
+   "ch_longma": 105
+  },
+  "unique": true
+ },
+ "continuity": {
+  "episodes": 100,
+  "chain_broken": [],
+  "ok": true
+ },
+ "scale": {
+  "episodes": 100,
+  "shots_total": 11834,
+  "shots_per_ep_avg": 118.3,
+  "min": 79,
+  "max": 169
+ }
+}

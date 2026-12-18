@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep60_02",
+ "line": "积雷山坐落何处？到彼有多少程途？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 60,
+ "shot_id": "sr100_ep60_sc04_sh02",
+ "status": "parsed"
+}

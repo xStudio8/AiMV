@@ -1,0 +1,2427 @@
+{
+ "series_id": "sr100",
+ "ep": 97,
+ "episode_id": "sr100_ep97",
+ "title": "第九十七回 金酬外护遭魔蛰圣显幽魂救本原",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep96",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep97_sc01",
+   "location": "铜台府地灵县城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc01_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "金酬外护遭魔蛰圣显幽魂救本原且不言唐僧等在华光破屋中，苦奈夜雨存身。却说铜台府地灵县城内有伙凶徒，因宿娼、饮酒、赌博，花费了家私，无计过活，遂伙了十数人做贼，算道本城那家是第一个财主，那家是第二个财主"
+    },
+    {
+     "shot_id": "sr100_ep97_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "内有一人道：“也不用缉访，也不须算计，只有今日送那唐朝和尚的寇员外家，十分"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc02",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc02_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "富厚。我们乘此夜雨，街上人也不防备，火甲等也不巡逻，就此下手，劫他些资本，我们再去嫖赌儿耍子，岂不美哉！众贼欢喜，齐了心，都带了短刀、蒺藜、拐子、闷棍、麻绳、火把，冒雨前来，打开寇家大门，呐喊杀入。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc02_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "慌得他家里若大若小，是男是女，俱躲个干净。妈妈儿躲在床底，老头儿闪在门后，寇梁、寇栋与着亲的几个儿女，都战战兢兢的四散逃走顾命。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc03",
+   "location": "三魂渺渺归阴府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc03_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那伙贼，拿着刀，点着火，将他家箱笼打开，把些金银宝贝，首饰衣裳，器皿家火，尽情搜劫。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc03_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "走出门来对众强人哀告道：“列位大王，彀你用的便罢，还留几件衣物与我老汉送终”",
+     "_dialogue": [
+      {
+       "speaker": "走出门来对众强人哀告",
+       "speaker_raw": "走出门来对众强人哀告",
+       "verb": "道",
+       "line": "列位大王，彀你用的便罢，还留几件衣物与我老汉送终",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc03_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc04",
+   "location": "顺城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "众贼得了手，走出寇家，顺城脚做了软梯，漫城墙一一系出，冒着雨连夜奔西而去。那寇家僮仆，见贼退了，方才出头。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "放声哭道：“天呀！主人公已打死了！”",
+     "_dialogue": [
+      {
+       "speaker": "放声哭",
+       "speaker_raw": "放声哭",
+       "verb": "道",
+       "line": "天呀！主人公已打死了！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc04_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc04_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "将四更时，那妈妈想恨唐僧等不受他的斋供，因为花扑扑的送他，惹出这场灾祸，便生妒害之心，欲陷他四众，扶着寇"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc05",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc05_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "梁道：“儿啊，不须哭了。你老子今日也斋僧，明日也斋僧，岂知今日做圆满，斋着那一伙送命的僧也！”",
+     "_dialogue": [
+      {
+       "speaker": "梁",
+       "speaker_raw": "梁",
+       "verb": "道",
+       "line": "儿啊，不须哭了。你老子今日也斋僧，明日也斋僧，岂知今日做圆满，斋着那一伙送命的僧也！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc05_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc06",
+   "location": "待天明到府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "白，必定是了。他四人在我家住了半月，将我家门户墙垣，窗棂巷道，俱看熟了，财动人心，所以乘此夜雨，复到我家，既劫去财物，又害了父亲，此情何毒！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc06_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "待天明到府里递失状坐名告他。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc06_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "寇栋道：“失状如何写？”",
+     "_dialogue": [
+      {
+       "speaker": "寇栋",
+       "speaker_raw": "寇栋",
+       "verb": "道",
+       "line": "失状如何写？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc06_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc06_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一壁厢传请"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc07",
+   "location": "赴府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "亲人，置办棺木；一壁厢寇梁兄弟，赴府投词。原来这铜台府刺史正堂大人——平生正直，素性贤良。少年向雪案攻书，早岁在金銮对策。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "常怀忠义之心，每切仁慈之念。名扬青史播千年，龚黄再见；声振黄堂传万古，卓鲁重生。当时坐了堂，发放了一应事务，即令抬出放告牌。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc07_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "这寇梁兄弟"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc08",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc08_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "跪倒高叫道：“爷爷，小的们是告强盗得财，杀伤人命重情事。”",
+     "_dialogue": [
+      {
+       "speaker": "跪倒",
+       "speaker_raw": "跪倒",
+       "verb": "高叫道",
+       "line": "爷爷，小的们是告强盗得财，杀伤人命重情事。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc08_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc09",
+   "location": "将路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc09_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "将路道、门窗都看熟了。当日送出，当晚复回，乘黑夜风雨，遂明火执杖，杀进房来，劫去金银财宝，衣服首饰，又将父打死在地。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "望爷爷与小民做主！”刺史闻言，即点起马步快手并民壮人役，共有百五十人，各执锋利器械，出西门一直来赶唐僧四众。却说他师徒们，在那华光行院破屋下挨至天晓方才出门，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc10",
+   "location": "藏于山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc10_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "上路奔西。可可的那些强盗当夜打劫了寇家，系出城外，也向西方大路上。行经天晓，走过华光院西去，有二十里远近，藏于山凹中，分拨金银等物。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc10_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "指定唐僧道：“那不是昨日送行的和尚来了！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "指定唐僧",
+       "verb": "道",
+       "line": "那不是昨日送行的和尚来了！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc10_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc11",
+   "location": "跑上大路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "索性去截住他，夺了盘缠，抢了白马凑分，却不是遂心满意之事？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc11_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "叫道：“和尚，不要走！快留下买路钱，饶你性命！牙迸半个不字，一刀一个，决不留存！”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "和尚，不要走！快留下买路钱，饶你性命！牙迸半个不字，一刀一个，决不留存！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc11_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc12",
+   "location": "快将买路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "怕，兄弟勿忧。等老孙去问他一问。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "叉手当胸道：“列位是做什么的？”",
+     "_dialogue": [
+      {
+       "speaker": "叉手当胸",
+       "speaker_raw": "叉手当胸",
+       "verb": "道",
+       "line": "列位是做什么的？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc13",
+   "location": "若要买路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "大王！我是乡村中的和尚，不会说话，冲撞莫怪，莫怪！若要买路钱，不要问那三个，只消问我。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "我是个管帐的，凡有经钱、衬钱，那里化缘的、布施的，都在包袱中，尽是我管出入，那个骑马的，虽是我的师父，他却只会念经，不管闲事，财色俱忘，一毫没有。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc13_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那个黑脸的，是我半路上收的个后生，只会养"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc14",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "马。那个长嘴的，是我雇的长工，只会挑担。你把三个放过去，我将盘缠衣钵尽情送你。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc14_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”众贼听说：“这个和尚倒是个老实头儿。既如此，饶了你命，教那三个丢下行李，放他过去。”行者回头使个眼色，沙僧就丢了行李担子，与师父牵着马，同八戒往西径走。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc14_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "行者低头打开包袱，就地挝把尘土，往上一洒，念个咒语，乃是个定身之法，喝一声：“住！”那伙贼共有三"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc15",
+   "location": "行者跳出路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "十来名，一个个咬着牙，睁着眼，撒着手，直直的站定，莫能言语，不得动身。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者跳出路口叫道：“师父，回来，回来！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者跳出路口",
+       "verb": "叫道",
+       "line": "师父，回来，回来！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc15_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "说，快回去看看。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "叫道：“悟空，有甚事叫回来也？”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "悟空，有甚事叫回来也？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc16_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc16_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "八戒道：“好的痴哑了！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "好的痴哑了！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc16_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc17",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "只有错拿，没有错放。兄弟，你们把贼都扳翻倒捆了，教他供一个供状，看他是个雏儿强盗，把势强盗。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "沙僧道：“没绳索哩。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "没绳索哩。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc17_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者请唐僧坐在上首，他三人各执兵器喝道：“毛贼，你"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc18",
+   "location": "访知铜台府城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc18_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "们一起有多少人？做了几年买卖？打劫了有多少东西？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc18_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "可曾杀伤人口？还是初犯，却是二犯，三犯？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc18_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "众贼开口道：“爷爷饶命！”",
+     "_dialogue": [
+      {
+       "speaker": "众贼开口",
+       "speaker_raw": "众贼开口",
+       "verb": "道",
+       "line": "爷爷饶命！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc18_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc19",
+   "location": "在这路北下山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc19_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "就去打劫。劫的有些金银服饰，在这路北下山凹里正自分赃，忽见老爷们来。内中有认得是寇员外送行的，必定身边有物；又见行李沉重，白马快走，人心不足，故又来邀截。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "岂知老爷有大神通法力，将我们困住。万望老爷慈悲，收去那劫的财物，饶了我的性命也！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc19_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "慌忙站起道：“悟空，寇老员外十分好善，如何招此灾厄？”",
+     "_dialogue": [
+      {
+       "speaker": "慌忙站起",
+       "speaker_raw": "慌忙站起",
+       "verb": "道",
+       "line": "悟空，寇老员外十分好善，如何招此灾厄？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc19_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc20",
+   "location": "去山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc20_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "行者笑道：“只为送我们起身，那等彩帐花幢，盛张鼓乐，惊动了人眼目，所以这伙光棍就去下手他家。今又幸遇着我们，夺下他这许多金银服饰。三藏道：“我们扰他半月，感激厚恩，无以为报，不如将此财物护送他家，却不",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "只为送我们起身，那等彩帐花幢，盛张鼓乐，惊动了人眼目，所以这伙光棍就去下手他家。今又幸遇着我们，夺下他这许多金银服饰。三藏道：“我们扰他半月，感激厚恩，无以为报，不如将此财物护送他家，却不是一件好事？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc20_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc21",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc21_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "在马上。又教八戒挑了一担金银，沙僧挑着自己行李。行者欲将这伙强盗一棍尽情打死，又恐唐僧怪他伤人性命，只得将身一抖，收上毫毛。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc21_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那伙贼松了手脚，爬起来，一个个落草逃生而去。这唐僧转步回身，将财物送还员外。这一去，却似飞蛾投火，反受其殃。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc21_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_transform",
+     "dialogue_id": null,
+     "_text": "有诗为证，诗曰：恩将恩报人间少，反把恩慈变作仇。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc22",
+   "location": "转过路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "下水救人终有失，三思行事却无忧。三藏师徒们将着金银服饰拿转，正行处，忽见那枪刀簇簇而来。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "三藏大惊道：“徒弟，你看那兵器簇拥相临，是甚好歹？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏大惊",
+       "verb": "道",
+       "line": "徒弟，你看那兵器簇拥相临，是甚好歹？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc22_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc23",
+   "location": "径转府城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那来的不是贼势。大哥，你仔细观之。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者悄悄的向沙僧道：“师父的灾星又到了，此必是官兵捕贼之意。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者悄悄的向沙僧",
+       "verb": "道",
+       "line": "师父的灾星又到了，此必是官兵捕贼之意。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc23_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc23_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "只见那——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc24",
+   "location": "须臾间拿到城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc24_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "唐三藏，战战兢兢，滴泪难言。猪八戒，絮絮叨叨，心中报怨。沙和尚，囊突突，意下踌躇。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "孙行者，笑唏唏，要施手段。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc24_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "径自解上黄堂报道：“老爷，民快人等，捕获强盗来了。”",
+     "_dialogue": [
+      {
+       "speaker": "径自解上黄堂报",
+       "speaker_raw": "径自解上黄堂报",
+       "verb": "道",
+       "line": "老爷，民快人等，捕获强盗来了。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc24_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc24_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "却将三藏等提近厅前，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc25",
+   "location": "些设法□看门路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc25_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "问道：“你这起和尚，口称是东土远来，向西天拜佛，却原来是些设法□看门路，打家劫舍之贼！”",
+     "_dialogue": [
+      {
+       "speaker": "问",
+       "speaker_raw": "问",
+       "verb": "道",
+       "line": "你这起和尚，口称是东土远来，向西天拜佛，却原来是些设法□看门路，打家劫舍之贼！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc25_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc26",
+   "location": "一似大海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "报恩。既是路遇强盗，何不连他捉来，报官报恩？如何只是你四众！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "你看！寇梁递得失状，坐名告你，你还敢展挣？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc26_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "行者道：“有赃是实，折辨何为！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "有赃是实，折辨何为！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc26_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "师父该有此难，还不可教他十分受苦。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc27_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "即便开口道：“大人且莫箍那个和尚。昨夜打劫寇家，点火的也是我，持刀的也是我，劫财的也是我，杀人的也是我。我是个贼头，要打只打我，与他们无干，但只不放我便是。”",
+     "_dialogue": [
+      {
+       "speaker": "即便开口",
+       "speaker_raw": "即便开口",
+       "verb": "道",
+       "line": "大人且莫箍那个和尚。昨夜打劫寇家，点火的也是我，持刀的也是我，劫财的也是我，杀人的也是我。我是个贼头，要打只打我，与他们无干，但只不放我便是。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc27_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "又结又箍，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc28",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "又扢扑的断了。一连箍了三四次，他的头皮，皱也不曾皱一些儿。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc28_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "只听得有人来报道：“老爷，都下陈少保爷爷到了，请老爷出郭迎接。”",
+     "_dialogue": [
+      {
+       "speaker": "只听得有人来报",
+       "speaker_raw": "只听得有人来报",
+       "verb": "道",
+       "line": "老爷，都下陈少保爷爷到了，请老爷出郭迎接。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc28_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "八戒、沙僧将自己行李担进随身。三藏道：“徒弟，这是怎么起的？“行者笑道：“师父，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc29",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc29_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "进去，进去！这里边没狗叫，倒好耍子！”可怜把四众捉将进去，一个个都推入辖床，扣拽了滚肚、敌脑、攀胸，禁子们又来乱打。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者道：“他打是要钱哩。常言道好处安身，苦处用钱。如今与他些钱，便罢了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "他打是要钱哩。常言道好处安身，苦处用钱。如今与他些钱，便罢了。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc30_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "只得开言道：“悟空，随你罢。”",
+     "_dialogue": [
+      {
+       "speaker": "只得开言",
+       "speaker_raw": "只得开言",
+       "verb": "道",
+       "line": "悟空，随你罢。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc30_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc30_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "虽有几件布衣，虽有个引袋，俱不值钱，只见几层油纸包裹着一物，霞光焰焰，知是好物。抖开看时，但只见——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc31",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "巧妙明珠缀，稀奇佛宝攒。盘龙铺绣结，飞凤锦沿边。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc31_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "走来喝道：“你们在此嚷甚的？”",
+     "_dialogue": [
+      {
+       "speaker": "走来",
+       "speaker_raw": "走来",
+       "verb": "喝道",
+       "line": "你们在此嚷甚的？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc31_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc32",
+   "location": "见有各国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc32_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "若独归一人，众人无利。幸老爹来，凭老爹做个劈着。”狱官见了，乃是一件袈裟，又将别项衣服，并引袋儿通检看了，又打开袋内关文一看，见有各国的宝印花押，道：“早是我来看呀！不然，你们都撞出事来了。这和尚不是"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "渐渐天晚，听得楼头起鼓，火甲巡更。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "他暗想道：“师父该有这一夜牢狱之灾，老孙不开口折辨，不使法力者，盖为此耳。如今四更将尽，灾将满矣，我须去打点打点，天明好出牢门。”",
+     "_dialogue": [
+      {
+       "speaker": "他暗想",
+       "speaker_raw": "他暗想",
+       "verb": "道",
+       "line": "师父该有这一夜牢狱之灾，老孙不开口折辨，不使法力者，盖为此耳。如今四更将尽，灾将满矣，我须去打点打点，天明好出牢门。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc33_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "见那星光月皎，正是清和夜静之天，他认"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc34",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "了方向，径飞向寇家门首，只见那街西下一家儿灯火明亮。又飞近他门口看时，原来是个做豆腐的，见一个老头儿烧火，妈妈儿挤浆。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc34_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那老儿忽的叫声：“妈妈，寇大官且是有子有财，只是没寿。我和他小时同学读书，我还大他五岁。他老子叫做寇铭，当时也不上千亩田地，放些租帐，也讨不起。他到二十岁时，那铭老儿死了，他掌着家当，其实也是他一步好"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "的妻是那张旺之女，小名叫做穿针儿，却倒旺夫。自进他门，种田又收，放帐又起；买着的有利，做着的赚钱，被他如今挣了有十万家私。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc35_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他到四十岁上，就回心向善，斋了万僧，不期昨夜被强盗踢死。可怜！今年才六十四岁，正好享用，何期这等向善，不得好报，乃死于非命？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc35_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "可叹，可叹！”行者一一听之，却早五更初点。他就飞入寇家，只见那堂"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "屋里已停着棺材，材头边点着灯，摆列着香烛花果，妈妈在旁啼哭；又见他两个儿子也来拜哭，两个媳妇拿两盏饭儿供献。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "把材头扑了一把道：“老员外，你活了？”",
+     "_dialogue": [
+      {
+       "speaker": "把材头扑了一把",
+       "speaker_raw": "把材头扑了一把",
+       "verb": "道",
+       "line": "老员外，你活了？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc37_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "妈妈子硬着胆又问道：“员外，你不曾活，如何说话？”",
+     "_dialogue": [
+      {
+       "speaker": "妈妈子硬着胆又",
+       "speaker_raw": "妈妈子硬着胆又",
+       "verb": "问道",
+       "line": "员外，你不曾活，如何说话？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc37_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc38",
+   "location": "官府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc38_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "着火，八戒叫杀人，沙僧劫出金银去，行者打死你父亲？只因你诳言，把那好人受难。那唐朝四位老师，路遇强徒，夺将财物，送来谢我，是何等好意！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你却假捻失状，着儿子们首官，官府又未细审，又如今把他们监禁，那狱神、土地、城隍俱慌了，坐立不宁，报与阎王。阎王转差鬼使押解我来家，教你们趁早解放他去；不然，教我在家搅闹一月，将合门老幼并鸡狗"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc39",
+   "location": "待天明就去本府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "之类，一个也不存留！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "寇梁兄弟又磕头哀告道：“爹爹请回，切莫伤残老幼，待天明就去本府投递解状，愿认招回，只求存殁均安也。”",
+     "_dialogue": [
+      {
+       "speaker": "寇梁兄弟又磕头哀告",
+       "speaker_raw": "寇梁兄弟又磕头哀告",
+       "verb": "道",
+       "line": "爹爹请回，切莫伤残老幼，待天明就去本府投递解状，愿认招回，只求存殁均安也。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc39_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "行者一翅飞起，径又飞至刺史住宅里面。低头观看，那房内里已有灯光，见刺史已起来了。他就飞进中堂看时，只见中"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc40",
+   "location": "今叨受铜台府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc40_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "间后壁挂着一轴画儿，是一个官儿骑着一匹点子马，有几个从人，打着一把青伞，搴着一张交床，更不识是什么故事，行者就钉在中间。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "忽然那刺史自房里出来，湾着腰梳洗。行者猛的里咳嗽一声，把刺史唬得慌慌张张，走入房内梳洗毕，穿了大衣，即出来对着画儿焚香祷告道：“伯考姜公乾一神位，孝侄姜坤三蒙祖上德荫，忝中甲科，今叨受铜台府刺史，旦夕"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "香火不绝，为何今日发声？切勿为邪为祟，恐唬家众。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc41_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者暗笑道：“此是他大爷的神子！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者暗",
+       "verb": "笑道",
+       "line": "此是他大爷的神子！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc41_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc42",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc42_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "行者道：“既如此，烧纸来，我去见阎君回话。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "既如此，烧纸来，我去见阎君回话。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc42_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者又飞出来看时，东方早已发白。及飞到地灵县，又见那合县官却都在堂上。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc42_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "他思道：“蜢虫儿说话，被人看见，露出马脚来不好。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "他思",
+       "verb": "道",
+       "line": "蜢虫儿说话，被人看见，露出马脚来不好。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc42_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc43",
+   "location": "把城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc43_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "来的浪荡游神。说你这府监里屈打了取经的佛子，惊动三界诸神不安，教吾传说，趁早放他；若有差池，教我再来一脚，先踢死合府县官，后□死四境居民，把城池都踏为灰烬！"
+    },
+    {
+     "shot_id": "sr100_ep97_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "磕头礼拜道：“上圣请回。我们如今进府，禀上府尊，即教放出，千万莫动脚，惊唬死下官。”",
+     "_dialogue": [
+      {
+       "speaker": "磕头礼",
+       "speaker_raw": "磕头礼",
+       "verb": "拜道",
+       "line": "上圣请回。我们如今进府，禀上府尊，即教放出，千万莫动脚，惊唬死下官。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc43_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc44",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "行者才收了法身，仍变做个蜢虫儿，从监房瓦缝儿飞入，依旧钻在辖床中间睡着。却说那刺史升堂，才抬出投文牌去，早有寇梁兄弟抱牌跪门叫喊。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "刺史着令进来，二人将解状递上。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "刺史见了发怒道：“你昨日递了失状，就与你拿了贼来，你又领了赃去，怎么今日又来递解状？”",
+     "_dialogue": [
+      {
+       "speaker": "刺史见了发",
+       "speaker_raw": "刺史见了发",
+       "verb": "怒道",
+       "line": "你昨日递了失状，就与你拿了贼来，你又领了赃去，怎么今日又来递解状？",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc44_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc45",
+   "location": "狱中土地城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "‘唐朝圣僧，原将贼徒拿住，夺获财物，放了贼去，好意将财物送还我家报恩，怎么反将他当贼，拿在狱中受苦！狱中土地城隍俱不安，报了阎王，阎王差鬼使押解我来教你赴府再告，释放唐僧，庶免灾咎，不然，老幼皆亡。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc45_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "’因此，特来递个解词，望老爷方便，方便！”刺史听他说了这话，却暗想道：“他那父亲，乃是热尸新鬼，显魂报应犹可；我伯父死去五六年"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc46",
+   "location": "还要把城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "了，却怎么今夜也来显魂，教我审放？看起来必是冤枉。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "急急跑上堂乱道：“老大人，不好了，不好了！适才玉帝差浪荡游神下界，教你快放狱中好人。昨日拿的那些和尚，不是强盗，都是取经的佛子。若少迟延，就要踢杀我等官员，还要把城池连百姓俱尽踏为灰烬。”",
+     "_dialogue": [
+      {
+       "speaker": "急急跑上堂乱",
+       "speaker_raw": "急急跑上堂乱",
+       "verb": "道",
+       "line": "老大人，不好了，不好了！适才玉帝差浪荡游神下界，教你快放狱中好人。昨日拿的那些和尚，不是强盗，都是取经的佛子。若少迟延，就要踢杀我等官员，还要把城池连百姓俱尽踏为灰烬。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc46_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc47",
+   "location": "知县并府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "刺史又大惊失色，即叫刑房吏火速写牌提出。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "八戒愁道：“今日又不知怎的打哩。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒愁",
+       "verb": "道",
+       "line": "今日又不知怎的打哩。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc47_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc48",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc48_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "一见都下来迎接道：“圣僧昨日来时，一则接上司忙迫，二则又见了所获之赃，未及细问端的。”",
+     "_dialogue": [
+      {
+       "speaker": "一见都下来迎接",
+       "speaker_raw": "一见都下来迎接",
+       "verb": "道",
+       "line": "圣僧昨日来时，一则接上司忙迫，二则又见了所获之赃，未及细问端的。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc48_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc48_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "都道：“错了，错了！莫怪，莫怪！”",
+     "_dialogue": [
+      {
+       "speaker": "都",
+       "speaker_raw": "都",
+       "verb": "道",
+       "line": "错了，错了！莫怪，莫怪！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc48_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc49",
+   "location": "”府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "甚罪？”府县官见他作恶，无一个不怕，即便叫收马的牵马来，收行李的取行李来，一一交付明白。你看他三人一个个逞凶，众官只以寇家遮饰。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc49_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "三藏劝解了道：“徒弟，是也不得明白。我们且到寇家去，一则吊问，二来与他对证对证，看是何人见我做贼。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏劝解了",
+       "verb": "道",
+       "line": "徒弟，是也不得明白。我们且到寇家去，一则吊问，二来与他对证对证，看是何人见我做贼。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc49_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc50",
+   "location": "那些府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc50_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "而出。那些府县多官，也一一俱到寇家，唬得那寇梁兄弟在门前不住的磕头，接进厅。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc50_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者叫道：“那打诳语栽害平人的妈妈子，且莫哭！等老孙叫你老公来，看他说是那个打死的，羞他一羞！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "叫道",
+       "line": "那打诳语栽害平人的妈妈子，且莫哭！等老孙叫你老公来，看他说是那个打死的，羞他一羞！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc50_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc50_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "行者道：“列位大人，略陪我师父坐坐。八戒、沙僧好生保护，等我去了就来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "列位大人，略陪我师父坐坐。八戒、沙僧好生保护，等我去了就来。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc50_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc51",
+   "location": "万迭刀山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc51_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "望空就起，只见那遍地彩霞笼住宅，一天瑞气护元神。众等方才认得是个腾云驾雾之仙，起死回生之圣，这里一一焚香礼拜不题。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc51_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那大圣一路筋斗云，直至幽冥地界，径撞入森罗殿上，慌得那——十代阎君拱手接，五方鬼判叩头迎。千株剑树皆敧侧，万迭刀山尽坦平。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc51_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "枉死城中魑魅化，奈河桥下"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc52",
+   "location": "径至翠云宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc52_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "鬼超生。正是那神光一照如天赦，黑暗阴司处处明。十阎王接下大圣，相见了，问及何来何干。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc52_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "行者道：“铜台府地灵县斋僧的寇洪之鬼，是那个收了？快点查来与我。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "铜台府地灵县斋僧的寇洪之鬼，是那个收了？快点查来与我。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc52_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc52_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "菩萨与他礼毕，具言前事，菩萨喜道："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc53",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc53_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep97_01",
+     "_text": "声声叫道：“老师，老师！救我一救！”",
+     "_dialogue": [
+      {
+       "speaker": "声声",
+       "speaker_raw": "声声",
+       "verb": "叫道",
+       "line": "老师，老师！救我一救！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc53_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc54",
+   "location": "同去幽府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc54_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "二年之后，你再来也。”那员外顶礼不尽。行者谢辞了菩萨，将他吹化为气，掉于衣袖之间，同去幽府，复返阳间。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc54_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "驾云头到了寇家，即唤八戒捎开材盖，把他魂灵儿推付本身。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc54_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep97_03",
+     "_text": "对唐僧四众磕头道：“师父，师父！寇洪死于非命，蒙师父至阴司救活，乃再造之恩！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "对唐僧四众磕头",
+       "verb": "道",
+       "line": "师父，师父！寇洪死于非命，蒙师父至阴司救活，乃再造之恩！",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc54_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep97_sc54_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "及回头见各官罗列，即又磕头道：“"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc55",
+   "location": "获；不期圣僧路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc55_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "列位老爹都如何在舍？"
+    },
+    {
+     "shot_id": "sr100_ep97_sc55_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep97_02",
+     "_text": "那刺史道：“你儿子始初递失状，坐名告了圣僧，我即差人捕获；不期圣僧路遇杀劫你家之贼，夺取财物，送还你家。是我下人误捉，未得详审，当送监禁。今夜被你显魂，我先伯亦来家诉告，县中又蒙浪荡游神下界，一时就有",
+     "_dialogue": [
+      {
+       "speaker": "那刺史",
+       "speaker_raw": "那刺史",
+       "verb": "道",
+       "line": "你儿子始初递失状，坐名告了圣僧，我即差人捕获；不期圣僧路遇杀劫你家之贼，夺取财物，送还你家。是我下人误捉，未得详审，当送监禁。今夜被你显魂，我先伯亦来家诉告，县中又蒙浪荡游神下界，一时就有这许多显应，所以放出圣僧，圣僧却又去救活你也。",
+       "ep": 97,
+       "shot_id": "sr100_ep97_sc55_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc56",
+   "location": "酬谢府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc56_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "强盗，明火执杖，劫去家私，是我难舍，向贼理说，不期被他一脚撩阴踢死，与这四位何干！”叫过妻子来，“是谁人踢死，你等辄敢妄告？请老爹定罪。”当时一家老小只是磕头，刺史宽恩，免其罪过。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc56_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "寇洪教安排筵宴，酬谢府县厚恩，个个未坐回衙。至次日，再挂斋僧牌，又款留三藏，三藏决不肯住。却又请亲友，办旌幢，如前送行而去。"
+    },
+    {
+     "shot_id": "sr100_ep97_sc56_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "咦！这正是——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep97_sc57",
+   "location": "只到灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep97_sc57_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "地辟能存凶恶事，天高不负善心人。逍遥稳步如来径，只到灵山极乐门。毕竟不知见佛何如，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 57,
+  "shot_count": 134,
+  "char_count": 6,
+  "dialogue_count": 45
+ }
+}

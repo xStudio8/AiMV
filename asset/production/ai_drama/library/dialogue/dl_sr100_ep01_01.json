@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep01_01",
+ "line": "莫采他。诗酒且图今日乐，功名休问几时成。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "大圣",
+ "verb": "笑道",
+ "ep": 1,
+ "shot_id": "sr100_ep01_sc39_sh01",
+ "status": "parsed"
+}

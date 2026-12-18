@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep80_02",
+ "line": "师父这话，也不象个走长路的，却似个公子王孙，坐井观天之类。自古道：山不碍路，路自通山。何以言有路无路？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "笑道",
+ "ep": 80,
+ "shot_id": "sr100_ep80_sc02_sh02",
+ "status": "parsed"
+}

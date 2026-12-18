@@ -1,0 +1,26 @@
+{
+  "base_asset": "/Game/CC5/Tifa_ARP/Tifa_ARP",
+  "body": {
+    "morphs": {
+      "browDownLeft": 0.12,
+      "browDownRight": 0.12,
+      "eyeSquintLeft": 0.15,
+      "eyeSquintRight": 0.15,
+      "mouthStretchLeft": 0.1,
+      "mouthStretchRight": 0.1
+    }
+  },
+  "face": {},
+  "groom": [],
+  "materials": [],
+  "outfit": {},
+  "preset_id": "wings",
+  "preset_sha256": "",
+  "provenance": {
+    "tool": "migration-from-outfit_map",
+    "version": 1
+  },
+  "slots": [],
+  "source": "cc5",
+  "version": 1
+}

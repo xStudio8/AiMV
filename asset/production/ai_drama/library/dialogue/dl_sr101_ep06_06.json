@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_liquan",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "看样子，小兄弟不太懂，是不是？",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc30_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

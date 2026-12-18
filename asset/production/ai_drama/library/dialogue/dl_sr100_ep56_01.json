@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep56_01",
+ "line": "和尚！那里走！",
+ "speaker": "拦住路口",
+ "speaker_raw": "拦住路口",
+ "verb": "道",
+ "ep": 56,
+ "shot_id": "sr100_ep56_sc07_sh01",
+ "status": "parsed"
+}

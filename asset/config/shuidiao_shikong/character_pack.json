@@ -1,0 +1,14 @@
+{
+  "locked": true,
+  "characters": [
+    {
+      "id": "Lead",
+      "meta_human": "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+      "outfit": "/Game/MetaHumans/Clothing/Shirts/LongShirt/MH_Female_Outfits_2",
+      "substitute": true,
+      "substitute_reason": "摇滚舞台服为占位路径，官方案例 MetaHuman Ada 复用",
+      "note": "原Ada路径在本项目不存在，审计修正为官方案例Quinn",
+      "outfit_note": "2026-11-29 替换为真实官方 MetaHumans 服装资产（原为编造占位路径）"
+    }
+  ]
+}

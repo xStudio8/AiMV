@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "AB.",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc118_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

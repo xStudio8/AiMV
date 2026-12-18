@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep32_03",
+ "line": "长老啊，你们有何缘故来此？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "樵夫答礼",
+ "verb": "道",
+ "ep": 32,
+ "shot_id": "sr100_ep32_sc08_sh03",
+ "status": "parsed"
+}

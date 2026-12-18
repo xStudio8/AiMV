@@ -1,0 +1,104 @@
+{
+  "stage_base": "/Game/Virtual_Studio_Kit/Maps/TrackerlessStudio",
+  "stage_map": "MV_Stage_rainbow",
+  "stage_map_path": "/Game/MV/Maps/MV_Stage_rainbow",
+  "cameras": [
+    "MV_Cam_Wide",
+    "MV_Cam_Close",
+    "MV_Cam_Side",
+    "MV_Cam_High"
+  ],
+  "sections": [
+    {
+      "id": "Intro",
+      "cam": "MV_Cam_Wide"
+    },
+    {
+      "id": "Verse1",
+      "cam": "MV_Cam_Side"
+    },
+    {
+      "id": "PreChorus",
+      "cam": "MV_Cam_Close"
+    },
+    {
+      "id": "Chorus1",
+      "cam": "MV_Cam_Wide"
+    },
+    {
+      "id": "Verse2",
+      "cam": "MV_Cam_High"
+    },
+    {
+      "id": "Chorus2",
+      "cam": "MV_Cam_Wide"
+    },
+    {
+      "id": "Outro",
+      "cam": "MV_Cam_Close"
+    }
+  ],
+  "props": [
+    {
+      "id": "Mod_Truss_6ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Truss_6ft",
+      "instances": 112
+    },
+    {
+      "id": "Mod_Ibeam_20ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Ibeam_20ft",
+      "instances": 110
+    },
+    {
+      "id": "Mod_Floor_30x6",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Floor_30x6",
+      "instances": 90
+    },
+    {
+      "id": "Mod_light_001",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_light_001",
+      "instances": 87
+    },
+    {
+      "id": "Mod_Ceiling_Tile",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Ceiling_Tile",
+      "instances": 77
+    },
+    {
+      "id": "Mod_Light_Fixture_10ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Light_Fixture_10ft",
+      "instances": 65
+    },
+    {
+      "id": "Mod_Circle_light",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Circle_light",
+      "instances": 42
+    },
+    {
+      "id": "Mod_Floor_20x20",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Floor_20x20",
+      "instances": 35
+    },
+    {
+      "id": "Mod_Wall_10ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Wall_10ft",
+      "instances": 26
+    },
+    {
+      "id": "Mod_Railing_200cm",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Railing_200cm",
+      "instances": 21
+    },
+    {
+      "id": "Mod_HAV_Straight_20ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_HAV_Straight_20ft",
+      "instances": 16
+    },
+    {
+      "id": "Mod_Window_Treatment",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Window_Treatment",
+      "instances": 14
+    }
+  ],
+  "source": "MV_Stage 实测相机/道具实例统计（stage_contents.json + rainbow_truth3.json）"
+}

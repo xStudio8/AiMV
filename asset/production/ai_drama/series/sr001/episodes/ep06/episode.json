@@ -1,0 +1,62 @@
+{
+ "series_id": "sr001",
+ "ep": 6,
+ "episode_id": "sr001_ep06",
+ "title": "下山赴约",
+ "duration_sec": 95,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep05",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "trusted"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_city_street",
+    "relation_to_langshen": "trusted"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep06_sc01",
+   "location": "loc_city_street",
+   "time": "dusk",
+   "shots": [
+    {
+     "shot_id": "sr001_ep06_sc01_sh01",
+     "duration_sec": 5.0,
+     "camera": {
+      "type": "wide",
+      "move": "tracking_shot",
+      "focal_mm": 35
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_walk_town",
+     "hash": "e6s01"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "ep_sr001_ep06",
+ "status": "parsing"
+}

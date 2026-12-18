@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "他简短地",
+   "speaker_raw": "他简短地",
+   "verb": "问",
+   "line": "怎么了？",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc119_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

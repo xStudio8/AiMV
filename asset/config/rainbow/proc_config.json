@@ -1,0 +1,71 @@
+{
+  "schema": "mv-pcg/v1",
+  "song_id": "rainbow",
+  "budget": 541,
+  "total_instances": 541,
+  "scatters": [
+    {
+      "id": "Mod_Truss_6ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Truss_6ft",
+      "count": 112,
+      "seed": 20261129,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    },
+    {
+      "id": "Mod_Ibeam_20ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Ibeam_20ft",
+      "count": 110,
+      "seed": 20261130,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    },
+    {
+      "id": "Mod_Floor_30x6",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Floor_30x6",
+      "count": 90,
+      "seed": 20261131,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    },
+    {
+      "id": "Mod_light_001",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_light_001",
+      "count": 87,
+      "seed": 20261132,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    },
+    {
+      "id": "Mod_Ceiling_Tile",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Ceiling_Tile",
+      "count": 77,
+      "seed": 20261133,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    },
+    {
+      "id": "Mod_Light_Fixture_10ft",
+      "mesh": "/Game/Virtual_Studio_Kit/Meshes/Paragon/Mod_Light_Fixture_10ft",
+      "count": 65,
+      "seed": 20261134,
+      "bounds": [
+        -805.0,
+        1118.0
+      ]
+    }
+  ],
+  "valid": true,
+  "errors": [],
+  "source": "统计自 MV_Stage 现有 StaticMeshActor 实例（非程序化生成），供 s06 schema 校验"
+}

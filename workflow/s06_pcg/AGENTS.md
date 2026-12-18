@@ -7,12 +7,12 @@
 ## 输入
 
 - s05 输出场景
-- 歌曲配置目录 `Scripts/MV/config/<song_id>/`
+- 歌曲配置目录 `Scripts/MV/asset/config/<song_id>/`
 - `--scatters`（correct/fix 时的 JSON 数组）
 
 ## 输出
 
-- `Scripts/MV/config/<song_id>/proc_config.json`（schema `mv-pcg/v1`）
+- `Scripts/MV/asset/config/<song_id>/proc_config.json`（schema `mv-pcg/v1`）
 - 四动作报告：`Saved/MV/Log/<date>/stages/...`（由 runner 统一落盘）
 
 ## 子模块
@@ -27,7 +27,7 @@
 ## 约束
 
 - 只 import 标准库与本阶段文件；不 import `unreal`、不 import 其他 sNN 阶段。
-- 配置落点固定为 `Scripts/MV/config/<song_id>/proc_config.json`，不写第二处。
+- 配置落点固定为 `Scripts/MV/asset/config/<song_id>/proc_config.json`，不写第二处。
 - 校验失败不得创建、覆盖或部分写入配置文件。
 - `count` 为正整数、`seed` 必须固定、`bounds` 为有限二维范围、总数不得超预算。
 

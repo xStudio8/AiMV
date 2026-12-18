@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep67_02",
+ "line": "徒弟啊，天色晚矣，往那条路上求宿去？",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏勒马",
+ "verb": "道",
+ "ep": 67,
+ "shot_id": "sr100_ep67_sc01_sh02",
+ "status": "parsed"
+}

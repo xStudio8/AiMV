@@ -1,0 +1,38 @@
+{
+ "season_id": "sr003_s01",
+ "series_id": "sr003",
+ "season_no": 1,
+ "title": "第一季·霓虹",
+ "episode_count": 2,
+ "episode_range": [
+  1,
+  2
+ ],
+ "status": "in_production",
+ "season_continuity": {
+  "opening_state": {},
+  "closing_state": {}
+ },
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr003_ep01",
+   "path": "episodes/ep01/episode.json",
+   "title": "雨夜订单",
+   "duration_sec": 80,
+   "status": "rendered",
+   "hash": "c1",
+   "continuity_from": null
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr003_ep02",
+   "path": "episodes/ep02/episode.json",
+   "title": "最后一单",
+   "duration_sec": 85,
+   "status": "rendered",
+   "hash": "c2",
+   "continuity_from": "sr003_ep01"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep80_03",
+ "line": "放心，放心！这里来相近极乐不远，管取太平无事！",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "道",
+ "ep": 80,
+ "shot_id": "sr100_ep80_sc02_sh03",
+ "status": "parsed"
+}

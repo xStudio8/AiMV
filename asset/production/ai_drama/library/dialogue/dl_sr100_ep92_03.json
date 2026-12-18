@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep92_03",
+ "line": "八戒沙僧如今在外边哩？",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧",
+ "verb": "喜道",
+ "ep": 92,
+ "shot_id": "sr100_ep92_sc05_sh03",
+ "status": "parsed"
+}

@@ -1,0 +1,25 @@
+{
+  "series_id": "sr001", "ep": 2, "episode_id": "sr001_ep02", "title": "狐女报恩",
+  "duration_sec": 95, "fps": 24,
+  "continuity_from": "sr001_ep01",
+  "continuity_state": {
+    "inherited": {
+      "ch_xuehu":   { "variant": "ch_xuehu_v_injured", "location": "loc_temple", "relation_to_langshen": "saved" },
+      "ch_langshen":{ "variant": "base", "location": "loc_temple" }
+    },
+    "outgoing": { "ch_xuehu": { "variant": "ch_xuehu_v_human", "healed": true } }
+  },
+  "cast_in_episode": [
+    { "char_id": "ch_xuehu", "variant": "ch_xuehu_v_injured" },
+    { "char_id": "ch_langshen", "variant": "base" }
+  ],
+  "scenes": [
+    { "scene_id": "sr001_ep02_sc01", "location": "loc_temple", "time": "night", "shots": [
+      { "shot_id": "sr001_ep02_sc01_sh01", "duration_sec": 4.5, "camera": { "type": "medium", "move": "push_in", "focal_mm": 50 },
+        "characters": ["ch_xuehu"], "action_id": "act_tend_wound", "dialogue_id": "dlg_sr001_ep02_001", "hash": "sh_001" },
+      { "shot_id": "sr001_ep02_sc01_sh02", "duration_sec": 3.0, "camera": { "type": "close_up", "move": "static", "focal_mm": 85 },
+        "characters": ["ch_langshen","ch_xuehu"], "action_id": "act_hand_cloth", "dialogue_id": "dlg_sr001_ep02_002", "hash": "sh_002" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr001_ep02"
+}

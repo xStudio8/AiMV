@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep22_03",
+ "line": "徒弟，你看那前边水势宽阔，怎不见船只行走，我们从那里过去？",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏在马上忙呼",
+ "verb": "道",
+ "ep": 22,
+ "shot_id": "sr100_ep22_sc01_sh03",
+ "status": "parsed"
+}

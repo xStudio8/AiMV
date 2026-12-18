@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "我母亲去世的事，老师知道吗？我是说我生母。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc64_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

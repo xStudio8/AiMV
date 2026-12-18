@@ -15,13 +15,13 @@ Blender 与 UE 之间共享的纯数据定义与路径事实源：handoff 清单
 - `outfit_map.json` / `outfit_preset_map.json` / `character_preset.schema.json`：随 git 的数据文件（换装映射、预设 schema）。⚠ `outfit_preset_map.json` 当前无消费方（`outfit_map.json` 被 `ue/assemble_song_master.py` 读）。
 - `beats.py` — 节拍→拍点强度表纯模块（energy 加权、bpm fallback），含 selftest；被 `tools/_audio_driver_editor.py` 委托。
 - `light_presets.py` / `light_presets.json` — 舞台灯光模板单一事实源（`mv-light-presets/v1`，cold/neutral/warm × energy 区间）；被 `workflow/s08_light/{build,steps}.py`、`verify_mv_pipeline.py` 消费；CLI `--check`。
-- `mv_library_contract.py` + `mv_library.csv` + `mv_tag_dictionary.csv` — CSV 资产库标签词表与加载/校验（dance 必填 bpm/beats_length），直接运行自检；被 `pipelines/song/mv_song_match.py`、`tests/test_mv_library_contract.py` 消费。
+- `mv_library_contract.py` + `mv_library.csv` + `mv_tag_dictionary.csv` — CSV 资产库标签词表与加载/校验（dance 必填 bpm/beats_length），直接运行自检；被 `pipelines/song/mv_song_match.py`、`pipelines/tests/test_mv_library_contract.py` 消费。
 - `song_checks.json` — 每首歌 S0..S4 检查的 defaults/skip/expect 配置（`mv-song-checks/v1`）；被 `mv_pipeline_batch.py --checks` 或 `MV_SONG_CHECKS` 读取。
 
 ## 依赖与边界
-- 依赖方向最底层：`contract/ ← dcc_blender/ ue/ ← workflow/ ← pipelines/`；`qa/` 只读，可调任意层。
-- 允许被 `dcc_blender/`、`ue/`、`workflow/`、`pipelines/`、`qa/` 与根入口 import；本目录**不得** import `unreal`、`bpy`，不得启动 Blender / UE 进程。
-- 两侧都要用的东西必须提到这里，不得在 `ue/` 或 `dcc_blender/` 各写一份（AGENTS.md 依赖规则 2）。
+- 依赖方向最底层：`contract/ ← tools/dcc_blender/ ue/ ← workflow/ ← pipelines/`；`qa/` 只读，可调任意层。
+- 允许被 `tools/dcc_blender/`、`ue/`、`workflow/`、`pipelines/`、`qa/` 与根入口 import；本目录**不得** import `unreal`、`bpy`，不得启动 Blender / UE 进程。
+- 两侧都要用的东西必须提到这里，不得在 `ue/` 或 `tools/dcc_blender/` 各写一份（AGENTS.md 依赖规则 2）。
 
 ## 命令/用法
 - 段落表离线校验：`python -m contract.sections --check <sections.json>`（源码 `cli()` 的 `--check/--json`，失败退出 1）。

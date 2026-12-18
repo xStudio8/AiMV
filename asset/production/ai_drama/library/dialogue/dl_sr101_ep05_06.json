@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep05_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "没有，在玩这个。",
+   "ep": 5,
+   "shot_id": "sr101_ep05_sc78_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_xuehui",
+   "speaker_raw": "雪穗",
+   "verb": "说",
+   "line": "不过，我想那里应该是生野区的田川不动产的分店或姐妹店。那家店是一对父子开的，大概是儿子在打理吧。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc62_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

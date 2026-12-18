@@ -1,0 +1,24 @@
+{
+ "char_id": "ch_kaoru",
+ "name": "筱冢香织",
+ "aliases": [
+  "筱冢香织",
+  "香织"
+ ],
+ "is_main": false,
+ "appearance_seed": 57365,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "筱冢香织",
+  "aliases": [
+   "筱冢香织",
+   "香织"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

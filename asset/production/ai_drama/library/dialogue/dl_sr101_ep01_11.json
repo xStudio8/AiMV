@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_11",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "大江小学。",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc125_sh11"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

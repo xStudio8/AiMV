@@ -1,0 +1,127 @@
+{
+ "schema_version": "1.0",
+ "workspace_id": "ws_yuanbao",
+ "name": "元宝AI短剧工作室",
+ "coord_system": {
+  "up": "Z",
+  "forward": "-Y",
+  "unit": "cm",
+  "handedness": "right"
+ },
+ "library": {
+  "characters": "library/characters/_index.json",
+  "scenes": "library/scenes/_index.json",
+  "props": "library/props/_index.json",
+  "actions": "library/actions/_index.json"
+ },
+ "series_index": [
+  {
+   "series_id": "sr001",
+   "title": "雪山救狐",
+   "genre": "仙侠",
+   "path": "series/sr001/series.json",
+   "episode_count": 3,
+   "status": "rendering",
+   "style_profile": "xianxia_anime"
+  },
+  {
+   "series_id": "sr002",
+   "title": "赤壁烽烟",
+   "genre": "历史",
+   "path": "series/sr002/series.json",
+   "episode_count": 2,
+   "status": "parsing",
+   "style_profile": "history_realistic"
+  },
+  {
+   "series_id": "sr003",
+   "title": "深夜外卖",
+   "genre": "都市",
+   "path": "series/sr003/series.json",
+   "episode_count": 2,
+   "status": "rendered",
+   "style_profile": "city_realistic"
+  },
+  {
+   "series_id": "sr004",
+   "title": "钢雨突击",
+   "genre": "军事",
+   "path": "series/sr004/series.json",
+   "episode_count": 2,
+   "status": "parsing",
+   "style_profile": "military_gritty"
+  },
+  {
+   "series_id": "sr005",
+   "title": "机甲学院",
+   "genre": "动漫",
+   "path": "series/sr005/series.json",
+   "episode_count": 2,
+   "status": "rendering",
+   "style_profile": "anime_mecha"
+  },
+  {
+   "series_id": "sr100",
+   "path": "series/sr100_xiyouji/series.json",
+   "style_profile": "xianxia_anime",
+   "genre": "仙侠神魔",
+   "status": "parsed"
+  },
+  {
+   "series_id": "sr101",
+   "path": "series/sr101_baiyexing/series.json",
+   "style_profile": "city_realistic",
+   "note": "都市对照:白夜行 阶段一解析"
+  }
+ ],
+ "defaults": {
+  "fps": 24,
+  "resolution": "1080x1920",
+  "aspect": "9:16",
+  "render_backend": "ue5",
+  "incremental": {
+   "enabled": true,
+   "hash_algorithm": "sha256",
+   "cache_dir": ".cache"
+  }
+ },
+ "//style_profiles": "跨类型渲染预设：同样一份分镜契约，挂不同 profile 走不同后端/画质",
+ "style_profiles": {
+  "xianxia_anime": {
+   "backend": "ue5",
+   "fps": 24,
+   "resolution": "1080x1920",
+   "tonemap": "anime",
+   "motion_blur": false
+  },
+  "history_realistic": {
+   "backend": "ue5",
+   "fps": 24,
+   "resolution": "1920x1080",
+   "tonemap": "film",
+   "motion_blur": true,
+   "lod_bias": "high"
+  },
+  "city_realistic": {
+   "backend": "ue5",
+   "fps": 25,
+   "resolution": "1080x1920",
+   "tonemap": "film"
+  },
+  "military_gritty": {
+   "backend": "ue5",
+   "fps": 24,
+   "resolution": "1920x1080",
+   "tonemap": "desaturated",
+   "grain": 0.15,
+   "motion_blur": true
+  },
+  "anime_mecha": {
+   "backend": "blender",
+   "fps": 24,
+   "resolution": "1080x1920",
+   "tonemap": "cel",
+   "motion_blur": false
+  }
+ }
+}

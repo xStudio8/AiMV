@@ -16,14 +16,14 @@ UE 侧全部实现：handoff 导入、前置门禁、序列组装、相机/角�
 - `editor_tools.py` — `register()` / `_exec_script()`：编辑器菜单栏 "MV 工具" 注册（import 即自动注册）。
 - `assemble_song_master.py` — 逐歌 Master 组装：`MV_Master_<模型>` 嵌 SEC_* 引用；编辑器命令行 `MV_SONGS` 驱动。
 - `mv_assemble_sequence.py` — 实验性独立装配路径（song_analysis + selection → `SONG_<id>`，不走 Master 链）；自述未接 step/finish 报告契约。
-- `song_config_bridge.py` — `config/<song_id>/*.json` → UE 原语入参桥接（语义 ID→/Game 路径映射）；被 `pipelines/orchestration/build_song_stages.py` import，有单测。
+- `song_config_bridge.py` — `asset/config/<song_id>/*.json` → UE 原语入参桥接（语义 ID→/Game 路径映射）；被 `pipelines/orchestration/build_song_stages.py` import，有单测。
 - `unpack_ue_pak.py` — 纯标准库解包未加密 UE `.pak`（zlib 分块 + SHA1 校验），独立 CLI。
 - `stages/` — 阶段注册表与调度内核，见 `stages/README.md`。
 - `XCC_Standard/` — XCC 换装标准化 PoC/Real 双链（见其 README；内含 `bpy` 脚本，属 ue/ 目录"不 import bpy"约定的显式豁免）。
 
 ## 依赖与边界
 - 依赖 `contract/` 与 `unreal`；可被 workflow/、pipelines/、qa/ 与根入口 import。
-- **不得** import `bpy`、不得启动 blender.exe；与 `dcc_blender/` 严格分侧（AGENTS.md 依赖规则 2）。
+- **不得** import `bpy`、不得启动 blender.exe；与 `tools/dcc_blender/` 严格分侧（AGENTS.md 依赖规则 2）。
 - 跨 ≥2 阶段的一次性编排放 `pipelines/`，只读验收放 `qa/`；本目录只放 UE 侧实现。
 
 ## 命令/用法

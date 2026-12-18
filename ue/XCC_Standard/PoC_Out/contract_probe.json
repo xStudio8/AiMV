@@ -1,0 +1,73 @@
+{
+  "exports": [
+    {
+      "asset": "/Game/XANDRA/_Demo_ThirdPerson/Skeleton/SK_F4M4",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Reference\\XCC_Skeleton_Reference.fbx",
+      "run_export_task": false,
+      "exists": false,
+      "bytes": 0
+    },
+    {
+      "asset": "/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_FullBody",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Reference\\XCC_F4_Reference.fbx",
+      "run_export_task": true,
+      "exists": true,
+      "bytes": 9231472
+    },
+    {
+      "asset": "/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Head",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Reference\\XCC_F4_Head_Reference.fbx",
+      "run_export_task": true,
+      "exists": true,
+      "bytes": 9231408
+    }
+  ],
+  "errors": [],
+  "table_export_ok": true,
+  "row_count": 18,
+  "row_keys": [
+    "Available For These Body Types",
+    "AvailableToPlayer",
+    "Display Image",
+    "Display Name",
+    "Heels",
+    "MatureContent",
+    "Mesh",
+    "Mesh Wardrobe Type",
+    "Name",
+    "Notes",
+    "SkinMask"
+  ],
+  "template_rows": [
+    {
+      "Name": "F4_Torso",
+      "Mesh Wardrobe Type": "Torso",
+      "Display Name": "None",
+      "Available For These Body Types": [
+        "Feminine"
+      ],
+      "Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Torso_Underwear.SK_F4_Torso_Underwear'",
+      "Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+      "Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+      "MatureContent": false,
+      "AvailableToPlayer": true,
+      "Heels": false,
+      "SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+    },
+    {
+      "Name": "F4_Hair",
+      "Mesh Wardrobe Type": "Hair",
+      "Display Name": "Bun",
+      "Available For These Body Types": [
+        "Feminine"
+      ],
+      "Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Hairstyles/F4/Updos/SK_F4_Hair_Quinn.SK_F4_Hair_Quinn'",
+      "Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/HairIcons/T_HairIcon_Bun01.T_HairIcon_Bun01'",
+      "Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+      "MatureContent": false,
+      "AvailableToPlayer": true,
+      "Heels": false,
+      "SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep09_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "我真不敢相信，他竟然会这样对我。他以前明明那么温柔……",
+   "ep": 9,
+   "shot_id": "sr101_ep09_sc86_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

@@ -449,9 +449,48 @@ def verify_report(path):
     return problems
 
 
+def _selftest_raw():
+    """Synthetic raw snapshot so selftest runs without a prior Blender collection."""
+    models = {}
+    for spec in MODEL_REGISTRY["models"]:
+        rel = spec["blend"].replace("/", os.sep)
+        if spec.get("is_source"):
+            names = ["root"]
+            obj = "SourMiku_Rigging"
+            is_src = True
+        else:
+            names = ["root"] if spec["key"] == "Tully" else list(mc.MANNY_CORE)
+            obj = "Armature_" + spec["key"]
+            is_src = False
+        arm = {"object": obj, "bones": len(names), "bone_names": names,
+               "is_source_rig": is_src, "scale": [1, 1, 1], "skinned_verts": 0}
+        models[rel] = {
+            "rel": rel, "exists": True, "armatures": [arm], "meshes": 0,
+            "mesh_verts_total": 0, "actions": [], "fps": 30,
+            "frame_range": [1, 250], "primary_armature": obj,
+            "primary_low_confidence": False,
+        }
+    return {"schema": "model_registry_raw/v1", "root": "", "models": models}
+
+
 def selftest():
     """常驻负例：伪造/裁剪/自报 PASS 必须被拒。"""
     import tempfile
+    global RAW
+    old_raw = RAW
+    tmp_raw = None
+    if not os.path.isfile(RAW):
+        tmp_raw = os.path.join(tempfile.gettempdir(), "_amm_raw.json")
+        with open(tmp_raw, "w", encoding="utf-8") as f:
+            json.dump(_selftest_raw(), f, ensure_ascii=False)
+        RAW = tmp_raw
+    try:
+        return _selftest_cases(tempfile)
+    finally:
+        RAW = old_raw
+
+
+def _selftest_cases(tempfile):
     base = build_report(os.path.join(tempfile.gettempdir(), "_amm_base.json"))
     assert base["verdict"] in ("PASS", "FAIL")
     assert not verify_report(os.path.join(tempfile.gettempdir(), "_amm_base.json"))

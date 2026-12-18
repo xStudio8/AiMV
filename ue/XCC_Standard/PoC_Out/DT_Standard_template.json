@@ -1,0 +1,278 @@
+[
+	{
+		"Name": "F4_Head",
+		"Mesh Wardrobe Type": "FaceMesh",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_FullBody.SK_F4_FullBody'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Head",
+		"Mesh Wardrobe Type": "FaceMesh",
+		"Display Name": "Male Head",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_M4_Head.SK_M4_Head'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "F4_Torso",
+		"Mesh Wardrobe Type": "Torso",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Torso_Underwear.SK_F4_Torso_Underwear'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Torso",
+		"Mesh Wardrobe Type": "Torso",
+		"Display Name": "Male Torso",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_M4_Torso.SK_M4_Torso'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "F4_Hands",
+		"Mesh Wardrobe Type": "Hands",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Hands.SK_F4_Hands'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Hands",
+		"Mesh Wardrobe Type": "Hands",
+		"Display Name": "Male Hands",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_M4_Hands.SK_M4_Hands'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "F4_Feet",
+		"Mesh Wardrobe Type": "Feet",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Feet.SK_F4_Feet'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Feet",
+		"Mesh Wardrobe Type": "Feet",
+		"Display Name": "Male Feet",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_M4_Feet.SK_M4_Feet'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "F4_Legs",
+		"Mesh Wardrobe Type": "Legs",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_F4_Legs_Underwear.SK_F4_Legs_Underwear'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Legs",
+		"Mesh Wardrobe Type": "Legs",
+		"Display Name": "Male Legs",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Base/SK_M4_Legs_Briefs.SK_M4_Legs_Briefs'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "F4_Hair",
+		"Mesh Wardrobe Type": "Hair",
+		"Display Name": "Bun",
+		"Available For These Body Types": [
+			"Feminine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Hairstyles/F4/Updos/SK_F4_Hair_Quinn.SK_F4_Hair_Quinn'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/HairIcons/T_HairIcon_Bun01.T_HairIcon_Bun01'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "M4_Hair",
+		"Mesh Wardrobe Type": "Hair",
+		"Display Name": "Male Hair",
+		"Available For These Body Types": [
+			"Masculine"
+		],
+		"Mesh": "/Script/Engine.SkeletalMesh'/Game/XANDRA/Characters/F4_M4/Models/Hairstyles/M4/SK_M4_Hair_01.SK_M4_Hair_01'",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/HairIcons/T_HairIcon_Kieran.T_HairIcon_Kieran'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "HatNone",
+		"Mesh Wardrobe Type": "Hat",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "ShouldersNone",
+		"Mesh Wardrobe Type": "Shoulders",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "AccessoryNone",
+		"Mesh Wardrobe Type": "Accessory",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "BeltNone",
+		"Mesh Wardrobe Type": "Belt",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/FaceIcons/T_FaceIcon_Quinn.T_FaceIcon_Quinn'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "FringeNone",
+		"Mesh Wardrobe Type": "Fringe",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/HairIcons/T_HairIcon_Bun01.T_HairIcon_Bun01'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	},
+	{
+		"Name": "PiercingNone",
+		"Mesh Wardrobe Type": "Piercings",
+		"Display Name": "None",
+		"Available For These Body Types": [
+			"Feminine",
+			"Masculine"
+		],
+		"Mesh": "None",
+		"Display Image": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/WardrobeItems/Graphics/HairIcons/T_HairIcon_Bun01.T_HairIcon_Bun01'",
+		"Notes": "Set Row Name to a unique ID. Warning: Changing the row name once this item is in use will make custom characters 'forget' this item. Display name must be unique and not empty.",
+		"MatureContent": false,
+		"AvailableToPlayer": true,
+		"Heels": false,
+		"SkinMask": "/Script/Engine.Texture2D'/Game/XANDRA/Characters/_Master/Materials/General/Textures/T_Black_DIFF.T_Black_DIFF'"
+	}
+]

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "好像在舔十元硬币",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc84_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

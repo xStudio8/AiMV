@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_10",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "金星",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc01_sh10"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

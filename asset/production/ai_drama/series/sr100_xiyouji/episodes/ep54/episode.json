@@ -1,0 +1,2163 @@
+{
+ "series_id": "sr100",
+ "ep": 54,
+ "episode_id": "sr100_ep54",
+ "title": "第五十四回 法性西来逢女国心猿定计脱烟花",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep53",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep54_sc01",
+   "location": "法性西来逢女国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "法性西来逢女国心猿定计脱烟花话说三藏师徒别了村舍人家，依路西进，不上三四十里，早到西梁国界。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc01_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "唐僧在马上指道：“悟空，前面城池相近，市井上人语喧哗，想是西梁女国。汝等须要仔细，谨慎规矩，切休放荡情怀，紊乱法门教旨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧在马上指",
+       "verb": "道",
+       "line": "悟空，前面城池相近，市井上人语喧哗，想是西梁女国。汝等须要仔细，谨慎规矩，切休放荡情怀，紊乱法门教旨。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc01_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "言未尽，却至东关厢街口。那里人都是长裙短袄，粉面油头，不分老少，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc02",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "尽是妇女，正在两街上做买做卖。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc02_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "整容欢笑道：“人种来了，人种来了！”",
+     "_dialogue": [
+      {
+       "speaker": "整容欢",
+       "speaker_raw": "整容欢",
+       "verb": "笑道",
+       "line": "人种来了，人种来了！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc02_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc02_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "八戒口里乱嚷道：“我是个销猪，我是个销猪！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒口里乱嚷",
+       "verb": "道",
+       "line": "我是个销猪，我是个销猪！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc02_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc02_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "有"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc03",
+   "location": "娇娥满路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "诗为证，诗曰：圣僧拜佛到西梁，国内衠阴世少阳。农士工商皆女辈，渔樵耕牧尽红妆。娇娥满路呼人种，幼妇盈街接粉郎。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "不是悟能施丑相，烟花围困苦难当。遂此众皆恐惧，不敢上前，一个个都捻手矬腰，摇头咬指，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc04",
+   "location": "不可擅入城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc04_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "战战兢兢，排塞街旁路下，都看唐僧。孙大圣却也弄出丑相开路。沙僧也装□虎维持。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc04_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "八戒采着马，掬着嘴，摆着耳朵。一行前进，又见那市井上房屋齐整，铺面轩昂，一般有卖盐卖米，酒肆茶房，鼓角楼台通货殖，旗亭候馆挂帘栊。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "高声叫道：“远来的使客，不可擅入城门。请投馆驿注名上簿，待下官执名奏驾，验引放行。”",
+     "_dialogue": [
+      {
+       "speaker": "高声",
+       "speaker_raw": "高声",
+       "verb": "叫道",
+       "line": "远来的使客，不可擅入城门。请投馆驿注名上簿，待下官执名奏驾，验引放行。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc04_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc05",
+   "location": "女官引路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "三藏闻言下马，观看那衙门上有一匾，上书“迎阳驿”三字。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc05_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "长老道：“悟空，那村舍人家传言是实，果有迎阳之驿。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "长老",
+       "verb": "道",
+       "line": "悟空，那村舍人家传言是实，果有迎阳之驿。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc05_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc05_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "女官引路，请他们都进驿内，正厅坐下，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc06",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_shaseng",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "即唤看茶。又见那手下人尽是三绺梳头、两截穿衣之类，你看他拿茶的也笑。少顷茶罢，女官欠身问曰：“使客何来？”行者道：“我等乃东土大唐王驾下钦差上西天拜佛求经者。我师父便是唐王御弟，号曰唐三藏，我乃他大徒"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc07",
+   "location": "待下官进城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "放行。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "下来叩头道：“老爷恕罪，下官乃迎阳驿驿丞，实不知上邦老爷，知当远接。”",
+     "_dialogue": [
+      {
+       "speaker": "下来叩头",
+       "speaker_raw": "下来叩头",
+       "verb": "道",
+       "line": "老爷恕罪，下官乃迎阳驿驿丞，实不知上邦老爷，知当远接。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc07_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc07_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "且说那驿丞整了衣冠，径入城中五凤楼前，对黄门官道："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc08",
+   "location": "降旨传宣至殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc08_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "驿丞道：“微臣在驿，接得东土大唐王御弟唐三藏，有三个徒弟，名唤孙悟空、猪悟能、沙悟净，连马五口，欲上西天拜佛取经。特来启奏主公，可许他倒换关文放行？“女王闻奏满心欢喜，对众文武道：“寡人夜来梦见金屏生",
+     "_dialogue": [
+      {
+       "speaker": "驿丞",
+       "speaker_raw": "驿丞",
+       "verb": "道",
+       "line": "微臣在驿，接得东土大唐王御弟唐三藏，有三个徒弟，名唤孙悟空、猪悟能、沙悟净，连马五口，欲上西天拜佛取经。特来启奏主公，可许他倒换关文放行？“女王闻奏满心欢喜，对众文武道：“寡人夜来梦见金屏生彩艳，玉镜展光明，乃是今日之喜兆也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc08_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc09",
+   "location": "我国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc09_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "女官拥拜丹墀道：“主公，怎见得是今日之喜兆？”",
+     "_dialogue": [
+      {
+       "speaker": "女官拥拜丹墀",
+       "speaker_raw": "女官拥拜丹墀",
+       "verb": "道",
+       "line": "主公，怎见得是今日之喜兆？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc09_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc10",
+   "location": "诚是天朝上国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc10_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "驿丞又奏道：“主公之论，乃万代传家之好。但只是御弟三徒凶恶，不成相貌。”",
+     "_dialogue": [
+      {
+       "speaker": "驿丞又",
+       "speaker_raw": "驿丞又",
+       "verb": "奏道",
+       "line": "主公之论，乃万代传家之好。但只是御弟三徒凶恶，不成相貌。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc10_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc11",
+   "location": "寡人却摆驾出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "公之言极当，臣等钦此钦遵。但只是匹配之事，无媒不可。自古道，姻缘配合凭红叶，月老夫妻系赤绳。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc11_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "女王道：“依卿所奏，就着当驾太师作媒，迎阳驿丞主婚，先去驿中与御弟求亲。待他许可，寡人却摆驾出城迎接。”",
+     "_dialogue": [
+      {
+       "speaker": "女王",
+       "speaker_raw": "女王",
+       "verb": "道",
+       "line": "依卿所奏，就着当驾太师作媒，迎阳驿丞主婚，先去驿中与御弟求亲。待他许可，寡人却摆驾出城迎接。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc11_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc11_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "三藏道：“太师来却是何意？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "太师来却是何意？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc11_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc12",
+   "location": "暗喜道：“我国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc12_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "八戒道：“怕是女王请我们也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "怕是女王请我们也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc12_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "长老一一还礼道：“贫僧出家人，有何德能，敢劳大人下拜？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "长老一一还礼",
+       "verb": "道",
+       "line": "贫僧出家人，有何德能，敢劳大人下拜？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc13",
+   "location": "此处乃西梁女国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "我王之夫。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "侍立左右道：“御弟爷爷，万千之喜了！”",
+     "_dialogue": [
+      {
+       "speaker": "侍立左右",
+       "speaker_raw": "侍立左右",
+       "verb": "道",
+       "line": "御弟爷爷，万千之喜了！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc13_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc14",
+   "location": "御弟乃中华上国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "道夜来得一吉梦，梦见金屏生彩艳，玉镜展光明，知御弟乃中华上国男儿，我王愿以一国之富，招赘御弟爷爷为夫，坐南面称孤，我王愿为帝后。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc14_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "传旨着太师作媒，下官主婚，故此特来求这亲事也。”三藏闻言，低头不语。太师道：“大丈夫遇时不可错过，似此招赘之事，天下虽有；托国之富，世上实稀。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc15",
+   "location": "你去上复国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "请御弟速允，庶好回奏。”长老越加痴哑。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "八戒在旁掬着碓挺嘴叫道：“太师，你去上复国王：我师父乃久修得道的罗汉，决不爱你托国之富，也不爱你倾国之容，快些儿倒换关文，打发他往西去，留我在此招赘，如何？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒在旁掬着碓挺嘴",
+       "verb": "叫道",
+       "line": "太师，你去上复国王：我师父乃久修得道的罗汉，决不爱你托国之富，也不爱你倾国之容，快些儿倒换关文，打发他往西去，留我在此招赘，如何？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc15_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc15_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "驿丞道：“你虽是个男身，但只形容丑陋，不中我王之意。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "驿丞",
+       "verb": "道",
+       "line": "你虽是个男身，但只形容丑陋，不中我王之意。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc15_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc16_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "言道，粗柳簸箕细柳斗，世上谁见男儿丑。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "行者道：“呆子，勿得胡谈，任师父尊意，可行则行，可止则止，莫要担阁了媒妁工夫。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "呆子，勿得胡谈，任师父尊意，可行则行，可止则止，莫要担阁了媒妁工夫。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc17",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "弟在上，微臣不敢隐言。我王旨意，原只教求御弟为亲，教你三位徒弟赴了会亲筵宴，发付领给，倒换关文，往西天取经去哩。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "行者道：“太师说得有理，我等不必作难，情愿留下师父，与你主为夫，快换关文，打发我们西去，待取经回来，好到此拜爷娘，讨盘缠，回大唐也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "太师说得有理，我等不必作难，情愿留下师父，与你主为夫，快换关文，打发我们西去，待取经回来，好到此拜爷娘，讨盘缠，回大唐也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc17_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "菜碟儿，既然我们许诺，且教你主先安排一席，与我们吃钟肯酒，如何？"
+    },
+    {
+     "shot_id": "sr100_ep54_sc18_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "太师道：“有，有，有，就教摆设筵宴来也。”",
+     "_dialogue": [
+      {
+       "speaker": "太师",
+       "speaker_raw": "太师",
+       "verb": "道",
+       "line": "有，有，有，就教摆设筵宴来也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc18_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc18_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "骂道：“你这猴头，弄杀我也！怎么说出这般话来，教我在此招婚，你们西天拜佛，我就死也不敢如此。”",
+     "_dialogue": [
+      {
+       "speaker": "骂",
+       "speaker_raw": "骂",
+       "verb": "道",
+       "line": "你这猴头，弄杀我也！怎么说出这般话来，教我在此招婚，你们西天拜佛，我就死也不敢如此。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc18_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc19",
+   "location": "这一国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "是到此地，遇此人，不得不将计就计！"
+    },
+    {
+     "shot_id": "sr100_ep54_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "三藏道：“怎么叫做将计就计？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "怎么叫做将计就计？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc19_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc20",
+   "location": "还是一国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc20_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "杀了。他虽然阻当我等，却不是怪物妖精，还是一国人身；你又平素是个好善慈悲的人，在路上一灵不损。若打杀无限的平人，你心何忍！"
+    },
+    {
+     "shot_id": "sr100_ep54_sc20_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "诚为不善了也。”三藏听说，道：“悟空，此论最善。但恐女主招我进去，要行夫妇之礼，我怎肯丧元阳，败坏了佛家德行；走真精，坠落了本教人身？”行者道：“今日允了亲事，他一定以皇帝礼，摆驾出城接"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc21",
+   "location": "送我们三人出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你。你更不要推辞，就坐他凤辇龙车，登宝殿，面南坐下，问女王取出御宝印信来，宣我们兄弟进朝，把通关文牒用了印，再请女王写个手字花押，佥押了交付与我们。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc21_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "一壁厢教摆筵宴，就当与女王会喜，就与我们送行。待筵宴已毕，再叫排驾，只说送我们三人出城，回来与女王配合。哄得他君臣欢悦，更无"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc22",
+   "location": "却待送出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "阻挡之心，亦不起毒恶之念。却待送出城外，你下了龙车凤辇，教沙僧伺候左右，伏侍你骑上白马，老孙却使个定身法儿，教他君臣人等皆不能动，我们顺大路只管西行。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc22_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行得一昼夜，我却念个咒，解了术法，还教他君臣们苏醒回城。一则不伤了他的性命，二来不损了你的元神。这叫做假亲脱网之计，岂非一举两全之美也？"
+    },
+    {
+     "shot_id": "sr100_ep54_sc22_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "”三藏闻言，如醉方醒，似梦初觉，乐以忘忧，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "称谢不尽，道：“深感贤徒高见。”四众同心合意，正自商量不题。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "直入朝门白玉阶前奏道：“主公佳梦最准，鱼水之欢就矣。”",
+     "_dialogue": [
+      {
+       "speaker": "直入朝门白玉阶前",
+       "speaker_raw": "直入朝门白玉阶前",
+       "verb": "奏道",
+       "line": "主公佳梦最准，鱼水之欢就矣。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc23_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc24",
+   "location": "即传旨教光禄寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc24_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "还有推托之辞，幸亏他大徒弟慨然见允，愿留他师父与我王为夫，面南称帝；只教先倒换关文，打发他三人西去；取得经回，好到此拜认爷娘，讨盘费回大唐也。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "女王笑道：“御弟再有何说。”",
+     "_dialogue": [
+      {
+       "speaker": "女王",
+       "speaker_raw": "女王",
+       "verb": "笑道",
+       "line": "御弟再有何说。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc24_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc25",
+   "location": "你看那西梁国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc25_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "大驾，出城迎接夫君。众女官即钦遵王命，打扫宫殿，铺设庭台。一班儿摆宴的，火速安排；一班儿摆驾的，流星整备。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你看那西梁国虽是妇女之邦，那銮舆不亚中华之盛，但见——六龙喷彩，双凤生祥。六龙喷彩扶车出，双凤生祥驾辇来。馥异香蔼，氤氲瑞气开。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc25_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "金鱼玉佩多官拥，宝髻云鬟众女排。鸳鸯掌扇遮銮驾，翡翠珠帘影凤钗。笙歌音美，弦管声谐。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc25_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc26",
+   "location": "大驾出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "片欢情冲碧汉，无边喜气出灵台。三檐罗盖摇天宇，五色旌旗映御阶。此地自来无合卺，女王今日配男才。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "不多时，大驾出城，早到迎阳馆驿。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc26_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "忽有人报三藏师徒道：“驾到了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "忽有人报三藏师徒",
+       "verb": "道",
+       "line": "驾到了。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc26_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc26_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_04",
+     "_text": "女王卷帘下辇道：“那一位是唐朝御弟？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "女王卷帘下辇",
+       "verb": "道",
+       "line": "那一位是唐朝御弟？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc26_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "凡，你看他——丰姿英伟，相貌轩昂。齿白如银砌，唇红口四方。顶平额阔天仓满，目秀眉清地阁长。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "两耳有轮真杰士，一身不俗是才郎。好个妙龄聪俊风流子，堪配西梁窈窕娘。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc27_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "呼道：“大唐御弟，还不来占凤乘鸾也？”",
+     "_dialogue": [
+      {
+       "speaker": "呼",
+       "speaker_raw": "呼",
+       "verb": "道",
+       "line": "大唐御弟，还不来占凤乘鸾也？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc27_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc28",
+   "location": "饧眼观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "闻言，耳红面赤，羞答答不敢抬头。猪八戒在旁，掬着嘴，饧眼观看那女王，却也女袅娜，真个——眉如翠羽，肌似羊脂。脸衬桃花瓣，鬟堆金凤丝。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "秋波湛湛妖娆态，春笋纤纤妖媚姿。斜红绡飘彩艳，高簪珠翠显光辉。说什么昭君美貌，果然是赛过西施。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "柳腰微展鸣金 ，莲步轻移动玉肢。月里嫦娥难到此，九天仙子怎如斯。宫妆巧样非凡"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc29",
+   "location": "我同上金銮宝殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "类，诚然王母降瑶池。那呆子看到好处，忍不住口嘴流涎，心头撞鹿，一时间骨软筋麻，好便似雪狮子向火，不觉的都化去也。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "叫道：“御弟哥哥，请上龙车，和我同上金銮宝殿，匹配夫妇去来。”",
+     "_dialogue": [
+      {
+       "speaker": "叫",
+       "speaker_raw": "叫",
+       "verb": "道",
+       "line": "御弟哥哥，请上龙车，和我同上金銮宝殿，匹配夫妇去来。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc29_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc29_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者在侧教道：“师父不"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "必太谦，请共师娘上辇，快快倒换关文，等我们取经去罢。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "行者道：“师父切莫烦恼，这般富贵，不受用还待怎么哩？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "师父切莫烦恼，这般富贵，不受用还待怎么哩？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那女主喜孜孜欲配夫妻，这长老忧"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc31",
+   "location": "一个要西宇灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "惶惶只思拜佛。一个要洞房花烛交鸳侣，一个要西宇灵山见世尊。女帝真情，圣僧假意。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc31_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "女帝真情，指望和谐同到老；圣僧假意，牢藏情意养元神。一个喜见男身，恨不得白昼并头谐伉俪；一个怕逢女色，只思量即时脱网上雷音。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc31_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "二人和会同登辇，岂料唐僧各有心！、那些文武官，见主公与长老同登凤辇，并肩而坐，一个个"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc32",
+   "location": "复入城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "眉花眼笑，拨转仪从，复入城中。孙大圣才教沙僧挑着行李，牵着白马，随大驾后边同行。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "嚷道：“好自在！好现成呀！这个弄不成，这个弄不成！吃了喜酒进亲才是！”",
+     "_dialogue": [
+      {
+       "speaker": "嚷",
+       "speaker_raw": "嚷",
+       "verb": "道",
+       "line": "好自在！好现成呀！这个弄不成，这个弄不成！吃了喜酒进亲才是！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc32_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc33",
+   "location": "急问：“光禄寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc33_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "三藏道：“是我第二个徒弟，他生得食肠宽大，一生要图口肥。须是先安排些酒食与他吃了，方可行事。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "是我第二个徒弟，他生得食肠宽大，一生要图口肥。须是先安排些酒食与他吃了，方可行事。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc33_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc34",
+   "location": "御弟爷爷登宝殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc34_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "三藏道：“贫僧吃素，但是未曾戒酒，须得几杯素酒，与我二徒弟吃些。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "贫僧吃素，但是未曾戒酒，须得几杯素酒，与我二徒弟吃些。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc34_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc35",
+   "location": "亭阁峥嵘如上国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "风飘仙乐下楼台，阊阖中间翠辇来。凤阙大开光蔼蔼，皇宫不闭锦排排。麒麟殿内炉烟袅，孔雀屏边房影回。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc35_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "亭阁峥嵘如上国，玉堂金马更奇哉！既至东阁之下，又闻得一派笙歌声韵美，又见两行红粉貌娇娆。正中堂排设两般盛宴：左边上首是素筵，右边上首是荤"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc36",
+   "location": "下两路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "筵，下两路尽是单席。那女王敛袍袖，十指尖尖，奉着玉杯，便来安席。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "行者近前道：“我师徒都是吃素。先请师父坐了左手素席，转下三席，分左右，我兄弟们好坐。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者近前",
+       "verb": "道",
+       "line": "我师徒都是吃素。先请师父坐了左手素席，转下三席，分左右，我兄弟们好坐。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc36_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc36_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "女王一一传杯，安了他弟兄三位。行者又与唐僧丢个眼色，教师父回礼。三藏下来，却也擎玉杯，与女王安席。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc36_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那些文武"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "官，朝上拜谢了皇恩，各依品从，分坐两边，才住了音乐请酒。那八戒那管好歹，放开肚子，只情吃起。也不管什么玉屑米饭、蒸饼、糖糕、蘑菇、香蕈、笋芽，木耳、黄花菜、石花菜、紫菜、蔓菁、芋头、萝菔、山药、黄精，"
+    },
+    {
+     "shot_id": "sr100_ep54_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "口里嚷道：“看添换来！拿大觥来！再吃几觥，各人干事去。”",
+     "_dialogue": [
+      {
+       "speaker": "口里嚷",
+       "speaker_raw": "口里嚷",
+       "verb": "道",
+       "line": "看添换来！拿大觥来！再吃几觥，各人干事去。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc37_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc38",
+   "location": "走路的还去走路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc38_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "子笑道：“古人云，造弓的造弓，造箭的造箭。我们如今招的招，嫁的嫁，取经的还去取经，走路的还去走路，莫只管贪杯误事，快早儿打发关文，正是将军不下马，各自奔前程。”",
+     "_dialogue": [
+      {
+       "speaker": "子",
+       "speaker_raw": "子",
+       "verb": "笑道",
+       "line": "古人云，造弓的造弓，造箭的造箭。我们如今招的招，嫁的嫁，取经的还去取经，走路的还去走路，莫只管贪杯误事，快早儿打发关文，正是将军不下马，各自奔前程。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc38_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "近侍官连忙取几个鹦鹉杯、鸬鹚杓、金叵罗、银凿落、玻璃盏、水晶盆、蓬莱碗、琥珀钟，满斟玉液，连注琼浆，果然都各饮一巡。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc39",
+   "location": "送他三人出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc39_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "对女王合掌道：“陛下，多蒙盛设，酒已彀了。请登宝殿，倒换关文，赶天早，送他三人出城罢。”",
+     "_dialogue": [
+      {
+       "speaker": "对女王合掌",
+       "speaker_raw": "对女王合掌",
+       "verb": "道",
+       "line": "陛下，多蒙盛设，酒已彀了。请登宝殿，倒换关文，赶天早，送他三人出城罢。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc39_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "三藏道：“不可，不可！适太师言过，明日天开黄道，贫僧才敢即位称孤。今日即印关文，打发他去也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "不可，不可！适太师言过，明日天开黄道，贫僧才敢即位称孤。今日即印关文，打发他去也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc39_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc40",
+   "location": "下有宝象国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "弟们拿上通关文牒来。大圣便教沙僧解开包袱，取出关文。大圣将关文双手捧上。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那女王细看一番，上有大唐皇帝宝印九颗，下有宝象国印，乌鸡国印，车迟国印。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc40_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "娇滴滴笑语道：“御弟哥哥又姓陈？”",
+     "_dialogue": [
+      {
+       "speaker": "娇滴滴笑语",
+       "speaker_raw": "娇滴滴笑语",
+       "verb": "道",
+       "line": "御弟哥哥又姓陈？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc40_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc41",
+   "location": "东胜神洲傲来国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc41_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_01",
+     "_text": "女王道：“既不是你唐朝人物，为何肯随你来？”",
+     "_dialogue": [
+      {
+       "speaker": "女王",
+       "speaker_raw": "女王",
+       "verb": "道",
+       "line": "既不是你唐朝人物，为何肯随你来？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc41_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc42",
+   "location": "三人将此权为路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "即令取笔砚来，浓磨香翰，饱润香毫，牒文之后，写上孙悟空、猪悟能、沙悟净三人名讳，却才取出御印，端端正正印了，又画个手字花押，传将下去。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_shaseng"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "孙大圣接了，教沙僧包裹停当。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc42_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "下龙床递与行者道：“你三人将此权为路费，早上西天。待汝等取经回来，寡人还有重谢。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "下龙床递与行者",
+       "verb": "道",
+       "line": "你三人将此权为路费，早上西天。待汝等取经回来，寡人还有重谢。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc42_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc43",
+   "location": "将此路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "不受金银，途中自有乞化之处。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "对行者道：“汝等行色匆匆，裁制不及，将此路上做件衣服遮寒，”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "对行者",
+       "verb": "道",
+       "line": "汝等行色匆匆，裁制不及，将此路上做件衣服遮寒，",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc43_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc43_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_03",
+     "_text": "行者道：“兄弟，行李见今沉重，且倒有气力挑米？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "兄弟，行李见今沉重，且倒有气力挑米？",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc43_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc44",
+   "location": "僧送他三人出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "好的是个日消货，只消一顿饭，就了帐也。”遂此合掌谢恩。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "三藏道：“敢烦陛下相同贫僧送他三人出城，待我嘱付他们几句，教他好生西去，我却回来，与陛下永受荣华，无挂无牵，方可会鸾交凤友也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "敢烦陛下相同贫僧送他三人出城，待我嘱付他们几句，教他好生西去，我却回来，与陛下永受荣华，无挂无牵，方可会鸾交凤友也。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc44_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "满城中都盏添净水，炉"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc45",
+   "location": "我愿将一国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "降真香，一则看女王銮驾，二来看御弟男身。没老没小，尽是粉容娇面、绿鬓云鬟之辈。不多时，大驾出城，到西关之外。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "厉声高叫道：“那女王不必远送，我等就此拜别。”",
+     "_dialogue": [
+      {
+       "speaker": "厉声",
+       "speaker_raw": "厉声",
+       "verb": "高叫道",
+       "line": "那女王不必远送，我等就此拜别。",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc45_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc46",
+   "location": "放我师父走路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "招你为夫，明日高登宝位，即位称君，我愿为君之后，喜筵通皆吃了，如何却又变卦？"
+    },
+    {
+     "shot_id": "sr100_ep54_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "嚷道：“我们和尚家和你这粉骷髅做甚夫妻！放我师父走路！”",
+     "_dialogue": [
+      {
+       "speaker": "嚷",
+       "speaker_raw": "嚷",
+       "verb": "道",
+       "line": "我们和尚家和你这粉骷髅做甚夫妻！放我师父走路！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc46_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc46_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "沙僧却把三藏抢出人丛，伏侍上马。只见那路旁闪出一个女子，喝道：“唐御弟，那里走！我和你耍"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep54_sc47",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep54_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "风月儿去来！"
+    },
+    {
+     "shot_id": "sr100_ep54_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep54_02",
+     "_text": "沙僧骂道：“贼辈无知！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "骂道",
+       "line": "贼辈无知！",
+       "ep": 54,
+       "shot_id": "sr100_ep54_sc47_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep54_sc47_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那女子弄阵旋风，呜的一声，把唐僧摄将去了，无影无踪，不知下落何处。咦！正是：脱得烟花网，又遇风月魔。"
+    },
+    {
+     "shot_id": "sr100_ep54_sc47_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "毕竟不知那女子是人是怪，老师父的性命得死得生，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 47,
+  "shot_count": 115,
+  "char_count": 4,
+  "dialogue_count": 45
+ }
+}

@@ -1,0 +1,716 @@
+{
+  "series_id": "sr100",
+  "title": "西游记",
+  "genre": "仙侠神魔",
+  "source": "吴承恩《西游记》100回(主文本+补齐2-13回)",
+  "cast": [
+    "ch_tangmonk",
+    "ch_wukong",
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_longma"
+  ],
+  "style_profile": "xianxia_anime",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode_id": "sr100_ep01",
+      "title": "第一回 灵根育孕源流出心性修持大道生",
+      "path": "episodes/ep01/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 2,
+      "episode_id": "sr100_ep02",
+      "title": "第二回 # 第二回 悟彻菩提真妙理　断魔归本合元神",
+      "path": "episodes/ep02/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 3,
+      "episode_id": "sr100_ep03",
+      "title": "第三回 # 第三回 四海千山皆拱伏　九幽十类尽除名",
+      "path": "episodes/ep03/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 4,
+      "episode_id": "sr100_ep04",
+      "title": "第四回 # 第四回 官封弼马心何足　名注齐天意未宁",
+      "path": "episodes/ep04/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 5,
+      "episode_id": "sr100_ep05",
+      "title": "第五回 # 第五回 乱蟠桃大圣偷丹　反天宫诸神捉怪",
+      "path": "episodes/ep05/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 6,
+      "episode_id": "sr100_ep06",
+      "title": "第六回 # 第六回 观音赴会问原因　小圣施威降大圣",
+      "path": "episodes/ep06/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 7,
+      "episode_id": "sr100_ep07",
+      "title": "第七回 # 第七回 八卦炉中逃大圣　五行山下定心猿",
+      "path": "episodes/ep07/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 8,
+      "episode_id": "sr100_ep08",
+      "title": "第八回 # 第八回 我佛造经传极乐　观音奉旨上长安",
+      "path": "episodes/ep08/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 9,
+      "episode_id": "sr100_ep09",
+      "title": "第九回 # 第九回 陈光蕊赴任逢灾　江流僧复雠报本",
+      "path": "episodes/ep09/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 10,
+      "episode_id": "sr100_ep10",
+      "title": "第十回 # 第十回 老龙王拙计犯天条　魏丞相遗书托冥吏",
+      "path": "episodes/ep10/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 11,
+      "episode_id": "sr100_ep11",
+      "title": "第十一回 # 第十一回 游地府太宗还魂　进瓜果刘全续配",
+      "path": "episodes/ep11/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 12,
+      "episode_id": "sr100_ep12",
+      "title": "第十二回 # 第十二回 唐王秉诚修大会　观音显圣化金蝉",
+      "path": "episodes/ep12/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 13,
+      "episode_id": "sr100_ep13",
+      "title": "第十三回 # 第十三回 陷虎穴金星解厄　　双叉岭伯钦留僧",
+      "path": "episodes/ep13/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 14,
+      "episode_id": "sr100_ep14",
+      "title": "第十四回 心猿归正六贼无踪",
+      "path": "episodes/ep14/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 15,
+      "episode_id": "sr100_ep15",
+      "title": "第十五回 蛇盘山诸神暗佑鹰愁涧意马收缰",
+      "path": "episodes/ep15/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 16,
+      "episode_id": "sr100_ep16",
+      "title": "第十六回 观音院僧谋宝贝黑风山怪窃袈裟",
+      "path": "episodes/ep16/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 17,
+      "episode_id": "sr100_ep17",
+      "title": "第十七回 孙行者大闹黑风山观世音收伏熊罴怪",
+      "path": "episodes/ep17/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 18,
+      "episode_id": "sr100_ep18",
+      "title": "第十八回 观音院唐僧脱难高老庄行者降魔",
+      "path": "episodes/ep18/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 19,
+      "episode_id": "sr100_ep19",
+      "title": "第十九回 云栈洞悟空收八戒浮屠山玄奘受心经",
+      "path": "episodes/ep19/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 20,
+      "episode_id": "sr100_ep20",
+      "title": "第二十回 黄风岭唐僧有难半山中八戒争先",
+      "path": "episodes/ep20/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 21,
+      "episode_id": "sr100_ep21",
+      "title": "第二十一回 护法设庄留大圣须弥灵吉定风魔",
+      "path": "episodes/ep21/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 22,
+      "episode_id": "sr100_ep22",
+      "title": "第二十二回 八戒大战流沙河木叉奉法收悟净",
+      "path": "episodes/ep22/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 23,
+      "episode_id": "sr100_ep23",
+      "title": "第二十三回 三藏不忘本四圣试禅心",
+      "path": "episodes/ep23/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 24,
+      "episode_id": "sr100_ep24",
+      "title": "第二十四回 万寿山大仙留故友五庄观行者窃人参",
+      "path": "episodes/ep24/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 25,
+      "episode_id": "sr100_ep25",
+      "title": "第二十五回 镇元仙赶捉取经僧孙行者大闹五庄观",
+      "path": "episodes/ep25/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 26,
+      "episode_id": "sr100_ep26",
+      "title": "第二十六回 孙悟空三岛求方观世音甘泉活树",
+      "path": "episodes/ep26/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 27,
+      "episode_id": "sr100_ep27",
+      "title": "第二十七回 尸魔三戏唐三藏圣僧恨逐美猴王",
+      "path": "episodes/ep27/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 28,
+      "episode_id": "sr100_ep28",
+      "title": "第二十八回 花果山群妖聚义黑松林三藏逢魔",
+      "path": "episodes/ep28/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 29,
+      "episode_id": "sr100_ep29",
+      "title": "第二十九回 脱难江流来国土承恩八戒转山林",
+      "path": "episodes/ep29/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 30,
+      "episode_id": "sr100_ep30",
+      "title": "第三十回 邪魔侵正法意马忆心猿",
+      "path": "episodes/ep30/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 31,
+      "episode_id": "sr100_ep31",
+      "title": "第三十一回 猪八戒义激猴王孙行者智降妖怪",
+      "path": "episodes/ep31/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 32,
+      "episode_id": "sr100_ep32",
+      "title": "第三十二回 平顶山功曹传信莲花洞木母逢灾",
+      "path": "episodes/ep32/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 33,
+      "episode_id": "sr100_ep33",
+      "title": "第三十三回 外道迷真性元神助本心",
+      "path": "episodes/ep33/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 34,
+      "episode_id": "sr100_ep34",
+      "title": "第三十四回 魔王巧算困心猿大圣腾那骗宝贝",
+      "path": "episodes/ep34/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 35,
+      "episode_id": "sr100_ep35",
+      "title": "第三十五回 外道施威欺正性心猿获宝伏邪魔",
+      "path": "episodes/ep35/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 36,
+      "episode_id": "sr100_ep36",
+      "title": "第三十六回 心猿正处诸缘伏劈破旁门见月明",
+      "path": "episodes/ep36/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 37,
+      "episode_id": "sr100_ep37",
+      "title": "第三十七回 鬼王夜谒唐三藏悟空神化引婴儿",
+      "path": "episodes/ep37/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 38,
+      "episode_id": "sr100_ep38",
+      "title": "第三十八回 婴儿问母知邪正金木参玄见假真",
+      "path": "episodes/ep38/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 39,
+      "episode_id": "sr100_ep39",
+      "title": "第三十九回 一粒金丹天上得三年故主世间生",
+      "path": "episodes/ep39/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 40,
+      "episode_id": "sr100_ep40",
+      "title": "第四十回 婴儿戏化禅心乱猿马刀归木母空",
+      "path": "episodes/ep40/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 41,
+      "episode_id": "sr100_ep41",
+      "title": "第四十一回 心猿遭火败木母被魔擒",
+      "path": "episodes/ep41/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 42,
+      "episode_id": "sr100_ep42",
+      "title": "第四十二回 大圣殷勤拜南海观音慈善缚红孩",
+      "path": "episodes/ep42/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 43,
+      "episode_id": "sr100_ep43",
+      "title": "第四十三回 黑河妖孽擒僧去西洋龙子捉鼍回",
+      "path": "episodes/ep43/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 44,
+      "episode_id": "sr100_ep44",
+      "title": "第四十四回 法身元运逢车力心正妖邪度脊关",
+      "path": "episodes/ep44/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 45,
+      "episode_id": "sr100_ep45",
+      "title": "第四十五回 三清观大圣留名车迟国猴王显法",
+      "path": "episodes/ep45/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 46,
+      "episode_id": "sr100_ep46",
+      "title": "第四十六回 外道弄强欺正法心猿显圣灭诸邪",
+      "path": "episodes/ep46/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 47,
+      "episode_id": "sr100_ep47",
+      "title": "第四十七回 圣僧夜阻通天水金木垂慈救小童",
+      "path": "episodes/ep47/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 48,
+      "episode_id": "sr100_ep48",
+      "title": "第四十八回 舞弄寒风飘大雪僧思拜佛履层冰",
+      "path": "episodes/ep48/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 49,
+      "episode_id": "sr100_ep49",
+      "title": "第四十九回 三藏有灾沉水宅观音救难现鱼篮",
+      "path": "episodes/ep49/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 50,
+      "episode_id": "sr100_ep50",
+      "title": "第五十回 情乱性从因爱欲神昏心动遇魔头",
+      "path": "episodes/ep50/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 51,
+      "episode_id": "sr100_ep51",
+      "title": "第五十一回 心猿空用千般计水火无功难炼魔",
+      "path": "episodes/ep51/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 52,
+      "episode_id": "sr100_ep52",
+      "title": "第五十二回 悟空大闹金山兜洞如来暗示主人公",
+      "path": "episodes/ep52/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 53,
+      "episode_id": "sr100_ep53",
+      "title": "第五十三回 禅主吞餐怀鬼孕黄婆运水解邪胎",
+      "path": "episodes/ep53/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 54,
+      "episode_id": "sr100_ep54",
+      "title": "第五十四回 法性西来逢女国心猿定计脱烟花",
+      "path": "episodes/ep54/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 55,
+      "episode_id": "sr100_ep55",
+      "title": "第五十五回 色邪淫戏唐三藏性正修持不坏身",
+      "path": "episodes/ep55/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 56,
+      "episode_id": "sr100_ep56",
+      "title": "第五十六回 神狂诛草寇道昧放心猿",
+      "path": "episodes/ep56/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 57,
+      "episode_id": "sr100_ep57",
+      "title": "第五十七回 真行者落伽山诉苦假猴王水帘洞誊文",
+      "path": "episodes/ep57/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 58,
+      "episode_id": "sr100_ep58",
+      "title": "第五十八回 二心搅乱大乾坤一体难修真寂灭",
+      "path": "episodes/ep58/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 59,
+      "episode_id": "sr100_ep59",
+      "title": "第五十九回 唐三藏路阻火焰山孙行者一调芭蕉扇",
+      "path": "episodes/ep59/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 60,
+      "episode_id": "sr100_ep60",
+      "title": "第六十回 牛魔王罢战赴华筵孙行者二调芭蕉扇",
+      "path": "episodes/ep60/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 61,
+      "episode_id": "sr100_ep61",
+      "title": "第六十一回 猪八戒助力败魔王孙行者三调芭蕉扇",
+      "path": "episodes/ep61/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 62,
+      "episode_id": "sr100_ep62",
+      "title": "第六十二回 涤垢洗心惟扫塔缚魔归正乃修身",
+      "path": "episodes/ep62/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 63,
+      "episode_id": "sr100_ep63",
+      "title": "第六十三回 二僧荡怪闹龙宫群圣除邪获宝贝",
+      "path": "episodes/ep63/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 64,
+      "episode_id": "sr100_ep64",
+      "title": "第六十四回 荆棘岭悟能努力木仙庵三藏谈诗",
+      "path": "episodes/ep64/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 65,
+      "episode_id": "sr100_ep65",
+      "title": "第六十五回 妖邪假设小雷音四众皆遭大厄难",
+      "path": "episodes/ep65/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 66,
+      "episode_id": "sr100_ep66",
+      "title": "第六十六回 诸神遭毒手弥勒缚妖魔",
+      "path": "episodes/ep66/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 67,
+      "episode_id": "sr100_ep67",
+      "title": "第六十七回 拯救驼罗禅性稳脱离秽污道心清",
+      "path": "episodes/ep67/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 68,
+      "episode_id": "sr100_ep68",
+      "title": "第六十八回 朱紫国唐僧论前世孙行者施为三折肱",
+      "path": "episodes/ep68/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 69,
+      "episode_id": "sr100_ep69",
+      "title": "第六十九回 心主夜间修药物君王筵上论妖邪",
+      "path": "episodes/ep69/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 70,
+      "episode_id": "sr100_ep70",
+      "title": "第七十回 妖魔宝放烟沙火悟空计盗紫金铃",
+      "path": "episodes/ep70/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 71,
+      "episode_id": "sr100_ep71",
+      "title": "第七十一回 行者假名降怪犼观音现象伏妖王",
+      "path": "episodes/ep71/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 72,
+      "episode_id": "sr100_ep72",
+      "title": "第七十二回 盘丝洞七情迷本濯垢泉八戒忘形",
+      "path": "episodes/ep72/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 73,
+      "episode_id": "sr100_ep73",
+      "title": "第七十三回 情因旧恨生灾毒心主遭魔幸破光",
+      "path": "episodes/ep73/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 74,
+      "episode_id": "sr100_ep74",
+      "title": "第七十四回 长庚传报魔头狠行者施为变化能",
+      "path": "episodes/ep74/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 75,
+      "episode_id": "sr100_ep75",
+      "title": "第七十五回 心猿钻透阴阳窍魔王还归大道真",
+      "path": "episodes/ep75/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 76,
+      "episode_id": "sr100_ep76",
+      "title": "第七十六回 心神居舍魔归性木母同降怪体真",
+      "path": "episodes/ep76/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 77,
+      "episode_id": "sr100_ep77",
+      "title": "第七十七回 群魔欺本性一体拜真如",
+      "path": "episodes/ep77/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 78,
+      "episode_id": "sr100_ep78",
+      "title": "第七十八回 比丘怜子遣阴神金殿识魔谈道德",
+      "path": "episodes/ep78/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 79,
+      "episode_id": "sr100_ep79",
+      "title": "第七十九回 寻洞擒妖逢老寿当朝正主救婴儿",
+      "path": "episodes/ep79/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 80,
+      "episode_id": "sr100_ep80",
+      "title": "第八十回 姹女育阳求配偶心猿护主识妖邪",
+      "path": "episodes/ep80/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 81,
+      "episode_id": "sr100_ep81",
+      "title": "第八十一回 镇海寺心猿知怪黑松林三众寻师",
+      "path": "episodes/ep81/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 82,
+      "episode_id": "sr100_ep82",
+      "title": "第八十二回 姹女求阳元神护道",
+      "path": "episodes/ep82/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 83,
+      "episode_id": "sr100_ep83",
+      "title": "第八十三回 心猿识得丹头姹女还归本性",
+      "path": "episodes/ep83/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 84,
+      "episode_id": "sr100_ep84",
+      "title": "第八十四回 难灭伽持圆大觉法王成正体天然",
+      "path": "episodes/ep84/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 85,
+      "episode_id": "sr100_ep85",
+      "title": "第八十五回 心猿妒木母魔主计吞禅",
+      "path": "episodes/ep85/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 86,
+      "episode_id": "sr100_ep86",
+      "title": "第八十六回 木母助威征怪物金公施法灭妖邪",
+      "path": "episodes/ep86/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 87,
+      "episode_id": "sr100_ep87",
+      "title": "第八十七回 凤仙郡冒天止雨孙大圣劝善施霖",
+      "path": "episodes/ep87/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 88,
+      "episode_id": "sr100_ep88",
+      "title": "第八十八回 禅到玉华施法会心猿木母授门人",
+      "path": "episodes/ep88/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 89,
+      "episode_id": "sr100_ep89",
+      "title": "第八十九回 黄狮精虚设钉钯宴金木土计闹豹头山",
+      "path": "episodes/ep89/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 90,
+      "episode_id": "sr100_ep90",
+      "title": "第九十回 师狮授受同归一盗道缠禅静九灵",
+      "path": "episodes/ep90/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 91,
+      "episode_id": "sr100_ep91",
+      "title": "第九十一回 金平府元夜观灯玄英洞唐僧供状",
+      "path": "episodes/ep91/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 92,
+      "episode_id": "sr100_ep92",
+      "title": "第九十二回 三僧大战青龙山四星挟捉犀牛怪",
+      "path": "episodes/ep92/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 93,
+      "episode_id": "sr100_ep93",
+      "title": "第九十三回 给孤园问古谈因天竺国朝王遇偶",
+      "path": "episodes/ep93/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 94,
+      "episode_id": "sr100_ep94",
+      "title": "第九十四回 四僧宴乐御花园一怪空怀情欲喜",
+      "path": "episodes/ep94/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 95,
+      "episode_id": "sr100_ep95",
+      "title": "第九十五回 假合真形擒玉兔真阴归正会灵元",
+      "path": "episodes/ep95/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 96,
+      "episode_id": "sr100_ep96",
+      "title": "第九十六回 寇员外喜待高僧唐长老不贪富贵",
+      "path": "episodes/ep96/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 97,
+      "episode_id": "sr100_ep97",
+      "title": "第九十七回 金酬外护遭魔蛰圣显幽魂救本原",
+      "path": "episodes/ep97/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 98,
+      "episode_id": "sr100_ep98",
+      "title": "第九十八回 猿熟马驯方脱壳功成行满见真如",
+      "path": "episodes/ep98/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 99,
+      "episode_id": "sr100_ep99",
+      "title": "第九十九回 九九数完魔灭尽三三行满道归根",
+      "path": "episodes/ep99/episode.json",
+      "status": "parsed"
+    },
+    {
+      "ep": 100,
+      "episode_id": "sr100_ep100",
+      "title": "第一百回 径回东土五圣成真",
+      "path": "episodes/ep100/episode.json",
+      "status": "parsed"
+    }
+  ]
+}

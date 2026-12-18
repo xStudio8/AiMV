@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "小女孩回",
+   "speaker_raw": "小女孩回",
+   "verb": "答",
+   "line": "圣诞老公公。",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc182_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

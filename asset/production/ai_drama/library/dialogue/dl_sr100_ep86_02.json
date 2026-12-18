@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep86_02",
+ "line": "想是沙和尚带师父那里出恭去了。",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒",
+ "verb": "笑道",
+ "ep": 86,
+ "shot_id": "sr100_ep86_sc02_sh02",
+ "status": "parsed"
+}

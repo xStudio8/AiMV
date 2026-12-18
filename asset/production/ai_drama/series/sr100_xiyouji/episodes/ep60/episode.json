@@ -1,0 +1,1951 @@
+{
+ "series_id": "sr100",
+ "ep": 60,
+ "episode_id": "sr100_ep60",
+ "title": "第六十回 牛魔王罢战赴华筵孙行者二调芭蕉扇",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep59",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_honghaier",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_niuwang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_taishang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tieshan",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep60_sc01",
+   "location": "行者道：“这山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc01_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_01",
+     "_text": "行者道：“这山本是牛魔王放的火，假名火焰山？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "这山本是牛魔王放的火，假名火焰山？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc01_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc02",
+   "location": "此间原无这座山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_taishang"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "此间原无这座山，因大圣五百年前大闹天宫时，被显圣擒了，压赴老君，将大圣安于八卦炉内，煅炼之后开鼎，被你蹬倒丹炉，落了几个砖来，内有余火，到此处化为火焰山。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc02_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_taishang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我本是兜率宫守炉的道人，当被老君怪我失守，降下此间，就做了火焰山土地也。”猪八戒闻言恨道：“怪道你这等打扮！原来是道"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc03",
+   "location": "现在积雷山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang",
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "士变的土地！”行者半信不信道：“你且说，早寻大力王何故？’土地道：“大力王乃罗刹女丈夫。他这向撇了罗刹，现在积雷山摩云洞。有个万岁狐王，那狐王死了，遗下一个女儿，叫做玉面公主。那公主有百万家私，无人掌"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc04",
+   "location": "者道：“积雷山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_taishang"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "息火焰，可保师父前进；二来永除火患，可保此地生灵；三者赦我归天，回缴老君法旨。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "行者道：“积雷山坐落何处？到彼有多少程途？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "积雷山坐落何处？到彼有多少程途？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc04_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc04_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那里消半个时辰，早见一座高山凌汉。按落云头，停立巅峰之上观看，真是好山——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc05",
+   "location": "真个是高的山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "高不高，顶摩碧汉；大不大，根扎黄泉。山前日暖，岭后风寒。山前日暖，有三冬草木无知；岭后风寒，见九夏冰霜不化。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "龙潭接涧水长流，虎穴依崖花放早。水流千派似飞琼，花放一心如布锦。湾环岭上湾环树，扢扠石外扢扠松。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc05_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真个是高的山，峻的岭，陡的崖，深的涧，香的花，美的果，红的藤，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc06",
+   "location": "入深山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "紫的竹，青的松，翠的柳：八节四时颜不改，千年万古色如龙。大圣看彀多时，步下尖峰，入深山，找寻路径。正自没个消息，忽见松阴下，有一女子，手折了一枝香兰，袅袅娜娜而来。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc06_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "大圣闪在怪石之旁，定睛观看，那女子怎生模样——娇娇倾国色，缓缓步移莲。貌若王嫱，颜如楚女。如花解"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc07",
+   "location": "”那女子未曾观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "语，似玉生香。高髻堆青身单碧鸦，双睛蘸绿横秋水。湘裙半露弓鞋小，翠袖微舒粉腕长。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "说什么暮雨朝云，真个是朱唇皓齿。锦江滑腻蛾眉秀，赛过文君与薛涛。那女子渐渐走近石边，大圣躬身施礼，缓缓而言曰：“女菩萨何往？”那女子未曾观看，听得叫问，却自抬头，忽见大"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc08",
+   "location": "：“我是翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc08_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_01",
+     "_text": "勉强答道：“你是何方来者？敢在此间问谁？”",
+     "_dialogue": [
+      {
+       "speaker": "勉强",
+       "speaker_raw": "勉强",
+       "verb": "答道",
+       "line": "你是何方来者？敢在此间问谁？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc08_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc09",
+   "location": "雷山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "雷山？"
+    },
+    {
+     "shot_id": "sr100_ep60_sc09_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "那女子道：“正是。”",
+     "_dialogue": [
+      {
+       "speaker": "那女子",
+       "speaker_raw": "那女子",
+       "verb": "道",
+       "line": "正是。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc09_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc10",
+   "location": "就是摩云洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "米，自自在在受用，还不识羞，又来请他怎的！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc10_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "意子掣出铁棒大喝一声道：“你这泼贱，将家私买住牛王，诚然是陪钱嫁汉！你倒不羞，却敢骂谁！”",
+     "_dialogue": [
+      {
+       "speaker": "意子掣出铁棒大喝一声",
+       "speaker_raw": "意子掣出铁棒大喝一声",
+       "verb": "道",
+       "line": "你这泼贱，将家私买住牛王，诚然是陪钱嫁汉！你倒不羞，却敢骂谁！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc10_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc10_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "原来穿过松阴，就是摩云洞"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc11",
+   "location": "不亚天台仙洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc11_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "口，女子跑进去，扑的把门关了。大圣却收了铁棒，咳咳停步看时，好所在——树林森密，崖削肞.。薜萝阴冉冉，兰蕙味馨馨。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc11_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "流泉漱玉穿修竹，巧石知机带落英。烟霞笼远岫，日月照云屏。龙吟虎啸，鹤唳莺鸣。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc11_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一片清幽真可爱，琪花瑶草景常明。不亚天台仙洞，胜如海上蓬瀛。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc12",
+   "location": "不言行者这里观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "且不言行者这里观看景致，却说那女子跑得粉汗淋淋，唬得兰心吸吸，径入书房里面。原来牛魔王正在那里静玩丹书，这女子没好气倒在怀里，抓耳挠腮，放声大哭。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "牛王满面陪笑道：“美人，休得烦恼。有甚话说？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_niuwang",
+       "speaker_raw": "牛王满面陪",
+       "verb": "笑道",
+       "line": "美人，休得烦恼。有甚话说？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc13",
+   "location": "：“适才我在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "你原来是个惧内的庸夫！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "将女子抱住道：“美人，我有那些不是处，你且慢慢说来，我与你陪礼。”",
+     "_dialogue": [
+      {
+       "speaker": "将女子抱住",
+       "speaker_raw": "将女子抱住",
+       "verb": "道",
+       "line": "美人，我有那些不是处，你且慢慢说来，我与你陪礼。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc13_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc14",
+   "location": "我山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc14_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这不是招你为祸？害杀我也！”牛王闻言，却与他整容陪礼，温存良久，女子方才息气。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "魔王却发狠道：“美人在上，不敢相瞒，那芭蕉洞虽是僻静，却清幽自在。我山妻自幼修持，也是个得道的女仙，却是家门严谨，内无一尺之童，焉得有雷公嘴的男子央来，这想是那里来的怪妖，或者假绰名声，至此访我，等我",
+     "_dialogue": [
+      {
+       "speaker": "魔王却发狠",
+       "speaker_raw": "魔王却发狠",
+       "verb": "道",
+       "line": "美人在上，不敢相瞒，那芭蕉洞虽是僻静，却清幽自在。我山妻自幼修持，也是个得道的女仙，却是家门严谨，内无一尺之童，焉得有雷公嘴的男子央来，这想是那里来的怪妖，或者假绰名声，至此访我，等我出去看看。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc14_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc15",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc15_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_01",
+     "_text": "出门高叫道：“是谁人在我这里无状？”",
+     "_dialogue": [
+      {
+       "speaker": "出门",
+       "speaker_raw": "出门",
+       "verb": "高叫道",
+       "line": "是谁人在我这里无状？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc15_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc15_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "一双眼光如明镜，两道眉艳似红霓。口若血盆，齿排铜板。吼声"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc16",
+   "location": "响震山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "响震山神怕，行动威风恶鬼慌。四海有名称混世，西方大力号魔王。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "深深的唱个大喏道：“长兄，还认得小弟么？”",
+     "_dialogue": [
+      {
+       "speaker": "深深的唱个大喏",
+       "speaker_raw": "深深的唱个大喏",
+       "verb": "道",
+       "line": "长兄，还认得小弟么？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc17",
+   "location": "祖降压在五行山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_honghaier",
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "了天宫，被佛祖降压在五行山下，近解脱天灾，保护唐僧西天见佛求经，怎么在号山枯松涧火云洞把我小儿牛圣婴害了？正在这里恼你，你却怎么又来寻我？"
+    },
+    {
+     "shot_id": "sr100_ep60_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”大圣作礼道：“长兄勿得误怪小弟。当时令郎捉住吾师，要食其肉，小弟近他不得，幸观音菩萨欲救我师，劝他归正。现今做了善财童子，比兄长还"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "高，享极乐之门堂，受逍遥之永寿，有何不可，返怪我耶？"
+    },
+    {
+     "shot_id": "sr100_ep60_sc18_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "牛王骂道：“这个乖嘴的猢狲！害子之情，被你说过，你才欺我爱妾，打上我门何也？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_niuwang",
+       "speaker_raw": "牛王",
+       "verb": "骂道",
+       "line": "这个乖嘴的猢狲！害子之情，被你说过，你才欺我爱妾，打上我门何也？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc18_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc19",
+   "location": "路阻火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "但尚有一事奉渎，万望周济周济。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "牛王骂道：“这猢狲不识起倒！饶了你，倒还不走，反来缠我！什么周济周济！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_niuwang",
+       "speaker_raw": "牛王",
+       "verb": "骂道",
+       "line": "这猢狲不识起倒！饶了你，倒还不走，反来缠我！什么周济周济！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc19_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc20",
+   "location": "保得唐僧过山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "地之心，同小弟到大嫂处一行，千万借扇扇灭火焰，保得唐僧过山，即时完璧。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "咬响钢牙骂道：“你说你不无礼，你原来是借扇之故！一定先欺我山妻，山妻想是不肯，故来寻我！且又赶我爱妾！常言道，朋友妻，不可欺；朋友妾，不可灭。你既欺我妻，又灭我妾，多大无礼？上来吃我一棍！”",
+     "_dialogue": [
+      {
+       "speaker": "咬响钢牙",
+       "speaker_raw": "咬响钢牙",
+       "verb": "骂道",
+       "line": "你说你不无礼，你原来是借扇之故！一定先欺我山妻，山妻想是不肯，故来寻我！且又赶我爱妾！常言道，朋友妻，不可欺；朋友妾，不可灭。你既欺我妻，又灭我妾，多大无礼？上来吃我一棍！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc20_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc21",
+   "location": "我着山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真心，万乞借我使使！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "牛王道：“你若三合敌得我，我着山妻借你；如敌不过，打死你，与我雪恨！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_niuwang",
+       "speaker_raw": "牛王",
+       "verb": "道",
+       "line": "你若三合敌得我，我着山妻借你；如敌不过，打死你，与我雪恨！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc21_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这大圣持金箍棒，随手相迎。两个这场好斗——金箍棒，混铁棍，变脸不以朋友论。那个说：“正怪你这"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc22",
+   "location": "初时争斗在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "猢狲害子情！”这个说：“你令郎已得道休嗔恨！”那个说：“你无知怎敢上我门？”这个说：“我有因特地来相问。”一个要求扇子保唐僧，一个不借芭蕉忒鄙吝。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc22_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_niuwang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "语去言来失旧情，举家无义皆生忿。牛王棍起赛蛟龙，大圣棒迎神鬼遁。初时争斗在山前，后来齐驾祥云进。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc22_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "半空之内显神通，五彩光中施妙"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc23",
+   "location": "只听得山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc23_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_niuwang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "运。两条棍响振天关，不见输赢皆傍寸。这大圣与那牛王斗经百十回合，不分胜负。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "只听得山峰上有人叫道：“牛爷爷，我大王多多拜上，幸赐早临，好安座也。”",
+     "_dialogue": [
+      {
+       "speaker": "只听得山峰上有人",
+       "speaker_raw": "只听得山峰上有人",
+       "verb": "叫道",
+       "line": "牛爷爷，我大王多多拜上，幸赐早临，好安座也。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc23_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc23_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "对玉面公主道：“美人，才那雷公嘴的"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc24",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc24_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "男子乃孙悟空猢狲，被我一顿棍打走了，再不敢来，你放心耍子。我到一个朋友处吃酒去也。”他才卸了盔甲，穿一领鸦青剪绒袄子，走出门，跨上辟水金睛兽，着小的们看守门庭，半云半雾，一直向西北方而去。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "心中暗想道：“这老牛不知又结识了什么朋友，往那里去赴会，等老孙跟他走走。”",
+     "_dialogue": [
+      {
+       "speaker": "心中暗想",
+       "speaker_raw": "心中暗想",
+       "verb": "道",
+       "line": "这老牛不知又结识了什么朋友，往那里去赴会，等老孙跟他走走。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc24_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc25",
+   "location": "到了一座山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_niuwang"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "幌一幌，变作一阵清风赶上，随着同走。不多时，到了一座山中，那牛王寂然不见。大圣聚了原身，入山寻看，那山中有一面清水深潭，潭边有一座石碣，碣上有六个大字，乃“乱石山碧波潭”。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "大圣暗想道：“老牛断然下水去了。水底之精，若不是蛟精，必是龙精鱼精，或是龟鳖鼋鼍之精，等老孙也下去看看。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc26",
+   "location": "但见——朱宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "好大圣，捻着诀，念个咒语，摇身一变，变作一个螃蟹，不大不小的，有三十六斤重，扑的跳在水中，径沉潭底。忽见一座玲珑剔透的牌楼，楼下拴着那个辟水金睛兽，进牌楼里面，却就没水。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "大圣爬进去，仔细看时，只见那壁厢一派音乐之声，但见——朱宫贝阙，与世不殊。黄金为屋瓦，白玉作门枢。屏开玳"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc27",
+   "location": "非是天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "瑁甲，槛砌珊瑚珠。祥云瑞蔼辉莲座，上接三光下八衢。非是天宫并海藏，果然此处赛蓬壶。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "高堂设宴罗宾主，大小官员冠冕珠。忙呼玉女捧牙槃，催唤仙娥调律吕。长鲸鸣，巨蟹舞，鳖吹笙，鼍击鼓，骊颔之珠照樽俎。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "鸟篆之文列翠屏，虾须之帘挂廊庑。八音迭奏杂仙韶，宫商响彻遏云霄。青头鲈妓抚瑶"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc28",
+   "location": "紫府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "瑟，红眼马郎品玉箫。鳜婆顶献香獐脯，龙女头簪金凤翘。吃的是，天厨八宝珍羞味；饮的是，紫府琼浆熟酝醪。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那上面坐的是牛魔王，左右有三四个蛟精，前面坐着一个老龙精，两边乃龙子龙孙龙婆龙女。正在那里觥筹交错之际，孙大圣一直走将上去，被老龙看见，即命：“拿下那个野蟹来！”龙子龙孙一拥上前，把大圣拿住。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc28_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "大圣忽作人言，只叫：“"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc29",
+   "location": "傍崖",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "饶命，饶命！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "老龙道：“你是那里来的野蟹？怎么敢上厅堂，在尊客之前，横行乱走？快早供来，免汝死罪！”",
+     "_dialogue": [
+      {
+       "speaker": "老龙",
+       "speaker_raw": "老龙",
+       "verb": "道",
+       "line": "你是那里来的野蟹？怎么敢上厅堂，在尊客之前，横行乱走？快早供来，免汝死罪！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc29_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc29_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "盖因日久得身舒，官受横行介士。踏草拖泥落索，从来未习行仪。不知法度冒王威，伏望尊"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc30",
+   "location": "送我师父过山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "慈恕罪！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "都拱身对老龙作礼道：“蟹介士初入瑶宫，不知王礼，望尊公饶他去罢。”",
+     "_dialogue": [
+      {
+       "speaker": "都拱身对老龙作礼",
+       "speaker_raw": "都拱身对老龙作礼",
+       "verb": "道",
+       "line": "蟹介士初入瑶宫，不知王礼，望尊公饶他去罢。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc30_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_03",
+     "_text": "心中暗想道：“这牛王在此贪杯，那里等得他散？就是散了，也不肯借扇与我。不如偷了他的金睛兽，变做牛魔王，去哄那罗刹女，骗他扇子，送我师父过山为妙。”",
+     "_dialogue": [
+      {
+       "speaker": "心中暗想",
+       "speaker_raw": "心中暗想",
+       "verb": "道",
+       "line": "这牛王在此贪杯，那里等得他散？就是散了，也不肯借扇与我。不如偷了他的金睛兽，变做牛魔王，去哄那罗刹女，骗他扇子，送我师父过山为妙。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc30_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc31",
+   "location": "已至翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc31_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_niuwang",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "好大圣，即现本象，将金睛兽解了缰绳，扑一把跨上雕鞍，径直骑出水底。到于潭外，将身变作牛王模样，打着兽，纵着云，不多时，已至翠云山芭蕉洞口，叫声：“开门！”那洞门里有两个女童，闻得声音开了门，看见是牛魔"
+    },
+    {
+     "shot_id": "sr100_ep60_sc31_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这大圣下雕鞍，牵进金睛兽；弄大胆，诓骗女佳人。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc32",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tieshan"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "罗刹女肉眼，认他不出，即携手而入。着丫鬟设座看茶，一家子见是主公，无不敬谨。须臾间，叙及寒温。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "罗刹道：“大王万福。”",
+     "_dialogue": [
+      {
+       "speaker": "罗刹",
+       "speaker_raw": "罗刹",
+       "verb": "道",
+       "line": "大王万福。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc32_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc33",
+   "location": "近火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "近火焰山界，恐他来问你借扇子。我恨那厮害子之仇未报，但来时，可差人报我，等我拿他，分尸万段，以雪我夫妻之恨。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "滴泪告道：“大王，常言说，男儿无妇财无主，女子无夫身无主。我的性命，险些儿不着这猢狲害了！”",
+     "_dialogue": [
+      {
+       "speaker": "滴泪告",
+       "speaker_raw": "滴泪告",
+       "verb": "道",
+       "line": "大王，常言说，男儿无妇财无主，女子无夫身无主。我的性命，险些儿不着这猢狲害了！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc33_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc34",
+   "location": "就走入洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "出门，就砍那猢狲。他忍着疼，叫我做嫂嫂，说大王曾与他结义。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "大圣道：“是五百年前曾拜为七兄弟。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "大圣",
+       "verb": "道",
+       "line": "是五百年前曾拜为七兄弟。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc34_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "里，紧关上门。不知他又从何处，钻在我肚腹之内，险被他害了性命！是我叫他几声叔叔，将扇与他去也。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "大圣又假意捶胸道：“可惜，可惜！夫人错了，怎么就把这宝贝与那猢狲？恼杀我也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "大圣又假意捶胸",
+       "verb": "道",
+       "line": "可惜，可惜！夫人错了，怎么就把这宝贝与那猢狲？恼杀我也！",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "燕尔新婚，千万莫忘结发，且吃一杯乡中之水。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "举觞在手道：“夫人先饱，我因图治外产，久别夫人，早晚蒙护守家门，权为酬谢。”",
+     "_dialogue": [
+      {
+       "speaker": "举觞在手",
+       "speaker_raw": "举觞在手",
+       "verb": "道",
+       "line": "夫人先饱，我因图治外产，久别夫人，早晚蒙护守家门，权为酬谢。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc36_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc36_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "大圣不敢破荤，只吃几个果子，与他言言语语。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "酒至数巡，罗刹觉有半酣，色情微动，就和孙大圣挨挨擦擦，搭搭拈拈，携着手，俏语温存，并着肩，低声俯就。将一杯酒，你喝一口，我喝一口，却又哺果。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "大圣假意虚情，相陪相笑，没奈何，也与他相倚相偎。果然是——钓诗钩，扫愁帚，破除万事无过酒。男儿立节放襟怀，女子忘情开笑口。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "面赤似夭桃，身摇如嫩柳。絮絮叨叨话语多，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc38",
+   "location": "醉来真个玉山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "捻捻掐掐风情有。时见掠云鬟，又见轮尖手。几番常把脚儿跷，数次每将衣袖抖。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "粉项自然低，蛮腰渐觉扭。合欢言语不曾丢，酥胸半露松金钮。醉来真个玉山颓，饧眼摩娑几弄丑。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc38_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep60_03",
+     "_text": "挑斗道：“夫人，真扇子你收在那里？早晚仔细。但恐孙行者变化多端，却又来骗去。”",
+     "_dialogue": [
+      {
+       "speaker": "挑斗",
+       "speaker_raw": "挑斗",
+       "verb": "道",
+       "line": "夫人，真扇子你收在那里？早晚仔细。但恐孙行者变化多端，却又来骗去。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc38_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "是宝贝？"
+    },
+    {
+     "shot_id": "sr100_ep60_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "将粉面揾在行者脸上叫道：“亲亲，你收了宝贝吃酒罢，只管出神想什么哩？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "将粉面揾在行者脸上",
+       "verb": "叫道",
+       "line": "亲亲，你收了宝贝吃酒罢，只管出神想什么哩？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc39_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那玉面公主弄伤了神思，怎么自家的宝贝事情，也都忘了？只将左手大指头捻着那柄儿上第七缕红丝，念一声‘口回嘘呵吸嘻吹呼’，即长一丈二尺长短。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "这宝贝变化无穷！那怕他八万里火焰，可一扇而消也。”大圣闻言，切切记在心上，却把扇儿也噙在口里，把脸抹一抹，现了本象，厉声高叫道：“罗刹女！你看看我可是你亲老公！就把我缠了这许多丑勾当！不羞，不"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc41",
+   "location": "跳上高山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc41_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "羞！”那女子一见是孙行者，慌得推倒桌席，跌落尘埃，羞愧无比，只叫“气杀我也，气杀我也！”这大圣，不管他死活，捽脱手，拽大步，径出了芭蕉洞，正是无心贪美色，得意笑颜回。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "将身一纵，踏祥云，跳上高山，将扇子吐出来，演演方法。将左手大指头捻着那柄上第七"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc42",
+   "location": "找旧路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "缕红丝，念了一声嘘呵吸嘻吹呼，果然长了有一丈二尺长短。拿在手中，仔细看了又看，比前番假的果是不同。只见祥光幌幌，瑞气纷纷，上有三十六缕红丝，穿经度络，表里相联。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "原来行者只讨了个长的方法，不曾讨他个小的口诀，左右只是那等长短。没奈何，只得搴在肩上，找旧路而回不题。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc43",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "却说那牛魔王在碧波潭底与众精散了筵席，出得门来，不见了辟水金睛兽。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "老龙王聚众精问道：“是谁偷放牛爷的金睛兽也？”",
+     "_dialogue": [
+      {
+       "speaker": "老龙王聚众精",
+       "speaker_raw": "老龙王聚众精",
+       "verb": "问道",
+       "line": "是谁偷放牛爷的金睛兽也？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc43_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc44",
+   "location": "路遇火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc44_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "早间贤友着人邀我时，有个孙悟空保唐僧取经，路遇火焰山难过，曾问我求借芭蕉扇。我不曾与他，他和我赌斗一场，未分胜负。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc44_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我却丢了他，径赴盛会。那猴子千般伶俐，万样机关，断乎是那厮变作蟹精，来此打探消息，偷了我兽，去山妻处骗了那一把芭蕉扇儿也！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_03",
+     "_text": "问道：“可是那大闹天宫的孙悟空么？”",
+     "_dialogue": [
+      {
+       "speaker": "问",
+       "speaker_raw": "问",
+       "verb": "道",
+       "line": "可是那大闹天宫的孙悟空么？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc44_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc45",
+   "location": "径至翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "西天路上，有不是处，切要躲避他些儿。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "老龙道：“似这般说，大王的骏骑，却如之何？”",
+     "_dialogue": [
+      {
+       "speaker": "老龙",
+       "speaker_raw": "老龙",
+       "verb": "道",
+       "line": "似这般说，大王的骏骑，却如之何？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc45_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc45_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_tieshan",
+      "ch_niuwang"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "只听得罗刹女跌脚捶胸，大呼小叫，推开门，又见辟水金睛兽拴在下边，牛王高叫：“夫人，孙悟空那厢去了？”众女"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc46",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc46_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_01",
+     "_text": "一齐跪下道：“爷爷来了？”",
+     "_dialogue": [
+      {
+       "speaker": "一齐跪下",
+       "speaker_raw": "一齐跪下",
+       "verb": "道",
+       "line": "爷爷来了？",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc46_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep60_sc47",
+   "location": "径奔火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep60_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他的心肝，与你出气！"
+    },
+    {
+     "shot_id": "sr100_ep60_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep60_02",
+     "_text": "女童道：“爷爷的兵器，不在这里。”",
+     "_dialogue": [
+      {
+       "speaker": "女童",
+       "speaker_raw": "女童",
+       "verb": "道",
+       "line": "爷爷的兵器，不在这里。",
+       "ep": 60,
+       "shot_id": "sr100_ep60_sc47_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep60_sc47_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "牛王脱了那赴宴的鸦青绒袄，束一束贴身的小衣，双手绰剑，走出芭蕉洞，径奔火焰山上赶来。正是那：忘恩汉，骗了痴心妇；烈性魔，来近木叉人。"
+    },
+    {
+     "shot_id": "sr100_ep60_sc47_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "毕竟不知此去吉凶如何，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 47,
+  "shot_count": 108,
+  "char_count": 9,
+  "dialogue_count": 31
+ }
+}

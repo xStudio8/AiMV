@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "牟田",
+   "speaker_raw": "牟田",
+   "verb": "问",
+   "line": "什么东西？",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc22_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

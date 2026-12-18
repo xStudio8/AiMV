@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep63_03",
+ "line": "管什么天晚！乘此机会，你还下去攻战，务必取出宝贝，方可回朝。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 63,
+ "shot_id": "sr100_ep63_sc27_sh03",
+ "status": "parsed"
+}

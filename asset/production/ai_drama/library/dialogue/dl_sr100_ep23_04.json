@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep23_04",
+ "line": "师父，悟能牵马来了。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "先见唐僧",
+ "verb": "道",
+ "ep": 23,
+ "shot_id": "sr100_ep23_sc33_sh04",
+ "status": "parsed"
+}

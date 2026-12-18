@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_dousyuan",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "这人……是谁？",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc185_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

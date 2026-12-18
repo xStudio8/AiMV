@@ -1,0 +1,41 @@
+{
+  "song_id": "qiannian_zhilian",
+  "title": "星河长歌-千年之恋",
+  "bpm": 120,
+  "duration_sec": 247.01,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\星河长歌\\星河长歌-千年之恋.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      27.17,
+      0.5
+    ],
+    [
+      108.68,
+      0.92
+    ],
+    [
+      190.2,
+      0.85
+    ],
+    [
+      247.01,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.089,
+  "bpm_confidence_low": true
+}

@@ -1,0 +1,125 @@
+{
+ "book": "白夜行",
+ "episodes": 13,
+ "shots": 5561,
+ "dialogue_refs": 1947,
+ "action_dist": {
+  "act_speak": 2035,
+  "act_idle": 1058,
+  "act_move": 805,
+  "act_see": 614,
+  "act_eat": 241,
+  "act_surveil": 239,
+  "act_call": 232,
+  "act_think": 177,
+  "act_read": 101,
+  "act_drive": 59
+ },
+ "action_names": {
+  "act_call": "打电话",
+  "act_drive": "驾车",
+  "act_read": "阅读查阅",
+  "act_surveil": "跟踪调查",
+  "act_eat": "饮食",
+  "act_speak": "说话",
+  "act_see": "观看",
+  "act_move": "移动走位",
+  "act_think": "思忖回忆",
+  "act_idle": "静止/陈述"
+ },
+ "cast_union": [
+  "ch_dousyuan",
+  "ch_hisako",
+  "ch_ichizo",
+  "ch_kazunari",
+  "ch_liquan",
+  "ch_masao",
+  "ch_naoki",
+  "ch_naoko",
+  "ch_riko",
+  "ch_xuehui",
+  "ch_yasuko",
+  "ch_yuhiko"
+ ],
+ "continuity_chain": [
+  {
+   "ep": "sr101_ep01",
+   "from": null,
+   "carryover": 0,
+   "active_cast": 4
+  },
+  {
+   "ep": "sr101_ep02",
+   "from": "sr101_ep01",
+   "carryover": 4,
+   "active_cast": 3
+  },
+  {
+   "ep": "sr101_ep03",
+   "from": "sr101_ep02",
+   "carryover": 3,
+   "active_cast": 3
+  },
+  {
+   "ep": "sr101_ep04",
+   "from": "sr101_ep03",
+   "carryover": 3,
+   "active_cast": 5
+  },
+  {
+   "ep": "sr101_ep05",
+   "from": "sr101_ep04",
+   "carryover": 5,
+   "active_cast": 4
+  },
+  {
+   "ep": "sr101_ep06",
+   "from": "sr101_ep05",
+   "carryover": 4,
+   "active_cast": 3
+  },
+  {
+   "ep": "sr101_ep07",
+   "from": "sr101_ep06",
+   "carryover": 3,
+   "active_cast": 6
+  },
+  {
+   "ep": "sr101_ep08",
+   "from": "sr101_ep07",
+   "carryover": 6,
+   "active_cast": 3
+  },
+  {
+   "ep": "sr101_ep09",
+   "from": "sr101_ep08",
+   "carryover": 3,
+   "active_cast": 3
+  },
+  {
+   "ep": "sr101_ep10",
+   "from": "sr101_ep09",
+   "carryover": 3,
+   "active_cast": 8
+  },
+  {
+   "ep": "sr101_ep11",
+   "from": "sr101_ep10",
+   "carryover": 8,
+   "active_cast": 7
+  },
+  {
+   "ep": "sr101_ep12",
+   "from": "sr101_ep11",
+   "carryover": 7,
+   "active_cast": 9
+  },
+  {
+   "ep": "sr101_ep13",
+   "from": "sr101_ep12",
+   "carryover": 9,
+   "active_cast": 10
+  }
+ ],
+ "continuity_broken": []
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "告辞。",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc85_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

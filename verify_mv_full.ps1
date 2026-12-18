@@ -20,7 +20,7 @@
   检查模式：Handoff / Report / Preview / Entry / All / Offline。默认 All。
 
 .PARAMETER Song
-  歌曲 id，默认 rainbow。用于解析 config/<song>/handoff_manifest.json 与
+  歌曲 id，默认 rainbow。用于解析 asset/config/<song>/handoff_manifest.json 与
   Content/MV/Output/<song>/preview；MV_HANDOFF 环境变量设置时优先于默认路径。空值 → 显式 FAIL。
 
 .PARAMETER ReportDate
@@ -47,7 +47,7 @@ if ([string]::IsNullOrWhiteSpace($Song)) {
 $ROOT = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $PY = 'python'
 $HANDOFF = if ($env:MV_HANDOFF) { $env:MV_HANDOFF } else {
-    Join-Path $ROOT "Scripts\MV\config\$Song\handoff_manifest.json"
+    Join-Path $ROOT "Scripts\MV\asset\config\$Song\handoff_manifest.json"
 }
 if ([string]::IsNullOrWhiteSpace($ReportDate)) {
     $ReportDate = Get-Date -Format 'yyyyMMdd'
@@ -59,7 +59,7 @@ $PREVIEW_DIR = Join-Path $ROOT "Content\MV\Output\$Song\preview"
 $ENTRY_SCRIPT = Join-Path $ROOT 'Scripts\MV\ue\pipeline.py'
 $QA_SCRIPT = Join-Path $ROOT 'Scripts\MV\workflow\s11_render\verify_render_frames.py'
 $VERIFY_SCRIPT = Join-Path $ROOT 'Scripts\MV\workflow\s01_preprod\handoff_verify.py'
-$ITERATION_SCRIPT = Join-Path $ROOT 'Scripts\MV\qa\verify_iteration.py'
+$ITERATION_SCRIPT = Join-Path $ROOT 'Scripts\MV\pipelines\qa\verify_iteration.py'
 $OFFLINE = ($Mode -eq 'Offline')
 
 $fail = $false
@@ -136,7 +136,7 @@ function Verify-PreviewReport([string]$path) {
 function Invoke-Tests {
     Push-Location $ROOT
     try {
-        $out = & $PY -m unittest discover -s 'Scripts/MV/tests' -t 'Scripts/MV' 2>&1 | Out-String
+        $out = & $PY -m unittest discover -s 'Scripts/MV/pipelines/tests' -t 'Scripts/MV' 2>&1 | Out-String
     } finally {
         Pop-Location
     }
@@ -168,7 +168,7 @@ function Invoke-Registry {
 function Invoke-DocAudit {
     Push-Location $ROOT
     try {
-        $out = & $PY (Join-Path $ROOT 'Scripts\MV\qa\verify_docs.py') 2>&1 | Out-String
+        $out = & $PY (Join-Path $ROOT 'Scripts\MV\pipelines\qa\verify_docs.py') 2>&1 | Out-String
     } finally {
         Pop-Location
     }

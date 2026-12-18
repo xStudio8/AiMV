@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "冰冷地回",
+   "speaker_raw": "冰冷地回",
+   "verb": "答",
+   "line": "我不知道。雇用临时工都由店长全权负责。",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc186_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

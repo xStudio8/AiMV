@@ -1,0 +1,13 @@
+{
+ "char_id": "ch_nezha",
+ "name": "哪吒",
+ "role": "supporting",
+ "appearance_seed": 86335,
+ "aliases": [
+  "哪吒",
+  "哪咤",
+  "三太子",
+  "哪吒三太子"
+ ],
+ "note": "阶段一基线：妖怪/配角，按需出现"
+}

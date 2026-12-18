@@ -1,0 +1,13 @@
+{
+  "exporter": "ue-asset-export (002 T020, GUI editor run)",
+  "exported_at": "2026-12-01T04:45:40.052760+00:00",
+  "fingerprint": "85e539715cb6942905f659cd6e87f094c76a8f9055bb4a1ca915fb3aba945a8f",
+  "source_files": [
+    "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+    "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Anim"
+  ],
+  "mesh_asset": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+  "skeleton_asset": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Skeleton",
+  "skeleton_name": "SourMiku_Dance_0060-5516_Skeleton",
+  "status": "current"
+}

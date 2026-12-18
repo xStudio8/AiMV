@@ -1,0 +1,14 @@
+{
+  "char_id": "ch_xuehu", "name": "雪狐", "aliases": ["白狐","小狐"],
+  "base": {
+    "species": "fox_spirit", "model_ref": "ue:/Game/Chars/Xuehu/SK_Xuehu", "seed": 88421,
+    "appearance": { "fur": "white", "eyes": "amber", "height_cm": 165, "human_form": true },
+    "voice_id": "vo_female_gentle"
+  },
+  "variants": {
+    "ch_xuehu_v_injured": { "desc": "受伤", "diff": { "appearance": { "fur": "white_bloodied" }, "anim_modifier": "limp" } },
+    "ch_xuehu_v_human":   { "desc": "人形", "diff": { "appearance": { "human_form": true, "costume": "white_hanfu" } } },
+    "ch_xuehu_v_fox":     { "desc": "原形", "diff": { "appearance": { "human_form": false } } }
+  },
+  "used_in": ["sr001"]
+}

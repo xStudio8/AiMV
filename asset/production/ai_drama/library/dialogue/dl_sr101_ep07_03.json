@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep07_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "女性客人",
+   "speaker_raw": "女性客人",
+   "verb": "问",
+   "line": "我没有预约，请问还有房间吗？",
+   "ep": 7,
+   "shot_id": "sr101_ep07_sc77_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

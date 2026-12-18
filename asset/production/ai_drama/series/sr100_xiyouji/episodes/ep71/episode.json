@@ -1,0 +1,2227 @@
+{
+ "series_id": "sr100",
+ "ep": 71,
+ "episode_id": "sr100_ep71",
+ "title": "第七十一回 行者假名降怪犼观音现象伏妖王",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep70",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_erlang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_liujing",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_longma",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_taibai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_taishang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_yudi",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep71_sc01",
+   "location": "者假名降怪犼观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者假名降怪犼观音现象伏妖王色即空兮自古，空言是色如然。人能悟彻色空禅，何用丹砂炮炼。德行全修休懈，工夫苦用熬煎。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "有时行满始朝天，永驻仙颜不变。话说那赛太岁紧关了前后门户，搜寻行者，直嚷到黄昏时分，不见踪迹。坐在那剥皮亭上，点聚群妖，发号施令，都教"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc02",
+   "location": "飞入后宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "各门上提铃喝号，击鼓敲梆，一个个弓上弦，刀出鞘，支更坐夜。原来孙大圣变做个痴苍蝇，钉在门旁，见前面防备甚紧，他即抖开翅，飞入后宫门首看处，见金圣娘娘伏在御案上，清清滴泪，隐隐声悲。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者飞进门去，轻轻的落在他那乌云散髻之上，听他哭的什么。少顷间，那娘娘忽失声道：“主公啊！我和你——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc03",
+   "location": "我还是你国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "前生烧了断头香，今世遭逢泼怪王。拆凤三年何日会？分鸳两处致悲伤。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "差来长老才通信，惊散佳姻一命亡。只为金铃难解识，相思又比旧时狂。”行者闻言，即移身到他耳根后，悄悄的叫道：“圣宫娘娘，你休恐惧，我还是你国差来的神僧孙长老，未曾伤命。只因自"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc04",
+   "location": "脱身私出了前亭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc04_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "家性急，近妆台偷了金铃，你与妖王吃酒之时，我却脱身私出了前亭，忍不住打开看看。不期扯动那塞口的绵花，那铃响一声，迸出烟火黄沙。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc04_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我就慌了手脚，把金铃丢了，现出原身，使铁棒，苦战不出，恐遭毒手，故变作一个苍蝇儿，钉在门枢上，躲到如今。那妖王愈加严紧，不肯开门。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc04_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你可去再以夫妻之礼，哄他进来安寝，我好脱身行事，别作区处救你也。”娘"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc05",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc05_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "泪汪汪的道：“你如今是人是鬼？”",
+     "_dialogue": [
+      {
+       "speaker": "泪汪汪的",
+       "speaker_raw": "泪汪汪的",
+       "verb": "道",
+       "line": "你如今是人是鬼？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc05_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc06",
+   "location": "金圣宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "菡萏蕊头钉黑豆，牡丹花上歇游蜂；绣球心里葡萄落，百合枝边黑点浓。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者嘤嘤的应道：“我是神僧变的。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者嘤嘤的",
+       "verb": "应道",
+       "line": "我是神僧变的。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc06_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc07",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "身的侍婢，唤一个进来，指与我看，我就变作他的模样，在旁边伏侍，却好下手。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "跪下道：“娘娘唤春娇有何使令？”",
+     "_dialogue": [
+      {
+       "speaker": "跪下",
+       "speaker_raw": "跪下",
+       "verb": "道",
+       "line": "娘娘唤春娇有何使令？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc07_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc07_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "娘娘欠身叉手，那大圣早"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc08",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "已飞去。好行者，展开翅，径飞到那玉面狐狸头上，拔下一根毫毛，吹口仙气，叫：“变！”变作一个瞌睡虫，轻轻的放在他脸上。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc08_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "原来瞌睡虫到了人脸上，往鼻孔里爬，爬进孔中，即瞌睡了。那春娇果然渐觉困倦，立不住脚，摇桩打盹，即忙寻着原睡处，丢倒头只情呼呼的睡起。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc08_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者跳下来，摇身一变，变做那春娇一般模样，转屏风与众排立不题。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc09",
+   "location": "却说那金圣宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc09_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "即报赛太岁道：“大王，娘娘来了。”",
+     "_dialogue": [
+      {
+       "speaker": "即报赛太岁",
+       "speaker_raw": "即报赛太岁",
+       "verb": "道",
+       "line": "大王，娘娘来了。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc09_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc10",
+   "location": "与娘娘径往后宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "大王放心勿虑，且自安寝去也。”妖精见娘娘侍立敬请，不敢坚辞，只得吩咐群妖，各要小心火烛，谨防盗贼，遂与娘娘径往后宫。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者假变春娇，从两班侍婢引入。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc10_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "妖王笑道：“正是正是，快将酒来，我与娘娘压惊。”",
+     "_dialogue": [
+      {
+       "speaker": "妖王",
+       "speaker_raw": "妖王",
+       "verb": "笑道",
+       "line": "正是正是，快将酒来，我与娘娘压惊。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc10_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc10_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那娘娘擎杯，这妖王也以一杯奉上，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc11",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "二人穿换了酒杯。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc11_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "假春娇在旁执着酒壶道：“大王与娘娘今夜才递交杯盏，请各饮干，穿个双喜杯儿。”",
+     "_dialogue": [
+      {
+       "speaker": "假春娇在旁执着酒壶",
+       "speaker_raw": "假春娇在旁执着酒壶",
+       "verb": "道",
+       "line": "大王与娘娘今夜才递交杯盏，请各饮干，穿个双喜杯儿。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc11_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc11_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "假春娇又道：“大王娘娘喜会，众侍婢会唱的供唱，善舞的起舞来耶。”",
+     "_dialogue": [
+      {
+       "speaker": "假春娇又",
+       "speaker_raw": "假春娇又",
+       "verb": "道",
+       "line": "大王娘娘喜会，众侍婢会唱的供唱，善舞的起舞来耶。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc11_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc11_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他两个又饮了许多。娘娘叫住了歌舞。众侍婢分班，出屏风外摆列，惟有假春娇执壶，上下奉酒。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc11_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "娘娘与那"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc12",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "妖王专说得是夫妻之话。你看那娘娘一片云情雨意，哄得那妖王骨软筋麻，只是没福，不得沾身。可怜！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc12_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真是猫咬尿胞空欢喜！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc12_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "娘娘问道：“大王，宝贝不曾伤损么？”",
+     "_dialogue": [
+      {
+       "speaker": "娘娘",
+       "speaker_raw": "娘娘",
+       "verb": "问道",
+       "line": "大王，宝贝不曾伤损么？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc12_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc13",
+   "location": "拿近灯前观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc13_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "妖王道：“不用收拾，我带在腰间哩。”",
+     "_dialogue": [
+      {
+       "speaker": "妖王",
+       "speaker_raw": "妖王",
+       "verb": "道",
+       "line": "不用收拾，我带在腰间哩。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc13_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那妖王燥痒难禁，伸手入怀揣摸揉痒，用指头捏出几个虱子来，拿近灯前观看。娘娘见了，含忖道：“大王，想是衬衣禳了，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc14",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "久不曾浆洗，故生此物耳。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "妖王惭愧道：“我从来不生此物，可可的今宵出丑。”",
+     "_dialogue": [
+      {
+       "speaker": "妖王惭愧",
+       "speaker_raw": "妖王惭愧",
+       "verb": "道",
+       "line": "我从来不生此物，可可的今宵出丑。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc14_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc14_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "假春娇在旁，着意看着那妖王身上，衣服层层皆有虼蚤跳，件件皆排大臭虫；子母虱，密密浓浓，就如蝼蚁出窝中。不觉的揭到第三层见肉之处，那金铃上纷纷垓垓的，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc15",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "也不胜其数。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "假春娇道：“大王，拿铃子来，等我也与你捉捉虱子。”",
+     "_dialogue": [
+      {
+       "speaker": "假春娇",
+       "speaker_raw": "假春娇",
+       "verb": "道",
+       "line": "大王，拿铃子来，等我也与你捉捉虱子。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc15_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc15_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "假春娇接在手中，卖弄多时，见那妖王低着头抖这衣服，他即将金铃藏了，拔下一根毫毛，变作三个铃儿，一般无二，拿向灯前翻检；却又把身子扭扭捏捏的，抖了一抖，将那虱子、臭虫、虼蚤，收了归在身上，把假金铃儿递与"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc16",
+   "location": "我还带个宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc16_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "递与娘娘道：“今番你却收好了，却要仔细仔细，不要象前一番。”",
+     "_dialogue": [
+      {
+       "speaker": "递与娘娘",
+       "speaker_raw": "递与娘娘",
+       "verb": "道",
+       "line": "今番你却收好了，却要仔细仔细，不要象前一番。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc16_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc17",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc17_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "自安置。”遂此各归寝处不题。却说假春娇得了手，将他宝贝带在腰间，现了本象，把身子抖一抖，收去那个瞌睡虫儿，径往前走，只听得梆铃齐响，紧打三更。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc17_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "好行者，捏着诀，念动真言，使个隐身法，直至门边。又见那门上拴锁甚密，却就取出金箍棒，望门一指，使出那解锁之法，那门就轻轻开了，急拽步出门站下，厉声高叫道："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc18",
+   "location": "里边侍婢即出宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc18_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "着几个跑入里边去报道：“大王！有人在大门外呼唤大王尊号，要金圣娘娘哩！”",
+     "_dialogue": [
+      {
+       "speaker": "着几个跑入里边去报",
+       "speaker_raw": "着几个跑入里边去报",
+       "verb": "道",
+       "line": "大王！有人在大门外呼唤大王尊号，要金圣娘娘哩！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc18_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "如此者三四遍，俱不敢去通报。那大圣在外嚷嚷闹闹的，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc19",
+   "location": "不知是甚人在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc19_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "直弄到天晓，忍不住手轮着铁棒上前打门。慌得那大小群妖，顶门的顶门，报信的报信。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "即出罗帐之外问道：“嚷什么？”",
+     "_dialogue": [
+      {
+       "speaker": "即出罗帐之外",
+       "speaker_raw": "即出罗帐之外",
+       "verb": "问道",
+       "line": "嚷什么？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc19_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc20",
+   "location": "：“我是朱紫国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc20_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "磕头道：“外面有人叫骂，要金圣宫娘娘哩！若说半个不字，他就说出无数的歪话，甚不中听。见天晓大王不出，逼得打门也。”",
+     "_dialogue": [
+      {
+       "speaker": "磕头",
+       "speaker_raw": "磕头",
+       "verb": "道",
+       "line": "外面有人叫骂，要金圣宫娘娘哩！若说半个不字，他就说出无数的歪话，甚不中听。见天晓大王不出，逼得打门也。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc20_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc21",
+   "location": "那妖随往后宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "小妖听得，即以此言回报。那妖随往后宫，查问来历。原来那娘娘才起来，还未梳洗，早见侍婢来报：“爷爷来了。”那娘娘急整衣，散挽黑云，出宫迎迓。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "那妖笑道：“娘娘，你朝中有多少将帅？”",
+     "_dialogue": [
+      {
+       "speaker": "那妖",
+       "speaker_raw": "那妖",
+       "verb": "笑道",
+       "line": "娘娘，你朝中有多少将帅？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc21_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc22",
+   "location": "娘道：“我在宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "的么？"
+    },
+    {
+     "shot_id": "sr100_ep71_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "娘娘道：“我在宫，只知内里辅助君王，早晚教诲妃嫔，外事无边，我怎记得名姓！”",
+     "_dialogue": [
+      {
+       "speaker": "娘娘",
+       "speaker_raw": "娘娘",
+       "verb": "道",
+       "line": "我在宫，只知内里辅助君王，早晚教诲妃嫔，外事无边，我怎记得名姓！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc22_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc23",
+   "location": "“那个是朱紫国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc23_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "厉声高叫道：“那个是朱紫国来的外公？”",
+     "_dialogue": [
+      {
+       "speaker": "厉声",
+       "speaker_raw": "厉声",
+       "verb": "高叫道",
+       "line": "那个是朱紫国来的外公？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc23_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc23_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "七分真是鬼，大胆敢欺人！"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc24",
+   "location": "百年前大闹天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc24_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "行者笑道：“你这个诳上欺君的泼怪，原来没眼！想我五百年前大闹天宫时，九天神将见了我，无一个老字，不敢称呼，你叫我声外公，那里亏了你！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "你这个诳上欺君的泼怪，原来没眼！想我五百年前大闹天宫时，九天神将见了我，无一个老字，不敢称呼，你叫我声外公，那里亏了你！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc24_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc25",
+   "location": "能降众怪拜丹崖",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "生身父母是天地，日月精华结圣胎。仙石怀抱无岁数，灵根孕育甚奇哉。当年产我三阳泰，今日归真万会谐。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_yudi",
+      "ch_taibai"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "曾聚众妖称帅首，能降众怪拜丹崖。玉皇大帝传宣旨，太白金星捧诏来。请我上天承职裔，官封弼马不开怀。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc26",
+   "location": "初心造反谋山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_liujing",
+      "ch_taibai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "初心造反谋山洞，大胆兴兵闹御阶。托塔天王并太子，交锋一阵尽猥衰。金星复奏玄穹帝，再降招安敕旨来。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_taishang",
+      "ch_wukong"
+     ],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "封做齐天真大圣，那时方称栋梁材。又因搅乱蟠桃会，仗酒偷丹惹下灾。太上老君亲奏驾，西池王母拜瑶台。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc27",
+   "location": "天罗地网漫山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc27_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "情知是我欺王法，即点天兵发火牌。十万凶星并恶曜，干戈剑戟密排排。天罗地网漫山布，齐举刀兵大会垓。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc27_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_erlang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "恶斗一场无胜败，观音推荐二郎来。两家对敌分高下，他有梅山兄弟侪。各逞英雄施变化，天门三圣拨云开。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc28",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc28_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_taishang"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "老君丢了金钢套，众神擒我到金阶。不须详允书供状，罪犯凌迟杀斩灾。斧剁锤敲难损命，刀轮剑砍怎伤怀！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc28_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "火烧雷打只如此，无计摧残长寿胎。押赴太清兜率院，炉中煅炼尽安排。日期满足才开鼎，我向当中跳出来。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc29",
+   "location": "大闹天宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc29_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_longma"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "手挺这条如意棒，翻身打上玉龙台。各星各象皆潜躲，大闹天宫任我歪。巡视灵官忙请佛，释伽与我逞英才。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc29_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "手心之内翻筋斗，游遍周天去复来。佛使先知赚哄法，被他压住在天崖。到今五百余年矣，解脱微躯又弄乖。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc30",
+   "location": "替那朱紫国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "特保唐僧西域去，悟空行者甚明白。西方路上降妖怪，那个妖邪不惧哉！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "遂道：“你原来是大闹天宫的那厮，你既脱身保唐僧西去，你走你的路去便罢了。怎么罗织管事，替那朱紫国为奴，却到我这里寻死！”",
+     "_dialogue": [
+      {
+       "speaker": "遂",
+       "speaker_raw": "遂",
+       "verb": "道",
+       "line": "你原来是大闹天宫的那厮，你既脱身保唐僧西去，你走你的路去便罢了。怎么罗织管事，替那朱紫国为奴，却到我这里寻死！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc30_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc31",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc31_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "我老孙比那王位还高千倍，他敬之如父母，事之如神明，你怎么说出‘为奴’二字！我把你这诳上欺君之怪，不要走！吃外公一棒！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc31_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”那妖慌了手脚，即闪身躲过，使宣花斧劈面相迎。这一场好杀！你看——金箍如意棒，风刃宣花斧。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc31_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "一个咬牙发狠凶，一个切齿施威武。这个是齐天大圣降临凡，那个是作怪妖王来下土。彩嗳"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc32",
+   "location": "个喜同皇后居山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc32_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "雾照天宫，真是走石扬沙遮斗府。往往来来解数多，翻翻复复金光吐。齐将本事施，各把神通赌。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc32_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这个要取娘娘转帝都，那个喜同皇后居山坞。这场都是没来由，舍死忘生因国主。他两个战经五十回合，不分胜负。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc32_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "将斧架住他的铁棒道：“孙行者，你且住了。我今日还未早膳，待我进了膳，再来与你定雌雄。”",
+     "_dialogue": [
+      {
+       "speaker": "将斧架住他的铁棒",
+       "speaker_raw": "将斧架住他的铁棒",
+       "verb": "道",
+       "line": "孙行者，你且住了。我今日还未早膳，待我进了膳，再来与你定雌雄。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc32_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc33_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "收了铁棒道：“好汉子不赶乏兔儿，你去你去！吃饱些，好来领死！”",
+     "_dialogue": [
+      {
+       "speaker": "收了铁棒",
+       "speaker_raw": "收了铁棒",
+       "verb": "道",
+       "line": "好汉子不赶乏兔儿，你去你去！吃饱些，好来领死！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc33_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc34",
+   "location": "就走出洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "心中怛突：欲不取出铃儿，恐他见疑；欲取出铃儿，又恐伤了孙行者性命。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "那妖王又催逼道：“快拿出来！”",
+     "_dialogue": [
+      {
+       "speaker": "那妖王又催逼",
+       "speaker_raw": "那妖王又催逼",
+       "verb": "道",
+       "line": "快拿出来！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc34_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc34_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "妖王拿了，就走出洞。娘娘坐在宫中，泪如雨下，思量行者不知可能逃得性命。两人却俱不知是假铃也。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc34_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那妖出了门，就占起上风，叫道：“孙行者休走！看我摇"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "摇铃儿！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者笑道：“你有铃，我就没铃？你会摇，我就不会摇？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "你有铃，我就没铃？你会摇，我就不会摇？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "么这等一毫不差？"
+    },
+    {
+     "shot_id": "sr100_ep71_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者道：“贤甥，你那铃儿却是那里来的。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "贤甥，你那铃儿却是那里来的。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc37",
+   "location": "道祖烧丹兜率宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "怎生出处？"
+    },
+    {
+     "shot_id": "sr100_ep71_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者道：“我这铃儿是——道祖烧丹兜率宫，金铃抟炼在炉中。二三如六循环宝，我的雌来你的雄。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "我这铃儿是——道祖烧丹兜率宫，金铃抟炼在炉中。二三如六循环宝，我的雌来你的雄。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc37_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc38",
+   "location": "骨都都燎树烧山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc38_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "不见火出；第二个幌了三幌，不见烟出；第三个幌了三幌，也不见沙出。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "妖王慌了手脚道：“怪哉，怪哉！世情变了！这铃儿想是惧内，雄见了雌，所以不出来了。”",
+     "_dialogue": [
+      {
+       "speaker": "妖王慌了手脚",
+       "speaker_raw": "妖王慌了手脚",
+       "verb": "道",
+       "line": "怪哉，怪哉！世情变了！这铃儿想是惧内，雄见了雌，所以不出来了。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc38_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc38_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你看那红火、青烟、黄沙，一齐滚出，骨都都燎树烧山！大圣口里又念个咒语，望巽地上叫：“风来！”真个是风"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc39",
+   "location": "原来是观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "催火势，火挟风威，红焰焰，黑沉沉，满天烟火，遍地黄沙！把那赛太岁唬得魄散魂飞，走头无路，在那火当中，怎逃性命！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "只闻得半空中厉声高叫：“孙悟空！我来了也！”行者急回头上望，原来是观音菩萨，左手托着净瓶，右手拿着杨柳，洒下甘露救火哩，慌得行者把铃儿藏在腰间，即合掌倒身下拜。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那菩萨将柳枝连拂几点甘露，霎时间，烟火俱无，黄沙绝迹。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc40",
+   "location": "却与朱紫国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc40_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "行者叩头道：“不知大慈临凡，有失回避。敢问菩萨何往？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者叩头",
+       "verb": "道",
+       "line": "不知大慈临凡，有失回避。敢问菩萨何往？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc40_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc41",
+   "location": "停翅在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你不知之，当时朱紫国先王在位之时，这个王还做东宫太子，未曾登基，他年幼间，极好射猎。他率领人马，纵放鹰犬，正来到落凤坡前，有西方佛母孔雀大明王菩萨所生二子，乃雌雄两个雀雏，停翅在山坡之下，被此王弓开处"
+    },
+    {
+     "shot_id": "sr100_ep71_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "佛母忏悔以后，吩咐教他拆凤三年，身耽啾疾。那时节，我跨着这犼，同听此言，不期这孽畜留心，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc42",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "故来骗了皇后，与王消灾。至今三年，冤愆满足，幸你来救治王患，我特来收妖邪也。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者道：“菩萨，虽是这般故事，奈何他玷污了皇后，败俗伤风，坏伦乱法，却是该他死罪。今蒙菩萨亲临，饶得他死罪，却饶不得他活罪。让我打他二十棒，与你带去罢。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "菩萨，虽是这般故事，奈何他玷污了皇后，败俗伤风，坏伦乱法，却是该他死罪。今蒙菩萨亲临，饶得他死罪，却饶不得他活罪。让我打他二十棒，与你带去罢。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc42_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc43",
+   "location": "菩萨既收他回海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "也就是死了。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "只得拜道：“菩萨既收他回海，再不可令他私降人间，贻害不浅！”",
+     "_dialogue": [
+      {
+       "speaker": "只得",
+       "speaker_raw": "只得",
+       "verb": "拜道",
+       "line": "菩萨既收他回海，再不可令他私降人间，贻害不浅！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc43_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "菩萨又望项下一看，不见那三个金铃。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc43_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_04",
+     "_text": "菩萨道：“悟空，还我铃来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_guanyin",
+       "speaker_raw": "菩萨",
+       "verb": "道",
+       "line": "悟空，还我铃来。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc43_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc44",
+   "location": "大慈悲回南海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "十个，也不敢近身！快拿出来！"
+    },
+    {
+     "shot_id": "sr100_ep71_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "行者笑道：“实不曾见。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "实不曾见。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc44_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "解铃人还问系铃人。菩萨将铃儿套在犼项下，飞身高坐。你看他四足莲花生焰焰，满身金缕迸森森，大慈悲回南海不题。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc45",
+   "location": "铁棒打进獬豸洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc45_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "却说孙大圣整束了衣裙，轮铁棒打进獬豸洞去，把群妖众怪，尽情打死。剿除干净。直至宫中，请圣宫娘娘回国，那娘娘顶礼不尽。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc45_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者将菩萨降妖并拆凤原由备说了一遍，寻些软草，扎了一条草龙，教：“娘娘跨上，合着眼莫怕，我带你回朝见主也。”那娘娘谨遵吩咐，行者使起神通，只听得耳内风响。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc45_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "半个时辰，带进城，按落云头叫：“娘娘开眼。”那皇后"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc46",
+   "location": "自到麒麟山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "睁开眼看，认得是凤阁龙楼，心中欢喜，撇了草龙，与行者同登宝殿。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "八戒哈哈大笑道：“嘴脸！没福消受！一见面就蛰杀了也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒哈哈大",
+       "verb": "笑道",
+       "line": "嘴脸！没福消受！一见面就蛰杀了也！",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc46_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc47",
+   "location": "银圣二宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "太岁三年，那妖更不曾沾身，但沾身就害身疼，但沾手就害手疼。”众官听说，道：“似此怎生奈何？”此时外面众官忧疑，内里妃嫔悚惧，旁有玉圣、银圣二宫，将君王扶起。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep71_02",
+     "_text": "有人叫道：“大圣，我来也。”",
+     "_dialogue": [
+      {
+       "speaker": "有人",
+       "speaker_raw": "有人",
+       "verb": "叫道",
+       "line": "大圣，我来也。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc47_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc47_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "缭绕祥光道道，氤氲瑞气"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc48",
+   "location": "紫阳真人直至殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc48_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "翩翩。棕衣苫体放云烟，足踏芒鞋罕见。手执龙须蝇帚，丝绦腰下围缠。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc48_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "乾坤处处结人缘，大地逍遥游遍。此乃是大罗天上紫云仙，今日临凡解魇。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc48_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "行者上前迎住道：“张紫阳何往？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者上前迎住",
+       "verb": "道",
+       "line": "张紫阳何往？",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc48_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc49",
+   "location": "见朱紫国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "见朱紫国王有拆凤之忧，我恐那妖将皇后玷辱，有坏人伦，后日难与国王复合。是我将一件旧棕衣变作一领新霞裳，光生五彩，进与妖王，教皇后穿了妆新。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc49_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那皇后穿上身，即生一身毒刺，毒刺者，乃棕毛也。今知大圣成功，特来解魇。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc49_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_03",
+     "_text": "行者道：“既如此，累你远来，且快解脱。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "既如此，累你远来，且快解脱。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc49_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc49_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真人将衣抖一抖，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc50",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc50_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "对行者道：“大圣勿罪，小仙告辞。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "对行者",
+       "verb": "道",
+       "line": "大圣勿罪，小仙告辞。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc50_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc50_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "慌得那皇帝、皇后及大小众臣，一个个望空礼拜。拜毕，即命大开东阁，酬谢四僧。那君王领众跪拜，夫妻才得重谐。"
+    },
+    {
+     "shot_id": "sr100_ep71_sc50_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "正当欢宴时，行者叫：“师父，拿那战书来。”长老袖中取出"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc51",
+   "location": "后复至山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc51_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "行者递与国王道：“此书乃那怪差小校送来者。那小校已先被我打死，送来报功。后复至山中，变作小校，进洞回复，因得见娘娘，盗出金铃，几乎被他拿住；又变化，复偷出，与他对敌。幸遇观音菩萨将他收去，又与我说拆凤",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者递与国王",
+       "verb": "道",
+       "line": "此书乃那怪差小校送来者。那小校已先被我打死，送来报功。后复至山中，变作小校，进洞回复，因得见娘娘，盗出金铃，几乎被他拿住；又变化，复偷出，与他对敌。幸遇观音菩萨将他收去，又与我说拆凤之故。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc51_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc51_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那举国君臣内外，无一人不感谢称赞。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep71_sc52",
+   "location": "”那国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep71_sc52_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep71_01",
+     "_text": "唐僧道：“一则是贤王之福，二来是小徒之功。今蒙盛宴，至矣，至矣！就此拜别，不要误贫僧向西去也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧",
+       "verb": "道",
+       "line": "一则是贤王之福，二来是小徒之功。今蒙盛宴，至矣，至矣！就此拜别，不要误贫僧向西去也。",
+       "ep": 71,
+       "shot_id": "sr100_ep71_sc52_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep71_sc52_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "正是：有缘洗尽忧疑病，绝念无思心自宁。毕竟这去后面再有什么吉凶之事，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 52,
+  "shot_count": 123,
+  "char_count": 10,
+  "dialogue_count": 39
+ }
+}

@@ -23,7 +23,7 @@
 | 口型任务 | `workflow/s04_anim/lipsync/audio_to_lipsync.py` | 输出 `lipsync-manifest/v1`；缺 wav/角色显式失败 |
 | 对白 TTS | `workflow/s12_post/tts_adapters/tts_client.py` | 可配置 HTTP 后端；CosyVoice 裸 PCM 自动补 WAV 头；`mock` 可离线写 wav + SRT |
 | 阶段任务 | `workflow/drama/produce.py` | 把 `drama_plan.json` + `lipsync_manifest.json` 转成 d00/d04/d05/d06/d09 任务；单集编排在 lipsync 后调用 |
-| 回归 | `tests/test_drama_ext.py` | 22 个离线用例；随主干 432 个测试一起跑 |
+| 回归 | `pipelines/tests/test_drama_ext.py` | 22 个离线用例；随主干 432 个测试一起跑 |
 
 ## 数据契约与边界
 
@@ -64,7 +64,7 @@ Scripts/MV/
 │  ├─ s04_anim/lipsync/audio_to_lipsync.py
 │  ├─ s05_set/asset_match/scan_content_ue.py
 │  └─ s12_post/tts_adapters/tts_client.py
-├─ tests/test_drama_ext.py
+├─ pipelines/tests/test_drama_ext.py
 └─ vendor/VENDOR_MANIFEST.md
 ```
 
@@ -160,7 +160,7 @@ python Scripts/MV/pipelines/drama/drama_episode_pipeline.py \
   Qwen3-TTS 走 vLLM-Omni/DashScope，CosyVoice FastAPI 返回 24k 裸 PCM；
   本适配器是可配置 HTTP shim，不是官方 server，真实字段/采样率仍需校准。
 - lipsync 播放器参数需要按实际 NeuroSync/MetaHuman 版本校准；
-  `tests/test_drama_ext.py` 覆盖 TTS/lipsync/novel/handoff 的配置与失败语义、
+  `pipelines/tests/test_drama_ext.py` 覆盖 TTS/lipsync/novel/handoff 的配置与失败语义、
   mock/裸 PCM 封 WAV；真实服务仍需联调校准。
 - 未新增第三方依赖；`requests`、`duckdb` 都是可选依赖。
 
@@ -168,7 +168,7 @@ python Scripts/MV/pipelines/drama/drama_episode_pipeline.py \
 
 ```bash
 python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV
-python Scripts/MV/qa/verify_docs.py
-python Scripts/MV/qa/verify_iteration.py
+python Scripts/MV/pipelines/qa/verify_docs.py
+python Scripts/MV/pipelines/qa/verify_iteration.py
 pwsh -NoProfile -ExecutionPolicy Bypass -File Scripts/MV/verify_mv_full.ps1 -Mode Offline
 ```

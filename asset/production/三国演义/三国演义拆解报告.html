@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《三国演义》拆解报告 · shuohao-skills 口径</title>
+<style>
+:root{--ink:#1f2328;--sub:#57606a;--line:#e6e0d4;--paper:#faf7f0;--card:#fff;--red:#9e2b25;--gold:#a9791b;--blue:#24567a;--green:#2f6e4a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","WenQuanYi Micro Hei",sans-serif;line-height:1.75}
+header{background:linear-gradient(135deg,#2b2320,#4a342b);color:#f7efe1;padding:48px 6vw 36px}
+header h1{margin:0 0 8px;font-size:34px;letter-spacing:2px}
+header .meta{opacity:.85;font-size:14px}
+header .quote{margin-top:18px;font-size:15px;font-style:italic;opacity:.9;border-left:3px solid #d9b46a;padding-left:12px}
+nav{position:sticky;top:0;background:rgba(250,247,240,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 6vw;z-index:9;font-size:14px}
+nav a{color:var(--blue);text-decoration:none;margin-right:16px;white-space:nowrap}
+nav a:hover{color:var(--red)}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 80px}
+section{margin-top:40px}
+h2{font-size:24px;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:18px}
+h3{font-size:18px;margin:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.act{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:14px}
+.act .ch{font-size:12px;color:#fff;background:var(--red);border-radius:10px;padding:1px 8px;margin-left:6px}
+.act h4{margin:4px 0 8px;font-size:16px}
+.act p{font-size:14px;color:var(--sub);margin:6px 0}
+.act .tp{font-size:13px;color:var(--gold);font-weight:bold}
+.tags span{display:inline-block;font-size:12px;background:#f1ebdd;border-radius:4px;padding:1px 7px;margin:2px 4px 2px 0;color:#5b4a25}
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.chr{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;transition:.15s}
+.chr:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.chr h4{margin:0 0 4px;font-size:16px}
+.chr .role{font-size:12px;color:var(--red)}
+.chr .arc{font-size:13px;color:var(--sub);margin-top:6px}
+.faction-tag{font-size:11px;border-radius:3px;padding:1px 5px;color:#fff;margin-left:4px}
+.f-蜀汉{background:var(--green)}.f-曹魏{background:var(--blue)}.f-东吴{background:var(--gold)}.f-群雄{background:#6b6b6b}.f-汉{background:#7a4b6b}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+.modal.show{display:flex}
+.modal .box{background:#fff;border-radius:12px;max-width:560px;width:100%;max-height:80vh;overflow:auto;padding:22px}
+.modal h3{margin-top:0}
+.modal .close{float:right;cursor:pointer;font-size:22px;color:#999;border:none;background:none}
+.modal .line{font-size:13px;color:var(--red);font-style:italic;margin:8px 0}
+.modal .voice{font-size:13px;background:#f5f0e2;padding:8px;border-radius:6px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f1ebdd}
+.hl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.hl .item{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px}
+.hl .item b{font-size:14px}
+.pow{color:var(--red);font-weight:bold}
+.tech{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.tech h4{margin:0 0 4px;font-size:15px;color:var(--blue)}
+.tech .ev{font-size:13px;color:var(--sub)}
+.digest td:first-child{white-space:nowrap;color:var(--red);font-weight:bold;width:80px}
+.graph{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.oath{background:#fdf3f2;border:1px solid #e8c4c1;border-radius:8px;padding:12px;font-size:14px;text-align:center}
+footer{text-align:center;color:var(--sub);font-size:12px;margin-top:60px}
+.note{font-size:13px;color:var(--sub);background:#f3efe4;border-left:3px solid var(--gold);padding:8px 12px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>《三国演义》拆解报告</h1>
+  <div class="meta">作者：罗贯中 · 底本：毛宗岗评点本（120回） · 时间跨度：184—280年 · 拆解口径：shuohao-skills（novel-outline + novel-characters）</div>
+  <div class="quote">“话说天下大势，分久必合，合久必分。” —— 全书首句，也是全书结构</div>
+</header>
+<nav>
+  <a href="#plot">剧情结构</a><a href="#chars">人物关系</a><a href="#digest">回目精读</a><a href="#hl">爽点表</a><a href="#tech">写作手法</a><a href="#assets">资产清单</a>
+</nav>
+<main>
+
+<section>
+  <div class="card">
+    <h3 style="margin-top:0">一句话定性</h3>
+    <p>全书是一条闭环：<b>合久必分（黄巾乱起）→ 三分鼎立（赤壁）→ 分久必合（三国归晋）</b>。核心冲突不是谁统一天下，而是<b>“谁有资格代汉而立”</b>的正统之争；立场是拥刘反曹，底色是宿命悲剧。</p>
+    <p class="note">本拆解同时输出 <b>sanguo-outline.json</b>（五件套：改编说明/人物表/爽点表/分集梗概/资产清单）与 <b>sanguo-characters.json</b>（角色卡：画像+音色提示词），可直接作为下游短剧管线输入。本次为文学拆解，未按 2 分钟短剧集切分剧集。</p>
+  </div>
+</section>
+
+<section id="plot">
+  <h2>一、剧情结构（五幕）</h2>
+  <div class="acts" id="actsBox"></div>
+  <h3>节奏特征</h3>
+  <div class="card" style="font-size:14px">
+    <p><b>1—50回</b>：节奏极快，英雄迭起、战役连发；<b>51—85回</b>：密集高潮区（鼎立争夺）；<b>86—104回</b>：转慢，悲壮抒情+智斗（北伐）；<b>105—120回</b>：加速收束，天下归晋。</p>
+    <p>毛宗岗评：“三国有三绝——曹操是奸绝，关羽是义绝，诸葛亮是智绝。”全书人物塑造围绕三绝展开，赤壁之战被列为“第一大关目”。</p>
+    <p style="margin-bottom:0">收束句：<i>“纷纷世事无穷尽，天数茫茫不可逃。鼎足三分已成梦，后人凭吊空牢骚。”</i></p>
+  </div>
+</section>
+
+<section id="chars">
+  <h2>二、人物关系（20 位核心）</h2>
+  <h3>核心关系</h3>
+  <div class="graph">
+    <div class="oath"><b>桃园结义</b><br>刘备 · 关羽 · 张飞<br><i>“不求同年同月同日生，只愿同年同月同日死”</i><br><small>关羽一死，刘张相继殒命 → “义”的连锁崩塌</small></div>
+    <div class="oath"><b>权力三角</b><br>曹操 · 刘备 · 孙权<br><small>智谋镜像：诸葛亮 ↔ 司马懿<br>文学强加的对手：周瑜 ↔ 诸葛亮</small></div>
+    <div class="oath"><b>政治联姻</b><br><small>曹操嫁女汉献帝（控皇室）<br>孙刘联姻（终破裂）<br>关羽拒孙权求婚 → 引爆荆州之失</small></div>
+  </div>
+  <h3>阵营</h3>
+  <div class="card" style="font-size:14px">
+    <p><b>蜀汉</b>（人心道义 / 地窄人稀）：刘备、关羽、张飞、诸葛亮、赵云、姜维 · 兴复汉室</p>
+    <p><b>曹魏</b>（人才地利 / 合法性焦虑）：曹操、司马懿、曹丕、邓艾 · 挟天子以令诸侯</p>
+    <p><b>东吴</b>（长江天险 / 进取不足）：孙权、周瑜、鲁肃、黄盖 · 保据江东</p>
+    <p style="margin-bottom:0"><b>晋</b>（时间与人寿 / 得国不正）：司马懿、司马昭 · 代魏统一</p>
+  </div>
+  <h3 style="cursor:pointer">角色卡（点击查看详情 ▾）</h3>
+  <div class="chars" id="charsBox"></div>
+</section>
+
+<section id="digest">
+  <h2>三、章节回目精读（120 回 · 14 段）</h2>
+  <table class="digest">
+    <tr><th>回目</th><th>阶段</th><th>梗概</th></tr>
+    <tbody id="digestBox"></tbody>
+  </table>
+</section>
+
+<section id="hl">
+  <h2>四、爽点表（21 条）</h2>
+  <div class="hl" id="hlBox"></div>
+</section>
+
+<section id="tech">
+  <h2>五、写作手法（8 条）</h2>
+  <div id="techBox"></div>
+</section>
+
+<section id="assets">
+  <h2>六、资产清单</h2>
+  <h3>场景（15）</h3>
+  <table><tr><th>ID</th><th>名称</th><th>说明</th><th>相关回</th></tr><tbody id="sceneBox"></tbody></table>
+  <h3>道具（9）</h3>
+  <table><tr><th>ID</th><th>名称</th><th>持有者</th><th>叙事功能</th></tr><tbody id="propBox"></tbody></table>
+</section>
+
+</main>
+<footer>基于 shuohao-skills 口径手工拆解 · 数据见 sanguo-outline.json / sanguo-characters.json</footer>
+
+<div class="modal" id="modal"><div class="box"><button class="close" onclick="closeModal()">×</button><div id="modalBody"></div></div></div>
+
+<script>
+const OUT={"acts":[
+{"act":"第一幕·乱世开局","ch":"1—14","phase":"开端","core":"汉室失序，群雄登场。桃园结义立“义”字为道德锚点，董卓乱政、诸侯讨董、连环计除董卓，天下彻底碎片化。","tp":"第4回 曹操刺董卓失败，“宁教我负天下人”——曹刘路线正式分野","events":["桃园三结义","十常侍之乱","董卓入京","曹操献刀","讨董卓","三英战吕布","连环计","挟天子以令诸侯"]},
+{"act":"第二幕·三分雏形","ch":"15—50","phase":"发展","core":"三大集团完成原始积累：曹操统一北方（官渡），孙氏据江东，刘备三顾茅庐得诸葛亮。赤壁之战锁定鼎立格局。","tp":"第38回 隆中对——战略总纲落地；第49回 借东风，孙刘由守转攻","events":["辕门射戟","白门楼斩吕布","煮酒论英雄","千里走单骑","官渡·火烧乌巢","三顾茅庐","长坂坡","当阳桥","舌战群儒","草船借箭","苦肉计","赤壁之战","华容道"]},
+{"act":"第三幕·鼎立相持","ch":"51—85","phase":"高潮·势力巅峰","core":"刘备取荆南、入西川、夺汉中，势力到达顶点；孙权袭荆州，关羽败亡；曹丕代汉，刘备称帝。夷陵之战终结蜀汉扩张。","tp":"第75—77回 关羽失荆州、走麦城——蜀汉由盛转衰的不可逆拐点","events":["三气周瑜","马超渭桥","落凤坡","单刀赴会","水淹七军","刮骨疗毒","白衣渡江","走麦城","曹丕篡汉","七擒孟获","空城计","白帝城托孤"]},
+{"act":"第四幕·蜀汉北伐","ch":"86—104","phase":"结局前段·悲壮下坠","core":"诸葛亮以攻代守，六出祁山。国力悬殊下靠个人智谋续命，屡有胜势却受制于粮运、内耗与天命。","tp":"第96回 失街亭斩马谡——北伐由主动转被动；第103回 五丈原——理想主义退场","events":["吴蜀复盟","安居平五路","七擒孟获","出师表","收姜维","骂死王朗","失街亭·空城计","斩马谡","上方谷大雨","五丈原星落"]},
+{"act":"第五幕·三国归晋","ch":"105—120","phase":"结局","core":"司马懿架空曹氏，姜维九伐空耗国力，孙皓暴虐。司马氏篡魏灭蜀平吴，天下一统，回到“合”的起点。","tp":"第106—107回 司马懿诈病赚曹爽——曹魏实亡；第116—119回 邓艾偷渡阴平，后主出降","events":["诈病赚曹爽","姜维九伐","诸葛恪之死","司马昭弑君","偷渡阴平","绵竹之战","乐不思蜀","一计害三贤","司马炎代魏","王濬楼船下益州","三分归一统"]}]};
+const CH=[{"id":"C001","name":"刘备","zi":"玄德","faction":"蜀汉","role":"主角·仁德之君","archetype":"仁君 / 逆境型领袖","traits":["宽厚仁德","韧性极强","善以情义聚人","常哭但非软弱","晚年意气用事"],"arc":"织席贩履的汉室宗亲→屡败屡战→汉中王→昭烈帝→夷陵惨败托孤白帝城","key_scenes":["桃园三结义","三让徐州","煮酒论英雄失箸","三顾茅庐","长坂坡弃子","白帝城托孤"],"famous_line":"勿以恶小而为之，勿以善小而不为。","death":"第85回 白帝城病逝，年六十三","voice":"温润宽厚的中年男声，气息稳，尾音略下沉；语速偏慢，哭腔克制"},
+{"id":"C002","name":"关羽","zi":"云长","faction":"蜀汉","role":"武将·义绝","archetype":"武圣 / 义之化身","traits":["忠义无双","高傲自负","轻视士大夫","恩怨分明","面如重枣·美髯"],"arc":"亡命逃犯→万人敌→千里寻兄→水淹七军威震华夏→骄敌失荆州，败走麦城","key_scenes":["温酒斩华雄","三英战吕布","千里走单骑","单刀赴会","刮骨疗毒","水淹七军","走麦城"],"famous_line":"玉可碎而不可改其白，竹可焚而不可毁其节。","death":"第77回 临沮遇害","voice":"沉厚洪亮的男中低音，丹田气足，带金石质感；怒时爆发"},
+{"id":"C003","name":"张飞","zi":"翼德","faction":"蜀汉","role":"武将·猛张飞","archetype":"莽撞猛将 / 粗中有细","traits":["勇猛绝伦","性如烈火","鞭挞士卒","敬君子而不恤小人","偶有奇谋"],"arc":"涿郡屠户→当阳桥喝退曹军→义释严颜显智略→醉后被部将所杀","key_scenes":["怒鞭督邮","当阳桥断后","义释严颜","智取瓦口隘","阆中遇害"],"famous_line":"燕人张翼德在此！谁敢与我决一死战？","death":"第81回 被范疆、张达刺杀","voice":"粗粝沙哑的炸雷式男声，爆破音重；怒时近吼，可带破音"},
+{"id":"C004","name":"诸葛亮","zi":"孔明","hao":"卧龙","faction":"蜀汉","role":"军师·智绝","archetype":"智者 / 知其不可而为之","traits":["神机妙算","谨慎持重","事必躬亲","不弄险却险中取胜","忠贞到悲壮"],"arc":"躬耕布衣→隆中定三分→赤壁成名→治蜀平南→六出祁山→星落五丈原","key_scenes":["三顾茅庐","隆中对","舌战群儒","草船借箭","借东风","三气周瑜","空城计","七擒孟获","出师表","上方谷","五丈原禳星"],"famous_line":"鞠躬尽力，死而后已。","death":"第104回 五丈原病逝，年五十四","voice":"清朗温润的读书人声，咬字清亮；从容不迫，关键处一字一顿"},
+{"id":"C005","name":"周瑜","zi":"公瑾","faction":"东吴","role":"统帅·江东柱石","archetype":"俊才 / 被文学降格的名将","traits":["姿貌风流","雅量高致（正史）","小说中被写成心胸狭隘","精通音律","赤壁实际指挥者"],"arc":"曲有误周郎顾→力排众议抗曹→赤壁火攻→三气之下箭疮迸裂而亡","key_scenes":["群英会","蒋干盗书","苦肉计","赤壁火攻","三气周瑜"],"famous_line":"既生瑜，何生亮！","death":"第57回 巴丘病逝，年三十六","voice":"清俊明亮的青年男声，略带共鸣；明快上扬，悲剧感在不甘"},
+{"id":"C006","name":"鲁肃","zi":"子敬","faction":"东吴","role":"战略家·联刘派","archetype":"厚道长者 / 被小说弱化的清醒者","traits":["忠厚长者","大局观强","力主孙刘联盟","小说中写成两头受气的老实人"],"arc":"榻上策→联刘→两头受气→病故","key_scenes":["榻上策","指囷相赠","单刀会"],"voice":"敦厚沉稳的中年声，语气诚恳；平稳"},
+{"id":"C007","name":"黄盖","zi":"公覆","faction":"东吴","role":"老将·苦肉计执行者","traits":["忠勇","隐忍"],"arc":"苦肉计受刑→诈降→火船突入","key_scenes":["苦肉计","诈降书","赤壁火船"],"voice":"苍劲沙哑的老将声，缓慢有力"},
+{"id":"C008","name":"吕布","zi":"奉先","faction":"群雄","role":"武将·三国第一勇将","archetype":"纯粹武力符号 / 反复无常","traits":["武勇天下第一","反复无常","唯利是图","恋妻误事","三姓家奴"],"arc":"杀丁原投董卓→再杀董卓→割据徐州→白门楼被缢死","key_scenes":["三英战吕布","辕门射戟","凤仪亭","白门楼"],"famous_line":"大丈夫生居天地间，岂能郁郁久居人下！","death":"第19回 白门楼被缢杀","voice":"张扬外放的青年武人声，自信到嚣张；快，带轻佻"},
+{"id":"C009","name":"貂蝉","faction":"汉","role":"美人计执行者","archetype":"乱世工具型女性 / 有担当的牺牲者","traits":["色艺双绝","深明大义","周旋两雄","柔中有骨"],"arc":"王允养女→连环计→吕布妾→结局虚写","key_scenes":["连环计","凤仪亭"],"voice":"清柔婉转的女声，气声较多；含而不露"},
+{"id":"C010","name":"曹操","zi":"孟德","faction":"曹魏","role":"枭雄·奸绝","archetype":"乱世枭雄 / 奸雄一体","traits":["雄才大略","多疑残忍","求贤若渴","豁达通脱","好诗善文","挟天子以令诸侯"],"arc":"陈留起兵→定北方→赤壁大败→魏王→病逝洛阳","key_scenes":["孟德献刀","宁教我负天下人","煮酒论英雄","官渡之战","横槊赋诗","华容道","割发代首","梦中杀人"],"famous_line":"宁教我负天下人，休教天下人负我。","death":"第78回 洛阳病逝，年六十六","voice":"略带沙砾感的低沉男声，笑里藏锋；闲谈极缓，决断极快"},
+{"id":"C011","name":"孙权","zi":"仲谋","faction":"东吴","role":"吴主·守成开基之君","archetype":"守业明君 / 晚年昏聩","traits":["知人善任","隐忍善断","审时度势","晚年多疑暴虐"],"arc":"十九岁领江东→赤壁抗曹→袭荆州称臣→称帝→晚年内斗","key_scenes":["决计抗曹斫案","白衣渡江袭荆州","称帝","二宫之乱"],"famous_line":"生子当如孙仲谋（曹操语）","voice":"年轻时清亮，中年后沉抑；审慎，决断时短促有力"},
+{"id":"C012","name":"司马懿","zi":"仲达","faction":"曹魏","role":"谋士·最终赢家","archetype":"隐忍型权臣 / 时间策略家","traits":["深谋远虑","极度能忍","鹰视狼顾","装病欺敌","长寿即武器"],"arc":"被辟出仕→拒战诸葛亮→诈病赚曹爽→子孙篡魏","key_scenes":["上方谷","巾帼激将不应","诈病赚曹爽"],"famous_line":"胜败兵家之常，岂能逆料。","death":"第106回 病逝，年七十三","voice":"低沉内敛，几乎不带情绪起伏；极慢，句尾收干净"},
+{"id":"C013","name":"姜维","zi":"伯约","faction":"蜀汉","role":"诸葛亮衣钵·末世孤勇者","traits":["文武兼备","胆大如斗","执着北伐","明知不可为而为之"],"arc":"天水归蜀→九伐中原→剑阁拒钟会→一计害三贤自刎","key_scenes":["收姜维","九伐中原","剑阁拒钟会","一计害三贤"],"death":"第119回 自刎","voice":"清峻紧绷的青年将领声，急促，带孤注一掷的紧"},
+{"id":"C014","name":"曹丕","zi":"子桓","faction":"曹魏","role":"魏文帝·篡汉者","traits":["工于心计","文学成就高","猜忌宗室"],"arc":"争世子→受禅代汉→七步诗","key_scenes":["争世子","受禅代汉","七步诗"],"voice":"斯文中带冷的贵公子声，不疾不徐，暗藏算计"},
+{"id":"C015","name":"司马昭","zi":"子上","faction":"曹魏","role":"权臣·晋王","traits":["专权","狠辣"],"arc":"辅政→弑曹髦→灭蜀→晋王","key_scenes":["司马昭之心","弑君","灭蜀"],"famous_line":"司马昭之心，路人皆知。","voice":"沉雄压制的权臣声，缓慢，压迫感强"},
+{"id":"C016","name":"邓艾","zi":"士载","faction":"曹魏","role":"奇袭名将","traits":["口吃","用兵奇险","功成身死"],"arc":"偷渡阴平→受降刘禅→被诬身死","key_scenes":["偷渡阴平","绵竹之战","受降","被诬"],"voice":"粗涩带结巴的嗓音，急时更结"},
+{"id":"C017","name":"曹植","zi":"子建","faction":"曹魏","role":"才子·失意宗室","traits":["才华横溢","任性","失意"],"arc":"铜雀台赋→争世子失败→七步诗→抑郁而终","key_scenes":["铜雀台赋","七步成诗"],"famous_line":"煮豆燃豆萁，豆在釜中泣。本自同根生，相煎何太急？","voice":"清越带磁性的诗人声，吟诵时起伏大"},
+{"id":"C018","name":"赵云","zi":"子龙","faction":"蜀汉","role":"武将·常胜完人","traits":["忠勇兼备","谨厚周全","近乎无缺点"],"arc":"长坂坡七进七出→截江夺阿斗→汉水空营→力斩五将","key_scenes":["长坂坡","截江夺阿斗","汉水空营计","力斩五将"],"voice":"清朗俊逸的青年武人声，利落"},
+{"id":"C019","name":"刘禅","zi":"公嗣","faction":"蜀汉","role":"后主·亡国之君","traits":["庸弱","享乐","无复国之志"],"arc":"托孤继位→宠黄皓→出降→乐不思蜀","key_scenes":["宠信黄皓","出降邓艾","乐不思蜀"],"famous_line":"此间乐，不思蜀。","voice":"偏软缺乏力度的青年声，慢而含糊"},
+{"id":"C020","name":"董卓","zi":"仲颖","faction":"群雄","role":"乱世第一祸首","traits":["残暴","跋扈","肥重"],"arc":"入京废立→焚洛阳→凤仪亭→被诛","key_scenes":["废立天子","焚洛阳","凤仪亭","郿坞被诛"],"voice":"浑浊厚重的粗嗓，慢，带蛮横停顿"}];
+
+const DIGEST=[["1—10","黄巾·董卓之乱","桃园结义起，十常侍乱政，董卓入京废立，曹操献刀，诸侯讨董，孙坚得玺，吕布杀董卓。"],["11—20","群雄逐鹿·曹操定兖徐","李傕郭汜乱长安，曹操收青州兵，陶谦三让徐州，吕布夺兖州，辕门射戟，白门楼斩吕布。"],["21—30","煮酒·官渡","煮酒论英雄，关羽斩颜良诛文丑，千里走单骑，孙策之死，官渡之战火烧乌巢，曹操统一北方。"],["31—40","三顾茅庐·隆中对","刘备投荆州，徐庶进曹营，三顾茅庐定三分，博望坡火攻，刘琮降曹，长坂坡，当阳桥。"],["41—50","赤壁大战","舌战群儒，草船借箭，蒋干盗书，苦肉计，庞统连环，借东风，火烧赤壁，华容道义释曹操。"],["51—60","荆南争夺·三气周瑜","一气取南郡，二气美人计，三气柴桑，周瑜身亡，庞统耒阳理事，马腾遇害，渭桥六战。"],["61—70","入川取汉中","张松献图，刘备入蜀，落凤坡庞统死，诸葛亮入川，张飞义释严颜，取成都，定汉中称王。"],["71—80","关羽威震华夏·身死","水淹七军，刮骨疗毒，白衣渡江，走麦城，关羽遇害，曹操病亡，曹丕篡汉。"],["81—85","夷陵·白帝托孤","刘备称帝伐吴，张飞遇害，夷陵火烧连营七百里，白帝城托孤，吴蜀复盟。"],["86—91","平南中·出师北伐","邓芝使吴，七擒孟获，上出师表，六出祁山开端，收姜维。"],["92—99","六出祁山","空城计，骂死王朗，陈仓之围，失街亭斩马谡，上方谷大雨，五丈原星落。"],["100—107","后诸葛亮时代·司马专权","死诸葛走生仲达，魏延之死，吴魏交兵，司马懿诈病赚曹爽，姜维北伐，司马昭弑君。"],["108—115","蜀吴衰亡","姜维九伐中原，诸葛恪之死，吴宫变乱，曹髦之死，邓艾钟会伐蜀部署。"],["116—120","三分归晋","偷渡阴平，绵竹之战，刘禅出降，姜维一计害三贤，司马炎代魏，王濬楼船下益州，孙皓出降，天下一统。"]];
+
+const HL=[["H01","1","桃园三结义","情感锚点","极高"],["H02","4—5","曹操献刀·宁教我负天下人","价值观宣示","高"],["H03","5","三英战吕布","武力巅峰","高"],["H04","8—9","连环计·凤仪亭","权谋","高"],["H05","21","煮酒论英雄","心理对峙","极高"],["H06","25—28","千里走单骑·过五关斩六将","忠义爽点","极高"],["H07","30","官渡·火烧乌巢","以少胜多","高"],["H08","37—38","三顾茅庐·隆中对","理想主义爽点","极高"],["H09","41—42","长坂坡·当阳桥","孤胆英雄","极高"],["H10","43—50","赤壁之战（借箭→苦肉→借风→火烧→华容道）","连续爽点链","满级"],["H11","57","三气周瑜·既生瑜何生亮","智斗","高"],["H12","63","落凤坡·庞统之死","悲剧转折","中高"],["H13","66","单刀赴会","胆气爽点","高"],["H14","74—75","水淹七军·刮骨疗毒","威震华夏","极高"],["H15","76—77","白衣渡江·走麦城","悲剧断崖","极高"],["H16","87—90","七擒孟获","智德双显","中高"],["H17","92","空城计","险中取胜","极高"],["H18","96","挥泪斩马谡","情理冲突","高"],["H19","103","星落秋风五丈原","终极悲情","满级"],["H20","107","司马昭之心·曹髦之死","权谋黑暗","中高"],["H21","116—119","偷渡阴平·乐不思蜀·三分归晋","结局清算","高"]];
+
+const TECH=[["皂白分明的类型化人物","人物出场即定调，靠“事”反复强化同一特质，不做心理渐变。","毛宗岗“三绝”：曹操奸绝、关羽义绝、诸葛亮智绝","适合口传与戏曲；改编需补动机，避免脸谱化"],["虚实相生的史料改造","七实三虚，史实骨架上系统性把曹操写反、刘备写正。","草船借箭原型在孙权；空城计无实据；周瑜雅量被改写","正剧可回摆史实，爽剧保留演义立场"],["说书体叙事与悬念切分","全知叙述者直接向读者说话，回末必断在悬念处。","“话说”“却说”“毕竟……且听下回分解”","回末悬念≈短剧集尾钩子"],["诗词曲赋的评述性插入","引前人诗或自作诗，兼作抒情、评点与节奏缓冲。","“滚滚长江东逝水”；“东风不与周郎便”","适合做旁白与转场"],["以少胜多的战役母题复调","三大战役都写弱势逆转，手法各异。","官渡靠谋士投诚，赤壁靠火攻天时，夷陵靠连营失误","挑一场做到极致，其余压缩"],["细节白描代替心理描写","用外部动作、器物、神态传达内心。","失箸掩雷、梦中杀人、刮骨弈棋、弹琴退敌","动作即人物，可直接转节拍流"],["数字与对称修辞","以数字命名情节单元，便于记忆传播。","三顾、三气、七擒、六出、九伐、五关六将","数字即分集模板"],["天命与人事的双轨解释","既写谋略，又用谶纬星象框定结局。","借东风、上方谷大雨、星落五丈原","宿命线是悲剧内核，删掉即变纯爽剧"]];
+
+const SC=[["S01","桃园","桃花园圃结义祭台",1],["S02","洛阳/长安宫阙","汉末宫廷，董卓乱政",2],["S03","虎牢关·汜水关","关隘旷野，三英战吕布",5],["S04","许昌·许都","曹操霸府，挟天子",14],["S05","官渡战场","河北平原，乌巢",30],["S06","隆中草庐","南阳茅屋，三顾",37],["S07","长坂坡·当阳桥","断桥荒坡流民",41],["S08","赤壁·长江水寨","连营铁索，东南风",43],["S09","荆州·华容道","泥泞小道，义释曹操",50],["S10","西川栈道·雒城","蜀道山险，落凤坡",60],["S11","麦城·临沮","孤城山林，关羽末路",76],["S12","白帝城·永安宫","江畔行宫，托孤",85],["S13","五丈原军营","渭水前线，七星灯",102],["S14","街亭·祁山","陇右山地，空城烽燧",92],["S15","阴平小道·成都","七百里荒岭与蜀汉宫城",116]];
+const PR=[["P01","青龙偃月刀","关羽","身份符号，杀人与被杀之象征"],["P02","丈八蛇矛","张飞","猛将标识"],["P03","羽扇","诸葛亮","从容与强作镇定的双关"],["P04","七星灯","诸葛亮","续命被魏延扑灭，天命不可逆"],["P05","赤兔马","吕布→关羽","权力转移与忠诚符号"],["P06","传国玉玺","孙坚→袁术→曹操","正统麦高芬"],["P07","七星宝刀","曹操","孟德献刀，枭雄起点"],["P08","《出师表》简牍","诸葛亮","理想主义书面遗言"],["P09","七星坛","诸葛亮","借东风，天时人事交汇"]];
+
+const actsBox=document.getElementById('actsBox');
+OUT.acts.forEach(a=>{const d=document.createElement('div');d.className='act';d.innerHTML=`<h4>${a.act}<span class="ch">第${a.ch}回 · ${a.phase}</span></h4><p>${a.core}</p><p class="tp">⚑ ${a.tp}</p><div class="tags">${a.events.map(e=>`<span>${e}</span>`).join('')}</div>`;actsBox.appendChild(d);});
+
+const charsBox=document.getElementById('charsBox');
+CH.forEach(c=>{const d=document.createElement('div');d.className='chr';d.innerHTML=`<h4>${c.name}<span class="zi" style="font-size:12px;color:#888"> ${c.zi||''}</span><span class="faction-tag f-${c.faction}">${c.faction}</span></h4><div class="role">${c.role}</div><div class="arc">${c.arc}</div><div class="tags">${c.traits.slice(0,3).map(t=>`<span>${t}</span>`).join('')}</div>`;d.onclick=()=>showChar(c);charsBox.appendChild(d);});
+function showChar(c){document.getElementById('modalBody').innerHTML=`<h3>${c.name} <small>${c.zi||''}</small> <span class="faction-tag f-${c.faction}">${c.faction}</span></h3><p><b>定位：</b>${c.role} · ${c.archetype||''}</p><p><b>性格：</b>${(c.traits||[]).join('、')}</p><p><b>弧光：</b>${c.arc}</p><p><b>关键场面：</b>${(c.key_scenes||[]).join(' / ')}</p>${c.famous_line?`<p class="line">“${c.famous_line}”</p>`:''}${c.death?`<p><b>结局：</b>${c.death}</p>`:''}<div class="voice"><b>音色提示：</b>${c.voice||'—'}</div>`;document.getElementById('modal').classList.add('show');}
+function closeModal(){document.getElementById('modal').classList.remove('show');}
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeModal();};
+
+const db=document.getElementById('digestBox');
+DIGEST.forEach(r=>{const t=document.createElement('tr');t.innerHTML=`<td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td>`;db.appendChild(t);});
+const hb=document.getElementById('hlBox');
+HL.forEach(h=>{const d=document.createElement('div');d.className="item";d.innerHTML=`<b>${h[2]}</b> <span style="color:#888">${h[0]} · 第${h[1]}回</span><br><span class="pow">★${h[4]}</span> · ${h[3]}`;hb.appendChild(d);});
+const tb=document.getElementById('techBox');
+TECH.forEach(t=>{const d=document.createElement('div');d.className='tech';d.innerHTML=`<h4>${t[0]}</h4><p>${t[1]}</p><p class="ev"><b>例证：</b>${t[2]}</p><p class="ev" style="margin-bottom:0"><b>改编提示：</b>${t[3]}</p>`;tb.appendChild(d);});
+const sb=document.getElementById('sceneBox');SC.forEach(r=>{const t=document.createElement('tr');t.innerHTML=`<td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td>`;sb.appendChild(t);});
+const pb=document.getElementById('propBox');PR.forEach(r=>{const t=document.createElement('tr');t.innerHTML=`<td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td>`;pb.appendChild(t);});
+</script>
+</body>
+</html>

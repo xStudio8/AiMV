@@ -1,0 +1,1949 @@
+{
+ "series_id": "sr100",
+ "ep": 100,
+ "episode_id": "sr100_ep100",
+ "title": "第一百回 径回东土五圣成真",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep99",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_longma",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep100_sc01",
+   "location": "说陈家庄救生寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "径回东土五圣成真且不言他四众脱身，随金刚驾风而起。却说陈家庄救生寺内多人，天晓起来，仍治果肴来献，至楼下，不见了唐僧。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc01_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "叫苦连天的道：“清清把个活佛放去了！”",
+     "_dialogue": [
+      {
+       "speaker": "叫苦连天的",
+       "speaker_raw": "叫苦连天的",
+       "verb": "道",
+       "line": "清清把个活佛放去了！",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc01_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "以后每年四大祭，二十四小祭。还有那"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc02",
+   "location": "三日送唐僧出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "告病的，保安的，求亲许愿，求财求子的，无时无日不来烧香祭赛，真个是金炉不断千年火，玉盏常明万载灯，不题。却说八大金刚使第二阵香风，把他四众，不一日送至东土，渐渐望见长安。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "原来那太宗自贞观十三年九月望前三日送唐僧出城，至十六年，即差工部官在西安关外起建了望经楼接经，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc03",
+   "location": "此间乃长安城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "太宗年年亲至其地。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc03_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "金刚停在空中叫道：“圣僧，此间乃长安城了。我们不好下去，这里人伶俐，恐泄漏吾像。孙大圣三位也不消去，汝自去传了经与汝主，即便回来。我在霄汉中等你，与你一同缴旨。”",
+     "_dialogue": [
+      {
+       "speaker": "金刚停在空中",
+       "speaker_raw": "金刚停在空中",
+       "verb": "叫道",
+       "line": "圣僧，此间乃长安城了。我们不好下去，这里人伶俐，恐泄漏吾像。孙大圣三位也不消去，汝自去传了经与汝主，即便回来。我在霄汉中等你，与你一同缴旨。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc03_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc04",
+   "location": "刚道：“前日观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "不敢误。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "金刚道：“前日观音菩萨启过如来，往来只在八日，方完藏数。今已经四日有余，只怕八戒贪图富贵，误了期限。”",
+     "_dialogue": [
+      {
+       "speaker": "金刚",
+       "speaker_raw": "金刚",
+       "verb": "道",
+       "line": "前日观音菩萨启过如来，往来只在八日，方完藏数。今已经四日有余，只怕八戒贪图富贵，误了期限。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc04_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_03",
+     "_text": "即下楼相迎道：“御弟来也？”",
+     "_dialogue": [
+      {
+       "speaker": "即下楼相迎",
+       "speaker_raw": "即下楼相迎",
+       "verb": "道",
+       "line": "御弟来也？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc04_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc05",
+   "location": "金銮殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc05_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_01",
+     "_text": "唐僧道：“是途中收的徒弟。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧",
+       "verb": "道",
+       "line": "是途中收的徒弟。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc05_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "真个是——当年清宴乐升平，文武安然显俊英。水陆场中僧演法，金銮殿上主差卿。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc06",
+   "location": "僧旧住的洪福寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "关文敕赐唐三藏，经卷原因配五行。苦炼凶魔种种灭，功成今喜上朝京。唐僧四众，随驾入朝，满城中无一不知是取经人来了。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "惊讶道：“怪哉，怪哉！今夜未曾刮风，如何这树头都扭过来了？”",
+     "_dialogue": [
+      {
+       "speaker": "惊讶",
+       "speaker_raw": "惊讶",
+       "verb": "道",
+       "line": "怪哉，怪哉！今夜未曾刮风，如何这树头都扭过来了？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc06_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc07",
+   "location": "万岁爷爷接入城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "师父来了！"
+    },
+    {
+     "shot_id": "sr100_ep100_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "众僧问道：“你何以知之？”",
+     "_dialogue": [
+      {
+       "speaker": "众僧",
+       "speaker_raw": "众僧",
+       "verb": "问道",
+       "line": "你何以知之？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc07_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc08",
+   "location": "“臣僧到了灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "遇着，一见大驾，不敢近前，随后跟至朝门之外。唐僧下马，同众进朝。唐僧将龙马与经担，同行者、八戒、沙僧，站在玉阶之下。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc08_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "太宗传宣：“御弟上殿。”赐坐，唐僧又谢恩坐了，教把经卷抬来。行者等取出，近侍官传上。太宗又问：“多少经数？怎生取来？”三藏道：“臣僧到了灵山，参见佛祖，蒙"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc09",
+   "location": "比丘圣僧将下山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "差阿傩、伽叶二尊者先引至珍楼内赐斋，次到宝阁内传经。那尊者需索人事，因未曾备得，不曾送他，他遂以经与了。当谢佛祖之恩东行，忽被妖风抢了经去，幸小徒有些神通赶夺，却俱抛掷散漫。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "因展看，皆是无字空本。臣等着惊，复去拜告恳求，佛祖道：‘此经成就之时，有比丘圣僧将下山与舍卫国赵"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc10",
+   "location": "教：“光禄寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc10_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "长者家看诵了一遍，保佑他家生者安全，亡者超脱，止讨了他三斗三升米粒黄金，意思还嫌卖贱了，后来子孙没钱使用。’我等知二尊者需索人事，佛祖明知，只得将钦赐紫金钵盂送他，方传了有字真经。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "此经有三十五部，各部中检了几卷传来，共计五千零四十八卷，此数盖合一藏也。”太宗更喜，教：“光禄寺设宴，开东阁酬谢。”忽见他三徒立在阶下，容貌异常，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc11",
+   "location": "洲傲来国花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "便问：“高徒果外国人耶？”长老俯伏道：“大徒弟姓孙，法名悟空，臣又呼他为孙行者。他出身原是东胜神洲傲来国花果山水帘洞人氏，因五百年前大闹天宫，被佛祖困压在西番两界山石匣之内，蒙观音菩萨劝善，情愿皈依，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc12",
+   "location": "：“臣到蛇盘山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "菩萨劝善，亏行者收之，一路上挑担有力，涉水有功。三徒弟姓沙，法名悟净，臣又呼他为沙和尚。他出身原是流沙河作怪者，也蒙菩萨劝善，秉教沙门。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc12_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那匹马不是主公所赐者。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc12_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_03",
+     "_text": "太宗道：“毛片相同，如何不是？”",
+     "_dialogue": [
+      {
+       "speaker": "太宗",
+       "speaker_raw": "太宗",
+       "verb": "道",
+       "line": "毛片相同，如何不是？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc12_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc13",
+   "location": "幸亏他登山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_transform",
+     "dialogue_id": null,
+     "_text": "海龙王之了，因有罪，也蒙菩萨救解，教他与臣作脚力。当时变作原马，毛片相同。幸亏他登山越岭，跋涉崎岖，去时骑坐，来时驮经，亦甚赖其力也。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”太宗闻言，称赞不已，又问：“远涉西方，端的路程多少？”三藏道：“总记菩萨之言，有十万八千里之远。途中未曾记数，只知经过了一十四遍寒暑。日日山，日日岭，遇林不小，遇水宽洪。还经几座国王，俱有照"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc14",
+   "location": "牒文上有宝象国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "验印信。”叫：“徒弟，将通关文牒取上来，对主公缴纳。”当时递上。太宗看了，乃贞观一十三年九月望前三日给。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "太宗笑道：“久劳远涉，今已贞观二十七年矣。”",
+     "_dialogue": [
+      {
+       "speaker": "太宗",
+       "speaker_raw": "太宗",
+       "verb": "笑道",
+       "line": "久劳远涉，今已贞观二十七年矣。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc14_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc15",
+   "location": "：“小徒俱是山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "金平府印。太宗览毕，收了。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "三藏道：“小徒俱是山村旷野之妖身，未谙中华圣朝之礼数，万望主公赦罪。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "小徒俱是山村旷野之妖身，未谙中华圣朝之礼数，万望主公赦罪。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc15_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc15_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "果是中华大国，比寻常不同。你看那——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "门悬彩绣，地衬红毡。异香馥郁，奇品新鲜。琥珀杯，玻璃盏，镶金点翠；黄金盘，白玉碗，嵌锦花缠。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc16_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "烂煮蔓菁，糖浇香芋。蘑菇甜美，海菜清奇。几次添来姜辣笋，数番办上蜜调葵。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc16_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "面筋椿树叶，木耳豆腐皮。石花仙菜，蕨粉干薇。花椒煮莱菔，芥末拌瓜丝。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc16_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "几盘素品还犹可，数种奇稀果夺魁。核桃柿饼，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc17",
+   "location": "宣州茧栗山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "龙眼荔枝。宣州茧栗山东枣，江南银杏兔头梨。榛松莲肉葡萄大，榧子瓜仁菱米齐。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "橄榄林檎，苹婆沙果。慈菇嫩藕，脆李杨梅。无般不备，无件不齐。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "还有些蒸酥蜜食兼嘉馔，更有那美酒香茶与异奇。说不尽百味珍馐真上品，果然是中华大国异西夷。师徒四众与文武多官俱侍列左右，太宗皇帝仍正坐当中，歌舞"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc18",
+   "location": "方进山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "吹弹，整齐严肃，遂尽乐一日。正是——君王嘉会赛唐虞，取得真经福有余。千古流传千古盛，佛光普照帝王居。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "当日天晚，谢恩宴散。太宗回宫，多官回宅，唐僧等归于洪福寺，只见寺僧磕头迎接。方进山门，众僧报道：“师父，这树头儿今早俱忽然向东。我们记得师父之言，遂出城来接，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc19",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "果然到了！”长老喜之不胜，遂入方丈。此时八戒也不嚷茶饭，也不弄喧头，行者、沙僧个个稳重。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "只因道果完成，自然安静。当晚睡了。次早，太宗升朝，对群臣言曰：“朕思御弟之功，至深至大，无以为酬。一夜无寐，口占几句俚谈，权表谢意，但未曾写出。”叫：“中书官来，朕念与你，你一一写之。”其文云："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc20",
+   "location": "识其端；明阴洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "盖闻二仪有象，显覆载以含生；四时无形，潜寒暑以化物。是以窥天鉴地，庸愚皆识其端；明阴洞阳，贤哲罕穷其数。然天地包乎阴阳，而易识者，以其有象也；阴阳处乎天地，而难穷者，以其无形也。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc20_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "故知象显可征，虽愚不惑；形潜莫睹，在智犹迷。况乎佛道崇虚，乘幽控寂。弘济万品，典御十方。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc20_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "举威灵而"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc21",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "无上，抑神力而无下；大之则弥于宇宙，细之则摄于毫厘。无灭无生，历千劫而亘古；若隐若显，运百福而长今。妙道凝玄，遵之莫知其际；法流湛寂，挹之莫测其源。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc21_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "故知蠢蠢凡愚，区区庸鄙，投其旨趣，能无疑惑者哉！然则大教之兴，基乎西土。腾汉庭而皎梦，照东域而流慈。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc21_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "古者分形分迹之时，言未驰而成"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc22",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "化；当常见常隐之世，民仰德而知遵。及乎晦影归真，迁移越世，金容掩色，不镜三千之光；丽象开图，空端四八之相。于是微言广被，拯禽类于三途；遗训遐宣，导群生于十地。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc22_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "佛有经，能分大小之乘；更有法，传讹邪正之术。我僧玄奘法师者，法门之领袖也。幼怀慎敏，早悟三空之功；长契神清，先包四忍之行。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "松风水月，未足比其清华；仙露明珠，讵能方其朗润！故以智通无累，神测未形。超六尘而迥出，使千古而传芳。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc23_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "凝心内境，悲正法之陵迟；栖虑玄门，慨深文之讹谬。思欲分条振理，广彼前闻；截伪续真，开兹后学。是以翘心净土，法游西域。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc23_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "乘危远迈，策杖孤征。积雪晨飞，途间失地；惊沙夕起，空外迷天。万"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc24",
+   "location": "里山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "里山川，拨烟霞而进步；百重寒暑，蹑霜雨而前踪。诚重劳轻，求深欲达。周游西宇，十有四年。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "穷历异邦，询求正教。双林八水，味道餐风；鹿苑鹫峰，瞻奇仰异。承至言于先圣，受真教于上贤。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc24_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "探赜妙门，精穷奥业。三乘六律之道，驰骤于心田；一藏百箧之文，波涛于海口。爰自所历之国无涯，求取之经有数。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc25",
+   "location": "譬之桂生高岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "总得大乘要文，凡三十五部，计五千四十八卷，译布中华，宣扬胜业。引慈云于西极，注法雨于东陲。圣教缺而复全，苍生罪而还福。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "湿火宅之干焰，共拔迷途；朗金水之昏波，同臻彼岸。是知恶因业坠，善以缘升。升坠之端，惟人自作。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc25_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "譬之桂生高岭，云露方得泫其花；莲出绿波，飞尘不能染其叶。非莲性自洁"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc26",
+   "location": "太宗传请上殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "而桂质本贞，良由所附者高，则微物不能累；所凭者净，则浊类不能沾。夫以卉木无知，犹资善而成善，矧乎人伦有识，宁不缘庆而成庆？"
+    },
+    {
+     "shot_id": "sr100_ep100_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "方冀真经传布，并日月而无穷；景福遐敷，与乾坤而永大也欤！写毕，即召圣僧。此时长老已在朝门外候谢，闻宣急入，行俯伏之礼。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "太宗传请上殿，将文字递与长老览遍。复下谢恩，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc27",
+   "location": "标瓦砾于珠林",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc27_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_01",
+     "_text": "奏道：“主公文辞高古，理趣渊微，但不知是何名目。”",
+     "_dialogue": [
+      {
+       "speaker": "奏",
+       "speaker_raw": "奏",
+       "verb": "道",
+       "line": "主公文辞高古，理趣渊微，但不知是何名目。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc27_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "太宗又曰：朕才愧珪璋，言惭金石。至于内典，尤所未闻。口占叙文，诚为鄙拙。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "秽翰墨于金简，标瓦砾于珠林。循躬省虑，腼面恧心。甚不足称，虚劳致谢。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc28",
+   "location": "官：“长安城寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "当时多官齐贺，顶礼圣教御文，遍传内外。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc28_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "太宗道：“御弟将真经演诵一番，何如？”",
+     "_dialogue": [
+      {
+       "speaker": "太宗",
+       "speaker_raw": "太宗",
+       "verb": "道",
+       "line": "御弟将真经演诵一番，何如？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc28_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc29",
+   "location": "同朕到雁塔寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "同朕到雁塔寺，请御弟谈经去来。”多官遂各各捧着，随太宗驾幸寺中，搭起高台，铺设齐整。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "又向太宗道：“主公欲将真经传流天下，须当誉录副本，方可布散。原本还当珍藏，不可轻亵。”",
+     "_dialogue": [
+      {
+       "speaker": "又向太宗",
+       "speaker_raw": "又向太宗",
+       "verb": "道",
+       "line": "主公欲将真经传流天下，须当誉录副本，方可布散。原本还当珍藏，不可轻亵。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc30",
+   "location": "又建一寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "中书科各官誉写真经。又建一寺，在城之东，名曰誊黄寺。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "半空中有八大金刚现身高叫道：“诵经的，放下经卷，跟我回西去也。”",
+     "_dialogue": [
+      {
+       "speaker": "半空中有八大金刚现身",
+       "speaker_raw": "半空中有八大金刚现身",
+       "verb": "高叫道",
+       "line": "诵经的，放下经卷，跟我回西去也。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc30_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "这正是——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc31",
+   "location": "多经山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "圣僧努力取经编，西宇周流十四年。苦历程途遭患难，多经山水受迍茲。功完八九还加九，行满三千及大千。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc31_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "大觉妙文上国□，至今东土永留传。太宗与多官拜毕，即选高僧，就于雁塔寺里，修建水陆大会，看诵《大藏真经》，超脱幽冥孽鬼，普施善庆，将誊录过"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc32",
+   "location": "复转灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "经文，传布天下不题。却说八大金刚，驾香风，引着长老四众，连马五口，复转灵山，连去连来，适在八日之内。此时灵山诸神，都在佛前听讲。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "对如来道：“弟子前奉金旨，驾送圣僧等，已到唐国，将经交纳，今特缴旨。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_rulai",
+       "speaker_raw": "对如来",
+       "verb": "道",
+       "line": "弟子前奉金旨，驾送圣僧等，已到唐国，将经交纳，今特缴旨。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc32_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep100_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "如来道：“圣僧，汝前世原是我之二徒，名唤金蝉子。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc33",
+   "location": "压在五行山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "因为汝不听说法，轻慢我之大教，故贬汝之真灵，转生东土。今喜皈依，秉我迦持，又乘吾教，取去真经，甚有功果，加升大职正果，汝为旃檀功德佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc33_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "孙悟空，汝因大闹天宫，吾以甚深法力，压在五行山下，幸天灾满足，归于释教，且喜汝隐恶扬善，在途中炼魔降怪有功，全终全始，加升大职正果，汝为斗战胜佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "猪悟能，汝本天河水神，天蓬元帅，为汝蟠桃会上"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc34",
+   "location": "在福陵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "酗酒戏了仙娥，贬汝下界投胎，身如畜类，幸汝记爱人身，在福陵山云栈洞造孽，喜归大教，入吾沙门，保圣僧在路，却又有顽心，色情未泯，因汝挑担有功，加升汝职正果，做净坛使者。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "八戒口中嚷道：“他们都成佛，如何把我做个净坛使者？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒口中嚷",
+       "verb": "道",
+       "line": "他们都成佛，如何把我做个净坛使者？",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc34_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc35",
+   "location": "登山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc35_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "吾教者甚多，凡诸佛事，教汝净坛，乃是个有受用的品级，如何不好！沙悟净，汝本是卷帘大将，先因蟠桃会上打碎玻璃盏，贬汝下界，汝落于流沙河，伤生吃人造孽，幸皈吾教，诚敬迦持、保护圣僧，登山牵马有功，加升大职"
+    },
+    {
+     "shot_id": "sr100_ep100_sc35_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "”又叫那白马：“汝本是西洋大海广晋龙王之子，因汝违逆父命，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc36",
+   "location": "谛引了马下灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_longma"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "犯了不孝之罪，幸得皈身皈法，皈我沙门，每日家亏你驮负圣僧来西，又亏你驮负圣经去东，亦有功者，加升汝职正果，为八部天龙马。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc36_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "”长老四众，俱各叩头谢恩。马亦谢恩讫，仍命揭谛引了马下灵山后崖化龙池边，将马推入池中。须臾间，那马打个展身，即退了毛皮，换了头角，浑身上长起金鳞，腮颔下生出银须，一身瑞气，四爪祥云，飞出化龙"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc37",
+   "location": "盘绕在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "池，盘绕在山门里擎天华表柱上，诸佛赞扬如来的大法。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep100_02",
+     "_text": "孙行者却又对唐僧道：“师父，此时我已成佛，与你一般，莫成还戴金箍儿，你还念什么《紧箍咒》掯勒我？趁早儿念个松箍儿咒，脱下来，打得粉碎，切莫叫那什么菩萨再去捉弄他人。唐僧道：“当时只为你难管，故以此法制",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "孙行者却又对唐僧",
+       "verb": "道",
+       "line": "师父，此时我已成佛，与你一般，莫成还戴金箍儿，你还念什么《紧箍咒》掯勒我？趁早儿念个松箍儿咒，脱下来，打得粉碎，切莫叫那什么菩萨再去捉弄他人。唐僧道：“当时只为你难管，故以此法制之。今已成佛，自然去矣，岂有还在你头上之理！你试摸摸看。",
+       "ep": 100,
+       "shot_id": "sr100_ep100_sc37_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc38",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc38_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_longma"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "果然无之。此时旃檀佛、斗战佛、净坛使者、金身罗汉，俱正果了本位，天龙马亦自归真。有诗为证，诗曰：一体真如转落尘，合和四相复修身。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "五行论色空还寂，百怪虚名总莫论。正果旃檀皈大觉，完成品职脱沉沦。经传天下恩光阔，五圣高居不二门。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc39",
+   "location": "各山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "五圣果位之时，诸众佛祖、菩萨、圣僧、罗汉、揭谛、比丘、优婆夷塞，各山各洞的神仙、大神、丁甲、功曹、伽蓝、土地，一切得道的师仙，始初俱来听讲，至此各归方位。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "你看那——灵鹫峰头聚霞彩，极乐世界集祥云。金龙稳卧，玉虎安然。乌兔任随来往，龟蛇凭汝盘旋。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "丹凤青鸾"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "情爽爽，玄猿白鹿意怡怡。八节奇花，四时仙果。乔松古桧，翠柏修篁。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "五色梅时开时结，万年桃时熟时新。千果千花争秀，一天瑞霭纷纭。大众合掌皈依，都念：南无燃灯上古佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc40_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无药师琉璃光王佛。南无释迦牟尼佛。南无过去未来现在佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc40_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无清净喜佛。南"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "无毗卢尸佛。南无宝幢王佛。南无弥勒尊佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无阿弥陀佛。南无无量寿佛。南无接引归真佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无金刚不坏佛。南无宝光佛。南无龙尊王佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "南无精进善佛。南无宝月光佛。南无现无愚佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无婆留那佛。南无那罗延佛。南无功德华佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无才功德佛。南无善游步佛。南无旃檀光佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc41_sh07",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无摩尼幢佛。南无慧炬照佛。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc42",
+   "location": "南无海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无海德光明佛。南无大慈光佛。南无慈力王佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无贤善首佛。南无广主严佛。南无金华光佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无才光明佛。南无智慧胜佛。南无世静光佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无日月光佛。南无日月珠光佛。南无慧幢胜王佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "南无妙音声佛。南无常光幢佛。南无观世灯佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无法胜王佛。南无须弥光佛。南无大慧力王佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc42_sh07",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无金海光佛。南"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc43",
+   "location": "南无清净大海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "无大通光佛。南无才光佛。南无旃檀功德佛。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc43_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "南无斗战胜佛。南无观世音菩萨。南无大势至菩萨。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无文殊菩萨。南无普贤菩萨。南无清净大海众菩萨。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc43_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无莲池海会佛菩萨。南无西天极乐诸菩萨。南无三千揭谛大菩萨。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc43_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无五百阿罗大菩萨。南无比丘夷塞尼菩萨。南无无边无量法菩萨。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc43_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "南无金刚大士圣菩萨。南"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep100_sc44",
+   "location": "同生极乐国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep100_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "无净坛使者菩萨。南无八宝金身罗汉菩萨。南无八部天龙广力菩萨。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "如是等一切世界诸佛。愿以此功德，庄严佛净土。上报四重恩，下济三途苦。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "若有见闻者，悉发菩提心。同生极乐国，尽报此一身。十方三世一切佛，诸尊菩萨摩诃萨，摩诃般若波罗密。"
+    },
+    {
+     "shot_id": "sr100_ep100_sc44_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "”"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 44,
+  "shot_count": 123,
+  "char_count": 7,
+  "dialogue_count": 17
+ }
+}

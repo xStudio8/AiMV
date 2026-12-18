@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "犯罪者",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc143_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

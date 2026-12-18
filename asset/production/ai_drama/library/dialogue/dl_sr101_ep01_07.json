@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "你妈妈好像还没回来。",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc126_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

@@ -1,0 +1,98 @@
+{
+ "season_id": "sr001_s01",
+ "series_id": "sr001",
+ "season_no": 1,
+ "title": "第一季·雪中缘",
+ "episode_count": 8,
+ "episode_range": [
+  1,
+  8
+ ],
+ "status": "in_production",
+ "season_continuity": {
+  "opening_state": {},
+  "closing_state": {}
+ },
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr001_ep01",
+   "path": "episodes/ep01/episode.json",
+   "title": "雪中救狐",
+   "duration_sec": 90,
+   "status": "rendered",
+   "hash": "a1b2",
+   "continuity_from": null
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr001_ep02",
+   "path": "episodes/ep02/episode.json",
+   "title": "狐女报恩",
+   "duration_sec": 95,
+   "status": "rendering",
+   "hash": "c3d4",
+   "continuity_from": "sr001_ep01"
+  },
+  {
+   "ep": 3,
+   "episode_id": "sr001_ep03",
+   "path": "episodes/ep03/episode.json",
+   "title": "情根深种",
+   "duration_sec": 100,
+   "status": "parsing",
+   "hash": "e5f6",
+   "continuity_from": "sr001_ep02"
+  },
+  {
+   "ep": 4,
+   "episode_id": "sr001_ep04",
+   "path": "episodes/ep04/episode.json",
+   "title": "狐族追兵",
+   "duration_sec": 98,
+   "status": "parsing",
+   "hash": "h4",
+   "continuity_from": "sr001_ep03"
+  },
+  {
+   "ep": 5,
+   "episode_id": "sr001_ep05",
+   "path": "episodes/ep05/episode.json",
+   "title": "庙中夜话",
+   "duration_sec": 102,
+   "status": "parsing",
+   "hash": "h5",
+   "continuity_from": "sr001_ep04"
+  },
+  {
+   "ep": 6,
+   "episode_id": "sr001_ep06",
+   "path": "episodes/ep06/episode.json",
+   "title": "下山赴约",
+   "duration_sec": 95,
+   "status": "parsing",
+   "hash": "h6",
+   "continuity_from": "sr001_ep05"
+  },
+  {
+   "ep": 7,
+   "episode_id": "sr001_ep07",
+   "path": "episodes/ep07/episode.json",
+   "title": "仇家现身",
+   "duration_sec": 110,
+   "status": "parsing",
+   "hash": "h7",
+   "continuity_from": "sr001_ep06"
+  },
+  {
+   "ep": 8,
+   "episode_id": "sr001_ep08",
+   "path": "episodes/ep08/episode.json",
+   "title": "雪狐归山（季终）",
+   "duration_sec": 120,
+   "status": "parsing",
+   "hash": "h8",
+   "continuity_from": "sr001_ep07"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "这边请。",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc145_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

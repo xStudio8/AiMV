@@ -1,0 +1,20 @@
+{
+  "fx": [
+    {
+      "slot": "A",
+      "demand": "舞台空气尘埃",
+      "attach": "/Game/AnimationSample/Assets/VFX/Dust/NS_DustMotes_V"
+    },
+    {
+      "slot": "B",
+      "demand": "副歌节拍火花",
+      "attach": "/Game/AnimationSample/Assets/VFX/Sparks/NS_SparksCG_B"
+    },
+    {
+      "slot": "C",
+      "demand": "特写眼神光",
+      "attach": "/Game/AnimationSample/Assets/VFX/EyeFlares/NS_EyeFlare_A"
+    }
+  ],
+  "source": "官方案例 Content/AnimationSample/Assets/VFX 实测存在的 Niagara System"
+}

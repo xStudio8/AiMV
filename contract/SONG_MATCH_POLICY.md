@@ -1,11 +1,11 @@
 # 歌曲匹配与舞美策略（权威说明）
 
-本文件说明 `003-song-match-strategy` 落地后的策略边界与决策顺序。真正的机器可读事实源是 [`../config/match_policy.json`](../config/match_policy.json)；本文件只解释，不提供第二套默认值或权重。
+本文件说明 `003-song-match-strategy` 落地后的策略边界与决策顺序。真正的机器可读事实源是 [`../asset/config/match_policy.json`](../asset/config/match_policy.json)；本文件只解释，不提供第二套默认值或权重。
 
 ## 1. 事实源边界
 
-- 跨歌曲全局策略：`Scripts/MV/config/match_policy.json`，schema `mv-match-policy/v1`。权重、硬过滤、默认回退、镜头/特效/灯光规则、trace 开关只在这里改。
-- 逐歌参数：仍只在 `Scripts/MV/config/<song_id>/`，见 [`../config/README.md`](../config/README.md)。不要把全局权重复制进某首歌目录。
+- 跨歌曲全局策略：`Scripts/MV/asset/config/match_policy.json`，schema `mv-match-policy/v1`。权重、硬过滤、默认回退、镜头/特效/灯光规则、trace 开关只在这里改。
+- 逐歌参数：仍只在 `Scripts/MV/asset/config/<song_id>/`，见 [`../asset/config/README.md`](../asset/config/README.md)。不要把全局权重复制进某首歌目录。
 - 程序校验：[`match_policy.py`](match_policy.py) 缺文件/字段/类型错误立即失败，错误消息带路径与字段名；代码内不回退旧权重。
 - 公共打分：[`../mv_match.py`](../mv_match.py) 是唯一 `hit_score/score_entry/pick/pick_top` 实现；[`../pipelines/song/mv_song_match.py`](../pipelines/song/mv_song_match.py) 与 [`../tools/compose_mv_stage.py`](../tools/compose_mv_stage.py) 都调用它。
 
@@ -23,9 +23,9 @@
 ## 3. 只读分析命令
 
 ```bash
-python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_library_index.json
+python Scripts/MV/workflow/s01_preprod/analyze_song_library.py --root MV/music --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_library_index.json
 python Scripts/MV/pipelines/song/mv_song_match.py --song <song_analysis.json> --out <selection.json>
-python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/config --report Saved/MV/Log/<日期>/song_binding_drift.json
+python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --config-root Scripts/MV/asset/config --report Saved/MV/Log/<日期>/song_binding_drift.json
 python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --selftest-negative
 ```
 
@@ -35,7 +35,7 @@ python Scripts/MV/workflow/s01_preprod/verify_song_bindings.py --selftest-negati
 
 1. 运行 `workflow/s01_preprod/verify_song_bindings.py`，读取报告中的 `character`、`master_sequence`、`stage_map` 项。
 2. `DRIFT` / `MISSING` 项按 `sources[].path` 找来源，逐项由人工确认；不要直接删文件或批量替换引用。
-3. 确认后的逐歌值写回 `Scripts/MV/config/<song_id>/`；全局权重仍只改 `config/match_policy.json`。
+3. 确认后的逐歌值写回 `Scripts/MV/asset/config/<song_id>/`；全局权重仍只改 `asset/config/match_policy.json`。
 4. 配置/策略改动后重跑规范测试、文档审计与总门禁，见 [`../../../.specify/specs/003-song-match-strategy/quickstart.md`](../../../.specify/specs/003-song-match-strategy/quickstart.md)。
 
 ## 5. 验证基线

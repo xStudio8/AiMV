@@ -1,0 +1,41 @@
+{
+  "song_id": "xinghui_shikong",
+  "title": "星回引-时空相随",
+  "bpm": 120,
+  "duration_sec": 203.01,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\星河长歌\\星回引-时空相随.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      22.33,
+      0.5
+    ],
+    [
+      89.32,
+      0.92
+    ],
+    [
+      156.32,
+      0.85
+    ],
+    [
+      203.01,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.049,
+  "bpm_confidence_low": true
+}

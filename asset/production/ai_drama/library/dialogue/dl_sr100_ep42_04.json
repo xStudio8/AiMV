@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep42_04",
+ "line": "菩萨，弟子拿不动。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者上前跪下",
+ "verb": "道",
+ "ep": 42,
+ "shot_id": "sr100_ep42_sc27_sh04",
+ "status": "parsed"
+}

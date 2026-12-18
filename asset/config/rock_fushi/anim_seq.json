@@ -1,0 +1,26 @@
+{
+  "song_ref": "rock_fushi",
+  "lip_sync": {
+    "source": "Audio2Face",
+    "curve_scale": 1.0
+  },
+  "look_at": {
+    "target": "camera",
+    "weight": 0.8
+  },
+  "body": [
+    {
+      "t": 0,
+      "locomotion": "idle_sway"
+    },
+    {
+      "t": 32,
+      "pose": "hero_front"
+    },
+    {
+      "t": 128,
+      "locomotion": "rock_stage"
+    }
+  ],
+  "hand_keyed": false
+}

@@ -1,0 +1,27 @@
+{
+  "mood_ref": "shuidiao_shikong",
+  "color_ref": "color_grade.json",
+  "camera_ref": "shuidiao_shikong",
+  "bloom": {
+    "intensity": 0.95,
+    "threshold": -0.3,
+    "size_scale": 7.0
+  },
+  "dof": {
+    "enabled": true,
+    "fstop": 2.2,
+    "near_transition": 120
+  },
+  "motion_blur": {
+    "enabled": true,
+    "amount": 0.5,
+    "max": 0.5
+  },
+  "gi": "Lumen",
+  "aa": "TSR",
+  "mrq": {
+    "preset": "",
+    "format": "EXR",
+    "out": "/Game/MV/Output/shuidiao_shikong"
+  }
+}

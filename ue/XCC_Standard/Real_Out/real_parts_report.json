@@ -1,0 +1,316 @@
+{
+  "errors": [],
+  "parts": [
+    {
+      "slot": "Hair",
+      "row_name": "Real_Hair_A",
+      "asset_name": "SK_Real_Hair",
+      "material_indices": [
+        29,
+        30
+      ],
+      "polygons": 11831,
+      "xcc_vertex_groups": [
+        "head"
+      ],
+      "group_count": 1,
+      "exported": true,
+      "bytes": 1309932
+    },
+    {
+      "slot": "FaceMesh",
+      "row_name": "Real_FaceMesh_A",
+      "asset_name": "SK_Real_FaceMesh",
+      "material_indices": [
+        21
+      ],
+      "polygons": 2466,
+      "xcc_vertex_groups": [
+        "head"
+      ],
+      "group_count": 1,
+      "exported": true,
+      "bytes": 1031132
+    },
+    {
+      "slot": "Torso",
+      "row_name": "Real_Torso_A",
+      "asset_name": "SK_Real_Torso",
+      "material_indices": [
+        11,
+        12,
+        13
+      ],
+      "polygons": 8533,
+      "xcc_vertex_groups": [
+        "pelvis",
+        "spine_04",
+        "spine_02",
+        "clavicle_l",
+        "clavicle_r",
+        "neck_01",
+        "upperarm_l",
+        "upperarm_r",
+        "head"
+      ],
+      "group_count": 9,
+      "exported": true,
+      "bytes": 1230188
+    },
+    {
+      "slot": "Legs",
+      "row_name": "Real_Legs_A",
+      "asset_name": "SK_Real_Legs",
+      "material_indices": [
+        2,
+        3
+      ],
+      "polygons": 944,
+      "xcc_vertex_groups": [
+        "pelvis"
+      ],
+      "group_count": 1,
+      "exported": true,
+      "bytes": 819388
+    },
+    {
+      "slot": "Feet",
+      "row_name": "Real_Feet_A",
+      "asset_name": "SK_Real_Feet",
+      "material_indices": [
+        0,
+        1
+      ],
+      "polygons": 1794,
+      "xcc_vertex_groups": [
+        "pelvis"
+      ],
+      "group_count": 1,
+      "exported": true,
+      "bytes": 854124
+    },
+    {
+      "slot": "Hands",
+      "row_name": "Real_Hands_A",
+      "asset_name": "SK_Real_Hands",
+      "material_indices": [
+        14,
+        15
+      ],
+      "polygons": 1846,
+      "xcc_vertex_groups": [
+        "lowerarm_r",
+        "hand_r",
+        "upperarm_r"
+      ],
+      "group_count": 3,
+      "exported": true,
+      "bytes": 866252
+    }
+  ],
+  "source": {
+    "source_fbx": "D:\\Unreal\\VirtualStudio\\Assets\\mmd\\pmx\\Fritia-fbx\\Fritia.fbx",
+    "mesh": "Fritia_mesh",
+    "vertices": 43052,
+    "polygons": 58441,
+    "bone_count": 399,
+    "materials": [
+      {
+        "index": 0,
+        "name": "FBX_000_鞋子",
+        "polygons": 822
+      },
+      {
+        "index": 1,
+        "name": "FBX_001_鞋子饰",
+        "polygons": 972
+      },
+      {
+        "index": 2,
+        "name": "FBX_002_腿环",
+        "polygons": 485
+      },
+      {
+        "index": 3,
+        "name": "FBX_003_腿环饰",
+        "polygons": 459
+      },
+      {
+        "index": 4,
+        "name": "FBX_004_腰饰",
+        "polygons": 1014
+      },
+      {
+        "index": 5,
+        "name": "FBX_005_腰带",
+        "polygons": 160
+      },
+      {
+        "index": 6,
+        "name": "FBX_006_腰带饰",
+        "polygons": 768
+      },
+      {
+        "index": 7,
+        "name": "FBX_007_头饰带",
+        "polygons": 802
+      },
+      {
+        "index": 8,
+        "name": "FBX_008_头饰",
+        "polygons": 1588
+      },
+      {
+        "index": 9,
+        "name": "FBX_009_头饰1",
+        "polygons": 480
+      },
+      {
+        "index": 10,
+        "name": "FBX_010_袜子",
+        "polygons": 2121
+      },
+      {
+        "index": 11,
+        "name": "FBX_011_衣服",
+        "polygons": 5481
+      },
+      {
+        "index": 12,
+        "name": "FBX_012_衣服饰",
+        "polygons": 1456
+      },
+      {
+        "index": 13,
+        "name": "FBX_013_衣服1",
+        "polygons": 1596
+      },
+      {
+        "index": 14,
+        "name": "FBX_014_护腕",
+        "polygons": 1390
+      },
+      {
+        "index": 15,
+        "name": "FBX_015_护腕饰",
+        "polygons": 456
+      },
+      {
+        "index": 16,
+        "name": "FBX_016_皮肤2",
+        "polygons": 14211
+      },
+      {
+        "index": 17,
+        "name": "FBX_017_袖子",
+        "polygons": 2392
+      },
+      {
+        "index": 18,
+        "name": "FBX_018_袖子饰",
+        "polygons": 1549
+      },
+      {
+        "index": 19,
+        "name": "FBX_019_衣饰透明",
+        "polygons": 112
+      },
+      {
+        "index": 20,
+        "name": "FBX_020_袜子透明",
+        "polygons": 2596
+      },
+      {
+        "index": 21,
+        "name": "FBX_021_脸",
+        "polygons": 2466
+      },
+      {
+        "index": 22,
+        "name": "FBX_022_眉毛",
+        "polygons": 888
+      },
+      {
+        "index": 23,
+        "name": "FBX_023_牙齿",
+        "polygons": 171
+      },
+      {
+        "index": 24,
+        "name": "FBX_024_口腔",
+        "polygons": 355
+      },
+      {
+        "index": 25,
+        "name": "FBX_025_舌头",
+        "polygons": 166
+      },
+      {
+        "index": 26,
+        "name": "FBX_026_眼白",
+        "polygons": 570
+      },
+      {
+        "index": 27,
+        "name": "FBX_027_眼睛",
+        "polygons": 642
+      },
+      {
+        "index": 28,
+        "name": "FBX_028_表情",
+        "polygons": 442
+      },
+      {
+        "index": 29,
+        "name": "FBX_029_头发",
+        "polygons": 11586
+      },
+      {
+        "index": 30,
+        "name": "FBX_030_头发1",
+        "polygons": 245
+      }
+    ],
+    "morphs": [
+      "Basis",
+      "あ",
+      "い",
+      "う",
+      "え",
+      "お",
+      "じと目",
+      "なごみ",
+      "にこり",
+      "はぅ",
+      "はちゅ目",
+      "びっくり",
+      "まばたき",
+      "ウィンク",
+      "ウィンク右",
+      "ウィンク２",
+      "上",
+      "下",
+      "口横広げ",
+      "口角上げ",
+      "口角下げ",
+      "困る",
+      "怒り",
+      "恐ろしい子！",
+      "照れ",
+      "真面目",
+      "瞳小",
+      "瞳縦潰れ",
+      "笑い",
+      "胸部变大",
+      "ｳｨﾝｸ２右"
+    ]
+  },
+  "mapping": {
+    "direct": 48,
+    "inherited": 351,
+    "default": 0,
+    "source_bones": 399,
+    "target_bones": 341,
+    "direct_coverage": 0.1203
+  }
+}

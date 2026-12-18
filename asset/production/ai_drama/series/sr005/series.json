@@ -1,0 +1,28 @@
+{
+  "series_id": "sr005",
+  "title": "机甲学院",
+  "genre": "动漫",
+  "aspect": "9:16",
+  "style_profile": "anime_mecha",
+  "cast": [
+    "ch_kaito"
+  ],
+  "locations": [
+    "loc_hangar",
+    "loc_city_sky"
+  ],
+  "seasons": [
+    {
+      "season_no": 1,
+      "season_id": "sr005_s01",
+      "path": "seasons/s01/season.json",
+      "episode_count": 2,
+      "episode_range": [
+        1,
+        2
+      ]
+    }
+  ],
+  "season_count": 1,
+  "_note": "集清单权威源在 seasons[].path 指向的 season.json；本文件不再内联 episodes（季层优先）"
+}

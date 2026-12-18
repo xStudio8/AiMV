@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "前田",
+   "speaker_raw": "前田",
+   "verb": "说",
+   "line": "和高宫先生比起来，唐泽小姐的感情没有那么强烈，您是这个意思吗？",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc100_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

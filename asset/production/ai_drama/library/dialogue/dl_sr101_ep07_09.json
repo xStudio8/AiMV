@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep07_09",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_xuehui",
+   "speaker_raw": "雪穗",
+   "verb": "说",
+   "line": "说明书说要检查早上起床后第一道尿液。我想要让你看看结果，才来这里住的。",
+   "ep": 7,
+   "shot_id": "sr101_ep07_sc65_sh09"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

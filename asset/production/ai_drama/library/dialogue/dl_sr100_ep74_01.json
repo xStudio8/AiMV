@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep74_01",
+ "line": "师父，我可变得好么？",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "向唐僧",
+ "verb": "道",
+ "ep": 74,
+ "shot_id": "sr100_ep74_sc06_sh01",
+ "status": "parsed"
+}

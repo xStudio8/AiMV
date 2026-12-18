@@ -1,0 +1,16 @@
+{
+  "fx": [
+    {
+      "slot": "A",
+      "demand": "舞台灯光耀斑",
+      "attach": "MV_Cam_Wide",
+      "asset": "/Game/EsportsSample/_ArtistElements/FX/NS_StageLightFlare"
+    },
+    {
+      "slot": "B",
+      "demand": "副歌火花",
+      "attach": "Lead",
+      "asset": "/Game/AnimationSample/Assets/VFX/Sparks/NS_SparksCG_B"
+    }
+  ]
+}

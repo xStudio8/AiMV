@@ -1,0 +1,16 @@
+{
+  "series_id": "sr003", "ep": 1, "episode_id": "sr003_ep01", "title": "雨夜订单",
+  "duration_sec": 80, "fps": 25,
+  "continuity_from": null,
+  "continuity_state": { "inherited": {}, "outgoing": { "ch_xiaoma": { "variant": "ch_xiaoma_v_rain" } } },
+  "cast_in_episode": [ { "char_id": "ch_xiaoma", "variant": "ch_xiaoma_v_rain" } ],
+  "scenes": [
+    { "scene_id": "sr003_ep01_sc01", "location": "loc_city_street", "time": "rainy_night", "shots": [
+      { "shot_id": "sr003_ep01_sc01_sh01", "duration_sec": 5.0, "camera": { "type": "wide", "move": "tracking_shot", "focal_mm": 35 },
+        "characters": ["ch_xiaoma"], "action_id": "act_ride_scooter", "dialogue_id": null, "hash": "c_sh01" },
+      { "shot_id": "sr003_ep01_sc01_sh02", "duration_sec": 3.5, "camera": { "type": "close_up", "move": "static", "focal_mm": 85 },
+        "characters": ["ch_xiaoma"], "action_id": "act_check_phone", "dialogue_id": "dlg_sr003_001", "hash": "c_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr003_ep01"
+}

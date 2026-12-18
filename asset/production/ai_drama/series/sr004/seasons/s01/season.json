@@ -1,0 +1,38 @@
+{
+ "season_id": "sr004_s01",
+ "series_id": "sr004",
+ "season_no": 1,
+ "title": "第一季·钢铁",
+ "episode_count": 2,
+ "episode_range": [
+  1,
+  2
+ ],
+ "status": "in_production",
+ "season_continuity": {
+  "opening_state": {},
+  "closing_state": {}
+ },
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr004_ep01",
+   "path": "episodes/ep01/episode.json",
+   "title": "前沿阵地",
+   "duration_sec": 110,
+   "status": "parsing",
+   "hash": "m1",
+   "continuity_from": null
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr004_ep02",
+   "path": "episodes/ep02/episode.json",
+   "title": "突击",
+   "duration_sec": 120,
+   "status": "parsing",
+   "hash": "m2",
+   "continuity_from": "sr004_ep01"
+  }
+ ]
+}

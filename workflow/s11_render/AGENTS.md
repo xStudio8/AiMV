@@ -27,7 +27,7 @@
 |---|---|
 | `pp_config.py` | 情绪曲线 → 渲染效果档，与 s10 调色合并为 `pp_settings.json` |
 | `pp_track.py` | S11-2b：把 `sections[]` 的 8 个渲染效果字段（bloom/景深/运动模糊/暗角/AO/SSR）写成 Master 相机组件的 PostProcess 属性轨，写前复制备份并保存 Master |
-| `stage_cast.py` | S11-2c：按 `config/<song_id>/character_pack.json` 的 `actor`/mesh 名单设置 `SkeletalMeshActor` 与 `BP_*_C` 角色的 `bHidden` 并保存关卡；名单匹配为 0 或缺清单时不动任何角色（返回 warning）；报告落 `Saved/MV/Log/<date>/misc/stage_cast.json` |
+| `stage_cast.py` | S11-2c：按 `asset/config/<song_id>/character_pack.json` 的 `actor`/mesh 名单设置 `SkeletalMeshActor` 与 `BP_*_C` 角色的 `bHidden` 并保存关卡；名单匹配为 0 或缺清单时不动任何角色（返回 warning）；报告落 `Saved/MV/Log/<date>/misc/stage_cast.json` |
 | `render_config.py` | 渲染常量（分辨率/帧率/输出/歌曲映射） |
 | `steps.py` | D4 门禁 + S11-1 / S11-2 / S11-4 |
 

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "正晴",
+   "speaker_raw": "正晴",
+   "verb": "说",
+   "line": "你一定吓坏了吧？",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc65_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

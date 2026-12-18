@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep09_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "要在我们两人独处的地方。",
+   "ep": 9,
+   "shot_id": "sr101_ep09_sc82_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

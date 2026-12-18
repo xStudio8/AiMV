@@ -1,0 +1,2175 @@
+{
+ "series_id": "sr100",
+ "ep": 59,
+ "episode_id": "sr100_ep59",
+ "title": "第五十九回 唐三藏路阻火焰山孙行者一调芭蕉扇",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep58",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_honghaier",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_niuwang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tieshan",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep59_sc01",
+   "location": "三藏路阻火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "唐三藏路阻火焰山孙行者一调芭蕉扇若干种性本来同，海纳无穷。千思万虑终成妄，般般色色和融。有日功完行满，圆明法性高隆。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "休教差别走西东，紧锁牢革龙。收来安放丹炉内，炼得金乌一样红。朗朗辉辉娇艳，任教出入乘龙。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "话表三藏遵菩萨教旨，收了行者，与八戒、沙僧剪断二心，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc02",
+   "location": "客路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "锁革龙猿马，同心戮力，赶奔西天。说不尽光阴似箭，日月如梭，历过了夏月炎天，却又值三秋霜景，但见那——薄云断绝西风紧，鹤鸣远岫霜林锦。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "光景正苍凉，山长水更长。征鸿来北塞，玄鸟归南陌。客路怯孤单，衲衣容易寒。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc02_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "师徒四众，进前行处，渐觉热气蒸人。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc02_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_04",
+     "_text": "三藏勒马道：“如今正是秋天，却怎返有热气？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏勒马",
+       "verb": "道",
+       "line": "如今正是秋天，却怎返有热气？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc02_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc03",
+   "location": "上有个斯哈哩国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc03_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "上有个斯哈哩国，乃日落之处，俗呼为天尽头。若到申酉时，国王差人上城，擂鼓吹角，混杂海沸之声。日乃太阳真火，落于西海之间，如火淬水，接声滚沸；若无鼓角之声混耳，即振杀城中小儿。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "此地热气蒸人，想必到日落之处也。”大圣听说，忍不住笑道：“呆子莫乱谈！若论斯哈哩国，正好早哩。似师"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc04",
+   "location": "见那路旁有座庄",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "父朝三暮二的，这等担阁，就从小至老，老了又小，老小三生，也还不到。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "八戒道：“哥啊，据你说，不是日落之处，为何这等酷热？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥啊，据你说，不是日落之处，为何这等酷热？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc04_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "三藏下马道：“悟空，你去那人家问个消息，看那炎热之故何也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏下马",
+       "verb": "道",
+       "line": "悟空，你去那人家问个消息，看那炎热之故何也。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc04_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc05",
+   "location": "径至门前观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc05_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "圣收了金箍棒，整肃衣裳，扭捏作个斯文气象，绰下大路，径至门前观看。那门里忽然走出一个老者，但见他——穿一领黄不黄、红不红的葛布深衣，戴一顶青不青、皂不皂的篾丝凉帽。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "手中拄一根弯不弯、直不直，暴节竹杖，足下踏一双新不新、旧不旧，昤柺洸鞋。面似红铜，须如白练。两道寿眉遮碧眼，一张哈口露金牙。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc06",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc06_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "喝道：“你是那里来的怪人？在我这门首何干？”",
+     "_dialogue": [
+      {
+       "speaker": "喝",
+       "speaker_raw": "喝",
+       "verb": "道",
+       "line": "你是那里来的怪人？在我这门首何干？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc06_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc07",
+   "location": "“令师在那条路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc07_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "行者道：“那南首大路上立的不是！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "那南首大路上立的不是！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc07_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "老者见三藏丰姿标致，八戒沙僧相貌奇稀，又惊又喜，只得请入里坐，教小的们看茶，一壁厢办饭。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc07_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "起身称谢道：“敢问公公，贵处遇秋，何返炎热？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "起身称谢",
+       "verb": "道",
+       "line": "敢问公公，贵处遇秋，何返炎热？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc07_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc08",
+   "location": "焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "焰山，无春无秋，四季皆热。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc08_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "三藏道：“火焰山却在那边？可阻西去之路？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "火焰山却在那边？可阻西去之路？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc08_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc08_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "只见门外一个少年男子，推一辆红车儿，住在门旁，叫声："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc09",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "“卖糕！”大圣拔根毫毛，变个铜钱，问那人买糕。那人接了钱，不论好歹，揭开车儿上衣裹，热气腾腾，拿出一块糕递与行者。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者托在手中，好似火盆里的灼炭，煤炉内的红钉。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc09_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "只道：“热，热，热！难吃，难吃！”",
+     "_dialogue": [
+      {
+       "speaker": "只",
+       "speaker_raw": "只",
+       "verb": "道",
+       "line": "热，热，热！难吃，难吃！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc09_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc10",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "他这等热得很，你这糕粉，自何而来？"
+    },
+    {
+     "shot_id": "sr100_ep59_sc10_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "那人道：“若知糕粉米，敬求铁扇仙。”",
+     "_dialogue": [
+      {
+       "speaker": "那人",
+       "speaker_raw": "那人",
+       "verb": "道",
+       "line": "若知糕粉米，敬求铁扇仙。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc10_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc11",
+   "location": "讨来扇息火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc11_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "向本宅老者道：“公公请糕。”",
+     "_dialogue": [
+      {
+       "speaker": "向本宅老者",
+       "speaker_raw": "向本宅老者",
+       "verb": "道",
+       "line": "公公请糕。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc11_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc12",
+   "location": "拜到那仙山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc12_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "三藏道：“他要甚礼物？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "他要甚礼物？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc12_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc13",
+   "location": "名唤翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "在西南方，名唤翠云山。山中有一仙洞，名唤芭蕉洞。我这里众信人等去拜仙山，往回要走一月，计有一千四百五六十里。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者笑道：“不打紧，就去就来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "不打紧，就去就来。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc13_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc13_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_cloud",
+     "dialogue_id": null,
+     "_text": "那老者慌张道：“爷爷呀！原来是腾云"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc14",
+   "location": "霎时径到翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "驾雾的神人也！”且不说这家子供奉唐僧加倍，却说那行者霎时径到翠云山，按住祥光，正自找寻洞口，忽然闻得丁丁之声，乃是山林内一个樵夫伐木。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc14_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者即趋步至前，又闻得他道——云际依依认旧林，断崖荒草路难寻。西山望见朝来雨，南涧归时渡处深。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc15",
+   "location": "这可是翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc15_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "行者近前作礼道：“樵哥，问讯了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者近前作礼",
+       "verb": "道",
+       "line": "樵哥，问讯了。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc15_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc16",
+   "location": "前在那解阳山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_niuwang",
+      "ch_tieshan"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "件宝贝，善能熄火，保护那方人家，故此称为铁扇仙。我这里人家用不着他，只知他叫做罗刹女，乃大力牛魔王妻也。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "心中暗想道：“又是冤家了！当年伏了红孩儿，说是这厮养的。前在那解阳山破儿洞遇他叔子，尚且不肯与水，要作报仇之意，今又遇他父母，怎生借得这扇子耶？”",
+     "_dialogue": [
+      {
+       "speaker": "心中暗想",
+       "speaker_raw": "心中暗想",
+       "verb": "道",
+       "line": "又是冤家了！当年伏了红孩儿，说是这厮养的。前在那解阳山破儿洞遇他叔子，尚且不肯与水，要作报仇之意，今又遇他父母，怎生借得这扇子耶？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc16_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc17",
+   "location": "就是芭蕉洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "你出家人，有何忧疑？这条小路儿向东去，不上五六里，就是芭蕉洞，休得心焦。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc17_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者道：“不瞒樵哥说，我是东土唐朝差往西天求经的唐僧大徒弟。前年在火云洞，曾与罗刹之子红孩儿有些言语，但恐罗刹怀仇不与，故生忧疑。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "不瞒樵哥说，我是东土唐朝差往西天求经的唐僧大徒弟。前年在火云洞，曾与罗刹之子红孩儿有些言语，但恐罗刹怀仇不与，故生忧疑。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc17_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc18",
+   "location": "正是那——山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "别了樵夫，径至芭蕉洞口，但见那两扇门紧闭牢关，洞外风光秀丽。好去处！正是那——山以石为骨，石作土之精。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "烟霞含宿润，苔藓助新青。嵯峨势耸欺蓬岛，幽静花香若海瀛。几树乔松栖野鹤，数株衰柳语山莺。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc18_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "诚然是千年古迹，万载仙踪。碧梧鸣彩凤，活水隐苍龙。曲径荜萝垂挂，石梯藤葛攀笼。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc18_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "猿啸翠岩忻月上，鸟啼高"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc19",
+   "location": "两林",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "树喜晴空。两林竹荫凉如雨，一径花浓没绣绒。时见白云来远岫，略无定体漫随风。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者上前叫：“牛大哥，开门，开门！”呀的一声，洞门开了，里边走出一个毛儿女，手中提着花篮，肩上担着锄子，真个是一身蓝缕无妆饰，满面精神有道心。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc19_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者上前迎着，合掌道：“女童，累你转报公主一声。我本是取经的和尚，在西"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc20",
+   "location": "过火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_kowtow",
+     "dialogue_id": null,
+     "_text": "方路上，难过火焰山，特来拜借芭蕉扇一用。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "那毛女道：“你是那寺里和尚？叫甚名字？我好与你通报。”",
+     "_dialogue": [
+      {
+       "speaker": "那毛女",
+       "speaker_raw": "那毛女",
+       "verb": "道",
+       "line": "你是那寺里和尚？叫甚名字？我好与你通报。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc20_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc21",
+   "location": "行者在洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "油。骨都都红生脸上，恶狠狠怒发心头。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "口中骂道：“这泼猴！今日来了！”",
+     "_dialogue": [
+      {
+       "speaker": "口中",
+       "speaker_raw": "口中",
+       "verb": "骂道",
+       "line": "这泼猴！今日来了！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc21_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "行者在洞外闪过，偷看怎生打扮，只见他——头裹团花手帕，身穿纳锦云袍。腰间双束虎筋绦，微露绣裙偏绡。凤嘴弓鞋三寸，龙须膝裤金销。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc21_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "手提宝剑怒声高，凶"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc22",
+   "location": "行者道：“尊府",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "比月婆容貌。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc22_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "高叫道：“孙悟空何在？”",
+     "_dialogue": [
+      {
+       "speaker": "高",
+       "speaker_raw": "高",
+       "verb": "叫道",
+       "line": "孙悟空何在？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc22_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc23",
+   "location": "儿是号山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_honghaier",
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "儿是号山枯松涧火云洞圣婴大王红孩儿，被你倾了。我们正没处寻你报仇，你今上门纳命，我肯饶你！”行者满脸陪笑道：“嫂嫂原来不察理，错怪了老孙。你令郎因是捉了师父，要蒸要煮，幸亏了观音菩萨收他去，救出我师。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc24",
+   "location": "我就到南海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "理！"
+    },
+    {
+     "shot_id": "sr100_ep59_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "罗刹道：“你这个巧嘴的泼猴！我那儿虽不伤命，再怎生得到我的跟前，几时能见一面？”",
+     "_dialogue": [
+      {
+       "speaker": "罗刹",
+       "speaker_raw": "罗刹",
+       "verb": "道",
+       "line": "你这个巧嘴的泼猴！我那儿虽不伤命，再怎生得到我的跟前，几时能见一面？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc24_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc25",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "过头来，等我砍上几剑！若受得疼痛，就借扇子与你；若忍耐不得，教你早见阎君！"
+    },
+    {
+     "shot_id": "sr100_ep59_sc25_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "笑道：“嫂嫂切莫多言，老孙伸着光头，任尊意砍上多少，但没气力便罢，是必借扇子用用。”",
+     "_dialogue": [
+      {
+       "speaker": "笑",
+       "speaker_raw": "笑",
+       "verb": "道",
+       "line": "嫂嫂切莫多言，老孙伸着光头，任尊意砍上多少，但没气力便罢，是必借扇子用用。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc25_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc25_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "行者道：“嫂嫂，那里去？快借我使使！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "嫂嫂，那里去？快借我使使！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc25_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc26",
+   "location": "两个在翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "贝原不轻借。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc26_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者道：“既不肯借，吃你老叔一棒！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "既不肯借，吃你老叔一棒！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc26_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc26_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "那罗刹挣脱手，举剑来迎，行者随又轮棒便打。两个在翠云山前，不论亲情，却只讲仇隙。这一场好杀——裙钗本是修成怪，为子怀仇恨泼猴。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc26_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者虽然生狠怒，因师路阻让娥流。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc27_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "先言拜借芭蕉扇，不展骁雄耐性柔。罗刹无知轮剑砍，猴王有意说亲由。女流怎与男儿斗，到底男刚压女流。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc27_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "这个金箍铁棒多凶猛，那个霜刃青锋甚紧稠。劈面打，照头丢，恨苦相持不罢休。左挡右遮施武艺，前迎后架骋奇谋。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc27_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "却才斗到沉酣处，不觉西方坠日头。罗刹忙将真扇子，一扇挥动鬼神"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc28",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc28_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "愁！那罗刹女与行者相持到晚，见行者棒重，却又解数周密，料斗他不过，即便取出芭蕉扇，幌一幌，一扇阴风，把行者扇得无影无形，莫想收留得住。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc28_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这罗刹得胜回归。那大圣飘飘荡荡，左沉不能落地，右坠不得存身，就如旋风翻败叶，流水淌残花，滚了一夜，直至天明，方才落在一座"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc29",
+   "location": "认得是小须弥山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "山上，双手抱住一块峰石。定性良久，仔细观看，却才认得是小须弥山。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "大圣长叹一声道：“好利害妇人！怎么就把老孙送到这里来了？我当年曾记得在此处告求灵吉菩萨降黄风怪救我师父。那黄风岭至此直南上有三千余里，今在西路转来，乃东南方隅，不知有几万里。等我下去问灵吉菩萨一个消息",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "大圣长叹一声",
+       "verb": "道",
+       "line": "好利害妇人！怎么就把老孙送到这里来了？我当年曾记得在此处告求灵吉菩萨降黄风怪救我师父。那黄风岭至此直南上有三千余里，今在西路转来，乃东南方隅，不知有几万里。等我下去问灵吉菩萨一个消息，好回旧路。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc30",
+   "location": "何以回顾荒山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc30_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "即入里面报道：“前年来请菩萨去降黄风怪的那个毛脸大圣又来了。”",
+     "_dialogue": [
+      {
+       "speaker": "即入里面报",
+       "speaker_raw": "即入里面报",
+       "verb": "道",
+       "line": "前年来请菩萨去降黄风怪的那个毛脸大圣又来了。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc30_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc31",
+   "location": "今到火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_honghaier",
+      "ch_niuwang",
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "知历过多少苦楚。今到火焰山，不能前进，询问土人，说有个铁扇仙芭蕉扇，扇得火灭，老孙特去寻访，原来那仙是牛魔王的妻，红孩儿的母。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc31_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他说我把他儿子做了观音菩萨的童子，不得常见，跟我为仇，不肯借扇，与我争斗。他见我的棒重难撑，遂将扇子把我一扇，扇得我悠悠荡荡，直至于此，方才落住。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc31_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "故此轻造禅院，问个归路，此处到火焰山，不知有多少里数？”"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc32",
+   "location": "蕉扇本是昆仑山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc32_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "灵吉笑道：“那妇人唤名罗刹女，又叫做铁扇公主。他的那芭蕉扇本是昆仑山后，自混沌开辟以来，天地产成的一个灵宝，乃太阳之精叶，故能灭火气。假若扇着人，要飘八万四千里，方息阴风。我这山到火焰山，只有五万余里",
+     "_dialogue": [
+      {
+       "speaker": "灵吉",
+       "speaker_raw": "灵吉",
+       "verb": "笑道",
+       "line": "那妇人唤名罗刹女，又叫做铁扇公主。他的那芭蕉扇本是昆仑山后，自混沌开辟以来，天地产成的一个灵宝，乃太阳之精叶，故能灭火气。假若扇着人，要飘八万四千里，方息阴风。我这山到火焰山，只有五万余里，此还是大圣有留云之能，故止住了。若是凡人，正好不得住也。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc32_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "此一来，也是唐僧的缘法，合教大圣成功。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc33_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者道：“怎见成功？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "怎见成功？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc33_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那菩萨即于衣袖中取出一个锦袋儿，将那一粒定风丹与行者安在衣领里边，将针线"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc34",
+   "location": "就是罗刹的山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc34_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "送行者出门道：“不及留款，往西北上去，就是罗刹的山场也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "送行者出门",
+       "verb": "道",
+       "line": "不及留款，往西北上去，就是罗刹的山场也。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc34_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc35",
+   "location": "保得唐僧过山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "八万四千里方能停止，他怎么才吹去就回来也？这番等我一连扇他两三扇，教他找不着归路！"
+    },
+    {
+     "shot_id": "sr100_ep59_sc35_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "走出门来道：“孙行者！你不怕我，又来寻死！”",
+     "_dialogue": [
+      {
+       "speaker": "走出门来",
+       "speaker_raw": "走出门来",
+       "verb": "道",
+       "line": "孙行者！你不怕我，又来寻死！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc35_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc36_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "借扇之意，岂得如心！你不要走，吃我老娘一剑！”大圣公然不惧，使铁棒劈手相迎。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc36_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_tieshan"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "他两个往往来来，战经五七回合，罗刹女手软难轮，孙行者身强善敌。他见事势不谐，即取扇子，望行者扇了一扇，行者巍然不动。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc36_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "笑吟吟的道：“这番不比那番！任你怎么扇来，老孙若动一动，就不算汉子！”",
+     "_dialogue": [
+      {
+       "speaker": "笑吟吟的",
+       "speaker_raw": "笑吟吟的",
+       "verb": "道",
+       "line": "这番不比那番！任你怎么扇来，老孙若动一动，就不算汉子！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc36_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc36_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "果然不动。罗刹慌了，急收宝贝，转回走"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc37",
+   "location": "入洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "入洞里，将门紧紧关上。行者见他闭了门，却就弄个手段，拆开衣领，把定风丹噙在口中，摇身一变，变作一个蟭虫儿，从他门隙处钻进。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "只见罗刹叫道：“渴了，渴了！快拿茶来！”",
+     "_dialogue": [
+      {
+       "speaker": "只见罗刹",
+       "speaker_raw": "只见罗刹",
+       "verb": "叫道",
+       "line": "渴了，渴了！快拿茶来！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc37_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者见了欢喜，嘤的一翅，飞在茶沫之下。那罗刹渴极，接过茶，两三气都喝了。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc38",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc38_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "现原身厉声高叫道：“嫂嫂，借扇子我使使！”",
+     "_dialogue": [
+      {
+       "speaker": "现原身厉声",
+       "speaker_raw": "现原身厉声",
+       "verb": "高叫道",
+       "line": "嫂嫂，借扇子我使使！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc38_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc39",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "我先送你个坐碗儿解渴！”却就把脚往下一登。那罗刹小腹之中，疼痛难禁，坐于地下叫苦。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者道：“嫂嫂休得推辞，我再送你个点心充饥！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "嫂嫂休得推辞，我再送你个点心充饥！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc39_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "行者却才收了手脚道：“你才认得叔叔么？我看牛大哥情上，且饶你性命，快将扇子拿来我使使。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者却才收了手脚",
+       "verb": "道",
+       "line": "你才认得叔叔么？我看牛大哥情上，且饶你性命，快将扇子拿来我使使。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc39_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "扇！你出来拿了去！"
+    },
+    {
+     "shot_id": "sr100_ep59_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "行者道：“拿扇子我看了出来。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "拿扇子我看了出来。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc40_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc40_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "行者探到喉咙之上见了道：“嫂嫂，我既饶你性命，不在腰肋之下搠个窟窿出来，还自口出。你把口张三张儿。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者探到喉咙之上见了",
+       "verb": "道",
+       "line": "嫂嫂，我既饶你性命，不在腰肋之下搠个窟窿出来，还自口出。你把口张三张儿。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc40_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc40_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者还作个蟭虫，先飞出来，丁在芭蕉扇上。那罗刹不知，连张三次，叫：“叔叔出来罢。”行者化原身，拿了扇子，叫道：“我在此间不是？"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc41",
+   "location": "放他出洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "谢借了！谢借了！”拽开步，往前便走，小的们连忙开了门，放他出洞。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "这大圣拨转云头，径回东路，霎时按落云头，立在红砖壁下。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc41_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "八戒见了欢喜道：“师父，师兄来了！来了！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒见了欢",
+       "verb": "喜道",
+       "line": "师父，师兄来了！来了！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc41_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc41_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_04",
+     "_text": "把芭蕉扇靠在旁边道：“老官儿，可是这个扇子？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "把芭蕉扇靠在旁边",
+       "verb": "道",
+       "line": "老官儿，可是这个扇子？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc41_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc42",
+   "location": "直刮到小须弥山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc42_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "喜道：“贤徒有莫大之功，求此宝贝，甚劳苦了。”",
+     "_dialogue": [
+      {
+       "speaker": "喜",
+       "speaker_raw": "喜",
+       "verb": "道",
+       "line": "贤徒有莫大之功，求此宝贝，甚劳苦了。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc42_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc43",
+   "location": "复至翠云山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "萨，送了我一粒定风丹，指与归路，复至翠云山。又见罗刹女，罗刹女又使扇子，扇我不动，他就回洞。是老孙变作一个蟭鑙虫，飞入洞去。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc43_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那厮正讨茶吃，是我又钻在茶沫之下，到他肚里，做起手脚。他疼痛难禁，不住口的叫我做叔叔饶命，情愿将扇借与我，我却饶了他，拿将扇来，待过了火焰山，仍送还"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc44",
+   "location": "再过山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "他。”三藏闻言，感谢不尽，师徒们俱拜辞老者。一路西来，约行有四十里远近，渐渐酷热蒸人。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "八戒又道：“爪子烫得痛！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒又",
+       "verb": "道",
+       "line": "爪子烫得痛！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc44_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep59_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_03",
+     "_text": "行者道：“师父且请下马，兄弟们莫走，等我扇息了火，待风雨之后，地土冷些，再过山去。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "师父且请下马，兄弟们莫走，等我扇息了火，待风雨之后，地土冷些，再过山去。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc44_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc45",
+   "location": "那山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc45_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者果举扇，径至火边，尽力一扇，那山上火光烘烘腾起，再一扇，更着百倍，又一扇，那火足有千丈之高，渐渐烧着身体。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "方才歇下道：“悟空，如何了呀！”",
+     "_dialogue": [
+      {
+       "speaker": "方才歇下",
+       "speaker_raw": "方才歇下",
+       "verb": "道",
+       "line": "悟空，如何了呀！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc45_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc46",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc46_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "只道：“怎生是好！”",
+     "_dialogue": [
+      {
+       "speaker": "只",
+       "speaker_raw": "只",
+       "verb": "道",
+       "line": "怎生是好！",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc46_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc47",
+   "location": "无路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "日只为扇息火光，不曾捻避火诀，又未使护身法，所以把两股毫毛烧了。"
+    },
+    {
+     "shot_id": "sr100_ep59_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_02",
+     "_text": "沙僧道：“似这般火盛，无路通西，怎生是好？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧",
+       "verb": "道",
+       "line": "似这般火盛，无路通西，怎生是好？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc47_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc48",
+   "location": "“我本是火焰山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc48_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "只听得有人叫道：“大圣不须烦恼，且来吃些斋饭再议。”",
+     "_dialogue": [
+      {
+       "speaker": "只听得有人",
+       "speaker_raw": "只听得有人",
+       "verb": "叫道",
+       "line": "大圣不须烦恼，且来吃些斋饭再议。",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc48_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep59_sc49",
+   "location": "”行者去路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep59_sc49_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep59_01",
+     "_text": "行者道：“吃斋小可，这火光几时灭得，让我师父过去？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "吃斋小可，这火光几时灭得，让我师父过去？",
+       "ep": 59,
+       "shot_id": "sr100_ep59_sc49_sh01"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 49,
+  "shot_count": 113,
+  "char_count": 8,
+  "dialogue_count": 45
+ }
+}

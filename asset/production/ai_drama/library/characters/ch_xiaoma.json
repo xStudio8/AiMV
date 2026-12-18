@@ -1,0 +1,12 @@
+{
+  "char_id": "ch_xiaoma", "name": "小马", "aliases": ["骑手"],
+  "base": {
+    "species": "human", "model_ref": "ue:/Game/Chars/City/SK_Xiaoma", "seed": 51230,
+    "appearance": { "height_cm": 172, "costume": "delivery_uniform_blue", "helmet": true },
+    "voice_id": "vo_male_young"
+  },
+  "variants": {
+    "ch_xiaoma_v_rain": { "desc": "雨衣", "diff": { "appearance": { "costume": "raincoat_yellow", "helmet": true, "wet": true } } }
+  },
+  "used_in": ["sr003"]
+}

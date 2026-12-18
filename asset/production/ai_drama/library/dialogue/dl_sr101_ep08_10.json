@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_10",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "您要找什么样的？",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc28_sh10"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

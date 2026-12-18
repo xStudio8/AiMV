@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep09_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "去房间吧。",
+   "ep": 9,
+   "shot_id": "sr101_ep09_sc83_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

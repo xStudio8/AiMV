@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep13_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_dousyuan",
+   "speaker_raw": "有人喊",
+   "verb": "道",
+   "line": "快送医院！",
+   "ep": 13,
+   "shot_id": "sr101_ep13_sc185_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

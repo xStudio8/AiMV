@@ -1,0 +1,33 @@
+{
+  "stage_base": "/Game/Virtual_Studio_Kit/Maps/VirtualSet",
+  "stage_map_path": "/Game/MV/Maps/MV_Stage_xinghe_xiaoyao",
+  "style_ref": [
+    "rock",
+    "stage",
+    "dramatic"
+  ],
+  "stage_bounds": {
+    "min": [
+      -800,
+      -800,
+      0
+    ],
+    "max": [
+      800,
+      800,
+      600
+    ]
+  },
+  "props": [
+    {
+      "id": "Stage_Platform",
+      "actor": "SM_Stage_Platform",
+      "blocked": true
+    },
+    {
+      "id": "Light_Rig",
+      "actor": "SM_Light_Rig",
+      "blocked": true
+    }
+  ]
+}

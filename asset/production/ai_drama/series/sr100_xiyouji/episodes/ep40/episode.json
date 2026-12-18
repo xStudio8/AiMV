@@ -1,0 +1,2177 @@
+{
+ "series_id": "sr100",
+ "ep": 40,
+ "episode_id": "sr100_ep40",
+ "title": "第四十回 婴儿戏化禅心乱猿马刀归木母空",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep39",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_honghaier",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_longma",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_niuwang",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tieshan",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep40_sc01",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "婴儿戏化禅心乱猿马刀归木母空却说那孙大圣兄弟三人，按下云头，径至朝内，只见那君臣储后，几班儿拜接谢恩。行者将菩萨降魔收怪的那一节，陈诉与他君臣听了，一个个顶礼不尽。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_guanyin"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "正都在贺喜之间，又听得黄门官来奏：“主公，外面又有四个和尚来也。”八戒慌了道：“哥哥，莫是妖精弄法，假捏文殊菩萨哄了我等，却又变作和"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc02",
+   "location": "原来是那宝林寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc02_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "尚，来与我们斗智哩？"
+    },
+    {
+     "shot_id": "sr100_ep40_sc02_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“岂有此理！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "岂有此理！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc02_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc02_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "众文武传令，着他进来。行者看时，原来是那宝林寺僧人，捧着那冲天冠、碧玉带、赭黄袍、无忧履进得来也。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc02_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_04",
+     "_text": "行者大喜道：“来得好！来得好！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者大",
+       "verb": "喜道",
+       "line": "来得好！来得好！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc02_sh04"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc02_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "教太子拿出白玉圭来，与他执在手里，早"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc03",
+   "location": "天下万国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc03_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_01",
+     "_text": "正是自古道：“朝廷不可一日无君。”",
+     "_dialogue": [
+      {
+       "speaker": "正是自古",
+       "speaker_raw": "正是自古",
+       "verb": "道",
+       "line": "朝廷不可一日无君。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc03_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "又请行者，行者笑道：“不瞒列位说，老孙若肯做皇帝，天下万国"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc04",
+   "location": "封赠了宝林寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "九州皇帝，都做遍了。只是我们做惯了和尚，是这般懒散。若做了皇帝，就要留头长发，黄昏不睡，五鼓不眠，听有边报，心神不安；见有灾荒，忧愁无奈。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc04_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "我们怎么弄得惯？你还做你的皇帝，我还做我的和尚，修功行去也。”那国王苦让不过，只得上了宝殿，南面称孤，大赦天下，封赠了宝林寺僧人回去。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc05",
+   "location": "师徒们安了邦国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "却才开东阁，筵宴唐僧，一壁厢传旨宣召丹青，写下唐师徒四位喜容，供养在金銮殿上。那师徒们安了邦国，不肯久停，欲辞王驾投西。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那皇帝与三宫妃后、太子诸臣，将镇国的宝贝，金银缎帛，献与师父酬恩。那三藏分毫不受，只是倒换关文，催悟空等背马早行。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc05_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那国王甚不过意，摆整朝銮驾请唐僧上坐，着两班文武引导，他"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc06",
+   "location": "一心里专拜灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "与三宫妃后并太子一家儿，捧毂推轮，送出城廓，却才下龙辇，与众相别。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "国王道：“师父啊，到西天经回之日，是必还到寡人界内一顾。”",
+     "_dialogue": [
+      {
+       "speaker": "国王",
+       "speaker_raw": "国王",
+       "verb": "道",
+       "line": "师父啊，到西天经回之日，是必还到寡人界内一顾。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc06_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc06_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那唐僧一行四僧，上了羊肠大路，一心里专拜灵山。正值秋尽冬初时节，但见——"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc07",
+   "location": "风摇山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "霜凋红叶林林瘦，雨熟黄粱处处盈。日暖岭梅开晓色，风摇山竹动寒声。师徒们离了乌鸡国，夜住晓行，将半月有余，忽又见一座高山，真个是摩天碍日。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc07_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三藏马上心惊，急兜缰忙呼行者。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc07_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_03",
+     "_text": "行者道：“师父有何吩咐？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "师父有何吩咐？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc07_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc08",
+   "location": "奔至山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "管走路，莫再多心，老孙自有防护。”那长老只得宽怀，加鞭策马，奔至山岩，果然也十分险峻。但见得——高不高，顶上接青霄；深不深，涧中如地府。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc08_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "山前常见骨都都白云，磛腾腾黑雾。红梅翠竹，绿柏青松。山后有千万丈挟魂灵台，台后有古古怪怪藏魔洞，洞中有叮叮当当滴水泉，泉下更有弯弯曲曲流水涧。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc09",
+   "location": "至晚巴山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "又见那跳天搠地献果猿，丫丫叉叉带角鹿，呢呢痴痴看人獐。至晚巴山寻穴虎，待晓翻波出水龙。登得洞门唿喇的响，惊得飞禽扑鲁的起，看那林中走兽鞠律律的行。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "见此一伙禽和兽，吓得人心磛磴磴惊。堂倒洞堂堂倒洞，洞堂当倒洞当仙。青石染成千块玉，碧纱笼罩万堆烟。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc10",
+   "location": "又只见那山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc10_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "师徒们正当悚惧，又只见那山凹里有一朵红云，直冒到九霄空内，结聚了一团火气。行者大惊，走近前，把唐僧着脚，推下马来，叫：“兄弟们，不要走了，妖怪来矣。”慌得个八戒急掣钉钯，沙僧忙轮宝杖，把唐僧围护在当中"
+    },
+    {
+     "shot_id": "sr100_ep40_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "话分两头。却说红光里，真是个妖精。他数年前，闻得人讲：“东土唐僧往西天取经，乃是金蝉长老转生，十世修行的"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc11",
+   "location": "”他朝朝在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "好人。有人吃他一块肉，延生长寿，与天地同休。”他朝朝在山间等候，不期今日到了。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc11_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "他在那半空里，正然观看，只见三个徒弟，把唐僧围护在马上，各各准备。这精灵夸赞不尽道：“好和尚！我才看着一个白面胖和尚骑了马，真是那唐朝圣僧，却怎么被三个丑和尚护持住了！一个个伸拳敛袖，各执兵器，似乎要"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc12",
+   "location": "去那山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "了，似此模样，莫想得那唐僧的肉吃。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc12_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "以心问心的自家商量道：“若要倚势而擒，莫能得近；或者以善迷他，却到得手。但哄得他心迷惑，待我在善内生机，断然拿了。且下去戏他一戏。”",
+     "_dialogue": [
+      {
+       "speaker": "以心问心的自家商量",
+       "speaker_raw": "以心问心的自家商量",
+       "verb": "道",
+       "line": "若要倚势而擒，莫能得近；或者以善迷他，却到得手。但哄得他心迷惑，待我在善内生机，断然拿了。且下去戏他一戏。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc12_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc13",
+   "location": "请上马走路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "人！"
+    },
+    {
+     "shot_id": "sr100_ep40_sc13_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "唐僧道：“你说妖怪来了，怎么又敢走路？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "唐僧",
+       "verb": "道",
+       "line": "你说妖怪来了，怎么又敢走路？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc13_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc14",
+   "location": "若是那山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "最巧，妖精又有个什么过路的？"
+    },
+    {
+     "shot_id": "sr100_ep40_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“你那里知道，若是那山那洞的魔王设宴，邀请那诸山各洞之精赴会，却就有东南西北四路的精灵都来赴会，故此他只有心赴会，无意伤人。此乃过路之妖精也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "你那里知道，若是那山那洞的魔王设宴，邀请那诸山各洞之精赴会，却就有东南西北四路的精灵都来赴会，故此他只有心赴会，无意伤人。此乃过路之妖精也。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc14_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc14_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "正行时，只听得叫声“救人！”长老大惊"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc15",
+   "location": "这半山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc15_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_01",
+     "_text": "行者上前道：“师父只管走路，莫缠什么人轿骡轿，明轿睡轿。这所在，就有轿，也没个人抬你。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者上前",
+       "verb": "道",
+       "line": "师父只管走路，莫缠什么人轿骡轿，明轿睡轿。这所在，就有轿，也没个人抬你。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc15_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc15_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "长老道：“徒弟，这个叫声，不是鬼魅妖邪。若是鬼魅"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc16",
+   "location": "待过了此山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "妖邪，但有出声，无有回声。你听他叫一声，又叫一声，想必是个有难之人，我们可去救他一救。”行者道：“师父，今日且把这慈悲心略收起收起，待过了此山，再发慈悲罢。这去处凶多吉少，你知道那倚草附木之说，是物可"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc17",
+   "location": "使个移山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "一声，他就把人元神绰去，当夜跟来，断然伤人性命。且走，且走！古人云，脱得去，谢神明，切不可听他。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”长老只得依他，又加鞭催马而去，行者心中暗想：“这泼怪不知在那里，只管叫阿叫的。等我老孙送他一个卯酉星法，教他两不见面。”好大圣，叫沙和尚前来：“拢着马，慢慢走着，让老孙解解手。”你看他让唐僧先行几步"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc18",
+   "location": "一路奔山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc18_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "之法，把金箍棒往后一指，他师徒过此峰头，往前走了，却把那怪物撇下，他再拽开步，赶上唐僧，一路奔山。只见那三藏又听得那山背后叫声“救人”！"
+    },
+    {
+     "shot_id": "sr100_ep40_sc18_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "长老道：“徒弟呀，那有难的人，大没缘法，不曾得遇着我们。我们走过他了，你听他在山后叫哩。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "长老",
+       "verb": "道",
+       "line": "徒弟呀，那有难的人，大没缘法，不曾得遇着我们。我们走过他了，你听他在山后叫哩。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc18_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc19",
+   "location": "得一步跨过此山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc19_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_01",
+     "_text": "行者道：“管他什么转风不转风，且走路。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "管他什么转风不转风，且走路。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc19_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc19_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "他心中思量道：“我等唐僧在此，望见他离不上三里，却怎么这半晌还不到？想是抄下路去了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "他心中思量",
+       "verb": "道",
+       "line": "我等唐僧在此，望见他离不上三里，却怎么这半晌还不到？想是抄下路去了。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc19_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc20",
+   "location": "孙大圣仰面回观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "红光，上空再看。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "把唐僧撮着脚推下马来道：“兄弟们，仔细，仔细！那妖精又来也！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "把唐僧撮着脚推下马来",
+       "verb": "道",
+       "line": "兄弟们，仔细，仔细！那妖精又来也！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc20_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc20_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那精灵见了，在半空中称羡不已道：“好和尚！我才见那白面和尚坐在马上，却怎么又被他三人藏了？这一去见面方知。先把那有眼力的弄倒了，方才捉得唐僧。不然啊，徒费心机难获物，枉"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc21",
+   "location": "高吊在松树山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "劳情兴总成空。”却又按下云头，恰似前番变化，高吊在松树山头等候，这番却不上半里之地。却说那孙大圣抬头再看，只见那红云又散，复请师父上马前行。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "三藏道：“你说妖精又来，如何又请走路？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "你说妖精又来，如何又请走路？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc21_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc22",
+   "location": "却解说什么过路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "个泼猴，十分弄我！正当有妖魔处，却说无事；似这般清平之所，却又恐吓我，不时的嚷道有甚妖精。虚多实少，不管轻重，将我着脚，捽下马来，如今却解说什么过路的妖精。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc22_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "假若跌伤了我，却也过意不去！这等，这等！"
+    },
+    {
+     "shot_id": "sr100_ep40_sc22_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_03",
+     "_text": "行者道：“师父莫怪，若是跌伤了你的手足，却还好医治；若是被妖精捞了去，却何处跟寻？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "师父莫怪，若是跌伤了你的手足，却还好医治；若是被妖精捞了去，却何处跟寻？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc22_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "苦劝，只得上马又行。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc23_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "便骂行者道：“这泼猴多大惫懒！全无有一些儿善良之意，心心只是要撒泼行凶哩！我那般说叫唤的是个人声，他就千言万语只嚷是妖怪！你看那树上吊的不是个人么？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "便骂行者",
+       "verb": "道",
+       "line": "这泼猴多大惫懒！全无有一些儿善良之意，心心只是要撒泼行凶哩！我那般说叫唤的是个人声，他就千言万语只嚷是妖怪！你看那树上吊的不是个人么？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc23_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc24",
+   "location": "涧那边有一庄",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "来又怕念《紧箍儿咒》，低着头，再也不敢回言，让唐僧到了树下。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc24_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "那长老将鞭梢指着问道：“你是那家孩儿？因有甚事，吊在此间？说与我，好救你。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "那长老将鞭梢指着",
+       "verb": "问道",
+       "line": "你是那家孩儿？因有甚事，吊在此间？说与我，好救你。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc24_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc24_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "分明他是个精灵，变化得这等，那师父却是个肉眼凡胎，不能相识。那妖魔见他下问，越弄虚头，眼中噙泪，叫道：“师父呀，山西去有一条枯松涧，涧那边有一庄村，我是那里人家。我祖"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc25",
+   "location": "专一结交四路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "公公姓红，只因广积金银，家私巨万，混名唤做红百万。年老归世已久，家产遗与我父。近来人事奢侈，家私渐废，改名唤做红十万，专一结交四路豪杰，将金银借放，希图利息。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc25_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "怎知那无籍之人，设骗了去啊，本利无归。我父发了洪誓，分文不借。那借金银人，身贫无计，结成凶党，明火执杖，白日杀上我门，将我财帛尽情劫掳，把我父亲杀了，见我母亲有些颜色，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc26",
+   "location": "不期到此山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc26_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "拐将去做什么压寨夫人。那时节，我母亲舍不得我，把我抱在怀里，哭哀哀，战兢兢，跟随贼寇，不期到此山中，又要杀我，多亏我母亲哀告，免教我刀下身亡，却将绳子吊我在树上，只教冻饿而死，那些贼将我母亲不知掠往那"
+    },
+    {
+     "shot_id": "sr100_ep40_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "我在此已吊三日三夜，更没一个人来行走。不知那世里修积，今生得遇老师父，若肯舍大慈悲，救我一命回家，就典身卖命，也酬谢师"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "恩，致使黄沙盖面，更不敢忘也。”三藏闻言，认了真实，就教八戒解放绳索，救他下来。那呆子也不识人，便要上前动手。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc27_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "忍不住喝了一声道：“那泼物！有认得你的在这里哩！莫要只管架空捣鬼，说谎哄人！你既家私被劫，父被贼伤，母被人掳，救你去交与谁人？你将何物与我作谢？这谎脱节了耶！”",
+     "_dialogue": [
+      {
+       "speaker": "忍不住喝了一声",
+       "speaker_raw": "忍不住喝了一声",
+       "verb": "道",
+       "line": "那泼物！有认得你的在这里哩！莫要只管架空捣鬼，说谎哄人！你既家私被劫，父被贼伤，母被人掳，救你去交与谁人？你将何物与我作谢？这谎脱节了耶！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc27_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc28",
+   "location": "“我外公家在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc28_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_01",
+     "_text": "行者道：“你有什么亲戚？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "你有什么亲戚？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc28_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc29",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "拯救之恩，一一对众言说，典卖些田产，重重酬谢也。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "扛住行者道：“哥哥，这等一个小孩子家，你只管盘诘他怎的！他说得是，强盗只打劫他些浮财，莫成连房屋田产也劫得去？若与他亲戚们说了，我们纵有广大食肠，也吃不了他十亩田价。救他下来罢。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "扛住行者",
+       "verb": "道",
+       "line": "哥哥，这等一个小孩子家，你只管盘诘他怎的！他说得是，强盗只打劫他些浮财，莫成连房屋田产也劫得去？若与他亲戚们说了，我们纵有广大食肠，也吃不了他十亩田价。救他下来罢。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc29_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc29_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "那怪对唐僧马下，泪汪汪只"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc30",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "情磕头。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "那怪道：“师父啊，我手脚都吊麻了，腰胯疼痛，一则是乡下人家，不惯骑马。”",
+     "_dialogue": [
+      {
+       "speaker": "那怪",
+       "speaker_raw": "那怪",
+       "verb": "道",
+       "line": "师父啊，我手脚都吊麻了，腰胯疼痛，一则是乡下人家，不惯骑马。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc30_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc31",
+   "location": "行者把他扯在路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "脸，带假胡子，拿刀弄杖的。我被他唬怕了，见这位晦气脸的师父，一发没了魂了，也不敢要他驮。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc31_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者呵呵笑道：“我驮，我驮！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者呵呵",
+       "verb": "笑道",
+       "line": "我驮，我驮！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc31_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc31_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者把他扯在路旁边，试了一试，只好有三斤十来两重。行者笑道：“你这"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc32",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "个泼怪物，今日该死了，怎么在老孙面前捣鬼！我认得你是个那话儿呵。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "妖怪道：“师父，我是好人家儿女，不幸遭此大难，我怎么是个什么那话儿？”",
+     "_dialogue": [
+      {
+       "speaker": "妖怪",
+       "speaker_raw": "妖怪",
+       "verb": "道",
+       "line": "师父，我是好人家儿女，不幸遭此大难，我怎么是个什么那话儿？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc32_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc33",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "失乳。”行者说：“也罢，我驮着你，若要尿尿把把，须和我说。”三藏才与八戒、沙僧前走，行者背着孩儿随后，一行径投西去。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc33_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "有诗为证，诗曰：道德高隆魔障高，禅机本静静生妖。心君正直行中道，木母痴顽恐佈昇。意马不言怀爱欲，黄婆无语自忧焦。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc34",
+   "location": "“行此险峻山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc34_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "客邪得志空欢喜，毕竟还从正处消。孙大圣驮着妖魔，心中埋怨唐僧，不知艰苦，“行此险峻山场，空身也难走，却教老孙驮人。这厮莫说他是妖怪，就是好人，他没了父母，不知将他驮与何人，倒不如掼杀他罢。”那怪物却早"
+    },
+    {
+     "shot_id": "sr100_ep40_sc34_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者笑道：“我儿啊，你弄重身"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc35",
+   "location": "往那路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "法压我老爷哩！”那怪闻言，恐怕大圣伤他，却就解尸，出了元神，跳将起去，伫立在九霄空里，这行者背上越重了。猴王发怒，抓过他来，往那路旁边赖石头上滑辣的一掼，将尸骸掼得象个肉饼一般，还恐他又无礼，索性将四"
+    },
+    {
+     "shot_id": "sr100_ep40_sc35_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那物在空中，明明看着，忍不住心头火起道：“这猴和尚，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc36",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "十分惫懒！就作我是个妖魔，要害你师父，却还不曾见怎么下手哩，你怎么就把我这等伤损！早是我有算计，出神走了，不然，是无故伤生也。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc36_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "若不趁此时拿了唐僧，再让一番，越教他停留长智。”好怪物，就在半空里弄了一阵旋风，呼的一声响亮，走石扬沙，诚然凶狠。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc36_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "好风——淘淘怒卷水云腥，黑气腾腾闭日明。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc37",
+   "location": "遍山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "岭树连根通拔尽，野梅带干悉皆平。黄沙迷目人难走，怪石伤残路怎平。滚滚团团平地暗，遍山禽兽发哮声。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "刮得那三藏马上难存，八戒不敢仰视，沙僧低头掩面。孙大圣情知是怪物弄风，急纵步来赶时，那怪已骋风头，将唐僧摄去了。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "无踪无影，不知摄向何方，无处跟寻。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc38",
+   "location": "行者上前观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc38_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_longma",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "一时间，风声暂息，日色光明。行者上前观看，只见白龙马战兢兢发喊声嘶，行李担丢在路下，八戒伏于崖下呻吟，沙僧蹲在坡前叫唤。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc38_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "扯住行者道：“哥哥，好大风啊！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "扯住行者",
+       "verb": "道",
+       "line": "哥哥，好大风啊！",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc38_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc39",
+   "location": "感蒙观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "各自躲风，师父也伏在马上的。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“如今却往那里去了？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "如今却往那里去了？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc39_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc40",
+   "location": "出这等各寻头路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "受戒，改换法名，皈依佛果，情愿保护唐僧上西方拜佛求经，将功折罪。今日到此，一旦俱休，说出这等各寻头路的话来，可不违了菩萨的善果，坏了自己的德行，惹人耻笑，说我们有始无终也！"
+    },
+    {
+     "shot_id": "sr100_ep40_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "”行者道：“兄弟，你说的也是，奈何师父不听人说，我老孙火眼金睛，认得好歹，才然这风，是那树上吊的孩儿弄的。我认得他是个妖精，你们不识，那师父也不识，认作"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "是好人家儿女，教我驮着他走。是老孙算计要摆布他，他就弄个重身法压我。是我把他掼得粉碎，他想是又使解尸之法，弄阵旋风，把我师父摄去也。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "因此上怪他每每不听我说。故我意懒心灰，说各人散了。既是贤弟有此诚意，教老孙进退两难。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "八戒，你端的要怎的处？”八戒道：“我才自失口乱说了几句，其实也不该散。哥哥，没及奈何，还信沙弟之言，去寻那妖怪"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc42",
+   "location": "上山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "救师父去。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者却回嗔作喜道：“兄弟们，还要来结同心，收拾了行李马匹，上山找寻怪物，搭救师父去。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者却回嗔作",
+       "verb": "喜道",
+       "line": "兄弟们，还要来结同心，收拾了行李马匹，上山找寻怪物，搭救师父去。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc42_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc42_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "孙大圣着实心焦，将身一纵，跳上那巅险峰头，喝一声叫“变！”变作三头六臂，似那大闹天宫的本象，将金箍棒，幌一幌，变作三根金箍棒，劈哩扑辣的，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc43",
+   "location": "跪在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc43_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "往东打一路，往西打一路，两边不住的乱打。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc43_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "八戒见了道：“沙和尚，不好了，师兄是寻不着师父，恼出气心风来了。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒见了",
+       "verb": "道",
+       "line": "沙和尚，不好了，师兄是寻不着师父，恼出气心风来了。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc43_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc44",
+   "location": "此山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "圣，此山唤做六百里钻头号山。我等是十里一山神，十里一土地，共该三十名山神，三十名土地。昨日已此闻大圣来了，只因一时会不齐，故此接迟，致令大圣发怒，万望恕罪。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc44_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“我且饶你罪名。我问你：这山上有多少妖精？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "我且饶你罪名。我问你：这山上有多少妖精？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc44_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc45",
+   "location": "：“这妖精在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "少妖精哩！"
+    },
+    {
+     "shot_id": "sr100_ep40_sc45_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“这妖精在山前住，是山后住？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "这妖精在山前住，是山后住？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc45_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc46",
+   "location": "拯救山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc46_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "早晚间打点群精；若是没物相送，就要来拆庙宇，剥衣裳，搅得我等不得安生！万望大圣与我等剿除此怪，拯救山上生灵。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "行者道：“你等既受他节制，常在他洞下，可知他是那里妖精，叫做什么名字？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "你等既受他节制，常在他洞下，可知他是那里妖精，叫做什么名字？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc46_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc47",
+   "location": "使他来镇守号山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc47_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_honghaier",
+      "ch_niuwang"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "炼成三昧真火，却也神通广大。牛魔王使他来镇守号山，乳名叫做红孩儿，号叫做圣婴大王。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc47_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "对八戒沙僧道：“兄弟们放心，再不须思念，师父决不伤生，妖精与老孙有亲。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "对八戒沙僧",
+       "verb": "道",
+       "line": "兄弟们放心，再不须思念，师父决不伤生，妖精与老孙有亲。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc47_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc48",
+   "location": "都是本境土地山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc48_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_honghaier",
+      "ch_niuwang",
+      "ch_tieshan",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "海洋也有两道，怎的与你有亲？”行者道：“刚才这伙人都是本境土地山神。我问他妖怪的原因，他道是牛魔王的儿子，罗刹女养的，名字唤做红孩儿，号圣婴大王。想我老孙五百年前大闹天宫时，遍游天下名山，寻访大地豪杰"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc49",
+   "location": "一叶浮萍归大海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "论将起来，还是他老叔哩，他怎敢害我师父？我们趁早去来。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc49_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "沙和尚笑道：“哥啊，常言道，三年不上门，当亲也不亲哩。你与他相别五六百年，又不曾往还杯酒，又没有个节礼相邀，他那里与你认什么亲耶？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙和尚",
+       "verb": "笑道",
+       "line": "哥啊，常言道，三年不上门，当亲也不亲哩。你与他相别五六百年，又不曾往还杯酒，又没有个节礼相邀，他那里与你认什么亲耶？",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc49_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc50",
+   "location": "通着那厢洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc50_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "也不伤我师父。不望他相留酒席，必定也还我个囫囵唐僧。”三兄弟各办虔心，牵着白马，马上驮着行李，找大路一直前进。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc50_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "无分昼夜，行了百十里远近，忽见一松林，林中有一条曲涧，涧下有碧澄澄的活水飞流，那涧梢头有一座石板桥，通着那厢洞府。"
+    },
+    {
+     "shot_id": "sr100_ep40_sc50_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "行者道：“兄弟，你看那壁厢有石崖磷磷，想必是"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep40_sc51",
+   "location": "行李俱潜在树林",
+   "shots": [
+    {
+     "shot_id": "sr100_ep40_sc51_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "妖精住处了。我等从众商议，那个管看守行李马匹，那个肯跟我过去降妖？"
+    },
+    {
+     "shot_id": "sr100_ep40_sc51_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep40_02",
+     "_text": "八戒道：“哥哥，老猪没甚坐性，我随你去罢。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥哥，老猪没甚坐性，我随你去罢。",
+       "ep": 40,
+       "shot_id": "sr100_ep40_sc51_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep40_sc51_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "正是：未炼婴儿邪火胜，心猿木母共扶持。毕竟不知这一去吉凶何如，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 51,
+  "shot_count": 117,
+  "char_count": 9,
+  "dialogue_count": 33
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "char_id": "ch_zhangdui", "name": "张队", "aliases": ["张连长"],
+  "base": {
+    "species": "human", "model_ref": "ue:/Game/Chars/Mil/SK_Zhangdui", "seed": 60017,
+    "appearance": { "height_cm": 180, "costume": "pla_combat_uniform", "gear": ["helmet","vest","radio"], "face_paint": true },
+    "voice_id": "vo_male_gruff"
+  },
+  "variants": {
+    "ch_zhangdui_v_wounded": { "desc": "负伤", "diff": { "appearance": { "bloodied": true }, "anim_modifier": "limp" } }
+  },
+  "used_in": ["sr004"]
+}

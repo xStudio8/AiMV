@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep54_03",
+ "line": "我是个销猪，我是个销猪！",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒口里乱嚷",
+ "verb": "道",
+ "ep": 54,
+ "shot_id": "sr100_ep54_sc02_sh03",
+ "status": "parsed"
+}

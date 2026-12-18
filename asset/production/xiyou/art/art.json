@@ -1,0 +1,1561 @@
+{
+  "source": "西游记",
+  "scenes": [
+    {
+      "id": "S01",
+      "name": "花果山水帘洞",
+      "primary": true,
+      "summary": "仙石福地，瀑布遮蔽的洞天，猴群聚居",
+      "anchors": [
+        {
+          "name": "铁板桥",
+          "desc": "Flower-Fruit Mountain Water Curtain Cave key visual anchor"
+        },
+        {
+          "name": "瀑布水帘",
+          "desc": "Flower-Fruit Mountain Water Curtain Cave key visual anchor"
+        },
+        {
+          "name": "仙石",
+          "desc": "Flower-Fruit Mountain Water Curtain Cave key visual anchor"
+        },
+        {
+          "name": "石锅石灶石床",
+          "desc": "Flower-Fruit Mountain Water Curtain Cave key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，，",
+          "prompt": "Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：；：",
+          "prompt": "Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Flower-Fruit Mountain Water Curtain Cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s01-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S02",
+      "name": "灵台方寸山",
+      "primary": false,
+      "summary": "隐世仙山，斜月三星洞所在",
+      "anchors": [
+        {
+          "name": "三星洞门",
+          "desc": "Lingtai Fangcun Mountain immortal cave key visual anchor"
+        },
+        {
+          "name": "古松",
+          "desc": "Lingtai Fangcun Mountain immortal cave key visual anchor"
+        },
+        {
+          "name": "云梯石径",
+          "desc": "Lingtai Fangcun Mountain immortal cave key visual anchor"
+        },
+        {
+          "name": "山雾",
+          "desc": "Lingtai Fangcun Mountain immortal cave key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "；：",
+          "prompt": "Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "default",
+          "prompt": "Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Lingtai Fangcun Mountain immortal cave, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s02-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：仙山洞府通用景，可复用于后续修行/点化类场面——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S03",
+      "name": "东海龙宫",
+      "primary": false,
+      "summary": "水晶宫，海底龙王殿",
+      "anchors": [
+        {
+          "name": "定海神铁",
+          "desc": "East Sea Dragon Palace crystal hall key visual anchor"
+        },
+        {
+          "name": "珊瑚灯柱",
+          "desc": "East Sea Dragon Palace crystal hall key visual anchor"
+        },
+        {
+          "name": "水晶穹顶",
+          "desc": "East Sea Dragon Palace crystal hall key visual anchor"
+        },
+        {
+          "name": "蚌珠地面",
+          "desc": "East Sea Dragon Palace crystal hall key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "East Sea Dragon Palace crystal hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s03-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：水下龙宫套景，后续龙王求助场面可复用——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S04",
+      "name": "天庭凌霄殿",
+      "primary": true,
+      "summary": "天界朝会大殿，金阶玉陛",
+      "anchors": [
+        {
+          "name": "凌霄殿匾",
+          "desc": "Heavenly Lingxiao Palace hall key visual anchor"
+        },
+        {
+          "name": "蟠龙金柱",
+          "desc": "Heavenly Lingxiao Palace hall key visual anchor"
+        },
+        {
+          "name": "玉阶",
+          "desc": "Heavenly Lingxiao Palace hall key visual anchor"
+        },
+        {
+          "name": "仙班仪仗",
+          "desc": "Heavenly Lingxiao Palace hall key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Heavenly Lingxiao Palace hall, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s04-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S05",
+      "name": "五行山",
+      "primary": true,
+      "summary": "如来化成的五指山镇压悟空处",
+      "anchors": [
+        {
+          "name": "五指山形",
+          "desc": "Five-Finger Mountain under open sky key visual anchor"
+        },
+        {
+          "name": "贴满的六字帖",
+          "desc": "Five-Finger Mountain under open sky key visual anchor"
+        },
+        {
+          "name": "山前荒草",
+          "desc": "Five-Finger Mountain under open sky key visual anchor"
+        },
+        {
+          "name": "远天一线",
+          "desc": "Five-Finger Mountain under open sky key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "→",
+          "prompt": "Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：；：",
+          "prompt": "Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Five-Finger Mountain under open sky, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s05-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S06",
+      "name": "长安城",
+      "primary": false,
+      "summary": "大唐都城，取经出发与归来之地",
+      "anchors": [
+        {
+          "name": "朱雀大街",
+          "desc": "Tang dynasty Chang'an city street key visual anchor"
+        },
+        {
+          "name": "城楼",
+          "desc": "Tang dynasty Chang'an city street key visual anchor"
+        },
+        {
+          "name": "水陆道场幡旗",
+          "desc": "Tang dynasty Chang'an city street key visual anchor"
+        },
+        {
+          "name": "青瓦屋舍",
+          "desc": "Tang dynasty Chang'an city street key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：；：",
+          "prompt": "Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Tang dynasty Chang'an city street, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s06-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：唐城街景，出发与归来两场复用，换季换光区分——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S07",
+      "name": "西行山路",
+      "primary": true,
+      "summary": "荒山野岭的取经道路，八十一难的串联空间",
+      "anchors": [
+        {
+          "name": "崎岖山道",
+          "desc": "western wilderness mountain trail key visual anchor"
+        },
+        {
+          "name": "枯松怪石",
+          "desc": "western wilderness mountain trail key visual anchor"
+        },
+        {
+          "name": "涧水断崖",
+          "desc": "western wilderness mountain trail key visual anchor"
+        },
+        {
+          "name": "远山云层",
+          "desc": "western wilderness mountain trail key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：；：",
+          "prompt": "western wilderness mountain trail, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "western wilderness mountain trail, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s07-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S08",
+      "name": "高老庄",
+      "primary": false,
+      "summary": "北方村舍庄院，猪八戒入赘处",
+      "anchors": [
+        {
+          "name": "庄院门楼",
+          "desc": "Gao old village farmyard compound key visual anchor"
+        },
+        {
+          "name": "仓房",
+          "desc": "Gao old village farmyard compound key visual anchor"
+        },
+        {
+          "name": "后院柴房",
+          "desc": "Gao old village farmyard compound key visual anchor"
+        },
+        {
+          "name": "磨盘水井",
+          "desc": "Gao old village farmyard compound key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "default",
+          "prompt": "Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：；：",
+          "prompt": "Gao old village farmyard compound, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Gao old village farmyard compound, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s08-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：村舍院落通用景，收徒类庄院场面复用——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          20
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S09",
+      "name": "流沙河",
+      "primary": false,
+      "summary": "《西游记》场景：流沙河",
+      "anchors": [
+        {
+          "name": "流沙河",
+          "desc": "Flowing Sand River swirling sands key visual anchor"
+        },
+        {
+          "name": "主景",
+          "desc": "Flowing Sand River swirling sands key visual anchor"
+        },
+        {
+          "name": "路径",
+          "desc": "Flowing Sand River swirling sands key visual anchor"
+        },
+        {
+          "name": "天光",
+          "desc": "Flowing Sand River swirling sands key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "default",
+          "prompt": "Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "/",
+          "state": "night",
+          "desc": "default",
+          "prompt": "Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Flowing Sand River swirling sands, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail, pig",
+        "sheet": "images/scene-s09-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：水景+沙滩，收沙僧与水战类场面复用——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          22
+        ],
+        "beats": []
+      }
+    },
+    {
+      "id": "S10",
+      "name": "火焰山",
+      "primary": true,
+      "summary": "八百里火焰，寸草不生",
+      "anchors": [
+        {
+          "name": "赤色山岩",
+          "desc": "Flaming Mountains scorched red rocks key visual anchor"
+        },
+        {
+          "name": "冲天火墙",
+          "desc": "Flaming Mountains scorched red rocks key visual anchor"
+        },
+        {
+          "name": "焦土裂纹",
+          "desc": "Flaming Mountains scorched red rocks key visual anchor"
+        },
+        {
+          "name": "远处绿洲反差",
+          "desc": "Flaming Mountains scorched red rocks key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Flaming Mountains scorched red rocks, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s10-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S11",
+      "name": "盘丝洞",
+      "primary": false,
+      "summary": "蛛妖洞府，盘丝古洞",
+      "anchors": [
+        {
+          "name": "蛛网密布",
+          "desc": "Silk Spider Cave with webs and spring key visual anchor"
+        },
+        {
+          "name": "濯垢泉",
+          "desc": "Silk Spider Cave with webs and spring key visual anchor"
+        },
+        {
+          "name": "石室",
+          "desc": "Silk Spider Cave with webs and spring key visual anchor"
+        },
+        {
+          "name": "茧丝吊桥",
+          "desc": "Silk Spider Cave with webs and spring key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Silk Spider Cave with webs and spring, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s11-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：妖洞内景通用，蛛网/洞窟陈设换肤复用于其他洞府——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          72
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S12",
+      "name": "狮驼岭",
+      "primary": true,
+      "summary": "妖国大岭，狮象大鹏三魔盘踞",
+      "anchors": [
+        {
+          "name": "骷髅岭路",
+          "desc": "Lion-Camel Ridge grim demon pass key visual anchor"
+        },
+        {
+          "name": "妖洞城关",
+          "desc": "Lion-Camel Ridge grim demon pass key visual anchor"
+        },
+        {
+          "name": "铁门",
+          "desc": "Lion-Camel Ridge grim demon pass key visual anchor"
+        },
+        {
+          "name": "积尸荒坡",
+          "desc": "Lion-Camel Ridge grim demon pass key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Lion-Camel Ridge grim demon pass, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s12-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    },
+    {
+      "id": "S13",
+      "name": "女儿国",
+      "primary": false,
+      "summary": "《西游记》场景：女儿国",
+      "anchors": [
+        {
+          "name": "女儿国",
+          "desc": "Women Kingdom city with palace key visual anchor"
+        },
+        {
+          "name": "主景",
+          "desc": "Women Kingdom city with palace key visual anchor"
+        },
+        {
+          "name": "路径",
+          "desc": "Women Kingdom city with palace key visual anchor"
+        },
+        {
+          "name": "天光",
+          "desc": "Women Kingdom city with palace key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "default",
+          "prompt": "Women Kingdom city with palace, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "/",
+          "state": "night",
+          "desc": "default",
+          "prompt": "Women Kingdom city with palace, cinematic realism, empty scene no people no hands, night lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Women Kingdom city with palace, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail, pig",
+        "sheet": "images/scene-s13-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "seedNote": "outline 的复用方案：城池街景，情关场面集中，配重光复用——考虑做成某个主场景的变体（variantOf + changes）",
+      "usage": {
+        "episodes": [
+          54
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "S14",
+      "name": "灵山雷音寺",
+      "primary": true,
+      "summary": "西方极乐世界，取经终点",
+      "anchors": [
+        {
+          "name": "大雷音寺牌楼",
+          "desc": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"
+        },
+        {
+          "name": "金顶大殿",
+          "desc": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"
+        },
+        {
+          "name": "翡翠阶",
+          "desc": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"
+        },
+        {
+          "name": "七宝池莲台",
+          "desc": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery key visual anchor"
+        }
+      ],
+      "lighting": [
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "，",
+          "prompt": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        },
+        {
+          "name": "default",
+          "state": "day",
+          "desc": "：；：",
+          "prompt": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, day lighting mood, Chinese mythology production design, highly detailed, 8k"
+        }
+      ],
+      "image": {
+        "prompt": "Vulture Peak Spirit Mountain Lingshan Thunder Monastery, cinematic realism, empty scene no people no hands, atmospheric establishing shot, Chinese mythology production design, highly detailed, 8k",
+        "negativePrompt": "people, hands, characters, cartoon, text, watermark, low detail",
+        "sheet": "images/scene-s14-sheet.png",
+        "tags": [
+          "mythology",
+          "scene",
+          "empty"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "beats": [
+          "爽点"
+        ]
+      },
+      "reusePlan": null
+    }
+  ],
+  "props": [
+    {
+      "id": "P01",
+      "name": "如意金箍棒",
+      "summary": "悟空标志兵器，两头金箍乌铁中段，可大可小",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "两头金箍",
+          "desc": "Ruyi golden cudgel iron staff with golden bands key visual anchor"
+        },
+        {
+          "name": "乌铁身",
+          "desc": "Ruyi golden cudgel iron staff with golden bands key visual anchor"
+        },
+        {
+          "name": "龙纹",
+          "desc": "Ruyi golden cudgel iron staff with golden bands key visual anchor"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [
+        "S03"
+      ],
+      "carriedBy": [
+        "孙悟空"
+      ],
+      "image": {
+        "prompt": "Ruyi golden cudgel iron staff with golden bands, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p01-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "name": "紧箍咒",
+      "summary": "叙事道具：约束悟空的核心装置，承担师徒权力关系与成长张力",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "anchor1",
+          "desc": "golden circlet headband main body"
+        },
+        {
+          "name": "anchor2",
+          "desc": "golden circlet headband surface pattern"
+        },
+        {
+          "name": "anchor3",
+          "desc": "golden circlet headband material detail"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [],
+      "carriedBy": [],
+      "image": {
+        "prompt": "golden circlet headband, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p02-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "name": "九环锡杖",
+      "summary": "唐僧法器，锡环九枚",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "九枚锡环",
+          "desc": "nine-ring monk tin staff key visual anchor"
+        },
+        {
+          "name": "杖首佛像",
+          "desc": "nine-ring monk tin staff key visual anchor"
+        },
+        {
+          "name": "木柄",
+          "desc": "nine-ring monk tin staff key visual anchor"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [
+        "S07"
+      ],
+      "carriedBy": [
+        "唐僧"
+      ],
+      "image": {
+        "prompt": "nine-ring monk tin staff, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p03-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "name": "芭蕉扇",
+      "summary": "铁扇公主宝物，一扇熄火",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "芭蕉叶形",
+          "desc": "large banana leaf fan key visual anchor"
+        },
+        {
+          "name": "青红两面",
+          "desc": "large banana leaf fan key visual anchor"
+        },
+        {
+          "name": "长柄",
+          "desc": "large banana leaf fan key visual anchor"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [
+        "S07"
+      ],
+      "carriedBy": [
+        "铁扇公主"
+      ],
+      "image": {
+        "prompt": "large banana leaf fan, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p04-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "name": "紫金葫芦",
+      "summary": "叙事道具：金银角法宝，应名即收，制造智取桥段",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "anchor1",
+          "desc": "purple-gold red gourd main body"
+        },
+        {
+          "name": "anchor2",
+          "desc": "purple-gold red gourd surface pattern"
+        },
+        {
+          "name": "anchor3",
+          "desc": "purple-gold red gourd material detail"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [],
+      "carriedBy": [],
+      "image": {
+        "prompt": "purple-gold red gourd, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p05-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "name": "人参果",
+      "summary": "叙事道具：五庄观仙果，惹出推树救树一段因果",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "anchor1",
+          "desc": "ginseng fruit like a small infant fruit main body"
+        },
+        {
+          "name": "anchor2",
+          "desc": "ginseng fruit like a small infant fruit surface pattern"
+        },
+        {
+          "name": "anchor3",
+          "desc": "ginseng fruit like a small infant fruit material detail"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [],
+      "carriedBy": [],
+      "image": {
+        "prompt": "ginseng fruit like a small infant fruit, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p06-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "name": "通关文牒",
+      "summary": "叙事道具：取经凭证，真假美猴王一难的关键证物",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "anchor1",
+          "desc": "imperial travel passport scroll document main body"
+        },
+        {
+          "name": "anchor2",
+          "desc": "imperial travel passport scroll document surface pattern"
+        },
+        {
+          "name": "anchor3",
+          "desc": "imperial travel passport scroll document material detail"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [],
+      "carriedBy": [],
+      "image": {
+        "prompt": "imperial travel passport scroll document, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p07-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "name": "袈裟",
+      "summary": "叙事道具：锦襕袈裟，观音赐宝，屡成妖魔觊觎之由",
+      "scale": "手持级",
+      "anchors": [
+        {
+          "name": "anchor1",
+          "desc": "brocade Buddhist kasaya robe main body"
+        },
+        {
+          "name": "anchor2",
+          "desc": "brocade Buddhist kasaya robe surface pattern"
+        },
+        {
+          "name": "anchor3",
+          "desc": "brocade Buddhist kasaya robe material detail"
+        }
+      ],
+      "states": [
+        {
+          "name": "default",
+          "state": "normal",
+          "desc": "default",
+          "prompt": "brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, normal state"
+        }
+      ],
+      "relatedScenes": [],
+      "carriedBy": [],
+      "image": {
+        "prompt": "brocade Buddhist kasaya robe, handheld scale, pure white background, single prop centered, no people no hands, cinematic realistic texture, neutral studio light",
+        "negativePrompt": "people, hands, no hands, cartoon, text, watermark",
+        "sheet": "images/prop-p08-handheld scale-white background-sheet.png",
+        "tags": [
+          "mythology",
+          "prop",
+          "white-background"
+        ]
+      },
+      "usage": {
+        "episodes": [
+          4,
+          8,
+          15,
+          20,
+          24,
+          27,
+          34,
+          42,
+          54,
+          60,
+          75,
+          98
+        ],
+        "beats": [
+          "爽点"
+        ]
+      }
+    }
+  ]
+}

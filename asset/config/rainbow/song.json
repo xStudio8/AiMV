@@ -1,0 +1,9 @@
+{
+  "song_id": "rainbow",
+  "characters": [
+    {
+      "model": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+      "label": "SourMiku_Dance_0060-5516"
+    }
+  ]
+}

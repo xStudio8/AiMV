@@ -1,0 +1,24 @@
+{
+ "char_id": "ch_riko",
+ "name": "唐泽礼子",
+ "aliases": [
+  "唐泽礼子",
+  "唐泽"
+ ],
+ "is_main": false,
+ "appearance_seed": 44321,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "唐泽礼子",
+  "aliases": [
+   "唐泽礼子",
+   "唐泽"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

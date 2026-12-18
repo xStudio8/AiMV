@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "真是辛苦",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc43_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

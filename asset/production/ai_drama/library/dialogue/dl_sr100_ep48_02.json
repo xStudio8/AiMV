@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep48_02",
+ "line": "我们家去罢。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "对行者",
+ "verb": "道",
+ "ep": 48,
+ "shot_id": "sr100_ep48_sc02_sh02",
+ "status": "parsed"
+}

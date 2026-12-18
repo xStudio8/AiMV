@@ -1,0 +1,14 @@
+{
+  "locked": true,
+  "characters": [
+    {
+      "id": "Lead",
+      "actor": "SourMiku_Dancer",
+      "meta_human": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+      "mesh": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+      "skeleton": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Skeleton",
+      "substitute": false,
+      "note": "项目内真实资产：MV_Stage 里 SourMiku_Dancer 用的网格与骨架；舞蹈同骨架"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "series_id": "sr002",
+  "title": "赤壁烽烟",
+  "genre": "历史",
+  "aspect": "16:9",
+  "style_profile": "history_realistic",
+  "cast": [
+    "ch_zhouyu",
+    "ch_caocao"
+  ],
+  "locations": [
+    "loc_warship_deck",
+    "loc_camp_tent"
+  ],
+  "seasons": [
+    {
+      "season_no": 1,
+      "season_id": "sr002_s01",
+      "path": "seasons/s01/season.json",
+      "episode_count": 2,
+      "episode_range": [
+        1,
+        2
+      ]
+    }
+  ],
+  "season_count": 1,
+  "_note": "集清单权威源在 seasons[].path 指向的 season.json；本文件不再内联 episodes（季层优先）"
+}

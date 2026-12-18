@@ -1,0 +1,13 @@
+{
+  "mesh_asset": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516",
+  "mesh_fbx": "MV\\pro\\lib\\char\\mmd\\pmx\\SourMiku\\SourMiku-fbx\\Game\\MV\\_AnimProbe2\\SourMiku_Dance_0060-5516.FBX",
+  "skeleton_asset": "/Game/MV/_AnimProbe2/SourMiku_Dance_0060-5516_Skeleton",
+  "skeleton_name": "SourMiku_Dance_0060-5516_Skeleton",
+  "anim_fbx_by_id": {
+    "dance": "MV\\pro\\lib\\char\\mmd\\pmx\\SourMiku\\SourMiku-fbx\\Game\\MV\\_AnimProbe2\\SourMiku_Dance_0060-5516_Anim.FBX"
+  },
+  "textures": [],
+  "morph_import": false,
+  "manifest_version": 1,
+  "meta_sidecar": "Scripts\\MV\\asset\\config\\rainbow\\handoff_manifest.meta.json"
+}

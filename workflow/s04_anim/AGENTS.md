@@ -5,8 +5,8 @@
 
 ## 输入
 - s03 输出的绑定角色与动画资产
-- `Scripts/MV/config/<song_id>/anim_seq.json`（`seq` / `anim_fbx`）
-- 可选 `Scripts/MV/config/<song_id>/rig_report.json`
+- `Scripts/MV/asset/config/<song_id>/anim_seq.json`（`seq` / `anim_fbx`）
+- 可选 `Scripts/MV/asset/config/<song_id>/rig_report.json`
 - 磁盘来源：`ASSETS/Animation/GASP/Animations`、`CONTENT/MorroMotion/Source`；可用 `GASP_SRC_ROOT` / `MORRO_SRC_DIR` 覆盖
 
 ## 输出
@@ -31,7 +31,7 @@
 `debug/`、`retarget/retarget_debug/` 是历史一次性探针，不属于现役入口。
 
 ## 路径与失败语义
-- C2 序列解析顺序：`args.seq` → `config/<song>/anim_seq.json.seq` → 非空 `MV_SEQ` → 显式 FAIL；不跨歌曲回退。
+- C2 序列解析顺序：`args.seq` → `asset/config/<song>/anim_seq.json.seq` → 非空 `MV_SEQ` → 显式 FAIL；不跨歌曲回退。
 - C2 `fix` 的 FBX：`args.anim-fbx` → `anim_seq.json.anim_fbx` → FAIL；目标动画目录由模型网格目录派生，也可用 `--anim-dir` 覆盖。
 - 导入器源目录缺失或 0 个 FBX 时非零退出，不写“成功”报告。
 - `mv_03` 的默认 `ANIM_DIR` / `MOTION` 从 `ASSETS` 派生，`OUT_DIR` 从 `SAVED_MV` 派生；支持 `--anim-dir` / `--motion` / `--out-dir`。

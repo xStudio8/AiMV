@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep91_02",
+ "line": "此又是什么处所？",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧问行者",
+ "verb": "道",
+ "ep": 91,
+ "shot_id": "sr100_ep91_sc02_sh02",
+ "status": "parsed"
+}

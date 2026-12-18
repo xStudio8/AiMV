@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "晚安。",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc150_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

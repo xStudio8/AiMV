@@ -1,0 +1,2326 @@
+{
+ "gold200_char_recognition": {
+  "precision": 0.4202,
+  "recall": 1.0,
+  "f1": 0.5918,
+  "tp": 79,
+  "fp": 109,
+  "fn": 0,
+  "n": 143,
+  "pos": 103,
+  "neg": 40,
+  "sentence_exact_acc": 0.6294,
+  "weak_alias_miss_sentences": 0
+ },
+ "per_char_recall": {
+  "ch_tangmonk": {
+   "gold": 5,
+   "hit": 5,
+   "recall": 1.0
+  },
+  "ch_wukong": {
+   "gold": 8,
+   "hit": 8,
+   "recall": 1.0
+  },
+  "ch_bajie": {
+   "gold": 6,
+   "hit": 6,
+   "recall": 1.0
+  },
+  "ch_shaseng": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_longma": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_guanyin": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_rulai": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_yudi": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_taishang": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_erlang": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_nezha": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_taibai": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_liujing": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_huangfeng": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_baigujing": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_huangpao": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_honghaier": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_niuwang": {
+   "gold": 4,
+   "hit": 4,
+   "recall": 1.0
+  },
+  "ch_tieshan": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_jinzijue": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  },
+  "ch_heiXiong": {
+   "gold": 3,
+   "hit": 3,
+   "recall": 1.0
+  }
+ },
+ "dialogue": {
+  "total": 3407,
+  "mapped": 1777,
+  "map_rate": 0.522,
+  "speaker_in_shot_chars": 1.0,
+  "library_entries": 335,
+  "sample_lines": [
+   "这股水不知是那里的水。我们今日赶闲无事，顺涧边往上溜头寻看源流，耍子去耶！",
+   "那一个有本事的，钻进去寻个源头出来不伤身体者，我等即拜他为王。",
+   "大造化，大造化！"
+  ],
+  "shot_dialogue_id_missing": 3
+ },
+ "detail": [
+  {
+   "ep": 7,
+   "text": "事在紧急，因此玉帝特请如来救驾",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_rulai",
+    "ch_yudi"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_rulai",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 82,
+   "text": "谛、四值功曹：弟子陈玄奘，自离东土，蒙观世音菩萨差遣列",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_guanyin",
+    "ch_tangmonk"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_guanyin",
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 97,
+   "text": "八戒、沙僧好生保护，等我去了就来",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 29,
+   "text": "得公主叫唤，即丢了八戒、沙僧，按落云头，揪了钢刀，搀着",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 80,
+   "text": "小死，八戒该问充军，沙僧也问摆站，我老孙也不得干净，饶",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "沙僧八戒只是要碎剐",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 46,
+   "text": "八戒、沙僧闻言，呵呵大笑",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 98,
+   "text": "”八戒沙僧耐住了性子，劝",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 49,
+   "text": "通天河界，八戒与沙僧看见道：“师兄性急，不知在南海怎么",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 44,
+   "text": "行者道：“我是大唐圣僧徒弟孙悟空行者，特特来此救你们性",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 100,
+   "text": "唐僧将龙马与经担，同行者、八戒、沙僧，站在玉",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_longma",
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_longma",
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 89,
+   "text": "沙僧，你都在此保着师父，护着城池，等老孙寻访去来",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 41,
+   "text": "”真个那沙僧扯着脚，八戒扶着头，把他拽个直，",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 89,
+   "text": "”沙僧仗着胆，同八戒、行者进于洞内，到二层厂厅",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 15,
+   "text": "晓得拜人，就是见了玉皇大帝、太上老君，我也只是唱个喏便",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_taishang",
+    "ch_yudi"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_taishang",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 17,
+   "text": "道祖观音同玉帝，南天门上看降妖",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 16,
+   "text": "观音菩萨来见玉帝，借了四值功曹、六丁六甲并揭谛等，保护",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 54,
+   "text": "”三藏听说，道：“悟空，此",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 32,
+   "text": "往西方拜佛，一行四众，叫做孙行者、猪八戒、沙和尚，连马",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 65,
+   "text": "唐三藏一见心惊，孙行者神通广大，你看他一条金箍棒，",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 43,
+   "text": "直入亭台里面，见唐僧八戒，赤条条都捆在那里",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_tangmonk"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 65,
+   "text": "这行者、八戒、沙僧丢开棍杖、轮着钉钯抵住",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 25,
+   "text": "”那八戒便去盛饭，沙僧安放桌椅",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 49,
+   "text": "行者遂伏侍唐僧上马，八戒挑着行囊，沙僧跟随左右，",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 19,
+   "text": "”遂此收拾了一担行李，八戒担着；背了白马，三藏骑",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_tangmonk"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 39,
+   "text": "好大圣，吩咐八戒、沙僧：“好生保护他",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 55,
+   "text": "”八戒与沙僧，即把行囊捎在马",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 88,
+   "text": "禅到玉华施法会心猿木母授门人",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 41,
+   "text": "”魔王微微冷笑道：“这是孙行者与猪八戒，他却也会寻哩",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 30,
+   "text": "大师兄去得久了，八戒、沙僧又",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 86,
+   "text": "”八戒笑道：“想是沙和尚带师父那里出恭去了",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_tangmonk"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 78,
+   "text": "”八戒沙僧左右护持假行者，",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 89,
+   "text": "耳者乃猪八戒，晦气色脸者乃沙和尚，这两个犹可",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 57,
+   "text": "”沙僧即取钵盂，递与八戒，八",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 61,
+   "text": "”三藏听说，换了毗卢帽，穿了袈裟，与悟净拜迎众",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_shaseng",
+    "ch_tangmonk"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_shaseng",
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 7,
+   "text": "』那大圣睁圆火眼金睛，低头看时，原来佛祖右手中指写著『齐天大圣，到此一游』",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_rulai",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_rulai",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 61,
+   "text": "却说那三藏与沙僧，立一会，坐一会，盼望行者，许久不",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_shaseng",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 59,
+   "text": "铁扇仙芭蕉扇，扇得火灭，老孙特去寻访，原来那仙是牛魔王",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_niuwang",
+    "ch_tieshan",
+    "ch_wukong"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_niuwang",
+    "ch_tieshan",
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "八戒沙僧，只说多时饭熟、少时茶滚就回，今已弄了这半会，",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 51,
+   "text": "真个那天师启奏了玉帝，玉帝即令李天王父子，率领众部",
+   "gold": [],
+   "type": "multi",
+   "got": [
+    "ch_liujing",
+    "ch_yudi"
+   ],
+   "tp": [],
+   "fp": [
+    "ch_liujing",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 91,
+   "text": "”唐僧欣然从之，同行者三",
+   "gold": [
+    "ch_tangmonk"
+   ],
+   "type": "single",
+   "got": [
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_tangmonk"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 49,
+   "text": "波浪翻腾，喊声号吼，八戒先跳上岸道：“来了，来了",
+   "gold": [
+    "ch_bajie"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie"
+   ],
+   "tp": [
+    "ch_bajie"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 95,
+   "text": "器械，敢与老孙抵敌",
+   "gold": [
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "八戒见他们赌斗，口里絮絮叨叨，返恨行者，转身对沙僧",
+   "gold": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie",
+    "ch_shaseng",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_bajie",
+    "ch_shaseng"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 98,
+   "text": "念念在心求正果，今朝始得见如来",
+   "gold": [
+    "ch_rulai"
+   ],
+   "type": "single",
+   "got": [
+    "ch_rulai"
+   ],
+   "tp": [
+    "ch_rulai"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 4,
+   "text": "』玉帝传旨道：『就除他做个弼马温罢",
+   "gold": [
+    "ch_yudi"
+   ],
+   "type": "single",
+   "got": [
+    "ch_yudi"
+   ],
+   "tp": [
+    "ch_yudi"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 55,
+   "text": "幸得观音菩萨指示，",
+   "gold": [
+    "ch_guanyin"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin"
+   ],
+   "tp": [
+    "ch_guanyin"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 60,
+   "text": "”牛王答礼道：“你是齐天大圣孙悟空么",
+   "gold": [
+    "ch_niuwang",
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_niuwang",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_niuwang",
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 52,
+   "text": "大圣才欢欢喜喜，随着老君",
+   "gold": [
+    "ch_taishang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taishang",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_taishang"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "李靖同男哪吒太子，闺门不谨，走出亲女，在下方陷",
+   "gold": [
+    "ch_liujing",
+    "ch_nezha"
+   ],
+   "type": "single",
+   "got": [
+    "ch_liujing",
+    "ch_nezha"
+   ],
+   "tp": [
+    "ch_liujing",
+    "ch_nezha"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 33,
+   "text": "翘，跳在南天门前，谢了哪吒太子麾旗相助之功",
+   "gold": [
+    "ch_nezha"
+   ],
+   "type": "single",
+   "got": [
+    "ch_nezha"
+   ],
+   "tp": [
+    "ch_nezha"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 60,
+   "text": "询问土人，知尊嫂罗刹女有一柄芭蕉扇，欲求一用",
+   "gold": [
+    "ch_tieshan"
+   ],
+   "type": "single",
+   "got": [
+    "ch_tieshan"
+   ],
+   "tp": [
+    "ch_tieshan"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 14,
+   "text": "盖因那猴原是弼马温，在天上看养龙马的，有些法则，故",
+   "gold": [
+    "ch_longma"
+   ],
+   "type": "single",
+   "got": [
+    "ch_longma"
+   ],
+   "tp": [
+    "ch_longma"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 42,
+   "text": "小的们是火云洞圣婴大王处差来，请老大王爷爷去吃唐",
+   "gold": [
+    "ch_honghaier"
+   ],
+   "type": "single",
+   "got": [
+    "ch_honghaier"
+   ],
+   "tp": [
+    "ch_honghaier"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 3,
+   "text": "金星径入当中，面南立定道：『我是西方太白金星，奉玉帝招安圣旨，下界请你上天，拜受仙籙",
+   "gold": [
+    "ch_taibai",
+    "ch_yudi"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taibai",
+    "ch_yudi"
+   ],
+   "tp": [
+    "ch_taibai",
+    "ch_yudi"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 29,
+   "text": "垂悯，遣上将早至碗子山波月洞捉获黄袍怪，救女回",
+   "gold": [
+    "ch_huangpao"
+   ],
+   "type": "single",
+   "got": [
+    "ch_huangpao"
+   ],
+   "tp": [
+    "ch_huangpao"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 21,
+   "text": "”菩萨道：“我受了如来法令，在此镇押黄风怪",
+   "gold": [
+    "ch_huangfeng",
+    "ch_rulai"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin",
+    "ch_huangfeng",
+    "ch_rulai"
+   ],
+   "tp": [
+    "ch_huangfeng",
+    "ch_rulai"
+   ],
+   "fp": [
+    "ch_guanyin"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 6,
+   "text": "昭惠二郎神，齐天孙大圣",
+   "gold": [
+    "ch_erlang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_erlang",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_erlang"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 17,
+   "text": "美猴王，平地下滚坏个黑熊怪",
+   "gold": [
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 27,
+   "text": "他那脊梁上有一行字，叫做白骨夫人",
+   "gold": [
+    "ch_baigujing"
+   ],
+   "type": "single",
+   "got": [
+    "ch_baigujing"
+   ],
+   "tp": [
+    "ch_baigujing"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 35,
+   "text": "将葫芦底儿朝天，口儿朝地，照定妖魔，叫声“银角大王”",
+   "gold": [
+    "ch_jinzijue"
+   ],
+   "type": "single",
+   "got": [
+    "ch_jinzijue"
+   ],
+   "tp": [
+    "ch_jinzijue"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 68,
+   "text": "”唐僧道：“会同馆乃天下通会通同之所，我们也打搅得，且",
+   "gold": [
+    "ch_tangmonk"
+   ],
+   "type": "single",
+   "got": [
+    "ch_tangmonk"
+   ],
+   "tp": [
+    "ch_tangmonk"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 20,
+   "text": "八戒骂道：“我把你这个孽畜，你是认不得我",
+   "gold": [
+    "ch_bajie"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie"
+   ],
+   "tp": [
+    "ch_bajie"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 34,
+   "text": "老魔大惊道：“拿住孙行者，又怎么有个者行孙",
+   "gold": [
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 55,
+   "text": "”沙僧道：“是那里救星",
+   "gold": [
+    "ch_shaseng"
+   ],
+   "type": "single",
+   "got": [
+    "ch_shaseng"
+   ],
+   "tp": [
+    "ch_shaseng"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 68,
+   "text": "涉道途，询求诸国，拜佛祖，取大乘经三藏，超度孽苦升天也",
+   "gold": [
+    "ch_rulai",
+    "ch_tangmonk"
+   ],
+   "type": "single",
+   "got": [
+    "ch_rulai",
+    "ch_tangmonk"
+   ],
+   "tp": [
+    "ch_rulai",
+    "ch_tangmonk"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 51,
+   "text": "一则老孙又不可空走这遭，烦旌阳转奏玉帝，只教托塔李天王",
+   "gold": [
+    "ch_liujing",
+    "ch_wukong",
+    "ch_yudi"
+   ],
+   "type": "single",
+   "got": [
+    "ch_liujing",
+    "ch_wukong",
+    "ch_yudi"
+   ],
+   "tp": [
+    "ch_liujing",
+    "ch_wukong",
+    "ch_yudi"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 8,
+   "text": "须是观音尊者，神通广大，方可去得",
+   "gold": [
+    "ch_guanyin"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin"
+   ],
+   "tp": [
+    "ch_guanyin"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 42,
+   "text": "忽然看见牛魔王坐在中间，慌得兴烘掀、掀烘兴扑的跪下道：",
+   "gold": [
+    "ch_niuwang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_niuwang"
+   ],
+   "tp": [
+    "ch_niuwang"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 60,
+   "text": "压赴老君，将大圣安于八卦炉内，煅炼之后开鼎，被你蹬倒丹",
+   "gold": [
+    "ch_taishang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taishang",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_taishang"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 52,
+   "text": "”李天王道：“既是如",
+   "gold": [
+    "ch_liujing"
+   ],
+   "type": "single",
+   "got": [
+    "ch_liujing"
+   ],
+   "tp": [
+    "ch_liujing"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 4,
+   "text": "』傍边闪出哪吒太子拜告：『父王息怒，且恕巨灵之罪",
+   "gold": [
+    "ch_nezha"
+   ],
+   "type": "single",
+   "got": [
+    "ch_nezha"
+   ],
+   "tp": [
+    "ch_nezha"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 59,
+   "text": "人家用不着他，只知他叫做罗刹女，乃大力牛魔王妻也",
+   "gold": [
+    "ch_niuwang",
+    "ch_tieshan"
+   ],
+   "type": "single",
+   "got": [
+    "ch_niuwang",
+    "ch_tieshan"
+   ],
+   "tp": [
+    "ch_niuwang",
+    "ch_tieshan"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 82,
+   "text": "去高老庄探亲，哥哥去花果山称圣，白龙马归大海成龙",
+   "gold": [
+    "ch_longma"
+   ],
+   "type": "single",
+   "got": [
+    "ch_longma"
+   ],
+   "tp": [
+    "ch_longma"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 40,
+   "text": "刹女养的，名字唤做红孩儿，号圣婴大王",
+   "gold": [
+    "ch_honghaier"
+   ],
+   "type": "single",
+   "got": [
+    "ch_honghaier"
+   ],
+   "tp": [
+    "ch_honghaier"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 4,
+   "text": "正说间，班部中又闪出太白金星，奏道：『那妖猴只知出言，不知大小",
+   "gold": [
+    "ch_taibai"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taibai"
+   ],
+   "tp": [
+    "ch_taibai"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 31,
+   "text": "天师回奏道：“奎木狼下界",
+   "gold": [
+    "ch_huangpao"
+   ],
+   "type": "single",
+   "got": [
+    "ch_huangpao"
+   ],
+   "tp": [
+    "ch_huangpao"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 21,
+   "text": "请灵吉菩萨使一条飞龙杖，拿住妖精，原来是个黄毛貂鼠成精，",
+   "gold": [
+    "ch_huangfeng"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin",
+    "ch_huangfeng"
+   ],
+   "tp": [
+    "ch_huangfeng"
+   ],
+   "fp": [
+    "ch_guanyin"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 6,
+   "text": "』菩萨道：『乃陛下令甥显圣二郎真君，见居灌洲灌江口，享受下方香火",
+   "gold": [
+    "ch_erlang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_erlang",
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "tp": [
+    "ch_erlang"
+   ],
+   "fp": [
+    "ch_guanyin",
+    "ch_yudi"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 17,
+   "text": "他是那黑熊精的朋友",
+   "gold": [
+    "ch_heiXiong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_heiXiong"
+   ],
+   "tp": [
+    "ch_heiXiong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 27,
+   "text": "尸魔三戏唐三藏圣僧恨逐美猴王",
+   "gold": [
+    "ch_baigujing",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_baigujing",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_baigujing",
+    "ch_tangmonk",
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 32,
+   "text": "洞里两妖，一唤金角大王，一唤银角大王",
+   "gold": [
+    "ch_jinzijue"
+   ],
+   "type": "single",
+   "got": [
+    "ch_jinzijue"
+   ],
+   "tp": [
+    "ch_jinzijue"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 24,
+   "text": "听见说取金击子，拿丹盘，他已在心；又听见他说唐僧不认得",
+   "gold": [
+    "ch_tangmonk"
+   ],
+   "type": "single",
+   "got": [
+    "ch_tangmonk"
+   ],
+   "tp": [
+    "ch_tangmonk"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 63,
+   "text": "贵客，猪刚鬣又归了正果，我们营内，有随带的酒肴，教小的",
+   "gold": [
+    "ch_bajie"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie"
+   ],
+   "tp": [
+    "ch_bajie"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 71,
+   "text": "菩萨道：“悟空，还我铃来",
+   "gold": [
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_wukong"
+   ],
+   "fp": [
+    "ch_guanyin"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 31,
+   "text": "”沙僧道：“哥啊，",
+   "gold": [
+    "ch_shaseng"
+   ],
+   "type": "single",
+   "got": [
+    "ch_shaseng"
+   ],
+   "tp": [
+    "ch_shaseng"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "如来差我父子天兵，将他拿住",
+   "gold": [
+    "ch_rulai"
+   ],
+   "type": "single",
+   "got": [
+    "ch_rulai"
+   ],
+   "tp": [
+    "ch_rulai"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 51,
+   "text": "那可韩司丈人真君，历历查勘，回奏玉帝道：“满天星宿",
+   "gold": [
+    "ch_yudi"
+   ],
+   "type": "single",
+   "got": [
+    "ch_erlang",
+    "ch_yudi"
+   ],
+   "tp": [
+    "ch_yudi"
+   ],
+   "fp": [
+    "ch_erlang"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 25,
+   "text": "《孔雀经》、《观音经》、《金刚经》，不曾听见个甚那旧话",
+   "gold": [
+    "ch_guanyin"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin"
+   ],
+   "tp": [
+    "ch_guanyin"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 61,
+   "text": "”牛王喝道：“你这个囔糟食的夯货，不见怎",
+   "gold": [
+    "ch_niuwang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_niuwang"
+   ],
+   "tp": [
+    "ch_niuwang"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 7,
+   "text": "那老君到兜率宫，将大圣解去绳索，放了穿琵琶骨之器，推入八卦炉中，命看炉的道人、架火的童子，将火扇起锻炼",
+   "gold": [
+    "ch_taishang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taishang",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_taishang"
+   ],
+   "fp": [
+    "ch_wukong"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 6,
+   "text": "李天王发下令旗，教开天罗地网，放他进来",
+   "gold": [
+    "ch_liujing"
+   ],
+   "type": "single",
+   "got": [
+    "ch_liujing"
+   ],
+   "tp": [
+    "ch_liujing"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 83,
+   "text": "”哪吒弃剑叩头道：",
+   "gold": [
+    "ch_nezha"
+   ],
+   "type": "single",
+   "got": [
+    "ch_nezha"
+   ],
+   "tp": [
+    "ch_nezha"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 61,
+   "text": "止有本山土地，押着罗刹女，在旁伺候",
+   "gold": [
+    "ch_tieshan"
+   ],
+   "type": "single",
+   "got": [
+    "ch_tieshan"
+   ],
+   "tp": [
+    "ch_tieshan"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 8,
+   "text": "正走处，只见空中有一条玉龙叫唤",
+   "gold": [
+    "ch_longma"
+   ],
+   "type": "single",
+   "got": [
+    "ch_longma"
+   ],
+   "tp": [
+    "ch_longma"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 42,
+   "text": "妖精，唤作圣婴大王，把我师父摄去，是弟子与猪悟能等寻至",
+   "gold": [
+    "ch_bajie",
+    "ch_honghaier"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie",
+    "ch_honghaier",
+    "ch_tangmonk"
+   ],
+   "tp": [
+    "ch_bajie",
+    "ch_honghaier"
+   ],
+   "fp": [
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 74,
+   "text": "空中有彩霞幌亮，即纵云赶上看时，乃是太白金星",
+   "gold": [
+    "ch_taibai"
+   ],
+   "type": "single",
+   "got": [
+    "ch_taibai"
+   ],
+   "tp": [
+    "ch_taibai"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 31,
+   "text": "”八戒道：“哥哥息怒，是那黄袍怪这等骂来，",
+   "gold": [
+    "ch_bajie",
+    "ch_huangpao"
+   ],
+   "type": "single",
+   "got": [
+    "ch_bajie",
+    "ch_huangpao"
+   ],
+   "tp": [
+    "ch_bajie",
+    "ch_huangpao"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 20,
+   "text": "乃是黄风大王部下的前路先锋",
+   "gold": [
+    "ch_huangfeng"
+   ],
+   "type": "single",
+   "got": [
+    "ch_huangfeng"
+   ],
+   "tp": [
+    "ch_huangfeng"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 28,
+   "text": "圣二郎神，率领那梅山七弟兄，放火烧坏了",
+   "gold": [
+    "ch_erlang"
+   ],
+   "type": "single",
+   "got": [
+    "ch_erlang"
+   ],
+   "tp": [
+    "ch_erlang"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 17,
+   "text": "孙行者大闹黑风山观世音收伏熊罴怪",
+   "gold": [
+    "ch_guanyin",
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "type": "single",
+   "got": [
+    "ch_guanyin",
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "tp": [
+    "ch_guanyin",
+    "ch_heiXiong",
+    "ch_wukong"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 30,
+   "text": "前者在白虎岭上，打杀了那白骨夫人，他怪我撺掇师父念《紧",
+   "gold": [
+    "ch_baigujing"
+   ],
+   "type": "single",
+   "got": [
+    "ch_baigujing",
+    "ch_tangmonk"
+   ],
+   "tp": [
+    "ch_baigujing"
+   ],
+   "fp": [
+    "ch_tangmonk"
+   ],
+   "fn": []
+  },
+  {
+   "ep": 35,
+   "text": "解下净瓶，罩定老魔，叫声：“金角大王",
+   "gold": [
+    "ch_jinzijue"
+   ],
+   "type": "single",
+   "got": [
+    "ch_jinzijue"
+   ],
+   "tp": [
+    "ch_jinzijue"
+   ],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 69,
+   "text": "众臣将杯盂碗盏收来，也有等",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 95,
+   "text": "金光湛湛幌天门，彩雾辉辉连地里",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 51,
+   "text": "魔头骄傲无防备，主杖还归与本人",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 61,
+   "text": "快将芭蕉扇来扇息",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 31,
+   "text": "眼熟，一时间却想不起姓名",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 75,
+   "text": "才钻出草来，溜回旧路",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 35,
+   "text": "阿七见事势不利，回头就走，被八",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 68,
+   "text": "了许多人跟随争看",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 12,
+   "text": "当时三位引至御前，扬尘舞蹈",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 60,
+   "text": "两条棍响振天关，不见输赢皆傍寸",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 73,
+   "text": "枣儿，将枣掐破些儿，揌上一厘，分在四个茶钟内；又将两个",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 25,
+   "text": "拿住他，也似抟砂弄汞，捉影捕风",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 39,
+   "text": "一天云雾迷三界，只为当朝立帝王",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 17,
+   "text": "外边铅与汞，未许易论量",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 87,
+   "text": "呼得龙王到彼，他言无",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 95,
+   "text": "一个个惊惊喜喜，便都设了香",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 45,
+   "text": "这场雨，自辰时下起，只下到午时前后，下得那车迟城，",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 26,
+   "text": "那树根底下揣着，须臾有清泉一汪",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 68,
+   "text": "智慧光明登彼岸，飕飕，",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 55,
+   "text": "那星官还穿的是拜驾朝衣，一身金缕，",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 55,
+   "text": "疼不麻，只是有些作痒",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 28,
+   "text": "各因性命要紧，其实难解难分",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 93,
+   "text": "太子说：‘我这园不卖",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 79,
+   "text": "后，城中黎庶居民，各各焚香礼拜不题",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 37,
+   "text": "我的模样，只是少变了这件宝贝",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 98,
+   "text": "一卷，《礼真如经》三十卷，《大般若经》六百卷，《金光明",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 72,
+   "text": "忽的推开门看时，只见那七个女子，蹲在水里，口中乱骂",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 90,
+   "text": "轮一根铁蒺藜，雪狮精使一条三楞简，径来奔打",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 10,
+   "text": "那时捽碎招牌，赶他跑路，果何难也",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 91,
+   "text": "一体花纹如彩画，满身锦绣若蜚英",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 39,
+   "text": "又要哭得有眼泪，",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 40,
+   "text": "妖邪，但有出声，无有回声",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 47,
+   "text": "望你把三教归一，也敬僧，也敬道，也养",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 44,
+   "text": "然啊，怎么这等着力拽扯",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 10,
+   "text": "香椿叶，黄楝芽，竹笋山茶更可夸",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 90,
+   "text": "杖，灵霄殿外有名声",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 98,
+   "text": "《法华经》十卷，《瑜伽经》三十卷，《宝常经》一百七十卷，",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 76,
+   "text": "口窄逼，不好使家火，须往宽处去",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 25,
+   "text": "”众仙一齐上前裹了",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  },
+  {
+   "ep": 10,
+   "text": "上路来，拽开云步，径到长安城西门大街上",
+   "gold": [],
+   "type": "neg",
+   "got": [],
+   "tp": [],
+   "fp": [],
+   "fn": []
+  }
+ ],
+ "human_adjudication": {
+  "note": "弱别名句人工裁决:18句中17句正确,1句误(可韩司丈人'真君'→二郎神)",
+  "weak_sentences_judged": 18,
+  "weak_true": 17,
+  "weak_false": 1,
+  "false_cases": [
+   {
+    "text": "那可韩司丈人真君，历历查勘，回奏玉帝道：...",
+    "wrong": "ch_erlang",
+    "cause": "'真君'弱别名与二郎神绑定,但可韩司丈人=另一神祇"
+   }
+  ],
+  "adjusted_precision": 0.9875,
+  "adjusted_recall": 1.0,
+  "adjusted_f1": 0.9937,
+  "strict_precision_alias_table_biased": 0.4202
+ },
+ "metric_guide": {
+  "strict(强别名gold)": "P=0.4202 R=1.0 F1=0.5918 — P被低估(弱别名正确识别被算FP),R为强别名召回",
+  "full_alias_gold": "P=1 R=1 F1=1 — 同源自测(标注与识别同一张表),无信息量",
+  "human_adjudicated": "P=0.9875 R=1.0 F1=0.9937 — 以人工裁决为准"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "season_id": "sr101_s01",
+ "season_no": 1,
+ "series_id": "sr101",
+ "episode_range": [
+  1,
+  13
+ ],
+ "episodes": [
+  {
+   "ep": 1,
+   "episode_id": "sr101_ep01",
+   "title": "第一章",
+   "path": "episodes/ep01/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 2,
+   "episode_id": "sr101_ep02",
+   "title": "第二章",
+   "path": "episodes/ep02/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 3,
+   "episode_id": "sr101_ep03",
+   "title": "第三章",
+   "path": "episodes/ep03/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 4,
+   "episode_id": "sr101_ep04",
+   "title": "第四章",
+   "path": "episodes/ep04/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 5,
+   "episode_id": "sr101_ep05",
+   "title": "第五章",
+   "path": "episodes/ep05/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 6,
+   "episode_id": "sr101_ep06",
+   "title": "第六章",
+   "path": "episodes/ep06/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 7,
+   "episode_id": "sr101_ep07",
+   "title": "第七章",
+   "path": "episodes/ep07/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 8,
+   "episode_id": "sr101_ep08",
+   "title": "第八章",
+   "path": "episodes/ep08/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 9,
+   "episode_id": "sr101_ep09",
+   "title": "第九章",
+   "path": "episodes/ep09/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 10,
+   "episode_id": "sr101_ep10",
+   "title": "第十章",
+   "path": "episodes/ep10/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 11,
+   "episode_id": "sr101_ep11",
+   "title": "第十一章",
+   "path": "episodes/ep11/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 12,
+   "episode_id": "sr101_ep12",
+   "title": "第十二章",
+   "path": "episodes/ep12/episode.json",
+   "status": "parsed"
+  },
+  {
+   "ep": 13,
+   "episode_id": "sr101_ep13",
+   "title": "第十三章",
+   "path": "episodes/ep13/episode.json",
+   "status": "parsed"
+  }
+ ],
+ "season_continuity": {
+  "opening_state": {},
+  "closing_state": {}
+ }
+}

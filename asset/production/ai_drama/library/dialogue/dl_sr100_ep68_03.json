@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep68_03",
+ "line": "徒弟，我们进这衙门去也。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧",
+ "verb": "道",
+ "ep": 68,
+ "shot_id": "sr100_ep68_sc06_sh03",
+ "status": "parsed"
+}

@@ -1,0 +1,26 @@
+{
+ "char_id": "ch_yuhiko",
+ "name": "园村友彦",
+ "aliases": [
+  "园村友彦",
+  "园村",
+  "友彦"
+ ],
+ "is_main": true,
+ "appearance_seed": 12877,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "园村友彦",
+  "aliases": [
+   "园村友彦",
+   "园村",
+   "友彦"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

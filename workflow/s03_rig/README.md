@@ -34,9 +34,9 @@
 ## 验收
 
 ```powershell
-python -m unittest discover -s Scripts/MV/tests -t Scripts/MV -p "test_s03_rig_paths.py" -v
-python -m unittest discover -s Scripts/MV/tests -t Scripts/MV
-python Scripts/MV/qa/verify_docs.py
+python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV -p "test_s03_rig_paths.py" -v
+python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV
+python Scripts/MV/pipelines/qa/verify_docs.py
 pwsh -NoProfile -File Scripts/MV/verify_mv_full.ps1 -Mode Offline
 ```
 

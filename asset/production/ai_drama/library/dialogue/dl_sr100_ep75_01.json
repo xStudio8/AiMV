@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep75_01",
+ "line": "小钻风，你来了？",
+ "speaker": "笑呵呵",
+ "speaker_raw": "笑呵呵",
+ "verb": "问道",
+ "ep": 75,
+ "shot_id": "sr100_ep75_sc05_sh01",
+ "status": "parsed"
+}

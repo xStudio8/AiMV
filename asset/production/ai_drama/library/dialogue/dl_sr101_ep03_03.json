@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "那当然了。",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc120_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

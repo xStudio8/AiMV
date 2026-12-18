@@ -1,0 +1,16 @@
+{
+  "series_id": "sr002", "ep": 1, "episode_id": "sr002_ep01", "title": "群英会",
+  "duration_sec": 120, "fps": 24,
+  "continuity_from": null,
+  "continuity_state": { "inherited": {}, "outgoing": { "ch_zhouyu": { "variant": "ch_zhouyu_v_command" } } },
+  "cast_in_episode": [ { "char_id": "ch_zhouyu", "variant": "ch_zhouyu_v_command" } ],
+  "scenes": [
+    { "scene_id": "sr002_ep01_sc01", "location": "loc_warship_deck", "time": "dusk", "shots": [
+      { "shot_id": "sr002_ep01_sc01_sh01", "duration_sec": 6.0, "camera": { "type": "extreme_wide", "move": "crane_up", "focal_mm": 24 },
+        "characters": ["ch_zhouyu"], "action_id": "act_survey_fleet", "dialogue_id": null, "hash": "h_sh01" },
+      { "shot_id": "sr002_ep01_sc01_sh02", "duration_sec": 4.0, "camera": { "type": "medium", "move": "track", "focal_mm": 50 },
+        "characters": ["ch_zhouyu"], "action_id": "act_order_fire", "dialogue_id": "dlg_sr002_001", "hash": "h_sh02" }
+    ]}
+  ],
+  "manifest_hash": "ep_sr002_ep01"
+}

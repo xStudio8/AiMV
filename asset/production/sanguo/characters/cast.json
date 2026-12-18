@@ -1,0 +1,1335 @@
+{
+ "source": "三国演义",
+ "lang": "zh",
+ "summary": "《三国演义》角色设定集：25 名核心角色，lead 5 / support 10 / functional 10。三绝为骨架：曹操奸绝、关羽义绝、诸葛亮智绝。",
+ "characters": [
+  {
+   "id": "C01",
+   "name": "曹操",
+   "importance": "protagonist",
+   "aliases": [],
+   "oneLiner": "宁教我负天下人，休教天下人负我——他把乱世当成一场可以计算的棋。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "35—60岁",
+    "identity": "汉丞相、魏王，乱世枭雄",
+    "appearance": "身长七尺，细眼长髯，近视时目光会先眯起来；常穿黑金纹锦袍外披战甲，佩倚天剑。",
+    "personality": [
+     "多疑",
+     "雄才大略",
+     "杀伐果断",
+     "诗性豪情"
+    ],
+    "temperament": "笑时先眯眼，怒时不先出声；高兴就仰面大笑，疑心一起便反复摩挲酒杯或剑柄。",
+    "motivation": "以能力统一天下，代汉而有之，但不愿背负篡逆之名。",
+    "arc": "刺董出逃→挟天子以令诸侯→官渡定北→赤壁挫败→封魏王，终身未篡汉",
+    "relationships": [
+     {
+      "name": "刘备",
+      "relation": "青梅煮酒的对手，唯一被他视作同级的人"
+     },
+     {
+      "name": "司马懿",
+      "relation": "用而防之的谋臣"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A Chinese warlord lord in his late forties, slender build, narrow fox-like eyes with heavy lids, short black beard with a few greying strands, thick eyebrows sloping outward, high cheekbones, pale complexion; wearing a black and gold Han-style official robe under partial lamellar armour, a long sword at his belt; standing in a dim command tent with a bronze wine cup in hand, a faint calculating smile, eyes slightly narrowed. Cinematic realistic Chinese historical drama style, Rembrandt-like key light from upper left, shallow depth of field, half-body portrait.",
+    "promptLocal": "身长七尺，细眼长髯，近视时目光会先眯起来；常穿黑金纹锦袍外披战甲，佩倚天剑。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "奸绝",
+     "政治家",
+     "诗人"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长七尺，细眼长髯，近视时目光会先眯起来；常穿黑金纹锦袍外披战甲，佩倚天剑。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "低沉沙哑的男中音",
+    "pitch": "偏低",
+    "pace": "谋事时慢、下令时快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "外放的大笑与内收的冷意交替",
+    "prompt": "男, 低沉沙哑的男中音, 偏低 pitch, 谋事时慢、下令时快. 外放的大笑与内收的冷意交替. Standard Mandarin, no regional accent. Reference: 参考权臣型配音，避免脸谱化奸声.",
+    "referenceHint": "参考权臣型配音，避免脸谱化奸声"
+   },
+   "seedNote": "角色码 C01　大纲定位：枭雄　大纲分档：lead　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C02",
+   "name": "刘备",
+   "importance": "protagonist",
+   "aliases": [],
+   "oneLiner": "织席贩履出身，屡败屡战，靠一个“义”字把两兄弟和一城百姓聚成江山。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "23—63岁",
+    "identity": "汉室宗亲，蜀汉昭烈帝",
+    "appearance": "身长七尺五寸，垂手下膝，顾自见其耳；面如冠玉，唇若涂脂。",
+    "personality": [
+     "宽厚仁德",
+     "韧性极强",
+     "善以情义聚人",
+     "晚年意气用事"
+    ],
+    "temperament": "温润谦和，遇大事先让一步；哭得真，忍得久，怒极时才摔东西。",
+    "motivation": "兴复汉室，伸大义于天下。",
+    "arc": "织席贩履→屡败屡战→赤壁后取荆益→汉中王→白帝城托孤",
+    "relationships": [
+     {
+      "name": "关羽",
+      "relation": "结义二弟"
+     },
+     {
+      "name": "诸葛亮",
+      "relation": "三顾请出的相父"
+     },
+     {
+      "name": "曹操",
+      "relation": "亦敌亦师的煮酒对手"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A gentle-looking Chinese nobleman in his forties, oval jade-like face, large ears reaching near shoulder level, long arms with hands past the knees, warm moist eyes with slightly drooping lower lids, thin neat moustache, wearing a plain off-white Han silk robe with light partial armour, reddish-brown sash. Half-body portrait, soft warm key light, blurred war camp and banner background, realistic Chinese historical drama style.",
+    "promptLocal": "身长七尺五寸，垂手下膝，顾自见其耳；面如冠玉，唇若涂脂。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "仁君",
+     "逆境领袖",
+     "义"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长七尺五寸，垂手下膝，顾自见其耳；面如冠玉，唇若涂脂。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "温润宽厚的男中音",
+    "pitch": "中",
+    "pace": "偏慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "情义处微颤，决断时沉稳",
+    "prompt": "男, 温润宽厚的男中音, 中 pitch, 偏慢. 情义处微颤，决断时沉稳. Standard Mandarin, no regional accent. Reference: 仁君型，忌软弱感.",
+    "referenceHint": "仁君型，忌软弱感"
+   },
+   "seedNote": "角色码 C02　大纲定位：主角·仁　大纲分档：lead　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C03",
+   "name": "诸葛亮",
+   "importance": "protagonist",
+   "aliases": [],
+   "oneLiner": "未出茅庐已定三分，他把理想扛到秋风五丈原。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "27—54岁",
+    "identity": "蜀汉丞相，卧龙先生",
+    "appearance": "身长八尺，面如冠玉，头戴纶巾，身披鹤氅，手摇白羽扇。",
+    "personality": [
+     "深谋远虑",
+     "谨慎",
+     "勤勉",
+     "事必躬亲"
+    ],
+    "temperament": "语速平稳，先听后说；遇事不动声色，扇子停即是有杀机。",
+    "motivation": "以兴复汉室报三顾之恩。",
+    "arc": "隆中对策→火烧赤壁→入蜀治国→六出祁山→星落五丈原",
+    "relationships": [
+     {
+      "name": "刘备",
+      "relation": "知遇之主"
+     },
+     {
+      "name": "司马懿",
+      "relation": "棋逢对手"
+     },
+     {
+      "name": "姜维",
+      "relation": "衣钵传人"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A tall Chinese male strategist in his forties, pale jade-like complexion, long neat black beard, calm far-seeing eyes behind half-lidded gaze, wearing a white silk headscarf (guan) and a pale crane-feather cloak over a grey-blue robe, holding a white feather fan. Half-body portrait, soft diffused light, dim candlelit military tent background, realistic Chinese historical drama style.",
+    "promptLocal": "身长八尺，面如冠玉，头戴纶巾，身披鹤氅，手摇白羽扇。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "智绝",
+     "丞相",
+     "羽扇纶巾"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长八尺，面如冠玉，头戴纶巾，身披鹤氅，手摇白羽扇。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "清朗沉稳的男中音",
+    "pitch": "中偏低",
+    "pace": "从容不迫",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "喜怒不形于声，临终处微哑",
+    "prompt": "男, 清朗沉稳的男中音, 中偏低 pitch, 从容不迫. 喜怒不形于声，临终处微哑. Standard Mandarin, no regional accent. Reference: 智囊型，忌故作神秘.",
+    "referenceHint": "智囊型，忌故作神秘"
+   },
+   "seedNote": "角色码 C03　大纲定位：主角·智　大纲分档：lead　合并自：三分雏形"
+  },
+  {
+   "id": "C04",
+   "name": "关羽",
+   "importance": "protagonist",
+   "aliases": [],
+   "oneLiner": "面如重枣，单骑千里，他把“义”活成了一世的名字。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "25—60岁",
+    "identity": "蜀汉前将军，汉寿亭侯",
+    "appearance": "身长九尺，髯长二尺，面如重枣，唇若涂脂，丹凤眼，卧蚕眉，手持青龙偃月刀。",
+    "personality": [
+     "忠义",
+     "高傲",
+     "重诺",
+     "轻士大夫而厚士卒"
+    ],
+    "temperament": "话少声沉，怒时凤眼圆睁、髯发微张；受恩必报，受辱必记。",
+    "motivation": "以功名报兄恩，以生死守兄弟之约。",
+    "arc": "桃园结义→温酒斩华雄→挂印封金→水淹七军→走麦城",
+    "relationships": [
+     {
+      "name": "刘备",
+      "relation": "结义兄长"
+     },
+     {
+      "name": "张飞",
+      "relation": "结义三弟"
+     },
+     {
+      "name": "曹操",
+      "relation": "受厚恩而终归去的恩主"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A towering Chinese warrior in his forties, red-jujube ruddy face, long flowing black beard to the chest, phoenix eyes with upturned outer corners, silkworm-shaped brows, wearing a green battle robe over lamellar armour, holding a long guandao halberd with a green-dragon blade. Half-body portrait, low warm rim light, stormy sky background, realistic Chinese historical drama style, heroic and solemn.",
+    "promptLocal": "身长九尺，髯长二尺，面如重枣，唇若涂脂，丹凤眼，卧蚕眉，手持青龙偃月刀。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "义绝",
+     "美髯公",
+     "武圣"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长九尺，髯长二尺，面如重枣，唇若涂脂，丹凤眼，卧蚕眉，手持青龙偃月刀。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "低沉浑厚的男低音",
+    "pitch": "低",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "沉稳威严，动情处略带沙哑",
+    "prompt": "男, 低沉浑厚的男低音, 低 pitch, 慢. 沉稳威严，动情处略带沙哑. Standard Mandarin, no regional accent. Reference: 武圣型，忌粗莽.",
+    "referenceHint": "武圣型，忌粗莽"
+   },
+   "seedNote": "角色码 C04　大纲定位：主角·义　大纲分档：lead　合并自：三分雏形、乱世开局、鼎立相持"
+  },
+  {
+   "id": "C05",
+   "name": "赵云",
+   "importance": "protagonist",
+   "aliases": [],
+   "oneLiner": "长坂坡七进七出，他把一身是胆活成了常胜。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "20—50岁",
+    "identity": "蜀汉镇军将军，常山赵子龙",
+    "appearance": "身长八尺，浓眉大眼，面阔重颐，银甲白袍，持龙胆亮银枪。",
+    "personality": [
+     "胆大心细",
+     "忠诚",
+     "稳重",
+     "不居功"
+    ],
+    "temperament": "少言，临阵不乱；先护人后杀敌。",
+    "motivation": "以身为盾，护主与幼主周全。",
+    "arc": "投公孙瓒→归刘备→长坂救主→截江夺斗→力斩五将",
+    "relationships": [
+     {
+      "name": "刘备",
+      "relation": "主公"
+     },
+     {
+      "name": "诸葛亮",
+      "relation": "信赖的统帅"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A handsome Chinese general in his thirties, broad face with strong jaw, thick straight brows, bright wide eyes, silver lamellar armour over a white battle robe, holding a shining silver spear, cape flowing. Half-body portrait, cool dawn light, battlefield mist background, realistic Chinese historical drama style.",
+    "promptLocal": "身长八尺，浓眉大眼，面阔重颐，银甲白袍，持龙胆亮银枪。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "常胜将军",
+     "一身是胆"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长八尺，浓眉大眼，面阔重颐，银甲白袍，持龙胆亮银枪。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "清亮峻拔的男高音",
+    "pitch": "中偏高",
+    "pace": "干脆",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "沉稳果敢",
+    "prompt": "男, 清亮峻拔的男高音, 中偏高 pitch, 干脆. 沉稳果敢. Standard Mandarin, no regional accent. Reference: 儒将型武生.",
+    "referenceHint": "儒将型武生"
+   },
+   "seedNote": "角色码 C05　大纲定位：主角　大纲分档：lead　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C06",
+   "name": "张飞",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "当阳桥上一声吼，喝退曹军百万——他的勇与莽是同一件事。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "20—55岁",
+    "identity": "蜀汉车骑将军",
+    "appearance": "身长八尺，燕颔虎须，豹头环眼，声若巨雷，持丈八蛇矛。",
+    "personality": [
+     "勇猛",
+     "直率",
+     "暴躁",
+     "敬君子而不恤小人"
+    ],
+    "temperament": "嗓门极大，笑骂都夸张；醉后鞭挞士卒，是致命弱点。",
+    "motivation": "为兄长拼命，为义气活。",
+    "arc": "桃园结义→据水断桥→义释严颜→宕泉醉卧遇害",
+    "relationships": [
+     {
+      "name": "关羽",
+      "relation": "结义二哥"
+     },
+     {
+      "name": "刘备",
+      "relation": "结义大哥"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A massive Chinese warrior in his thirties, round boar-like eyes, wide nostrils, short bristly beard and sideburns, dark angry brows, black scale armour over a dark robe, holding a long serpent spear, mouth open in a roar. Half-body portrait, dramatic low-angle lighting, broken bridge and dust background, realistic Chinese historical drama style.",
+    "promptLocal": "身长八尺，燕颔虎须，豹头环眼，声若巨雷，持丈八蛇矛。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "万人敌",
+     "莽勇"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长八尺，燕颔虎须，豹头环眼，声若巨雷，持丈八蛇矛。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "炸雷般的男低音",
+    "pitch": "低",
+    "pace": "快而冲",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "暴烈直爽",
+    "prompt": "男, 炸雷般的男低音, 低 pitch, 快而冲. 暴烈直爽. Standard Mandarin, no regional accent. Reference: 猛将型，忌纯莽夫.",
+    "referenceHint": "猛将型，忌纯莽夫"
+   },
+   "seedNote": "角色码 C06　大纲定位：主角·勇　大纲分档：support　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C07",
+   "name": "姜维",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "识时务的降将，却把丞相的遗志扛了九伐中原。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "20—35岁",
+    "identity": "蜀汉大将军，姜伯约",
+    "appearance": "面白无须（早期），眉目锐利，银白轻甲外罩墨绿战袍。",
+    "personality": [
+     "刚烈",
+     "胆大",
+     "好学",
+     "志远"
+    ],
+    "temperament": "少言寡合，目光专注，出手果断。",
+    "motivation": "承丞相之志，续汉室之祚。",
+    "arc": "天水降蜀→受丞相衣钵→九伐中原→诈降事败自刎",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "师长"
+     },
+     {
+      "name": "邓艾",
+      "relation": "剑阁对峙的对手"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A young Chinese general in his late twenties, clean-shaven pale face, sharp determined brows, intense focused eyes, silver light armour under a dark green battle robe, hand on sword hilt. Half-body portrait, cool hard key light, dim command tent background, realistic Chinese historical drama style.",
+    "promptLocal": "面白无须（早期），眉目锐利，银白轻甲外罩墨绿战袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "麒麟儿",
+     "继志者"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 面白无须（早期），眉目锐利，银白轻甲外罩墨绿战袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "清劲的青年男声",
+    "pitch": "中",
+    "pace": "利落",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "坚毅沉郁",
+    "prompt": "男, 清劲的青年男声, 中 pitch, 利落. 坚毅沉郁. Standard Mandarin, no regional accent. Reference: 少壮派将领.",
+    "referenceHint": "少壮派将领"
+   },
+   "seedNote": "角色码 C07　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C08",
+   "name": "司马懿",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "善于忍、善于等，他把寿命当成了最后的兵器。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "40—70岁",
+    "identity": "曹魏太傅，司马仲达",
+    "appearance": "方颐大口，鹰视狼顾，灰黑长须，深青官袍。",
+    "personality": [
+     "隐忍",
+     "多谋",
+     "谨慎",
+     "极度耐心"
+    ],
+    "temperament": "喜怒不露，说话慢半拍；被人看穿时眼神先动。",
+    "motivation": "保全家族，取魏之权。",
+    "arc": "忌才被抑→受巾帼之辱而忍→耗死诸葛亮→高平陵之变",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "唯一忌惮的对手"
+     },
+     {
+      "name": "曹操",
+      "relation": "疑而用的主公"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A Chinese statesman in his fifties, square broad jaw, large mouth, hawk-like sideways glance, greying black beard, deep crow's feet, dark teal official robe with light armour underneath, hands hidden in wide sleeves. Half-body portrait, cold low-key light from the side, dim military tent background, realistic Chinese historical drama style.",
+    "promptLocal": "方颐大口，鹰视狼顾，灰黑长须，深青官袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "冢虎",
+     "忍耐大师"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方颐大口，鹰视狼顾，灰黑长须，深青官袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "低缓内敛的男中音",
+    "pitch": "中偏低",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "深不可测",
+    "prompt": "男, 低缓内敛的男中音, 中偏低 pitch, 慢. 深不可测. Standard Mandarin, no regional accent. Reference: 隐忍权臣型.",
+    "referenceHint": "隐忍权臣型"
+   },
+   "seedNote": "角色码 C08　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C09",
+   "name": "魏延",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "有将才而生反骨，他的不甘最终烧掉了自己。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—50岁",
+    "identity": "蜀汉前军师，魏延",
+    "appearance": "方面阔口，浓眉虎目，赤色战袍，擅用大刀。",
+    "personality": [
+     "骁勇",
+     "自负",
+     "桀骜",
+     "不服管"
+    ],
+    "temperament": "争功不让，言语带刺，被压制时眼神发狠。",
+    "motivation": "以奇功证明自己胜过庸常之议。",
+    "arc": "长沙投蜀→子午谷奇计不被用→脑后反骨之忌→孔明死后叛逃被斩",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "畏忌其才的主帅"
+     },
+     {
+      "name": "杨仪",
+      "relation": "死对头"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A rugged Chinese general in his forties, broad square face, thick brows, tiger eyes, short beard, crimson battle robe over dark armour, hand gripping a broad saber. Half-body portrait, harsh warm side light, smoky camp background, realistic Chinese historical drama style.",
+    "promptLocal": "方面阔口，浓眉虎目，赤色战袍，擅用大刀。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "反骨",
+     "骁将"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方面阔口，浓眉虎目，赤色战袍，擅用大刀。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "粗亮带刺的男中音",
+    "pitch": "中",
+    "pace": "急",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "桀骜不平",
+    "prompt": "男, 粗亮带刺的男中音, 中 pitch, 急. 桀骜不平. Standard Mandarin, no regional accent. Reference: 骄将型.",
+    "referenceHint": "骄将型"
+   },
+   "seedNote": "角色码 C09　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C10",
+   "name": "吕布",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "人中吕布，马中赤兔——武力天下第一，信义一钱不值。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—40岁",
+    "identity": "并州飞将，温侯",
+    "appearance": "身长一丈，细腰窄肩，面白唇红，束发紫金冠，披百花战袍，持方天画戟。",
+    "personality": [
+     "骁勇",
+     "反复",
+     "短视",
+     "贪利"
+    ],
+    "temperament": "骄矜自负，得意时仰头，被辱时暴起。",
+    "motivation": "随利而动，求一时之强。",
+    "arc": "杀丁原投董卓→凤仪亭争貂蝉→辕门射戟→白门楼授首",
+    "relationships": [
+     {
+      "name": "董卓",
+      "relation": "义父兼仇雠"
+     },
+     {
+      "name": "貂蝉",
+      "relation": "美人计中的棋子"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A tall handsome Chinese warrior in his thirties, pale face with red lips, narrow waist, broad shoulders, phoenix-flowered battle robe over gilded armour, purple-gold filigree headgear, holding a halberd with a crescent moon blade. Half-body portrait, glamorous warm key light, red banner background, realistic Chinese historical drama style.",
+    "promptLocal": "身长一丈，细腰窄肩，面白唇红，束发紫金冠，披百花战袍，持方天画戟。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "飞将",
+     "三姓家奴"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身长一丈，细腰窄肩，面白唇红，束发紫金冠，披百花战袍，持方天画戟。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "高傲嘹亮的男高音",
+    "pitch": "偏高",
+    "pace": "快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "骄狂张扬",
+    "prompt": "男, 高傲嘹亮的男高音, 偏高 pitch, 快. 骄狂张扬. Standard Mandarin, no regional accent. Reference: 骄将型.",
+    "referenceHint": "骄将型"
+   },
+   "seedNote": "角色码 C10　大纲定位：配角　大纲分档：support　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C11",
+   "name": "周瑜",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "曲有误，周郎顾——三十六岁燃尽的天才统帅。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "24—36岁",
+    "identity": "东吴大都督",
+    "appearance": "姿貌风流，长身玉立，面如美玉，剑眉入鬓，束发金冠，白袍银甲。",
+    "personality": [
+     "英达",
+     "多才",
+     "好胜",
+     "气量偏窄"
+    ],
+    "temperament": "笑时从容，被压制时咬牙；病中仍强起督战。",
+    "motivation": "为东吴争天下，也为一口气。",
+    "arc": "榻上定策→赤壁主战→南郡争城→三气归于巴丘",
+    "relationships": [
+     {
+      "name": "鲁肃",
+      "relation": "继任与被继任"
+     },
+     {
+      "name": "诸葛亮",
+      "relation": "既合作又相忌"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A handsome young Chinese commander in his thirties, jade-white complexion, sword-like brows, refined features, white battle robe over silver armour, golden hair crown, hand resting on sword hilt. Half-body portrait, soft golden hour light, river breeze and warship rail background, realistic Chinese historical drama style.",
+    "promptLocal": "姿貌风流，长身玉立，面如美玉，剑眉入鬓，束发金冠，白袍银甲。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "美周郎",
+     "赤壁主帅"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 姿貌风流，长身玉立，面如美玉，剑眉入鬓，束发金冠，白袍银甲。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "清俊有力的青年男声",
+    "pitch": "中偏高",
+    "pace": "明快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "英爽带郁",
+    "prompt": "男, 清俊有力的青年男声, 中偏高 pitch, 明快. 英爽带郁. Standard Mandarin, no regional accent. Reference: 儒将型.",
+    "referenceHint": "儒将型"
+   },
+   "seedNote": "角色码 C11　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C12",
+   "name": "孙权",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "坐断东南，能忍能断，他把父兄的基业守成了三分之一。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "19—50岁",
+    "identity": "东吴大帝",
+    "appearance": "碧眼紫髯，方颐大口，形貌奇伟。",
+    "personality": [
+     "果决",
+     "善用人",
+     "能忍",
+     "晚年猜忌"
+    ],
+    "temperament": "议事时多听少言，定策后不容再议；晚年多疑嗜杀。",
+    "motivation": "保据江东，伺机问鼎。",
+    "arc": "少年袭位→赤壁决计→荆州借还之争→称帝→二宫之乱",
+    "relationships": [
+     {
+      "name": "周瑜",
+      "relation": "倚重的统帅"
+     },
+     {
+      "name": "刘备",
+      "relation": "姻亲兼劲敌"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A Chinese warlord in his thirties, unusual appearance with greenish-tinted deep eyes and a purple-black beard, square broad jaw, large mouth, imposing build, dark blue robe with gilded armour trim. Half-body portrait, cool key light from a palace window, dim hall background, realistic Chinese historical drama style.",
+    "promptLocal": "碧眼紫髯，方颐大口，形貌奇伟。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "碧眼儿",
+     "江东之主"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 碧眼紫髯，方颐大口，形貌奇伟。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "方圆沉着的男中音",
+    "pitch": "中",
+    "pace": "稳",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "少年锐气到晚年阴鸷",
+    "prompt": "男, 方圆沉着的男中音, 中 pitch, 稳. 少年锐气到晚年阴鸷. Standard Mandarin, no regional accent. Reference: 守成雄主型.",
+    "referenceHint": "守成雄主型"
+   },
+   "seedNote": "角色码 C12　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C13",
+   "name": "鲁肃",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "看似忠厚的和事佬，却是孙刘联盟最清醒的操盘手。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—50岁",
+    "identity": "东吴鲁肃",
+    "appearance": "体貌魁伟，宽面浓眉，常带宽厚的笑，青袍束带。",
+    "personality": [
+     "忠厚",
+     "远见",
+     "大局观",
+     "外柔内刚"
+    ],
+    "temperament": "先听后言，被骂也不还口，一开口就是大局。",
+    "motivation": "维持孙刘联盟共抗曹操。",
+    "arc": "榻上策→力主联刘→借荆州→单刀会→早逝联盟裂",
+    "relationships": [
+     {
+      "name": "周瑜",
+      "relation": "前后任都督"
+     },
+     {
+      "name": "关羽",
+      "relation": "单刀会对手"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A stout broad-shouldered Chinese statesman in his forties, wide face, thick brows, kind squinting eyes, short neat beard, teal-blue robe with a dark sash. Half-body portrait, warm soft light, riverside camp background, realistic Chinese historical drama style.",
+    "promptLocal": "体貌魁伟，宽面浓眉，常带宽厚的笑，青袍束带。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "榻上策",
+     "联盟派"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 体貌魁伟，宽面浓眉，常带宽厚的笑，青袍束带。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "宽厚朴实的男中音",
+    "pitch": "中",
+    "pace": "不急不缓",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "诚恳固执",
+    "prompt": "男, 宽厚朴实的男中音, 中 pitch, 不急不缓. 诚恳固执. Standard Mandarin, no regional accent. Reference: 长者型谋臣.",
+    "referenceHint": "长者型谋臣"
+   },
+   "seedNote": "角色码 C13　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C14",
+   "name": "邓艾",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "口吃的偷渡者，用奇险一战终结了蜀汉。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "50—60岁",
+    "identity": "曹魏镇西将军",
+    "appearance": "形貌短小，口吃，目光锐利，深灰戎装。",
+    "personality": [
+     "坚毅",
+     "善奇谋",
+     "勇猛",
+     "目中无人"
+    ],
+    "temperament": "结巴但不怯，越险越冷静。",
+    "motivation": "以奇功立身。",
+    "arc": "偷渡阴平→破诸葛瞻→取成都→恃功被收",
+    "relationships": [
+     {
+      "name": "钟会",
+      "relation": "争功的同僚"
+     },
+     {
+      "name": "姜维",
+      "relation": "剑阁对手"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A short slight Chinese general in his fifties, sharp alert eyes, prominent brow ridge, thin lips, receding grey hair, dark grey worn battle armour, hand on sword hilt. Half-body portrait, harsh cold mountain light, misty cliff background, realistic Chinese historical drama style.",
+    "promptLocal": "形貌短小，口吃，目光锐利，深灰戎装。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "阴平偷渡",
+     "灭蜀首功"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 形貌短小，口吃，目光锐利，深灰戎装。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "干涩沙哑的男声",
+    "pitch": "中",
+    "pace": "结巴停顿",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "坚韧冷硬",
+    "prompt": "男, 干涩沙哑的男声, 中 pitch, 结巴停顿. 坚韧冷硬. Standard Mandarin, no regional accent. Reference: 奇将型，口吃不可丑化.",
+    "referenceHint": "奇将型，口吃不可丑化"
+   },
+   "seedNote": "角色码 C14　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C15",
+   "name": "曹丕",
+   "importance": "supporting",
+   "aliases": [],
+   "oneLiner": "被父亲说“不类我”的世子，用十五年隐忍换来代汉。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—40岁",
+    "identity": "魏文帝",
+    "appearance": "方面大耳，眉清目秀，黄初冠服。",
+    "personality": [
+     "深沉",
+     "善文",
+     "猜忌",
+     "务实"
+    ],
+    "temperament": "表面宽雅，内心记仇；写诗与夺权同样熟练。",
+    "motivation": "完成父亲未竟的代汉。",
+    "arc": "夺世子之位→受禅称帝→迁都洛阳→伐吴无功",
+    "relationships": [
+     {
+      "name": "曹操",
+      "relation": "父亲"
+     },
+     {
+      "name": "曹植",
+      "relation": "争储的弟弟"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A refined Chinese prince in his thirties, broad face with large ears, clear delicate features, calm reserved eyes, black moustache and thin beard, black imperial robe with golden embroidery and a flat royal crown. Half-body portrait, cool palace light, dark hall background, realistic Chinese historical drama style.",
+    "promptLocal": "方面大耳，眉清目秀，黄初冠服。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "代汉建魏",
+     "文帝"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方面大耳，眉清目秀，黄初冠服。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "温雅内冷的男中音",
+    "pitch": "中",
+    "pace": "徐缓",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "克制权威",
+    "prompt": "男, 温雅内冷的男中音, 中 pitch, 徐缓. 克制权威. Standard Mandarin, no regional accent. Reference: 文治帝王型.",
+    "referenceHint": "文治帝王型"
+   },
+   "seedNote": "角色码 C15　大纲定位：配角　大纲分档：support　合并自：三分雏形"
+  },
+  {
+   "id": "C16",
+   "name": "刘禅",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "乐不思蜀的亡国之君，也许是最早看懂生存规则的人。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "17—45岁",
+    "identity": "蜀汉后主",
+    "appearance": "白净面皮，眉目和柔，身材微胖，冕服或常服。",
+    "personality": [
+     "无为",
+     "享乐",
+     "胆小",
+     "通透（存疑）"
+    ],
+    "temperament": "遇事推给臣下，被问急了就笑。",
+    "motivation": "活下去，别折腾。",
+    "arc": "白帝受孤→委政诸葛→宠信黄皓→出降→乐不思蜀",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "相父"
+     },
+     {
+      "name": "刘谌",
+      "relation": "殉国的儿子"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A plump pale young Chinese emperor in his twenties, soft round face, gentle brows, slightly vacant eyes, neat short moustache, black imperial robe with golden dragon embroidery and a beaded crown. Half-body portrait, soft flat palace light, dim throne hall background, realistic Chinese historical drama style.",
+    "promptLocal": "白净面皮，眉目和柔，身材微胖，冕服或常服。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "阿斗",
+     "乐不思蜀"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 白净面皮，眉目和柔，身材微胖，冕服或常服。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "偏软的青年男声",
+    "pitch": "中偏高",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "无欲无求",
+    "prompt": "男, 偏软的青年男声, 中偏高 pitch, 慢. 无欲无求. Standard Mandarin, no regional accent. Reference: 庸主型，不演成白痴.",
+    "referenceHint": "庸主型，不演成白痴"
+   },
+   "seedNote": "角色码 C16　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  },
+  {
+   "id": "C17",
+   "name": "袁绍",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "四世三公的家世压垮了他——多谋而寡断，好谋而无断。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—50岁",
+    "identity": "汉末大将军，袁绍",
+    "appearance": "仪表堂堂，须髯俊美，体胖，华服玉带。",
+    "personality": [
+     "好名",
+     "多谋寡断",
+     "刚愎",
+     "爱面子"
+    ],
+    "temperament": "议事反复，被顶撞就翻脸；病中更听小人之言。",
+    "motivation": "以名门正统取天下。",
+    "arc": "诛宦官→讨董为盟主→取冀州→官渡大败→病死",
+    "relationships": [
+     {
+      "name": "曹操",
+      "relation": "少年同游的死敌"
+     },
+     {
+      "name": "袁术",
+      "relation": "异母弟"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A corpulent imposing Chinese lord in his forties, handsome thick beard, well-groomed hair, heavy jowls, anxious proud eyes, luxurious dark crimson robe with jade belt. Half-body portrait, warm lamplight, ornate tent background, realistic Chinese historical drama style.",
+    "promptLocal": "仪表堂堂，须髯俊美，体胖，华服玉带。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "名门",
+     "官渡败者"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 仪表堂堂，须髯俊美，体胖，华服玉带。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "洪亮但发虚的男中音",
+    "pitch": "中",
+    "pace": "犹豫停顿",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "矜骄中带焦躁",
+    "prompt": "男, 洪亮但发虚的男中音, 中 pitch, 犹豫停顿. 矜骄中带焦躁. Standard Mandarin, no regional accent. Reference: 贵族军阀型.",
+    "referenceHint": "贵族军阀型"
+   },
+   "seedNote": "角色码 C17　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C18",
+   "name": "董卓",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "带来西凉铁骑，也带来燃烧的洛阳。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "50—60岁",
+    "identity": "汉相国，董卓",
+    "appearance": "体肥肉堕，腹大如鼓，面黑多须，金甲锦袍。",
+    "personality": [
+     "残暴",
+     "贪婪",
+     "骄妄",
+     "外粗内奸"
+    ],
+    "temperament": "杀人不眨眼，得意时抚腹大笑；对吕布却患得患失。",
+    "motivation": "挟天子以自重，取代汉室。",
+    "arc": "入洛阳→废立天子→焚都迁长安→受貂蝉离间→被诛尸燃脐",
+    "relationships": [
+     {
+      "name": "吕布",
+      "relation": "义子兼催命符"
+     },
+     {
+      "name": "李儒",
+      "relation": "谋主"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "An obese Chinese warlord in his fifties, dark greasy face, heavy jowls, thick unkempt beard, small cruel eyes, golden scale armour over a crimson brocade robe, hand resting on his fat belly. Half-body portrait, harsh fire-lit key light from below, burning palace silhouette background, realistic Chinese historical drama style.",
+    "promptLocal": "体肥肉堕，腹大如鼓，面黑多须，金甲锦袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "乱世祸首",
+     "西凉军阀"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 体肥肉堕，腹大如鼓，面黑多须，金甲锦袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "粗浊低沉的男低音",
+    "pitch": "低",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "暴虐骄狂",
+    "prompt": "男, 粗浊低沉的男低音, 低 pitch, 慢. 暴虐骄狂. Standard Mandarin, no regional accent. Reference: 暴厉权臣型.",
+    "referenceHint": "暴厉权臣型"
+   },
+   "seedNote": "角色码 C18　大纲定位：功能角色　大纲分档：functional　合并自：乱世开局"
+  },
+  {
+   "id": "C19",
+   "name": "献帝",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "从被董卓摆布的少年，到衣带诏里孤注一掷的傀儡天子。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "9—40岁",
+    "identity": "汉献帝",
+    "appearance": "幼时面如满月，长成后清瘦苍白，眉目含愁，冕服素净。",
+    "personality": [
+     "聪慧",
+     "隐忍",
+     "悲凉",
+     "偶有血性"
+    ],
+    "temperament": "轻声说话，眼神先四处看看；泣血时反而平静。",
+    "motivation": "保住汉祚与自己和伏后的命。",
+    "arc": "被废立→东归洛阳→曹操迎驾→衣带诏事败→禅位",
+    "relationships": [
+     {
+      "name": "曹操",
+      "relation": "权臣"
+     },
+     {
+      "name": "伏皇后",
+      "relation": "被害的妻子"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A thin pale young Chinese emperor in his late twenties, oval gaunt face, sad heavy-lidded eyes, faint moustache, plain black imperial robe with subdued embroidery and a beaded crown. Half-body portrait, dim cold palace light, dark hall curtain background, realistic Chinese historical drama style.",
+    "promptLocal": "幼时面如满月，长成后清瘦苍白，眉目含愁，冕服素净。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "汉祚末主",
+     "衣带诏"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 幼时面如满月，长成后清瘦苍白，眉目含愁，冕服素净。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "清瘦带怯的青年男声",
+    "pitch": "中偏高",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "悲凉压抑",
+    "prompt": "男, 清瘦带怯的青年男声, 中偏高 pitch, 慢. 悲凉压抑. Standard Mandarin, no regional accent. Reference: 傀儡帝王型.",
+    "referenceHint": "傀儡帝王型"
+   },
+   "seedNote": "角色码 C19　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形、乱世开局"
+  },
+  {
+   "id": "C20",
+   "name": "蔡瑁",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "识水战的荆州降将，偏偏撞上反间计。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—45岁",
+    "identity": "荆州水军统帅",
+    "appearance": "方面短须，目光精明，深青战袍。",
+    "personality": [
+     "圆滑",
+     "识时务",
+     "谨慎"
+    ],
+    "temperament": "见风使舵，说话留三分。",
+    "motivation": "保住身家与爵位。",
+    "arc": "降曹掌水军→被周瑜反间→蔡瑁张飞（谐音）之谶→被斩",
+    "relationships": [
+     {
+      "name": "曹操",
+      "relation": "用人而疑之的主帅"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A crafty-looking Chinese naval officer in his late thirties, square face, short trimmed beard, shrewd darting eyes, dark teal battle robe over light armour. Half-body portrait, cool river-mist light, wooden warship deck background, realistic Chinese historical drama style.",
+    "promptLocal": "方面短须，目光精明，深青战袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "水军都督",
+     "反间计牺牲品"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方面短须，目光精明，深青战袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "油滑的男中音",
+    "pitch": "中",
+    "pace": "快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "谨小慎微",
+    "prompt": "男, 油滑的男中音, 中 pitch, 快. 谨小慎微. Standard Mandarin, no regional accent. Reference: 降将型.",
+    "referenceHint": "降将型"
+   },
+   "seedNote": "角色码 C20　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  },
+  {
+   "id": "C21",
+   "name": "曹仁",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "江陵孤城守到箭尽，曹家宗室的硬骨头。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—50岁",
+    "identity": "曹魏大司马，曹仁",
+    "appearance": "方面阔口，浓眉虎目，黑甲红袍。",
+    "personality": [
+     "勇猛",
+     "忠诚",
+     "能守",
+     "急躁"
+    ],
+    "temperament": "危急时反而暴躁骂阵。",
+    "motivation": "为曹家守土。",
+    "arc": "江陵拒周瑜→潼关守渭南→襄樊被关羽水淹→拒战司马懿被激出兵",
+    "relationships": [
+     {
+      "name": "曹操",
+      "relation": "从弟兼主公"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A rugged Chinese general in his forties, broad face, thick brows, fierce tiger eyes, short bristly beard, black lamellar armour over a red battle robe. Half-body portrait, harsh cold light, besieged city wall background, realistic Chinese historical drama style.",
+    "promptLocal": "方面阔口，浓眉虎目，黑甲红袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "守城名将",
+     "宗室"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方面阔口，浓眉虎目，黑甲红袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "粗壮洪亮的男中音",
+    "pitch": "中偏低",
+    "pace": "急",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "急躁忠勇",
+    "prompt": "男, 粗壮洪亮的男中音, 中偏低 pitch, 急. 急躁忠勇. Standard Mandarin, no regional accent. Reference: 守将型.",
+    "referenceHint": "守将型"
+   },
+   "seedNote": "角色码 C21　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形、鼎立相持"
+  },
+  {
+   "id": "C22",
+   "name": "黄盖",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "苦肉计里挨了五十脊杖的老将，用一身血换来东风之火。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "60—65岁",
+    "identity": "东吴三代老将",
+    "appearance": "白发苍髯，身有旧伤，赤裸上身伏地受杖（受刑时），金甲（出战时）。",
+    "personality": [
+     "老辣",
+     "忠勇",
+     "忍痛",
+     "不服老"
+    ],
+    "temperament": "沉默承压，一句怨言没有；点火时血还在流。",
+    "motivation": "以残年换破曹一击。",
+    "arc": "献火攻计→受苦肉刑→诈降书→火烧赤壁中箭落水",
+    "relationships": [
+     {
+      "name": "周瑜",
+      "relation": "主帅"
+     },
+     {
+      "name": "阚泽",
+      "relation": "送诈降书的同谋"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "An elderly Chinese warrior in his sixties, white hair and white beard, lean muscular torso covered with old scars, bruised and bleeding back from a beating, weathered determined face, clenching teeth. Half-body portrait, harsh torchlight, dim ship cabin background, realistic Chinese historical drama style.",
+    "promptLocal": "白发苍髯，身有旧伤，赤裸上身伏地受杖（受刑时），金甲（出战时）。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "苦肉计",
+     "火攻发起者"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 白发苍髯，身有旧伤，赤裸上身伏地受杖（受刑时），金甲（出战时）。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "苍劲沙哑的老年男声",
+    "pitch": "偏低",
+    "pace": "慢",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "悲壮坚定",
+    "prompt": "男, 苍劲沙哑的老年男声, 偏低 pitch, 慢. 悲壮坚定. Standard Mandarin, no regional accent. Reference: 老将型.",
+    "referenceHint": "老将型"
+   },
+   "seedNote": "角色码 C22　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  },
+  {
+   "id": "C23",
+   "name": "庞统",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "号凤雏，与卧龙齐名，却死在落凤坡一个名字上。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "30—36岁",
+    "identity": "蜀汉军师中郎将",
+    "appearance": "浓眉掀鼻，黑面短髯，形容古怪，铁冠道袍。",
+    "personality": [
+     "才高",
+     "疏放",
+     "急进",
+     "不修边幅"
+    ],
+    "temperament": "说话直，不把权贵放眼里；争功心切。",
+    "motivation": "以奇功证卧龙之名不虚。",
+    "arc": "耒阳理事→献连环计→争入西川→落凤坡中伏",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "齐名同僚"
+     },
+     {
+      "name": "刘备",
+      "relation": "起初轻慢他的主公"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "An eccentric Chinese strategist in his thirties, dark complexion, thick bushy brows and an upturned nose, short bristly beard, untidy hair under an iron daoist cap, rough grey robe. Half-body portrait, harsh noon light, mountain pass background, realistic Chinese historical drama style.",
+    "promptLocal": "浓眉掀鼻，黑面短髯，形容古怪，铁冠道袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "凤雏",
+     "连环计"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 浓眉掀鼻，黑面短髯，形容古怪，铁冠道袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "粗直的男中音",
+    "pitch": "中",
+    "pace": "快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "傲气外露",
+    "prompt": "男, 粗直的男中音, 中 pitch, 快. 傲气外露. Standard Mandarin, no regional accent. Reference: 奇士型.",
+    "referenceHint": "奇士型"
+   },
+   "seedNote": "角色码 C23　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  },
+  {
+   "id": "C24",
+   "name": "孟获",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "南中蛮王，七擒七纵之后成了蜀汉最意外的信徒。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "35—45岁",
+    "identity": "南中蛮王",
+    "appearance": "身材魁伟，深肤浓眉，赤足披羽，金环穿耳，持藤甲或铁锤。",
+    "personality": [
+     "勇悍",
+     "直爽",
+     "重诺",
+     "不服理只服力"
+    ],
+    "temperament": "暴怒时吼叫，心服后跪拜不悔。",
+    "motivation": "保南中自治，不服外来之压。",
+    "arc": "三番反叛→七擒七纵→心服归顺→誓不再反",
+    "relationships": [
+     {
+      "name": "诸葛亮",
+      "relation": "征服者与恩主"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A powerfully built Southern Chinese chieftain in his forties, deep tanned skin, thick brows, wide nose, feathered cloak over bare chest, gold ear rings, bare feet, holding an iron mace. Half-body portrait, harsh tropical sunlight, jungle mist background, realistic Chinese historical drama style.",
+    "promptLocal": "身材魁伟，深肤浓眉，赤足披羽，金环穿耳，持藤甲或铁锤。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "南蛮王",
+     "七擒七纵"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 身材魁伟，深肤浓眉，赤足披羽，金环穿耳，持藤甲或铁锤。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "洪亮粗豪的男声",
+    "pitch": "中",
+    "pace": "快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "桀骜到心悦诚服",
+    "prompt": "男, 洪亮粗豪的男声, 中 pitch, 快. 桀骜到心悦诚服. Standard Mandarin, no regional accent. Reference: 异域酋长型.",
+    "referenceHint": "异域酋长型"
+   },
+   "seedNote": "角色码 C24　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  },
+  {
+   "id": "C25",
+   "name": "司马昭",
+   "importance": "minor",
+   "aliases": [],
+   "oneLiner": "兄长铺路他收果，弑君之名也是他背下的。",
+   "persona": {
+    "gender": "男",
+    "ageRange": "40—50岁",
+    "identity": "曹魏权臣，晋王",
+    "appearance": "方面大口，须髯浓密，深紫官袍。",
+    "personality": [
+     "果决",
+     "狠辣",
+     "善机变",
+     "好胜"
+    ],
+    "temperament": "说干就干，不等天时；被挡路就拔剑。",
+    "motivation": "压下一切反对，完成代魏。",
+    "arc": "淮南平叛→南阙弑君之责→灭蜀→病死，子炎受禅",
+    "relationships": [
+     {
+      "name": "司马懿",
+      "relation": "父亲"
+     },
+     {
+      "name": "曹髦",
+      "relation": "被弑的少帝"
+     }
+    ],
+    "evidence": []
+   },
+   "image": {
+    "prompt": "A stern Chinese statesman in his forties, square face with large mouth, thick black beard, hard decisive eyes, dark purple official robe over light armour, hand on sword hilt. Half-body portrait, cold hard light, dim palace hall background, realistic Chinese historical drama style.",
+    "promptLocal": "方面大口，须髯浓密，深紫官袍。",
+    "negativePrompt": "plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers",
+    "tags": [
+     "弑君",
+     "晋室之基"
+    ],
+    "sheet": "Single character model sheet on ONE 16:9 landscape canvas. LEFT ~34%: one bust portrait, neutral expression, plain background, head-and-shoulders. CENTER: full-body standing figure, front view, showing costume and weapons clearly. RIGHT: three expression close-ups (angry / smiling / doubtful) and one signature-prop detail. Thin hairline rules divide zones. Character: 方面大口，须髯浓密，深紫官袍。 Consistent face, hairstyle, costume and colour palette across all zones. Realistic Chinese historical drama style. plastic or waxy skin, over-smoothed airbrushed complexion, poreless doll face, dead flat eyes, perfectly symmetrical face, modern objects, anachronistic armour, Japanese-style armour, text, watermark, signature, extra fingers"
+   },
+   "voice": {
+    "timbre": "硬朗冷厉的男中音",
+    "pitch": "中",
+    "pace": "快",
+    "accent": "标准官话，无明显地域色彩",
+    "emotion": "冷酷果决",
+    "prompt": "男, 硬朗冷厉的男中音, 中 pitch, 快. 冷酷果决. Standard Mandarin, no regional accent. Reference: 权臣型.",
+    "referenceHint": "权臣型"
+   },
+   "seedNote": "角色码 C25　大纲定位：功能角色　大纲分档：functional　合并自：三分雏形"
+  }
+ ]
+}

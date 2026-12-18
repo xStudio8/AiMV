@@ -41,6 +41,6 @@
 ## 验收
 - [ ] 场景资产齐全，无漂浮/穿模
 - [ ] 场景文件可被 s08 / s09 直接加载
-- [ ] `python -m unittest discover -s Scripts/MV/tests -t Scripts/MV` 通过
-- [ ] `python Scripts/MV/qa/verify_docs.py` 断链为 0
+- [ ] `python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV` 通过
+- [ ] `python Scripts/MV/pipelines/qa/verify_docs.py` 断链为 0
 - [ ] `pwsh -File Scripts/MV/verify_mv_full.ps1 -Mode Offline` 的离线项 PASS（UE 项按环境 PENDING）

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "他到底是个什么样的人啊？",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc112_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

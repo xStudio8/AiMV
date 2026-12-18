@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep46_03",
+ "line": "你两家各赌法力，猜那柜中是何宝贝。",
+ "speaker": "教僧",
+ "speaker_raw": "教僧",
+ "verb": "道",
+ "ep": 46,
+ "shot_id": "sr100_ep46_sc11_sh03",
+ "status": "parsed"
+}

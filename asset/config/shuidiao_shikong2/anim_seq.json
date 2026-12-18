@@ -1,0 +1,26 @@
+{
+  "song_ref": "shuidiao_shikong2",
+  "lip_sync": {
+    "source": "Audio2Face",
+    "curve_scale": 1.0
+  },
+  "look_at": {
+    "target": "camera",
+    "weight": 0.8
+  },
+  "body": [
+    {
+      "t": 0,
+      "locomotion": "idle_sway"
+    },
+    {
+      "t": 14.6,
+      "pose": "hero_front"
+    },
+    {
+      "t": 58.39,
+      "locomotion": "stage_sway"
+    }
+  ],
+  "hand_keyed": false
+}

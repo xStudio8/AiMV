@@ -1,0 +1,13 @@
+{
+ "char_id": "ch_taishang",
+ "name": "太上老君",
+ "role": "supporting",
+ "appearance_seed": 8182,
+ "aliases": [
+  "太上老君",
+  "老君",
+  "太上道祖",
+  "道祖"
+ ],
+ "note": "阶段一基线：妖怪/配角，按需出现"
+}

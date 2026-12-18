@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_02",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "好的，谢谢您抽出了宝贵的时间。",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc102_sh02"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

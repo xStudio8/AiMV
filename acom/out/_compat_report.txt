@@ -1,0 +1,40 @@
+IK_Mannequin chains (28): ['Root', 'Spine', 'Neck', 'Head', 'LeftLeg', 'LeftClavicle', 'LeftArm', 'LeftIndexMetacarpal', 'LeftMiddleMetacarpal', 'LeftRingMetacarpal', 'LeftPinkyMetacarpal', 'LeftThumb', 'LeftIndex', 'LeftMiddle', 'LeftRing', 'LeftPinky', 'RightLeg', 'RightClavicle', 'RightArm', 'RightIndexMetacarpal', 'RightMiddleMetacarpal', 'RightRingMetacarpal', 'RightPinkyMetacarpal', 'RightThumb', 'RightIndex', 'RightMiddle', 'RightRing', 'RightPinky']
+============================================================
+[Beta] skel=/Game/AnimationSample/Assets/characters/ch_beta_ue/Rigs/Beta_Skel
+  anims=18
+  bones(union of <=5 anims)=407
+  chains=10/10 [('Root', 'root', 'root'), ('Spine', 'spinepelvis_env', 'spinechest_env'), ('Neck', 'headneck_0_env', 'headneck_2_env'), ('Head', 'head_env', 'headend_jnt'), ('LeftClavicle', 'l_arm_clavicle_env', 'l_arm_clavicle_env'), ('LeftArm', 'l_arm_shouldertwist0_env', 'l_arm_hand_env'), ('RightClavicle', 'r_arm_clavicle_env', 'r_arm_clavicle_env'), ('RightArm', 'r_arm_shouldertwist0_env', 'r_arm_hand_env'), ('LeftLeg', 'l_leg_hip_env', 'l_leg_ankle_env'), ('RightLeg', 'r_leg_hip_env', 'r_leg_ankle_env')]
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0010/AnimWorkspace/Anim_Beta_02_010_0010 tracks=407 moving=268
+============================================================
+[Gamma] skel=/Game/AnimationSample/Assets/characters/ch_gamma_ue/Rigs/Gamma_Skel
+  anims=12
+  bones(union of <=5 anims)=478
+  chains=10/10 [('Root', 'root', 'root'), ('Spine', 'spinepelvis_env', 'spinechest_env'), ('Neck', 'headneck_0_env', 'headneck_2_env'), ('Head', 'head_env', 'headend_jnt'), ('LeftClavicle', 'l_shoulder_env', 'l_shoulder_env'), ('LeftArm', 'l_arm_shouldertwist0_env', 'l_arm_wrist_env'), ('RightClavicle', 'r_shoulder_env', 'r_shoulder_env'), ('RightArm', 'r_arm_shouldertwist0_env', 'r_arm_wrist_env'), ('LeftLeg', 'l_hip_env', 'l_leg_ankle_env'), ('RightLeg', 'r_hip_env', 'r_leg_ankle_env')]
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0010/AnimWorkspace/Anim_Gamma_02_010_0010 tracks=478 moving=64
+============================================================
+[Alpha] skel=/Game/AnimationSample/Assets/characters/ch_alpha_ue/Rigs/Alpha_Skel
+  anims=5
+  bones(union of <=5 anims)=324
+  chains=10/10 [('Root', 'root', 'root'), ('Spine', 'spinepelvis_env', 'spinechest_env'), ('Neck', 'headneck_0_env', 'headneck_2_env'), ('Head', 'head_env', 'headend_jnt'), ('LeftClavicle', 'l_arm_clavicle_env', 'l_arm_clavicle_env'), ('LeftArm', 'l_arm_shouldertwist0_env', 'l_arm_hand_env'), ('RightClavicle', 'r_arm_clavicle_env', 'r_arm_clavicle_env'), ('RightArm', 'r_arm_shouldertwist0_env', 'r_arm_hand_env'), ('LeftLeg', 'l_leg_hip_env', 'l_leg_ankle_env'), ('RightLeg', 'r_leg_hip_env', 'r_leg_ankle_env')]
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0060/AnimWorkspace/Anim_Alpha_02_010_0060 tracks=324 moving=91
+============================================================
+[Delta] skel=/Game/AnimationSample/Assets/characters/ch_delta_ue/Rigs/Delta_Skel
+  anims=6
+  bones(union of <=5 anims)=448
+  chains=10/10 [('Root', 'root', 'root'), ('Spine', 'spinepelvis_env', 'spinechest_env'), ('Neck', 'headneck_0_env', 'headneck_2_env'), ('Head', 'head_env', 'headend_jnt'), ('LeftClavicle', 'l_arm_clavicle_env', 'l_arm_clavicle_env'), ('LeftArm', 'l_arm_shouldertwist0_env', 'l_arm_hand_env'), ('RightClavicle', 'r_arm_clavicle_env', 'r_arm_clavicle_env'), ('RightArm', 'r_arm_shouldertwist0_env', 'r_arm_hand_env'), ('LeftLeg', 'l_leg_hip_env', 'l_leg_ankle_env'), ('RightLeg', 'r_leg_hip_env', 'r_leg_ankle_env')]
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0080/AnimWorkspace/Anim_Delta_02_010_0080 tracks=448 moving=151
+============================================================
+[Omega] skel=/Game/AnimationSample/Assets/characters/ch_omega_ue/Rigs/Omega_Skel
+  anims=7
+  bones(union of <=5 anims)=19
+  chains=1/10 [('Root', 'root', 'root')]
+  MISSING: ['Spine(start=None,end=None)', 'Neck(start=None,end=None)', 'Head(start=None,end=None)', 'LeftClavicle(start=None,end=None)', 'LeftArm(start=None,end=None)', 'RightClavicle(start=None,end=None)', 'RightArm(start=None,end=None)', 'LeftLeg(start=None,end=None)', 'RightLeg(start=None,end=None)']
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0080/AnimWorkspace/Anim_Omega_02_010_0080 tracks=19 moving=13
+============================================================
+[Robot] skel=/Game/AnimationSample/Assets/characters/ch_robot_ue/Rigs/Robot_Skel
+  anims=110
+  bones(union of <=5 anims)=147
+  chains=10/10 [('Root', 'root', 'root'), ('Spine', 'spinepelvis_env', 'spinechest_env'), ('Neck', 'headneck_0_env', 'headneck_1_env'), ('Head', 'head_env', 'headend_jnt'), ('LeftClavicle', 'l_arm_clavicle_env', 'l_arm_clavicle_env'), ('LeftArm', 'l_arm_shouldertwist0_env', 'l_arm_hand_env'), ('RightClavicle', 'r_arm_clavicle_env', 'r_arm_clavicle_env'), ('RightArm', 'r_arm_shouldertwist0_env', 'r_arm_hand_env'), ('LeftLeg', 'l_hip_env', 'l_leg_ankle_env'), ('RightLeg', 'r_hip_env', 'r_leg_ankle_env')]
+  sample anim /Game/AnimationSample/Episodes/02_intro_beta/02_010_0020/AnimWorkspace/Anim_Robot_01_02_010_0020 tracks=147 moving=29
+============================================================
+RESULT: compatible=5/6

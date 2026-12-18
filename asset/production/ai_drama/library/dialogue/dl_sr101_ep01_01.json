@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "大江？哦。",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc126_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

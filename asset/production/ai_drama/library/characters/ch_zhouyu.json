@@ -1,0 +1,13 @@
+{
+  "char_id": "ch_zhouyu", "name": "周瑜", "aliases": ["公瑾","都督"],
+  "base": {
+    "species": "human", "model_ref": "ue:/Game/Chars/Sanguo/SK_Zhouyu", "seed": 30211,
+    "appearance": { "height_cm": 182, "costume": "wu_general_armor", "beard": "short", "hair": "topknot" },
+    "voice_id": "vo_male_baritone"
+  },
+  "variants": {
+    "ch_zhouyu_v_command": { "desc": "点将披甲", "diff": { "appearance": { "costume": "wu_general_armor_full", "cloak": true } } },
+    "ch_zhouyu_v_casual":  { "desc": "便服抚琴", "diff": { "appearance": { "costume": "hanfu_scholar", "armor": false } } }
+  },
+  "used_in": ["sr002"]
+}

@@ -1,0 +1,3903 @@
+{
+ "count": 335,
+ "entries": [
+  {
+   "dialogue_id": "dl_sr100_ep01_02",
+   "speaker": "众猴都",
+   "ep": 1,
+   "shot_id": "sr100_ep01_sc12_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep01_03",
+   "speaker": "都",
+   "ep": 1,
+   "shot_id": "sr100_ep01_sc19_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep01_01",
+   "speaker": "ch_wukong",
+   "ep": 1,
+   "shot_id": "sr100_ep01_sc39_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep100_02",
+   "speaker": "叫苦连天的",
+   "ep": 100,
+   "shot_id": "sr100_ep100_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep100_03",
+   "speaker": "即下楼相迎",
+   "ep": 100,
+   "shot_id": "sr100_ep100_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep100_01",
+   "speaker": "ch_tangmonk",
+   "ep": 100,
+   "shot_id": "sr100_ep100_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep14_02",
+   "speaker": "众家僮",
+   "ep": 14,
+   "shot_id": "sr100_ep14_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep14_03",
+   "speaker": "乱招手",
+   "ep": 14,
+   "shot_id": "sr100_ep14_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep14_04",
+   "speaker": "问",
+   "ep": 14,
+   "shot_id": "sr100_ep14_sc05_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep14_01",
+   "speaker": "叫",
+   "ep": 14,
+   "shot_id": "sr100_ep14_sc11_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep15_02",
+   "speaker": "ch_wukong",
+   "ep": 15,
+   "shot_id": "sr100_ep15_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep15_03",
+   "speaker": "ch_tangmonk",
+   "ep": 15,
+   "shot_id": "sr100_ep15_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep15_01",
+   "speaker": "跳将上来",
+   "ep": 15,
+   "shot_id": "sr100_ep15_sc09_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep15_04",
+   "speaker": "ch_tangmonk",
+   "ep": 15,
+   "shot_id": "sr100_ep15_sc39_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep16_01",
+   "speaker": "ch_tangmonk",
+   "ep": 16,
+   "shot_id": "sr100_ep16_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep16_02",
+   "speaker": "ch_tangmonk",
+   "ep": 16,
+   "shot_id": "sr100_ep16_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep16_03",
+   "speaker": "ch_tangmonk",
+   "ep": 16,
+   "shot_id": "sr100_ep16_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep17_01",
+   "speaker": "道人等一个个朝天礼",
+   "ep": 17,
+   "shot_id": "sr100_ep17_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep17_03",
+   "speaker": "ch_heiXiong",
+   "ep": 17,
+   "shot_id": "sr100_ep17_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep17_02",
+   "speaker": "道人",
+   "ep": 17,
+   "shot_id": "sr100_ep17_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep17_04",
+   "speaker": "急起",
+   "ep": 17,
+   "shot_id": "sr100_ep17_sc39_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep17_05",
+   "speaker": "ch_guanyin",
+   "ep": 17,
+   "shot_id": "sr100_ep17_sc47_sh05"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep18_01",
+   "speaker": "叫",
+   "ep": 18,
+   "shot_id": "sr100_ep18_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep18_02",
+   "speaker": "ch_wukong",
+   "ep": 18,
+   "shot_id": "sr100_ep18_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep18_03",
+   "speaker": "ch_wukong",
+   "ep": 18,
+   "shot_id": "sr100_ep18_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep18_04",
+   "speaker": "ch_wukong",
+   "ep": 18,
+   "shot_id": "sr100_ep18_sc28_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep19_02",
+   "speaker": "ch_wukong",
+   "ep": 19,
+   "shot_id": "sr100_ep19_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep19_03",
+   "speaker": "叫",
+   "ep": 19,
+   "shot_id": "sr100_ep19_sc10_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep19_01",
+   "speaker": "口里",
+   "ep": 19,
+   "shot_id": "sr100_ep19_sc15_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep19_04",
+   "speaker": "ch_wukong",
+   "ep": 19,
+   "shot_id": "sr100_ep19_sc26_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep20_02",
+   "speaker": "ch_tangmonk",
+   "ep": 20,
+   "shot_id": "sr100_ep20_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep20_01",
+   "speaker": "ch_bajie",
+   "ep": 20,
+   "shot_id": "sr100_ep20_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep20_03",
+   "speaker": "ch_tangmonk",
+   "ep": 20,
+   "shot_id": "sr100_ep20_sc12_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep21_01",
+   "speaker": "报",
+   "ep": 21,
+   "shot_id": "sr100_ep21_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep21_03",
+   "speaker": "厉声",
+   "ep": 21,
+   "shot_id": "sr100_ep21_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep21_02",
+   "speaker": "ch_wukong",
+   "ep": 21,
+   "shot_id": "sr100_ep21_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep22_03",
+   "speaker": "ch_tangmonk",
+   "ep": 22,
+   "shot_id": "sr100_ep22_sc01_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep22_02",
+   "speaker": "他也心惊",
+   "ep": 22,
+   "shot_id": "sr100_ep22_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep22_01",
+   "speaker": "ch_wukong",
+   "ep": 22,
+   "shot_id": "sr100_ep22_sc09_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep22_04",
+   "speaker": "ch_tangmonk",
+   "ep": 22,
+   "shot_id": "sr100_ep22_sc45_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep23_02",
+   "speaker": "ch_tangmonk",
+   "ep": 23,
+   "shot_id": "sr100_ep23_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep23_01",
+   "speaker": "只",
+   "ep": 23,
+   "shot_id": "sr100_ep23_sc11_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep23_04",
+   "speaker": "ch_tangmonk",
+   "ep": 23,
+   "shot_id": "sr100_ep23_sc33_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep23_03",
+   "speaker": "妇人",
+   "ep": 23,
+   "shot_id": "sr100_ep23_sc36_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep24_02",
+   "speaker": "ch_wukong",
+   "ep": 24,
+   "shot_id": "sr100_ep24_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep24_04",
+   "speaker": "ch_shaseng",
+   "ep": 24,
+   "shot_id": "sr100_ep24_sc03_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep24_01",
+   "speaker": "ch_tangmonk",
+   "ep": 24,
+   "shot_id": "sr100_ep24_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep24_03",
+   "speaker": "清风",
+   "ep": 24,
+   "shot_id": "sr100_ep24_sc23_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep25_01",
+   "speaker": "ch_tangmonk",
+   "ep": 25,
+   "shot_id": "sr100_ep25_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep25_02",
+   "speaker": "ch_tangmonk",
+   "ep": 25,
+   "shot_id": "sr100_ep25_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep25_04",
+   "speaker": "ch_bajie",
+   "ep": 25,
+   "shot_id": "sr100_ep25_sc03_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep25_03",
+   "speaker": "清风闻言",
+   "ep": 25,
+   "shot_id": "sr100_ep25_sc08_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep26_01",
+   "speaker": "ch_wukong",
+   "ep": 26,
+   "shot_id": "sr100_ep26_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep26_02",
+   "speaker": "大仙",
+   "ep": 26,
+   "shot_id": "sr100_ep26_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep26_03",
+   "speaker": "ch_shaseng",
+   "ep": 26,
+   "shot_id": "sr100_ep26_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep27_02",
+   "speaker": "ch_wukong",
+   "ep": 27,
+   "shot_id": "sr100_ep27_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep27_03",
+   "speaker": "ch_tangmonk",
+   "ep": 27,
+   "shot_id": "sr100_ep27_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep27_01",
+   "speaker": "叫",
+   "ep": 27,
+   "shot_id": "sr100_ep27_sc11_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep28_02",
+   "speaker": "高",
+   "ep": 28,
+   "shot_id": "sr100_ep28_sc06_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep28_01",
+   "speaker": "个个垂泪告",
+   "ep": 28,
+   "shot_id": "sr100_ep28_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep28_03",
+   "speaker": "启",
+   "ep": 28,
+   "shot_id": "sr100_ep28_sc10_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep28_04",
+   "speaker": "ch_shaseng",
+   "ep": 28,
+   "shot_id": "sr100_ep28_sc40_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep29_01",
+   "speaker": "眼中流泪",
+   "ep": 29,
+   "shot_id": "sr100_ep29_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep29_02",
+   "speaker": "那妇人",
+   "ep": 29,
+   "shot_id": "sr100_ep29_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep29_03",
+   "speaker": "对阁门大使",
+   "ep": 29,
+   "shot_id": "sr100_ep29_sc15_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep30_02",
+   "speaker": "心中暗想",
+   "ep": 30,
+   "shot_id": "sr100_ep30_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep30_01",
+   "speaker": "老妖",
+   "ep": 30,
+   "shot_id": "sr100_ep30_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep30_03",
+   "speaker": "那老妖叩头",
+   "ep": 30,
+   "shot_id": "sr100_ep30_sc15_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep31_01",
+   "speaker": "自家念诵",
+   "ep": 31,
+   "shot_id": "sr100_ep31_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep31_02",
+   "speaker": "骂",
+   "ep": 31,
+   "shot_id": "sr100_ep31_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep31_03",
+   "speaker": "ch_wukong",
+   "ep": 31,
+   "shot_id": "sr100_ep31_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep31_04",
+   "speaker": "暴躁乱跳",
+   "ep": 31,
+   "shot_id": "sr100_ep31_sc10_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep32_02",
+   "speaker": "ch_tangmonk",
+   "ep": 32,
+   "shot_id": "sr100_ep32_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep32_03",
+   "speaker": "ch_wukong",
+   "ep": 32,
+   "shot_id": "sr100_ep32_sc08_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep32_01",
+   "speaker": "径至山坡马头前",
+   "ep": 32,
+   "shot_id": "sr100_ep32_sc15_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep32_04",
+   "speaker": "心中暗",
+   "ep": 32,
+   "shot_id": "sr100_ep32_sc48_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep33_01",
+   "speaker": "ch_bajie",
+   "ep": 33,
+   "shot_id": "sr100_ep33_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep33_02",
+   "speaker": "ch_bajie",
+   "ep": 33,
+   "shot_id": "sr100_ep33_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep33_03",
+   "speaker": "二魔",
+   "ep": 33,
+   "shot_id": "sr100_ep33_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep34_02",
+   "speaker": "伶俐虫",
+   "ep": 34,
+   "shot_id": "sr100_ep34_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep34_01",
+   "speaker": "伶俐虫",
+   "ep": 34,
+   "shot_id": "sr100_ep34_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep34_03",
+   "speaker": "伶俐虫",
+   "ep": 34,
+   "shot_id": "sr100_ep34_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep34_04",
+   "speaker": "朝上跪下",
+   "ep": 34,
+   "shot_id": "sr100_ep34_sc19_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep35_01",
+   "speaker": "喜",
+   "ep": 35,
+   "shot_id": "sr100_ep35_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep35_03",
+   "speaker": "老魔",
+   "ep": 35,
+   "shot_id": "sr100_ep35_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep35_02",
+   "speaker": "那魔",
+   "ep": 35,
+   "shot_id": "sr100_ep35_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep35_04",
+   "speaker": "ch_bajie",
+   "ep": 35,
+   "shot_id": "sr100_ep35_sc38_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep36_02",
+   "speaker": "ch_wukong",
+   "ep": 36,
+   "shot_id": "sr100_ep36_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep36_01",
+   "speaker": "ch_bajie",
+   "ep": 36,
+   "shot_id": "sr100_ep36_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep36_03",
+   "speaker": "点头长",
+   "ep": 36,
+   "shot_id": "sr100_ep36_sc14_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep37_01",
+   "speaker": "ch_tangmonk",
+   "ep": 37,
+   "shot_id": "sr100_ep37_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep37_02",
+   "speaker": "ch_tangmonk",
+   "ep": 37,
+   "shot_id": "sr100_ep37_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep37_03",
+   "speaker": "ch_tangmonk",
+   "ep": 37,
+   "shot_id": "sr100_ep37_sc09_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep38_01",
+   "speaker": "太子叩头",
+   "ep": 38,
+   "shot_id": "sr100_ep38_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep38_02",
+   "speaker": "太子叩头",
+   "ep": 38,
+   "shot_id": "sr100_ep38_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep38_03",
+   "speaker": "太子",
+   "ep": 38,
+   "shot_id": "sr100_ep38_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep38_04",
+   "speaker": "ch_tangmonk",
+   "ep": 38,
+   "shot_id": "sr100_ep38_sc19_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep39_01",
+   "speaker": "哀告",
+   "ep": 39,
+   "shot_id": "sr100_ep39_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep39_02",
+   "speaker": "ch_bajie",
+   "ep": 39,
+   "shot_id": "sr100_ep39_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep39_03",
+   "speaker": "ch_wukong",
+   "ep": 39,
+   "shot_id": "sr100_ep39_sc14_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep40_02",
+   "speaker": "ch_wukong",
+   "ep": 40,
+   "shot_id": "sr100_ep40_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep40_04",
+   "speaker": "ch_wukong",
+   "ep": 40,
+   "shot_id": "sr100_ep40_sc02_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep40_01",
+   "speaker": "正是自古",
+   "ep": 40,
+   "shot_id": "sr100_ep40_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep40_03",
+   "speaker": "ch_wukong",
+   "ep": 40,
+   "shot_id": "sr100_ep40_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep41_02",
+   "speaker": "魔王微微冷",
+   "ep": 41,
+   "shot_id": "sr100_ep41_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep41_03",
+   "speaker": "骂",
+   "ep": 41,
+   "shot_id": "sr100_ep41_sc11_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep41_01",
+   "speaker": "敖广",
+   "ep": 41,
+   "shot_id": "sr100_ep41_sc26_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep41_04",
+   "speaker": "ch_bajie",
+   "ep": 41,
+   "shot_id": "sr100_ep41_sc47_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep42_02",
+   "speaker": "ch_wukong",
+   "ep": 42,
+   "shot_id": "sr100_ep42_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep42_03",
+   "speaker": "掀烘兴扑的跪下",
+   "ep": 42,
+   "shot_id": "sr100_ep42_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep42_01",
+   "speaker": "磕头",
+   "ep": 42,
+   "shot_id": "sr100_ep42_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep42_04",
+   "speaker": "ch_wukong",
+   "ep": 42,
+   "shot_id": "sr100_ep42_sc27_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep43_02",
+   "speaker": "ch_wukong",
+   "ep": 43,
+   "shot_id": "sr100_ep43_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep43_03",
+   "speaker": "ch_shaseng",
+   "ep": 43,
+   "shot_id": "sr100_ep43_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep43_04",
+   "speaker": "ch_shaseng",
+   "ep": 43,
+   "shot_id": "sr100_ep43_sc04_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep43_01",
+   "speaker": "ch_tangmonk",
+   "ep": 43,
+   "shot_id": "sr100_ep43_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep44_03",
+   "speaker": "急回头",
+   "ep": 44,
+   "shot_id": "sr100_ep44_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep44_02",
+   "speaker": "ch_wukong",
+   "ep": 44,
+   "shot_id": "sr100_ep44_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep44_04",
+   "speaker": "ch_wukong",
+   "ep": 44,
+   "shot_id": "sr100_ep44_sc04_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep44_01",
+   "speaker": "ch_wukong",
+   "ep": 44,
+   "shot_id": "sr100_ep44_sc14_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep45_02",
+   "speaker": "虎力大仙",
+   "ep": 45,
+   "shot_id": "sr100_ep45_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep45_01",
+   "speaker": "一个个抖衣而战",
+   "ep": 45,
+   "shot_id": "sr100_ep45_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep45_03",
+   "speaker": "鹿力大仙",
+   "ep": 45,
+   "shot_id": "sr100_ep45_sc09_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep45_04",
+   "speaker": "ch_wukong",
+   "ep": 45,
+   "shot_id": "sr100_ep45_sc31_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep46_02",
+   "speaker": "御手忙搀",
+   "ep": 46,
+   "shot_id": "sr100_ep46_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep46_01",
+   "speaker": "大仙",
+   "ep": 46,
+   "shot_id": "sr100_ep46_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep46_03",
+   "speaker": "教僧",
+   "ep": 46,
+   "shot_id": "sr100_ep46_sc11_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep46_04",
+   "speaker": "心中暗想",
+   "ep": 46,
+   "shot_id": "sr100_ep46_sc49_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep47_03",
+   "speaker": "那文武多官俱",
+   "ep": 47,
+   "shot_id": "sr100_ep47_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep47_02",
+   "speaker": "ch_wukong",
+   "ep": 47,
+   "shot_id": "sr100_ep47_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep47_04",
+   "speaker": "ch_bajie",
+   "ep": 47,
+   "shot_id": "sr100_ep47_sc07_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep47_01",
+   "speaker": "老者",
+   "ep": 47,
+   "shot_id": "sr100_ep47_sc16_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep48_02",
+   "speaker": "ch_wukong",
+   "ep": 48,
+   "shot_id": "sr100_ep48_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep48_01",
+   "speaker": "ch_wukong",
+   "ep": 48,
+   "shot_id": "sr100_ep48_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep48_03",
+   "speaker": "那怪物拦住庙门",
+   "ep": 48,
+   "shot_id": "sr100_ep48_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep48_04",
+   "speaker": "ch_bajie",
+   "ep": 48,
+   "shot_id": "sr100_ep48_sc06_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep49_01",
+   "speaker": "ch_bajie",
+   "ep": 49,
+   "shot_id": "sr100_ep49_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep49_02",
+   "speaker": "ch_wukong",
+   "ep": 49,
+   "shot_id": "sr100_ep49_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep49_03",
+   "speaker": "忍不住近前",
+   "ep": 49,
+   "shot_id": "sr100_ep49_sc20_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep49_04",
+   "speaker": "收了铁棒",
+   "ep": 49,
+   "shot_id": "sr100_ep49_sc48_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep50_02",
+   "speaker": "ch_shaseng",
+   "ep": 50,
+   "shot_id": "sr100_ep50_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep50_03",
+   "speaker": "ch_tangmonk",
+   "ep": 50,
+   "shot_id": "sr100_ep50_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep50_01",
+   "speaker": "却又回来",
+   "ep": 50,
+   "shot_id": "sr100_ep50_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep50_04",
+   "speaker": "欠身怅望",
+   "ep": 50,
+   "shot_id": "sr100_ep50_sc15_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep51_02",
+   "speaker": "心中暗想",
+   "ep": 51,
+   "shot_id": "sr100_ep51_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep51_01",
+   "speaker": "当面迎着长揖",
+   "ep": 51,
+   "shot_id": "sr100_ep51_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep51_03",
+   "speaker": "ch_yudi",
+   "ep": 51,
+   "shot_id": "sr100_ep51_sc09_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep52_02",
+   "speaker": "ch_liujing",
+   "ep": 52,
+   "shot_id": "sr100_ep52_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep52_01",
+   "speaker": "众神",
+   "ep": 52,
+   "shot_id": "sr100_ep52_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep52_03",
+   "speaker": "又翻过身来",
+   "ep": 52,
+   "shot_id": "sr100_ep52_sc11_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep52_04",
+   "speaker": "ch_wukong",
+   "ep": 52,
+   "shot_id": "sr100_ep52_sc30_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep53_02",
+   "speaker": "ch_tangmonk",
+   "ep": 53,
+   "shot_id": "sr100_ep53_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep53_03",
+   "speaker": "ch_wukong",
+   "ep": 53,
+   "shot_id": "sr100_ep53_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep53_01",
+   "speaker": "ch_bajie",
+   "ep": 53,
+   "shot_id": "sr100_ep53_sc09_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep53_04",
+   "speaker": "ch_wukong",
+   "ep": 53,
+   "shot_id": "sr100_ep53_sc10_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep54_02",
+   "speaker": "ch_tangmonk",
+   "ep": 54,
+   "shot_id": "sr100_ep54_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep54_03",
+   "speaker": "ch_bajie",
+   "ep": 54,
+   "shot_id": "sr100_ep54_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep54_01",
+   "speaker": "驿丞",
+   "ep": 54,
+   "shot_id": "sr100_ep54_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep54_04",
+   "speaker": "ch_tangmonk",
+   "ep": 54,
+   "shot_id": "sr100_ep54_sc26_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep55_02",
+   "speaker": "ch_wukong",
+   "ep": 55,
+   "shot_id": "sr100_ep55_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep55_01",
+   "speaker": "急回头",
+   "ep": 55,
+   "shot_id": "sr100_ep55_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep55_04",
+   "speaker": "ch_tangmonk",
+   "ep": 55,
+   "shot_id": "sr100_ep55_sc09_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep55_03",
+   "speaker": "ch_bajie",
+   "ep": 55,
+   "shot_id": "sr100_ep55_sc11_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep56_02",
+   "speaker": "ch_tangmonk",
+   "ep": 56,
+   "shot_id": "sr100_ep56_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep56_03",
+   "speaker": "ch_wukong",
+   "ep": 56,
+   "shot_id": "sr100_ep56_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep56_01",
+   "speaker": "拦住路口",
+   "ep": 56,
+   "shot_id": "sr100_ep56_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep56_04",
+   "speaker": "ch_bajie",
+   "ep": 56,
+   "shot_id": "sr100_ep56_sc11_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep57_01",
+   "speaker": "苦自忖量",
+   "ep": 57,
+   "shot_id": "sr100_ep57_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep57_02",
+   "speaker": "笑",
+   "ep": 57,
+   "shot_id": "sr100_ep57_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep57_03",
+   "speaker": "ch_shaseng",
+   "ep": 57,
+   "shot_id": "sr100_ep57_sc36_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep57_04",
+   "speaker": "ch_wukong",
+   "ep": 57,
+   "shot_id": "sr100_ep57_sc39_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep58_02",
+   "speaker": "ch_shaseng",
+   "ep": 58,
+   "shot_id": "sr100_ep58_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep58_03",
+   "speaker": "即报入潮音洞里",
+   "ep": 58,
+   "shot_id": "sr100_ep58_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep58_01",
+   "speaker": "龙女降莲台出门",
+   "ep": 58,
+   "shot_id": "sr100_ep58_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep58_04",
+   "speaker": "ch_wukong",
+   "ep": 58,
+   "shot_id": "sr100_ep58_sc20_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep59_04",
+   "speaker": "ch_tangmonk",
+   "ep": 59,
+   "shot_id": "sr100_ep59_sc02_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep59_02",
+   "speaker": "ch_bajie",
+   "ep": 59,
+   "shot_id": "sr100_ep59_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep59_03",
+   "speaker": "ch_tangmonk",
+   "ep": 59,
+   "shot_id": "sr100_ep59_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep59_01",
+   "speaker": "喝",
+   "ep": 59,
+   "shot_id": "sr100_ep59_sc06_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep60_01",
+   "speaker": "ch_wukong",
+   "ep": 60,
+   "shot_id": "sr100_ep60_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep60_02",
+   "speaker": "ch_wukong",
+   "ep": 60,
+   "shot_id": "sr100_ep60_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep60_03",
+   "speaker": "心中暗想",
+   "ep": 60,
+   "shot_id": "sr100_ep60_sc30_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep61_02",
+   "speaker": "便就",
+   "ep": 61,
+   "shot_id": "sr100_ep61_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep61_01",
+   "speaker": "ch_wukong",
+   "ep": 61,
+   "shot_id": "sr100_ep61_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep61_03",
+   "speaker": "那一个",
+   "ep": 61,
+   "shot_id": "sr100_ep61_sc24_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep62_02",
+   "speaker": "ch_wukong",
+   "ep": 62,
+   "shot_id": "sr100_ep62_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep62_01",
+   "speaker": "众僧跪倒",
+   "ep": 62,
+   "shot_id": "sr100_ep62_sc06_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep62_03",
+   "speaker": "众僧俱来叩头",
+   "ep": 62,
+   "shot_id": "sr100_ep62_sc08_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep63_01",
+   "speaker": "一个个朝天礼",
+   "ep": 63,
+   "shot_id": "sr100_ep63_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep63_02",
+   "speaker": "那两个即告",
+   "ep": 63,
+   "shot_id": "sr100_ep63_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep63_03",
+   "speaker": "ch_wukong",
+   "ep": 63,
+   "shot_id": "sr100_ep63_sc27_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep64_02",
+   "speaker": "又",
+   "ep": 64,
+   "shot_id": "sr100_ep64_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep64_01",
+   "speaker": "ch_bajie",
+   "ep": 64,
+   "shot_id": "sr100_ep64_sc09_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep64_04",
+   "speaker": "ch_tangmonk",
+   "ep": 64,
+   "shot_id": "sr100_ep64_sc15_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep64_03",
+   "speaker": "茶毕欠身",
+   "ep": 64,
+   "shot_id": "sr100_ep64_sc39_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep65_03",
+   "speaker": "ch_tangmonk",
+   "ep": 65,
+   "shot_id": "sr100_ep65_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep65_02",
+   "speaker": "ch_bajie",
+   "ep": 65,
+   "shot_id": "sr100_ep65_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep65_01",
+   "speaker": "口里",
+   "ep": 65,
+   "shot_id": "sr100_ep65_sc10_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep65_04",
+   "speaker": "跳起来乱",
+   "ep": 65,
+   "shot_id": "sr100_ep65_sc37_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep66_02",
+   "speaker": "那灵官上前迎着",
+   "ep": 66,
+   "shot_id": "sr100_ep66_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep66_01",
+   "speaker": "只见前门上小妖报",
+   "ep": 66,
+   "shot_id": "sr100_ep66_sc09_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep66_03",
+   "speaker": "叫",
+   "ep": 66,
+   "shot_id": "sr100_ep66_sc12_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep67_02",
+   "speaker": "ch_tangmonk",
+   "ep": 67,
+   "shot_id": "sr100_ep67_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep67_03",
+   "speaker": "ch_tangmonk",
+   "ep": 67,
+   "shot_id": "sr100_ep67_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep67_01",
+   "speaker": "用藜杖指定",
+   "ep": 67,
+   "shot_id": "sr100_ep67_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep67_04",
+   "speaker": "ch_wukong",
+   "ep": 67,
+   "shot_id": "sr100_ep67_sc16_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep68_02",
+   "speaker": "ch_wukong",
+   "ep": 68,
+   "shot_id": "sr100_ep68_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep68_03",
+   "speaker": "ch_tangmonk",
+   "ep": 68,
+   "shot_id": "sr100_ep68_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep68_04",
+   "speaker": "ch_tangmonk",
+   "ep": 68,
+   "shot_id": "sr100_ep68_sc09_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep68_01",
+   "speaker": "忽作呻吟之声",
+   "ep": 68,
+   "shot_id": "sr100_ep68_sc15_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep69_01",
+   "speaker": "打起精神高声",
+   "ep": 69,
+   "shot_id": "sr100_ep69_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep69_03",
+   "speaker": "ch_wukong",
+   "ep": 69,
+   "shot_id": "sr100_ep69_sc04_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep69_02",
+   "speaker": "齐声喝采",
+   "ep": 69,
+   "shot_id": "sr100_ep69_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep69_04",
+   "speaker": "ch_wukong",
+   "ep": 69,
+   "shot_id": "sr100_ep69_sc35_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep70_01",
+   "speaker": "迎面",
+   "ep": 70,
+   "shot_id": "sr100_ep70_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep70_02",
+   "speaker": "ch_wukong",
+   "ep": 70,
+   "shot_id": "sr100_ep70_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep70_03",
+   "speaker": "ch_wukong",
+   "ep": 70,
+   "shot_id": "sr100_ep70_sc38_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep70_04",
+   "speaker": "递与娘娘",
+   "ep": 70,
+   "shot_id": "sr100_ep70_sc48_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep71_01",
+   "speaker": "泪汪汪的",
+   "ep": 71,
+   "shot_id": "sr100_ep71_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep71_02",
+   "speaker": "ch_wukong",
+   "ep": 71,
+   "shot_id": "sr100_ep71_sc06_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep71_03",
+   "speaker": "妖王",
+   "ep": 71,
+   "shot_id": "sr100_ep71_sc10_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep71_04",
+   "speaker": "ch_guanyin",
+   "ep": 71,
+   "shot_id": "sr100_ep71_sc43_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep72_03",
+   "speaker": "ch_wukong",
+   "ep": 72,
+   "shot_id": "sr100_ep72_sc01_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep72_01",
+   "speaker": "ch_tangmonk",
+   "ep": 72,
+   "shot_id": "sr100_ep72_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep72_02",
+   "speaker": "ch_tangmonk",
+   "ep": 72,
+   "shot_id": "sr100_ep72_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep72_04",
+   "speaker": "土地婆儿",
+   "ep": 72,
+   "shot_id": "sr100_ep72_sc20_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep73_02",
+   "speaker": "ch_tangmonk",
+   "ep": 73,
+   "shot_id": "sr100_ep73_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep73_01",
+   "speaker": "ch_shaseng",
+   "ep": 73,
+   "shot_id": "sr100_ep73_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep73_04",
+   "speaker": "那道士就欠身",
+   "ep": 73,
+   "shot_id": "sr100_ep73_sc07_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep73_03",
+   "speaker": "遂变了声色",
+   "ep": 73,
+   "shot_id": "sr100_ep73_sc12_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep74_02",
+   "speaker": "ch_wukong",
+   "ep": 74,
+   "shot_id": "sr100_ep74_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep74_01",
+   "speaker": "ch_tangmonk",
+   "ep": 74,
+   "shot_id": "sr100_ep74_sc06_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep74_03",
+   "speaker": "ch_wukong",
+   "ep": 74,
+   "shot_id": "sr100_ep74_sc08_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep75_01",
+   "speaker": "笑呵呵",
+   "ep": 75,
+   "shot_id": "sr100_ep75_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep75_02",
+   "speaker": "ch_wukong",
+   "ep": 75,
+   "shot_id": "sr100_ep75_sc05_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep75_03",
+   "speaker": "ch_wukong",
+   "ep": 75,
+   "shot_id": "sr100_ep75_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep75_04",
+   "speaker": "一把扯住",
+   "ep": 75,
+   "shot_id": "sr100_ep75_sc09_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep76_02",
+   "speaker": "ch_wukong",
+   "ep": 76,
+   "shot_id": "sr100_ep76_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep76_03",
+   "speaker": "齐声",
+   "ep": 76,
+   "shot_id": "sr100_ep76_sc10_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep76_04",
+   "speaker": "ch_wukong",
+   "ep": 76,
+   "shot_id": "sr100_ep76_sc13_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep76_01",
+   "speaker": "ch_bajie",
+   "ep": 76,
+   "shot_id": "sr100_ep76_sc15_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep77_03",
+   "speaker": "哭",
+   "ep": 77,
+   "shot_id": "sr100_ep77_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep77_02",
+   "speaker": "ch_wukong",
+   "ep": 77,
+   "shot_id": "sr100_ep77_sc07_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep77_01",
+   "speaker": "只闻得那老魔",
+   "ep": 77,
+   "shot_id": "sr100_ep77_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep77_04",
+   "speaker": "ch_wukong",
+   "ep": 77,
+   "shot_id": "sr100_ep77_sc20_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep78_01",
+   "speaker": "藏",
+   "ep": 78,
+   "shot_id": "sr100_ep78_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep78_02",
+   "speaker": "老军磕头",
+   "ep": 78,
+   "shot_id": "sr100_ep78_sc04_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep78_03",
+   "speaker": "ch_bajie",
+   "ep": 78,
+   "shot_id": "sr100_ep78_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep79_02",
+   "speaker": "ch_tangmonk",
+   "ep": 79,
+   "shot_id": "sr100_ep79_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep79_05",
+   "speaker": "ch_tangmonk",
+   "ep": 79,
+   "shot_id": "sr100_ep79_sc03_sh05"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep79_03",
+   "speaker": "跳在空中",
+   "ep": 79,
+   "shot_id": "sr100_ep79_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep79_01",
+   "speaker": "对多官",
+   "ep": 79,
+   "shot_id": "sr100_ep79_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep80_02",
+   "speaker": "ch_wukong",
+   "ep": 80,
+   "shot_id": "sr100_ep80_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep80_03",
+   "speaker": "ch_bajie",
+   "ep": 80,
+   "shot_id": "sr100_ep80_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep80_01",
+   "speaker": "ch_bajie",
+   "ep": 80,
+   "shot_id": "sr100_ep80_sc06_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep80_04",
+   "speaker": "ch_wukong",
+   "ep": 80,
+   "shot_id": "sr100_ep80_sc10_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep81_03",
+   "speaker": "ch_tangmonk",
+   "ep": 81,
+   "shot_id": "sr100_ep81_sc01_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep81_02",
+   "speaker": "那僧",
+   "ep": 81,
+   "shot_id": "sr100_ep81_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep81_01",
+   "speaker": "ch_tangmonk",
+   "ep": 81,
+   "shot_id": "sr100_ep81_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep81_04",
+   "speaker": "ch_wukong",
+   "ep": 81,
+   "shot_id": "sr100_ep81_sc32_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep82_02",
+   "speaker": "侮着头跑上山来",
+   "ep": 82,
+   "shot_id": "sr100_ep82_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep82_01",
+   "speaker": "ch_wukong",
+   "ep": 82,
+   "shot_id": "sr100_ep82_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep82_04",
+   "speaker": "ch_bajie",
+   "ep": 82,
+   "shot_id": "sr100_ep82_sc09_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep82_03",
+   "speaker": "喜孜孜的",
+   "ep": 82,
+   "shot_id": "sr100_ep82_sc16_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep83_01",
+   "speaker": "ch_bajie",
+   "ep": 83,
+   "shot_id": "sr100_ep83_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep83_03",
+   "speaker": "ch_wukong",
+   "ep": 83,
+   "shot_id": "sr100_ep83_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep83_02",
+   "speaker": "放声",
+   "ep": 83,
+   "shot_id": "sr100_ep83_sc08_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep83_04",
+   "speaker": "ch_wukong",
+   "ep": 83,
+   "shot_id": "sr100_ep83_sc08_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep84_02",
+   "speaker": "ch_tangmonk",
+   "ep": 84,
+   "shot_id": "sr100_ep84_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep84_01",
+   "speaker": "战兢兢的",
+   "ep": 84,
+   "shot_id": "sr100_ep84_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep84_03",
+   "speaker": "ch_tangmonk",
+   "ep": 84,
+   "shot_id": "sr100_ep84_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep84_04",
+   "speaker": "ch_wukong",
+   "ep": 84,
+   "shot_id": "sr100_ep84_sc14_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep85_01",
+   "speaker": "文武多官俱执表章启",
+   "ep": 85,
+   "shot_id": "sr100_ep85_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep85_02",
+   "speaker": "王又",
+   "ep": 85,
+   "shot_id": "sr100_ep85_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep85_04",
+   "speaker": "同群臣拜",
+   "ep": 85,
+   "shot_id": "sr100_ep85_sc04_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep85_03",
+   "speaker": "呵呵大",
+   "ep": 85,
+   "shot_id": "sr100_ep85_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep86_01",
+   "speaker": "ch_bajie",
+   "ep": 86,
+   "shot_id": "sr100_ep86_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep86_02",
+   "speaker": "ch_bajie",
+   "ep": 86,
+   "shot_id": "sr100_ep86_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep86_03",
+   "speaker": "ch_wukong",
+   "ep": 86,
+   "shot_id": "sr100_ep86_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep87_02",
+   "speaker": "ch_wukong",
+   "ep": 87,
+   "shot_id": "sr100_ep87_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep87_03",
+   "speaker": "对众官",
+   "ep": 87,
+   "shot_id": "sr100_ep87_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep87_01",
+   "speaker": "ch_wukong",
+   "ep": 87,
+   "shot_id": "sr100_ep87_sc07_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep87_04",
+   "speaker": "ch_liujing",
+   "ep": 87,
+   "shot_id": "sr100_ep87_sc17_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep88_01",
+   "speaker": "ch_wukong",
+   "ep": 88,
+   "shot_id": "sr100_ep88_sc01_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep88_02",
+   "speaker": "ch_wukong",
+   "ep": 88,
+   "shot_id": "sr100_ep88_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep88_03",
+   "speaker": "ch_wukong",
+   "ep": 88,
+   "shot_id": "sr100_ep88_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep89_02",
+   "speaker": "那铁匠一齐磕头",
+   "ep": 89,
+   "shot_id": "sr100_ep89_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep89_01",
+   "speaker": "忍不住",
+   "ep": 89,
+   "shot_id": "sr100_ep89_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep89_03",
+   "speaker": "ch_bajie",
+   "ep": 89,
+   "shot_id": "sr100_ep89_sc03_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep89_04",
+   "speaker": "老妖",
+   "ep": 89,
+   "shot_id": "sr100_ep89_sc33_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep90_01",
+   "speaker": "走近前",
+   "ep": 90,
+   "shot_id": "sr100_ep90_sc02_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep90_02",
+   "speaker": "ch_bajie",
+   "ep": 90,
+   "shot_id": "sr100_ep90_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep90_03",
+   "speaker": "ch_tangmonk",
+   "ep": 90,
+   "shot_id": "sr100_ep90_sc07_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep91_02",
+   "speaker": "ch_tangmonk",
+   "ep": 91,
+   "shot_id": "sr100_ep91_sc02_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep91_01",
+   "speaker": "ch_tangmonk",
+   "ep": 91,
+   "shot_id": "sr100_ep91_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep91_04",
+   "speaker": "ch_tangmonk",
+   "ep": 91,
+   "shot_id": "sr100_ep91_sc07_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep91_03",
+   "speaker": "上前",
+   "ep": 91,
+   "shot_id": "sr100_ep91_sc39_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep92_02",
+   "speaker": "ch_wukong",
+   "ep": 92,
+   "shot_id": "sr100_ep92_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep92_03",
+   "speaker": "ch_tangmonk",
+   "ep": 92,
+   "shot_id": "sr100_ep92_sc05_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep92_01",
+   "speaker": "ch_wukong",
+   "ep": 92,
+   "shot_id": "sr100_ep92_sc06_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep93_03",
+   "speaker": "都",
+   "ep": 93,
+   "shot_id": "sr100_ep93_sc01_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep93_02",
+   "speaker": "ch_tangmonk",
+   "ep": 93,
+   "shot_id": "sr100_ep93_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep93_01",
+   "speaker": "戒",
+   "ep": 93,
+   "shot_id": "sr100_ep93_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep94_02",
+   "speaker": "国王",
+   "ep": 94,
+   "shot_id": "sr100_ep94_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep94_03",
+   "speaker": "ch_wukong",
+   "ep": 94,
+   "shot_id": "sr100_ep94_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep94_01",
+   "speaker": "ch_bajie",
+   "ep": 94,
+   "shot_id": "sr100_ep94_sc15_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep94_04",
+   "speaker": "ch_wukong",
+   "ep": 94,
+   "shot_id": "sr100_ep94_sc40_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep95_03",
+   "speaker": "暗自里咂嘴夸称",
+   "ep": 95,
+   "shot_id": "sr100_ep95_sc02_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep95_02",
+   "speaker": "即忙爬近耳朵",
+   "ep": 95,
+   "shot_id": "sr100_ep95_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep95_01",
+   "speaker": "前揪住公主",
+   "ep": 95,
+   "shot_id": "sr100_ep95_sc04_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep96_02",
+   "speaker": "ch_tangmonk",
+   "ep": 96,
+   "shot_id": "sr100_ep96_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep96_03",
+   "speaker": "ch_wukong",
+   "ep": 96,
+   "shot_id": "sr100_ep96_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep96_01",
+   "speaker": "ch_tangmonk",
+   "ep": 96,
+   "shot_id": "sr100_ep96_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep96_04",
+   "speaker": "员外",
+   "ep": 96,
+   "shot_id": "sr100_ep96_sc11_sh04"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep97_02",
+   "speaker": "走出门来对众强人哀告",
+   "ep": 97,
+   "shot_id": "sr100_ep97_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep97_01",
+   "speaker": "梁",
+   "ep": 97,
+   "shot_id": "sr100_ep97_sc05_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep97_03",
+   "speaker": "寇栋",
+   "ep": 97,
+   "shot_id": "sr100_ep97_sc06_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep98_01",
+   "speaker": "ch_tangmonk",
+   "ep": 98,
+   "shot_id": "sr100_ep98_sc03_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep98_02",
+   "speaker": "ch_tangmonk",
+   "ep": 98,
+   "shot_id": "sr100_ep98_sc03_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep98_03",
+   "speaker": "ch_tangmonk",
+   "ep": 98,
+   "shot_id": "sr100_ep98_sc38_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep99_02",
+   "speaker": "ch_guanyin",
+   "ep": 99,
+   "shot_id": "sr100_ep99_sc01_sh02"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep99_01",
+   "speaker": "急传声",
+   "ep": 99,
+   "shot_id": "sr100_ep99_sc08_sh01"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep99_03",
+   "speaker": "ch_bajie",
+   "ep": 99,
+   "shot_id": "sr100_ep99_sc09_sh03"
+  },
+  {
+   "dialogue_id": "dl_sr100_ep99_04",
+   "speaker": "ch_wukong",
+   "ep": 99,
+   "shot_id": "sr100_ep99_sc26_sh04"
+  },
+  {
+   "dialogue_id": "dlg_ep03_01",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr001_ep02_001",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr001_ep02_002",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr002_001",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr002_002",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr003_001",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr003_002",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr004_001",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr004_002",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr005_001",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dlg_sr005_002",
+   "speaker": "未知",
+   "line": "",
+   "source": "hand_authored"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "她又",
+     "speaker_raw": "她又",
+     "verb": "问",
+     "line": "我妈妈死了吗？",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc128_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "不在场证明",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc112_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "死了吗？",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc127_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "你妈妈好像还没回来。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc126_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "现在还不知道。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc128_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是的。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc123_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "古贺",
+     "speaker_raw": "古贺",
+     "verb": "说",
+     "line": "嘿，出来了。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc105_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "大江？哦。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc126_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "哦，亏他吃不腻。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc104_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_11",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "大江小学。",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc125_sh11"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep01_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "你念哪所小学？",
+     "ep": 1,
+     "shot_id": "sr101_ep01_sc125_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "警察",
+     "speaker_raw": "警察",
+     "verb": "问",
+     "line": "是同一个人吗？",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc48_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "除了你还有谁？",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc84_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "好像在舔十元硬币",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc84_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是不是你出卖了我？",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc82_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "老实说，说！",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc82_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "呃，我……",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc55_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "来一下。",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc81_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep02_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "牟田",
+     "speaker_raw": "牟田",
+     "verb": "问",
+     "line": "什么东西？",
+     "ep": 2,
+     "shot_id": "sr101_ep02_sc22_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "装了",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc118_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "那个……",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc119_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "那当然了。",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc120_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "挺不错的工作",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc03_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "挺不错的工作",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc03_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "AB.",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc118_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "他到底是个什么样的人啊？",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc112_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "他简短地",
+     "speaker_raw": "他简短地",
+     "verb": "问",
+     "line": "怎么了？",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc119_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "今天有空吗？",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc14_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep03_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "高中生在警察面前一副坦然无事的模样反而奇怪。",
+     "ep": 3,
+     "shot_id": "sr101_ep03_sc83_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "雪穗真厉害，要参加英语辩论赛。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc13_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是呀。这个，那时候也串了家里的钥匙。可是偏偏就在那一天，我放在家里忘了带。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc69_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "正晴",
+     "speaker_raw": "正晴",
+     "verb": "说",
+     "line": "你一定吓坏了吧？",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc65_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我母亲去世的事，老师知道吗？我是说我生母。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc64_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "哦，没什么大不了的。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc32_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "正晴",
+     "speaker_raw": "正晴",
+     "verb": "说",
+     "line": "好旧的钥匙圈啊。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc69_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_xuehui",
+     "speaker_raw": "雪穗",
+     "verb": "说",
+     "line": "不过，我想那里应该是生野区的田川不动产的分店或姐妹店。那家店是一对父子开的，大概是儿子在打理吧。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc62_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep04_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "老师，什么事那么好笑？笑得那么开心。",
+     "ep": 4,
+     "shot_id": "sr101_ep04_sc60_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "再见，我很快乐，谢谢你——这就是她要说的话。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc76_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "啊，请她进来。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc78_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "银行发生了盗领事件。存款人在毫不知情的状况下，户头遭到盗领。受害者是东京都内的上班族，本月十日到银行柜台提领存款时，发现应有两百万元左右的余额变成零。调查结果发现，存款是于三协银行府中分行由银行卡分七次提领，最后一次提款是四月二十二日。被害人是在银行推广下，于一九七九年办理银行卡，但卡片一直放在办公室的办公桌内，从未使用。警方分析极有可能是银行卡遭到伪造，现正展开调——",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc82_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "没有，在玩这个。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc78_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "嗯，有我在你身边，什么都不用怕。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc82_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_kazunari",
+     "speaker_raw": "她母亲",
+     "verb": "说",
+     "line": "她出去了。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc57_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "你要早点好起来啊，我会帮你的。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc81_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep05_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "他喃喃地",
+     "speaker_raw": "他喃喃地",
+     "verb": "说",
+     "line": "真是惊人。",
+     "ep": 5,
+     "shot_id": "sr101_ep05_sc36_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_liquan",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "看样子，小兄弟不太懂，是不是？",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc30_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "嗯。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc74_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": "友彦",
+     "verb": "道",
+     "line": "但愿她能顺利逃脱。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc75_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "干吗？",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc73_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "真是辛苦",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc43_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": "友彦",
+     "verb": "说",
+     "line": "到了那边要联系啊。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc74_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "公司",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc23_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "如果打官司，他们大概会判定复制的程序违法。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc23_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "程序为书写者个人学术思想的创造性表现，为著作物",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc23_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_12",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "对了，这个给你。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc23_sh12"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep06_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "你好。",
+     "ep": 6,
+     "shot_id": "sr101_ep06_sc44_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "不好意思，突然把你叫出来。",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc27_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是的。",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc80_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "您一位吗？",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc77_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "高宫",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc68_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是。",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc80_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "来人问",
+     "speaker_raw": "来人问",
+     "verb": "道",
+     "line": "您在等候三泽小姐吗？",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc79_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "女性客人",
+     "speaker_raw": "女性客人",
+     "verb": "问",
+     "line": "我没有预约，请问还有房间吗？",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc77_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_xuehui",
+     "speaker_raw": "雪穗",
+     "verb": "说",
+     "line": "说明书说要检查早上起床后第一道尿液。我想要让你看看结果，才来这里住的。",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc65_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep07_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "男子问",
+     "speaker_raw": "男子问",
+     "verb": "道",
+     "line": "很抱歉，请问您现在要去办理入住手续吗？",
+     "ep": 7,
+     "shot_id": "sr101_ep07_sc72_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": "没有回",
+     "verb": "答",
+     "line": "哦……嗯。桐原，你也快去睡吧。",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc69_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "事情到底是怎样？",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc49_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_11",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "去招呼一下",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc01_sh11"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "告辞。",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc85_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "打扰了。",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc84_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "男子问",
+     "speaker_raw": "男子问",
+     "verb": "道",
+     "line": "你是这里的负责人？",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc75_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_yuhiko",
+     "speaker_raw": "友彦回",
+     "verb": "答",
+     "line": "是。",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc75_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "马里奥",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc84_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "男人终于",
+     "speaker_raw": "男人终于",
+     "verb": "开口",
+     "line": "没有游戏吗？",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc28_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "您要找什么样的？",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc28_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep08_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "那我等他好了",
+     "ep": 8,
+     "shot_id": "sr101_ep08_sc47_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "那么，把数据带出去的，果然是我们公司的人了？",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc62_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "去房间吧。",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc83_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我真不敢相信，他竟然会这样对我。他以前明明那么温柔……",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc86_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "要在我们两人独处的地方。",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc82_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "晚餐呢？",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc69_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "新加坡司令",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc80_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep09_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "去年二月，好像有人利用公司内部的工作站，复制了整个生产技术专家系统。这么做通常会留下记录，但据说那份记录被改写了，所以以前才找不到。",
+     "ep": 9,
+     "shot_id": "sr101_ep09_sc62_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "好的，谢谢您抽出了宝贵的时间。",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc102_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "十两",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc01_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "金星",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc01_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "哦？",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc100_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_naoki",
+     "speaker_raw": "今枝",
+     "verb": "说",
+     "line": "喂，筱冢先生？……是的，我是今枝。我现在在大阪。对，是为了那个调查。其实，有个人我无论如何都想见上一面，希望能和她取得联系，才来请教筱冢先生她的联络方式。",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc89_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_naoki",
+     "speaker_raw": "千都留",
+     "verb": "问",
+     "line": "练习结束啦？",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc22_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "前田",
+     "speaker_raw": "前田",
+     "verb": "说",
+     "line": "和高宫先生比起来，唐泽小姐的感情没有那么强烈，您是这个意思吗？",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc100_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "可是，我还是别再说了。我不希望因为我随便乱讲，给她造成不便。请问你问完了吗？我想应该有人比我更清楚她的事。",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc101_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep10_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "请问，男方是什么样的人？",
+     "ep": 10,
+     "shot_id": "sr101_ep10_sc93_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "绘里还",
+     "speaker_raw": "绘里还",
+     "verb": "说",
+     "line": "后来我只要在家里，就一定上链条。",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc81_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_masao",
+     "speaker_raw": "高宫回",
+     "verb": "答",
+     "line": "是啊。",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc80_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我知道。",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc72_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "不可能",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc77_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_naoki",
+     "speaker_raw": "今枝",
+     "verb": "说",
+     "line": "看来还是那么忙啊。",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc73_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_naoki",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "你一直在我的监视之下",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc59_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "这人就是唐泽雪穗小姐的共生对象？",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc65_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep11_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_naoki",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "是啊。",
+     "ep": 11,
+     "shot_id": "sr101_ep11_sc73_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "晚安。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc150_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "犯罪者",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc143_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "这边请。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc145_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "就是啊。以前虽然陷入昏迷，可也许还会活很久，这样的话，可能会忙不过来。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc141_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我去准备晚饭。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc04_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "不好意思，把你留下。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc149_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我和你见面不是为了听这些话。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc92_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "我好怕孤零零一个人。",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc149_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep12_09",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "筱冢先生",
+     "ep": 12,
+     "shot_id": "sr101_ep12_sc122_sh09"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_02",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "冰冷地回",
+     "speaker_raw": "冰冷地回",
+     "verb": "答",
+     "line": "我不知道。雇用临时工都由店长全权负责。",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc186_sh02"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_01",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "小女孩回",
+     "speaker_raw": "小女孩回",
+     "verb": "答",
+     "line": "圣诞老公公。",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc182_sh01"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_04",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "叛徒",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc172_sh04"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_07",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_dousyuan",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "这人……是谁？",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc185_sh07"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_03",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "弱的声音",
+     "speaker_raw": "弱的声音",
+     "verb": "说",
+     "line": "我是店长滨本。",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc186_sh03"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_05",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "ch_dousyuan",
+     "speaker_raw": "有人喊",
+     "verb": "道",
+     "line": "快送医院！",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc185_sh05"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_06",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "站住！",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc183_sh06"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_08",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "桐原现在还用秋吉雄一这个名字吗？",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc171_sh08"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  },
+  {
+   "dialogue_id": "dl_sr101_ep13_10",
+   "speaker": null,
+   "line": [
+    {
+     "speaker": "未知",
+     "speaker_raw": null,
+     "verb": null,
+     "line": "现在还不知道。",
+     "ep": 13,
+     "shot_id": "sr101_ep13_sc168_sh10"
+    }
+   ],
+   "status": "placeholder",
+   "source": "urban_stage1"
+  }
+ ]
+}

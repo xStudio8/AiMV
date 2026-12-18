@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep64_03",
+ "line": "仙翁今宵盛乐，佳句请教一二如何？",
+ "speaker": "茶毕欠身",
+ "speaker_raw": "茶毕欠身",
+ "verb": "问道",
+ "ep": 64,
+ "shot_id": "sr100_ep64_sc39_sh03",
+ "status": "parsed"
+}

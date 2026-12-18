@@ -1,0 +1,38 @@
+{
+  "song_id": "rainbow",
+  "title": "彩虹节拍",
+  "bpm": 120,
+  "duration_sec": 214.2,
+  "fps": 30,
+  "sections": [
+    {
+      "id": "Intro",
+      "energy": 0.0951
+    },
+    {
+      "id": "Verse1",
+      "energy": 0.719
+    },
+    {
+      "id": "PreChorus",
+      "energy": 0.3348
+    },
+    {
+      "id": "Chorus1",
+      "energy": 1.0
+    },
+    {
+      "id": "Verse2",
+      "energy": 0.6012
+    },
+    {
+      "id": "Chorus2",
+      "energy": 0.5884
+    },
+    {
+      "id": "Outro",
+      "energy": 0.8339
+    }
+  ],
+  "energy_source": "audio:彩虹节拍音频.wav"
+}

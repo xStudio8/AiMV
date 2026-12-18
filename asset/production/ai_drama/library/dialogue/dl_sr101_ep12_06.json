@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "我和你见面不是为了听这些话。",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc92_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

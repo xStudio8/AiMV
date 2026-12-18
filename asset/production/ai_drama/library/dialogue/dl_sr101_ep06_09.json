@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep06_09",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "如果打官司，他们大概会判定复制的程序违法。",
+   "ep": 6,
+   "shot_id": "sr101_ep06_sc23_sh09"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

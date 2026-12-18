@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep20_02",
+ "line": "悟空，你看那日落西山藏火镜，月升东海现冰轮。幸而道旁有一人家，我们且借宿一宵，明日再走。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏",
+ "verb": "道",
+ "ep": 20,
+ "shot_id": "sr100_ep20_sc04_sh02",
+ "status": "parsed"
+}

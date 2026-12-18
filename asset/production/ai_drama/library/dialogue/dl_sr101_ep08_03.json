@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "打扰了。",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc84_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

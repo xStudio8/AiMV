@@ -1,0 +1,13 @@
+{
+ "action_id": "act_kowtow",
+ "name": "行礼拜见",
+ "ref_count": 64,
+ "sample_shots": [
+  "sr100_ep03_sc08_sh01",
+  "sr100_ep04_sc04_sh09",
+  "sr100_ep07_sc06_sh04",
+  "sr100_ep07_sc11_sh02",
+  "sr100_ep08_sc02_sh06"
+ ],
+ "status": "parsed"
+}

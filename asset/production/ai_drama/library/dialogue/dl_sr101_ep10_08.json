@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_08",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "十两",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc01_sh08"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

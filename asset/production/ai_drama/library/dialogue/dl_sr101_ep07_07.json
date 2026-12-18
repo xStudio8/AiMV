@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep07_07",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "男子问",
+   "speaker_raw": "男子问",
+   "verb": "道",
+   "line": "很抱歉，请问您现在要去办理入住手续吗？",
+   "ep": 7,
+   "shot_id": "sr101_ep07_sc72_sh07"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

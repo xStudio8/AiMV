@@ -1,0 +1,16 @@
+{
+ "char_id": "ch_rulai",
+ "name": "如来",
+ "role": "supporting",
+ "appearance_seed": 4407,
+ "aliases": [
+  "如来佛祖",
+  "如来佛",
+  "释迦牟尼",
+  "如来",
+  "佛祖",
+  "世尊",
+  "我佛"
+ ],
+ "note": "阶段一基线：妖怪/配角，按需出现"
+}

@@ -1,0 +1,71 @@
+{
+ "season_id": "sr001_s02",
+ "series_id": "sr001",
+ "season_no": 2,
+ "title": "第二季·风雪同归",
+ "episode_count": 3,
+ "episode_range": [
+  1,
+  3
+ ],
+ "status": "planned",
+ "season_continuity": {
+  "opening_state": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_fox",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "parted"
+   }
+  },
+  "closing_state": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "forever"
+   }
+  },
+  "prev_season_id": "sr001_s01",
+  "prev_season_closing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_fox",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "parted"
+   }
+  }
+ },
+ "episodes": [
+  {
+   "ep": 1,
+   "global_ep": 9,
+   "episode_id": "sr001_ep09",
+   "path": "episodes/ep09/episode.json",
+   "title": "狐影重现",
+   "duration_sec": 108,
+   "status": "parsing",
+   "hash": "s2e1",
+   "continuity_from": "sr001_ep08"
+  },
+  {
+   "ep": 2,
+   "global_ep": 10,
+   "episode_id": "sr001_ep10",
+   "path": "episodes/ep10/episode.json",
+   "title": "前缘再续",
+   "duration_sec": 112,
+   "status": "parsing",
+   "hash": "s2e2",
+   "continuity_from": "sr001_ep09"
+  },
+  {
+   "ep": 3,
+   "global_ep": 11,
+   "episode_id": "sr001_ep11",
+   "path": "episodes/ep11/episode.json",
+   "title": "风雪同归（季终）",
+   "duration_sec": 125,
+   "status": "parsing",
+   "hash": "s2e3",
+   "continuity_from": "sr001_ep10"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep03_01",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "装了",
+   "ep": 3,
+   "shot_id": "sr101_ep03_sc118_sh01"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

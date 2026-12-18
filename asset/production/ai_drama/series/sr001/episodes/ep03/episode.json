@@ -1,0 +1,62 @@
+{
+ "series_id": "sr001",
+ "ep": 3,
+ "episode_id": "sr001_ep03",
+ "title": "情根深种",
+ "duration_sec": 100,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep02",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "healed": true
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "bonded"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep03_sc01",
+   "location": "loc_temple",
+   "time": "dawn",
+   "shots": [
+    {
+     "shot_id": "sr001_ep03_sc01_sh01",
+     "duration_sec": 6.0,
+     "camera": {
+      "type": "close_up",
+      "move": "push_in",
+      "focal_mm": 85
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_dialogue",
+     "dialogue_id": "dlg_ep03_01",
+     "hash": "e3s01"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "e5f6",
+ "status": "parsing"
+}

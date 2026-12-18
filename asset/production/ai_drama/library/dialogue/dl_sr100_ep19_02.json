@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep19_02",
+ "line": "泼怪，你是那里来的邪魔？怎么知道我老孙的名号？你有什么本事，实实供来，饶你性命！",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者喝一声",
+ "verb": "道",
+ "ep": 19,
+ "shot_id": "sr100_ep19_sc01_sh02",
+ "status": "parsed"
+}

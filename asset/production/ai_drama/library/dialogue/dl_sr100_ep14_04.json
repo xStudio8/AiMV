@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep14_04",
+ "line": "你有什么说话？",
+ "speaker": "问",
+ "speaker_raw": "问",
+ "verb": "道",
+ "ep": 14,
+ "shot_id": "sr100_ep14_sc05_sh04",
+ "status": "parsed"
+}

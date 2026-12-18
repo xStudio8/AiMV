@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep100_03",
+ "line": "御弟来也？",
+ "speaker": "即下楼相迎",
+ "speaker_raw": "即下楼相迎",
+ "verb": "道",
+ "ep": 100,
+ "shot_id": "sr100_ep100_sc04_sh03",
+ "status": "parsed"
+}

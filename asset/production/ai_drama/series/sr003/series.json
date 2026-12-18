@@ -1,0 +1,28 @@
+{
+  "series_id": "sr003",
+  "title": "深夜外卖",
+  "genre": "都市",
+  "aspect": "9:16",
+  "style_profile": "city_realistic",
+  "cast": [
+    "ch_xiaoma"
+  ],
+  "locations": [
+    "loc_city_street",
+    "loc_apartment"
+  ],
+  "seasons": [
+    {
+      "season_no": 1,
+      "season_id": "sr003_s01",
+      "path": "seasons/s01/season.json",
+      "episode_count": 2,
+      "episode_range": [
+        1,
+        2
+      ]
+    }
+  ],
+  "season_count": 1,
+  "_note": "集清单权威源在 seasons[].path 指向的 season.json；本文件不再内联 episodes（季层优先）"
+}

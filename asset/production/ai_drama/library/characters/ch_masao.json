@@ -1,0 +1,26 @@
+{
+ "char_id": "ch_masao",
+ "name": "高宫诚",
+ "aliases": [
+  "高宫诚",
+  "高宫",
+  "诚"
+ ],
+ "is_main": true,
+ "appearance_seed": 37846,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "高宫诚",
+  "aliases": [
+   "高宫诚",
+   "高宫",
+   "诚"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

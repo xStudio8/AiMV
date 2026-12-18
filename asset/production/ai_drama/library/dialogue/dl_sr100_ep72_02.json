@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep72_02",
+ "line": "徒弟啊，今日天气晴明，与那风雨之时不同。那时节，汝等必定远去，此个人家，等我去，有斋无斋，可以就回走路。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏",
+ "verb": "道",
+ "ep": 72,
+ "shot_id": "sr100_ep72_sc03_sh02",
+ "status": "parsed"
+}

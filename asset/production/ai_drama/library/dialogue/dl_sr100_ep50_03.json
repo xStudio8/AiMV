@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep50_03",
+ "line": "既不可入，我却着实饥了。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "三藏",
+ "verb": "道",
+ "ep": 50,
+ "shot_id": "sr100_ep50_sc06_sh03",
+ "status": "parsed"
+}

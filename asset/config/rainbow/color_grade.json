@@ -1,0 +1,36 @@
+{
+  "mood_ref": "rainbow",
+  "song": "彩虹节拍",
+  "source": "Saved/MV/color_grade.json",
+  "tone": "warm",
+  "settings": {
+    "white_temp": 5600.0,
+    "white_tint": 3.0,
+    "color_saturation": [
+      1.06,
+      1.01,
+      0.95,
+      1.0
+    ],
+    "color_contrast": [
+      1.04,
+      1.02,
+      1.0,
+      1.0
+    ],
+    "color_gain": [
+      1.05,
+      1.0,
+      0.96,
+      1.0
+    ],
+    "scene_color_tint": [
+      1.03,
+      1.0,
+      0.96,
+      1.0
+    ],
+    "film_slope": 0.88
+  },
+  "_note": "调色参数逐项取自 Saved/MV/color_grade.json（s10 已生成），mood_ref 按歌曲配置模板约定填写。"
+}

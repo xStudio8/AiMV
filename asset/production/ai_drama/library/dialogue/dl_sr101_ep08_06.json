@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep08_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_yuhiko",
+   "speaker_raw": "没有回",
+   "verb": "答",
+   "line": "哦……嗯。桐原，你也快去睡吧。",
+   "ep": 8,
+   "shot_id": "sr101_ep08_sc69_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

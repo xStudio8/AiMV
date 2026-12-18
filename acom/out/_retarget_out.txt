@@ -1,0 +1,14 @@
+ACOM retarget start | chars=['Beta'] limit=- chunk=10
+asset registry ready
+============================================================
+[Beta]
+  anims=18
+  [batch 1/2] ok=10
+  [batch 2/2] ok=8
+  [verify] /Game/Characters/Motions/Retargeted_AnimationSample/Beta_SG/Anim_Beta_02_010_0010 tracks=68 moving=37 limbs={'head': 0.3787, 'hand_l': 0.1452, 'hand_r': 1.1493, 'foot_l': 0.1825, 'foot_r': 0.1819} OK
+  [verify] /Game/Characters/Motions/Retargeted_AnimationSample/Beta_SG/Anim_Beta_02_010_0030 tracks=68 moving=37 limbs={'head': 0.0, 'hand_l': 1.0038, 'hand_r': 3.5801, 'foot_l': 0.0, 'foot_r': 0.0} OK
+  [verify] /Game/Characters/Motions/Retargeted_AnimationSample/Beta_SG/Anim_Beta_02_010_0040 tracks=68 moving=40 limbs={'head': 0.2514, 'hand_l': 0.669, 'hand_r': 0.3161, 'foot_l': 0.8388, 'foot_r': 0.5702} OK
+  made=18 static_samples=0
+============================================================
+RESULT: retargeted=18 static_samples=0
+DONE

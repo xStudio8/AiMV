@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep49_02",
+ "line": "贤弟说得有理，你们那个驮我？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 49,
+ "shot_id": "sr100_ep49_sc03_sh02",
+ "status": "parsed"
+}

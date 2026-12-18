@@ -1,6 +1,6 @@
 # 官方案例地图参考（只读勘察）
 
-> 本文是官方基底选择依据。`stage_base` / `stage_map_path` 已接入 `Scripts/MV/config/<song_id>/layout.json`；
+> 本文是官方基底选择依据。`stage_base` / `stage_map_path` 已接入 `Scripts/MV/asset/config/<song_id>/layout.json`；
 > 现有歌曲默认仍用 `TrackerlessStudio` 基底与 `/Game/MV/Maps/MV_Stage`，避免无确认地改变视觉基线。
 > 数据来源：`Saved/MV/official_map_reference.json`（38 张图，2026-11-28 生成），
 > 由 UE 5.8 commandlet 只读 `load_level` + `get_all_level_actors` 统计；灯强细节见 `Saved/MV/base_light_intensity.json`。

@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep50_02",
+ "line": "师父，有何吩咐？",
+ "speaker": "ch_shaseng",
+ "speaker_raw": "沙僧近前侍立",
+ "verb": "道",
+ "ep": 50,
+ "shot_id": "sr100_ep50_sc02_sh02",
+ "status": "parsed"
+}

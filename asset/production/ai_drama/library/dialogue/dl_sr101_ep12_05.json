@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "就是啊。以前虽然陷入昏迷，可也许还会活很久，这样的话，可能会忙不过来。",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc141_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

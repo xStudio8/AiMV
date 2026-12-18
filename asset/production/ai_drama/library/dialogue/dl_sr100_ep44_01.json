@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep44_01",
+ "line": "道长差了！僧道之辈都是出家人，为何他替我们做活，伏我们点卯？",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "笑道",
+ "ep": 44,
+ "shot_id": "sr100_ep44_sc14_sh01",
+ "status": "parsed"
+}

@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep100_01",
+ "line": "是途中收的徒弟。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "唐僧",
+ "verb": "道",
+ "ep": 100,
+ "shot_id": "sr100_ep100_sc05_sh01",
+ "status": "parsed"
+}

@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep04_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "老师，什么事那么好笑？笑得那么开心。",
+   "ep": 4,
+   "shot_id": "sr101_ep04_sc60_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

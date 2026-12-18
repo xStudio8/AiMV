@@ -1,0 +1,62 @@
+{
+ "series_id": "sr001",
+ "ep": 5,
+ "episode_id": "sr001_ep05",
+ "title": "庙中夜话",
+ "duration_sec": 102,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep04",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "companion"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_temple",
+    "relation_to_langshen": "trusted"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep05_sc01",
+   "location": "loc_temple",
+   "time": "night",
+   "shots": [
+    {
+     "shot_id": "sr001_ep05_sc01_sh01",
+     "duration_sec": 6.0,
+     "camera": {
+      "type": "medium",
+      "move": "push_in",
+      "focal_mm": 50
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_dialogue",
+     "hash": "e5s01"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "ep_sr001_ep05",
+ "status": "parsing"
+}

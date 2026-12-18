@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep10_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_naoki",
+   "speaker_raw": "今枝",
+   "verb": "说",
+   "line": "喂，筱冢先生？……是的，我是今枝。我现在在大阪。对，是为了那个调查。其实，有个人我无论如何都想见上一面，希望能和她取得联系，才来请教筱冢先生她的联络方式。",
+   "ep": 10,
+   "shot_id": "sr101_ep10_sc89_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

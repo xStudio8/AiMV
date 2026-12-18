@@ -1,0 +1,19 @@
+{
+  "//": "镜头语言映射表：抽象导演语言 -> 各后端具体实现。这是可插拔后端的核心",
+  "shot_type": {
+    "extreme_wide": { "ue": "Game.camera.Wide24",     "blender": "CAM_WIDE",   "desc": "大远景" },
+    "wide":         { "ue": "Game.camera.Wide35",     "blender": "CAM_WIDE",   "desc": "远景" },
+    "medium":       { "ue": "Game.camera.Medium50",   "blender": "CAM_MED",    "desc": "中景" },
+    "close_up":     { "ue": "Game.camera.CU85",       "blender": "CAM_CU",     "desc": "特写" },
+    "low_angle":    { "ue": "Game.camera.LowAngle",   "blender": "CAM_LOW",    "desc": "低角度仰拍" }
+  },
+  "camera_move": {
+    "static":        { "ue": "fixed",        "blender": "STATIC" },
+    "push_in":       { "ue": "dolly_in",     "blender": "DOLLY_IN" },
+    "crane_up":      { "ue": "crane",        "blender": "CRANE_UP" },
+    "track":         { "ue": "tracking",     "blender": "TRACK" },
+    "tracking_shot": { "ue": "tracking",     "blender": "TRACK" },
+    "handheld":      { "ue": "handheld",     "blender": "HANDHELD", "noise": 0.4 },
+    "slowmo":        { "ue": "timescale_0.3","blender": "RETIME_0.3" }
+  }
+}

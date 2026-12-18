@@ -14,7 +14,7 @@
 
 ## 依赖与边界
 
-- 依赖方向 `contract/ ← dcc_blender/ ue/ ← workflow/ ← pipelines/`；workflow 只 import `contract/` 与本包内文件。
+- 依赖方向 `contract/ ← tools/dcc_blender/ ue/ ← workflow/ ← pipelines/`；workflow 只 import `contract/` 与本包内文件。
 - **阶段之间不互相 import**；跨阶段装配放 `pipelines/`，只读验收放 `qa/`。
 - 阶段包固定四件套：`__init__.py` / `steps.py` / `dcc_*.py` / `ue_*.py`（planned 阶段只有 `__init__.py`）。
 
@@ -67,7 +67,7 @@
   sections light tone 选档），ReadMe 历史描述"依据情绪曲线调色"按现状理解。
 - 已知越界：`s09_camera/mv_master_cams.py`、
   `s11_render/setup_exr_passes.py` 与 `render_final_sample.py` 跨阶段 import
-  `s08_light/three_point_light.py`（该文件现为 `dcc_blender/lighting.py` 兼容层）；
+  `s08_light/three_point_light.py`（该文件现为 `tools/dcc_blender/lighting.py` 兼容层）；
   `s05_set/dcc_build.py` 已改为直接使用共享 `dcc_blender.lighting`，不再跨阶段 import；
   `s09_camera/steps.py` 动态 import `s02_model/adapters/chuying`。
 

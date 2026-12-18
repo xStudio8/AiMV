@@ -1,0 +1,12 @@
+{
+  "char_id": "ch_kaito", "name": "凯", "aliases": ["Kai"],
+  "base": {
+    "species": "human", "model_ref": "blender:/Chars/Mecha/Kai/Kai_rig", "seed": 70188,
+    "appearance": { "height_cm": 175, "costume": "pilot_suit_orange", "hair": "spiky_silver" },
+    "voice_id": "vo_male_shonen"
+  },
+  "variants": {
+    "ch_kaito_v_cockpit": { "desc": "座舱驾驶", "diff": { "appearance": { "helmet": "flight_helmet", "visor": true } } }
+  },
+  "used_in": ["sr005"]
+}

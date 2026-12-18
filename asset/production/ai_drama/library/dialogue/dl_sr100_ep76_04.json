@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep76_04",
+ "line": "大圣请回，上复唐僧，收拾下行李，我们就抬轿来送。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "谢",
+ "verb": "道",
+ "ep": 76,
+ "shot_id": "sr100_ep76_sc13_sh04",
+ "status": "parsed"
+}

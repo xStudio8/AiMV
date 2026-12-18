@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep12_04",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "我好怕孤零零一个人。",
+   "ep": 12,
+   "shot_id": "sr101_ep12_sc149_sh04"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

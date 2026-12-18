@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep94_02",
+ "line": "那三位是圣僧驸马之高徒？姓甚名谁？何方居住？因甚事出家？取何经卷？",
+ "speaker": "国王",
+ "speaker_raw": "国王",
+ "verb": "问道",
+ "ep": 94,
+ "shot_id": "sr100_ep94_sc01_sh02",
+ "status": "parsed"
+}

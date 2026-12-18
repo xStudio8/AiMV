@@ -1,0 +1,42 @@
+{
+  "song_id": "xinghe_xiaoyao",
+  "title": "国风流行-星河逍遥-女声说唱Trap",
+  "bpm": 120,
+  "duration_sec": 172.01,
+  "style_tags": [
+    "guofeng",
+    "xianxia",
+    "stage",
+    "dramatic",
+    "trap"
+  ],
+  "audio_file": "MV/Music\\道-仙侠\\国风流行-星河逍遥-女声说唱Trap.wav",
+  "lyrics": [],
+  "mood_curve": [
+    [
+      0,
+      0.35
+    ],
+    [
+      18.92,
+      0.5
+    ],
+    [
+      75.68,
+      0.92
+    ],
+    [
+      132.45,
+      0.85
+    ],
+    [
+      172.01,
+      0.45
+    ]
+  ],
+  "human_reviewed": true,
+  "note": "用户授权批量管线验证（复制 rock_fushi 模板，仅替换真实元数据）",
+  "fps": 30,
+  "bpm_confidence": 0.083,
+  "bpm_confidence_low": true
+}

@@ -1,0 +1,62 @@
+{
+ "series_id": "sr001",
+ "ep": 8,
+ "episode_id": "sr001_ep08",
+ "title": "雪狐归山（季终）",
+ "duration_sec": 120,
+ "fps": 24,
+ "season_id": "sr001_s01",
+ "continuity_from": "sr001_ep07",
+ "continuity_state": {
+  "inherited": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_human",
+    "location": "loc_city_street",
+    "relation_to_langshen": "protective"
+   }
+  },
+  "outgoing": {
+   "ch_xuehu": {
+    "variant": "ch_xuehu_v_fox",
+    "location": "loc_snowmountain",
+    "relation_to_langshen": "parted"
+   }
+  }
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_xuehu",
+   "variant": "ch_xuehu_v_human"
+  },
+  {
+   "char_id": "ch_langshen",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr001_ep08_sc01",
+   "location": "loc_snowmountain",
+   "time": "blizzard",
+   "shots": [
+    {
+     "shot_id": "sr001_ep08_sc01_sh01",
+     "duration_sec": 6.0,
+     "camera": {
+      "type": "extreme_wide",
+      "move": "crane_up",
+      "focal_mm": 24
+     },
+     "characters": [
+      "ch_langshen",
+      "ch_xuehu"
+     ],
+     "action_id": "act_farewell",
+     "hash": "e8s01"
+    }
+   ]
+  }
+ ],
+ "manifest_hash": "ep_sr001_ep08",
+ "status": "parsing"
+}

@@ -1,0 +1,13 @@
+{
+ "action_id": "act_cloud",
+ "name": "腾云驾雾",
+ "ref_count": 67,
+ "sample_shots": [
+  "sr100_ep02_sc06_sh15",
+  "sr100_ep02_sc06_sh16",
+  "sr100_ep02_sc06_sh17",
+  "sr100_ep02_sc06_sh18",
+  "sr100_ep03_sc03_sh01"
+ ],
+ "status": "parsed"
+}

@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep18_03",
+ "line": "师父请行，定是一村好人家，正可借宿。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者看罢",
+ "verb": "道",
+ "ep": 18,
+ "shot_id": "sr100_ep18_sc06_sh03",
+ "status": "parsed"
+}

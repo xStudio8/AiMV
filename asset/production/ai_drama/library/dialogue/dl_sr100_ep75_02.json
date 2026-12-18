@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep75_02",
+ "line": "大王在上，我也不敢说起。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "行者",
+ "verb": "道",
+ "ep": 75,
+ "shot_id": "sr100_ep75_sc05_sh02",
+ "status": "parsed"
+}

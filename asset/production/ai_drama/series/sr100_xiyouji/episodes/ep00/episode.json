@@ -1,0 +1,1656 @@
+{
+ "series_id": "sr100",
+ "ep": 0,
+ "episode_id": "sr100_ep00",
+ "title": "第一百回 径回东土五圣成真",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": null,
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_guanyin",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_longma",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_rulai",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep00_sc01",
+   "location": "说陈家庄救生寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc01_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc01_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    },
+    {
+     "shot_id": "sr100_ep00_sc01_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc02",
+   "location": "三日送唐僧出城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc03",
+   "location": "此间乃长安城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc03_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc04",
+   "location": "刚道：“前日观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    },
+    {
+     "shot_id": "sr100_ep00_sc04_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_03"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc05",
+   "location": "金銮殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc05_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_01"
+    },
+    {
+     "shot_id": "sr100_ep00_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc06",
+   "location": "僧旧住的洪福寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc07",
+   "location": "万岁爷爷接入城",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc08",
+   "location": "“臣僧到了灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc08_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc08_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc09",
+   "location": "比丘圣僧将下山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc09_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc10",
+   "location": "教：“光禄寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc10_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc11",
+   "location": "洲傲来国花果山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc11_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc12",
+   "location": "：“臣到蛇盘山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_wukong",
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc12_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc12_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_03"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc13",
+   "location": "幸亏他登山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc14",
+   "location": "牒文上有宝象国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc14_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc15",
+   "location": "：“小徒俱是山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    },
+    {
+     "shot_id": "sr100_ep00_sc15_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc16_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc16_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc16_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc17",
+   "location": "宣州茧栗山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc17_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc18",
+   "location": "方进山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc19",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc20",
+   "location": "识其端；明阴洞",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc20_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc20_sh03",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc21",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc21_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc21_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc22",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc22_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc23_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc23_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc23_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc24",
+   "location": "里山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc24_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc25",
+   "location": "譬之桂生高岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc25_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc25_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc26",
+   "location": "太宗传请上殿",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc27",
+   "location": "标瓦砾于珠林",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc27_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_01"
+    },
+    {
+     "shot_id": "sr100_ep00_sc27_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc27_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc28",
+   "location": "官：“长安城寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc28_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc28_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc29",
+   "location": "同朕到雁塔寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc30",
+   "location": "又建一寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    },
+    {
+     "shot_id": "sr100_ep00_sc30_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc31",
+   "location": "多经山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc31_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc32",
+   "location": "复转灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc32_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    },
+    {
+     "shot_id": "sr100_ep00_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc33",
+   "location": "压在五行山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc33_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc34",
+   "location": "在福陵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc34_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc35",
+   "location": "登山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc35_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_shaseng",
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc35_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc36",
+   "location": "谛引了马下灵山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_longma"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc36_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc37",
+   "location": "盘绕在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc37_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": "dl_sr100_ep00_02"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc38",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc38_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_longma"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc39",
+   "location": "各山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_guanyin",
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc39_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc39_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc40",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc40_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc40_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_rulai"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc40_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc41_sh07",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc42",
+   "location": "南无海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc42_sh07",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc43",
+   "location": "南无清净大海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc43_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc43_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc43_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc43_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc43_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc43_sh06",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep00_sc44",
+   "location": "同生极乐国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep00_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc44_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_guanyin"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    },
+    {
+     "shot_id": "sr100_ep00_sc44_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 44,
+  "shot_count": 123,
+  "char_count": 7,
+  "dialogue_count": 17
+ }
+}

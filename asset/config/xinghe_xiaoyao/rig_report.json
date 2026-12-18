@@ -1,0 +1,10 @@
+{
+  "character_ref": "Lead",
+  "pre_bound": true,
+  "skeleton": "/Game/Characters/Mannequins/Meshes/SK_Mannequin",
+  "face_rig": false,
+  "physics_asset": false,
+  "issues": [],
+  "passed": true,
+  "note": "原 Face_Archetype_Skeleton 在本项目不存在；改用官方案例 Quinn/Manny 共用骨架"
+}

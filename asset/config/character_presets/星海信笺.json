@@ -1,0 +1,24 @@
+{
+  "base_asset": "/Game/CC5/Miku_ARP/Miku_ARP",
+  "body": {
+    "morphs": {
+      "eyeWideLeft": 0.2,
+      "eyeWideRight": 0.2,
+      "mouthSmileLeft": 0.15,
+      "mouthSmileRight": 0.15
+    }
+  },
+  "face": {},
+  "groom": [],
+  "materials": [],
+  "outfit": {},
+  "preset_id": "starletter",
+  "preset_sha256": "",
+  "provenance": {
+    "tool": "migration-from-outfit_map",
+    "version": 1
+  },
+  "slots": [],
+  "source": "cc5",
+  "version": 1
+}

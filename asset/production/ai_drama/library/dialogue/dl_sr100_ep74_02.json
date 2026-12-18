@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep74_02",
+ "line": "你看前面这山，十分高耸，但不知有路通行否。",
+ "speaker": "ch_wukong",
+ "speaker_raw": "叫悟空",
+ "verb": "道",
+ "ep": 74,
+ "shot_id": "sr100_ep74_sc03_sh02",
+ "status": "parsed"
+}

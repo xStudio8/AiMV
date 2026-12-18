@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep90_02",
+ "line": "来得好！",
+ "speaker": "ch_bajie",
+ "speaker_raw": "八戒发一声喊",
+ "verb": "道",
+ "ep": 90,
+ "shot_id": "sr100_ep90_sc03_sh02",
+ "status": "parsed"
+}

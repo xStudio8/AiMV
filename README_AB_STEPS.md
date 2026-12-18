@@ -112,7 +112,7 @@ scan_content_ue.py → content_scan_raw.json
 ## 已验证 / 未验证
 
 已验证（离线）：
-- `tests/test_drama_ext.py` 22 个用例通过；主干规范测试 `Ran 432 tests` / `OK`。
+- `pipelines/tests/test_drama_ext.py` 22 个用例通过；主干规范测试 `Ran 432 tests` / `OK`。
 - 无 duckdb 时目录落 JSON 并可回退读取；匹配结果保留 `path`。
 - TTS `mock` 可写合法 wav + SRT；缺 wav/角色时 lipsync 显式失败。
 

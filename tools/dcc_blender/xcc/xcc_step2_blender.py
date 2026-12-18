@@ -17,10 +17,12 @@ import sys
 import bpy
 import bmesh
 
-# UE FBX 契约单一事实源：从 __file__ 上溯找 Assets/mv/workflow
+# UE FBX 契约单一事实源：优先当前布局 MV/workflow，兼容历史 Assets/mv/workflow
 _p = os.path.dirname(os.path.abspath(__file__))
 for _ in range(8):
-    _q = os.path.join(_p, "Assets", "mv", "workflow")
+    _q = os.path.join(_p, "MV", "workflow")
+    if not os.path.isfile(os.path.join(_q, "fbx_contract.py")):
+        _q = os.path.join(_p, "Assets", "mv", "workflow")
     if os.path.isfile(os.path.join(_q, "fbx_contract.py")):
         sys.path.insert(0, _q)
         break

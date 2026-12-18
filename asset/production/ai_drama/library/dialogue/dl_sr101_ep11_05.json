@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep11_05",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "ch_naoki",
+   "speaker_raw": "今枝",
+   "verb": "说",
+   "line": "看来还是那么忙啊。",
+   "ep": 11,
+   "shot_id": "sr101_ep11_sc73_sh05"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

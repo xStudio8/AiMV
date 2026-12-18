@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_03",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "现在还不知道。",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc128_sh03"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

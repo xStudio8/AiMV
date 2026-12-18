@@ -35,6 +35,6 @@
 - 换装后需人工预览确认（闸门）。
 
 ## 验收
-- 规范测试：`python -m unittest discover -s Scripts/MV/tests -t Scripts/MV`。
-- 文档审计：`python Scripts/MV/qa/verify_docs.py`。
+- 规范测试：`python -m unittest discover -s Scripts/MV/pipelines/tests -t Scripts/MV`。
+- 文档审计：`python Scripts/MV/pipelines/qa/verify_docs.py`。
 - UE/Blender 侧人工验收：角色外观符合设定、无穿模，资产清单完整，s03 可直接读取。

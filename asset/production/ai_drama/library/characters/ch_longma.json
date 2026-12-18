@@ -1,0 +1,13 @@
+{
+ "char_id": "ch_longma",
+ "name": "白龙马",
+ "role": "main",
+ "appearance_seed": 105,
+ "aliases": [
+  "白龙马",
+  "龙马",
+  "敖烈",
+  "玉龙"
+ ],
+ "note": "阶段一基线：外观描述待人工/多模态补全，seed锁定一致性"
+}

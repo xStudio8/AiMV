@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep84_03",
+ "line": "请起来，菩萨已回宝山也。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "扶着师父",
+ "verb": "道",
+ "ep": 84,
+ "shot_id": "sr100_ep84_sc05_sh03",
+ "status": "parsed"
+}

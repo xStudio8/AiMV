@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep09_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "去年二月，好像有人利用公司内部的工作站，复制了整个生产技术专家系统。这么做通常会留下记录，但据说那份记录被改写了，所以以前才找不到。",
+   "ep": 9,
+   "shot_id": "sr101_ep09_sc62_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

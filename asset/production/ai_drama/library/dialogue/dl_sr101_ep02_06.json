@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep02_06",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "呃，我……",
+   "ep": 2,
+   "shot_id": "sr101_ep02_sc55_sh06"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}

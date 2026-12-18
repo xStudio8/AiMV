@@ -16,7 +16,7 @@ UE 侧段落灯光/三点布光，Blender 侧标准三点光 Key/Fill/Rim + 材�
 
 - `build.py` import `unreal` + `from mv_common import get_world, log, step`；`three_point_light.py` 只转发共享 `dcc_blender.lighting`；`relight_all_stages.py` 用 bpy + 同包 `from three_point_light import add_three_point, brighten_materials`。
 - 无 `steps.py`（active 阶段却未注册到 `workflow/_runner/run_stage.py`）；不 import 其他 sNN。
-- 三点光实现已上提到 `dcc_blender/lighting.py`，s05 等阶段直接引用共享原语；`three_point_light.py` 仅为历史路径兼容。
+- 三点光实现已上提到 `tools/dcc_blender/lighting.py`，s05 等阶段直接引用共享原语；`three_point_light.py` 仅为历史路径兼容。
 
 ## 已知限制
 

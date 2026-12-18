@@ -1,0 +1,61 @@
+{
+  "schema": "xcc-poc/v1",
+  "profile": "real",
+  "engine": "5.8.4",
+  "skeleton": "/Game/XANDRA/_Demo_ThirdPerson/Skeleton/SK_F4M4",
+  "import_dest": "/Game/XANDRA/Imported/Real",
+  "wardrobe_dir": "/Game/XANDRA/Characters/_Master/WardrobeItems",
+  "template_table": "DT_Standard",
+  "poc_table": "DT_Real_Modern",
+  "rows": [
+    {
+      "row_name": "Real_Hair_A",
+      "slot": "Hair",
+      "template_row": "F4_Hair",
+      "asset_name": "SK_Real_Hair",
+      "display_name": "Real Hair A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_Hair.fbx"
+    },
+    {
+      "row_name": "Real_FaceMesh_A",
+      "slot": "FaceMesh",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_Real_FaceMesh",
+      "display_name": "Real FaceMesh A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_FaceMesh.fbx"
+    },
+    {
+      "row_name": "Real_Torso_A",
+      "slot": "Torso",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_Real_Torso",
+      "display_name": "Real Torso A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_Torso.fbx"
+    },
+    {
+      "row_name": "Real_Legs_A",
+      "slot": "Legs",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_Real_Legs",
+      "display_name": "Real Legs A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_Legs.fbx"
+    },
+    {
+      "row_name": "Real_Feet_A",
+      "slot": "Feet",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_Real_Feet",
+      "display_name": "Real Feet A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_Feet.fbx"
+    },
+    {
+      "row_name": "Real_Hands_A",
+      "slot": "Hands",
+      "template_row": "F4_Torso",
+      "asset_name": "SK_Real_Hands",
+      "display_name": "Real Hands A",
+      "fbx": "D:\\Unreal\\XandraCharacterCreator\\Tools\\XCC_Standard\\Real_Out\\SK_Real_Hands.fbx"
+    }
+  ],
+  "warning": "Structural standardisation only; skin weights need manual retargeting."
+}

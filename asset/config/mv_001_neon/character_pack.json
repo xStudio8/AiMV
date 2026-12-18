@@ -1,0 +1,22 @@
+{
+  "locked": true,
+  "characters": [
+    {
+      "id": "Lead",
+      "meta_human": "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+      "outfit": "/Game/MetaHumans/Clothing/Shirts/LongShirt/MH_Female_Outfits_2",
+      "substitute": false,
+      "note": "原Ada路径在本项目不存在，审计修正为官方案例Quinn",
+      "outfit_note": "2026-11-29 替换为真实官方 MetaHumans 服装资产（原为编造占位路径）"
+    },
+    {
+      "id": "Girl",
+      "meta_human": "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+      "outfit": "/Game/MetaHumans/Clothing/CargoPants/MH_Female_Outfits",
+      "substitute": true,
+      "substitute_reason": "原需求「长款风衣」资产缺失，同义替换为短款街头外套（已人工确认）",
+      "note": "原Ada路径在本项目不存在，审计修正为官方案例Quinn",
+      "outfit_note": "2026-11-29 替换为真实官方 MetaHumans 服装资产（原为编造占位路径）"
+    }
+  ]
+}

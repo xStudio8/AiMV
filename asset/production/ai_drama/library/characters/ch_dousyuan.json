@@ -1,0 +1,26 @@
+{
+ "char_id": "ch_dousyuan",
+ "name": "笹垣润三",
+ "aliases": [
+  "笹垣润三",
+  "笹垣",
+  "老笹"
+ ],
+ "is_main": true,
+ "appearance_seed": 79009,
+ "used_in": [
+  "sr101"
+ ],
+ "source": "urban_stage1",
+ "note": "都市对照剧自动登记,形象待细化",
+ "base": {
+  "name": "笹垣润三",
+  "aliases": [
+   "笹垣润三",
+   "笹垣",
+   "老笹"
+  ]
+ },
+ "variants": {},
+ "variant_of": null
+}

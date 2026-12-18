@@ -1,0 +1,2180 @@
+{
+ "series_id": "sr100",
+ "ep": 64,
+ "episode_id": "sr100_ep64",
+ "title": "第六十四回 荆棘岭悟能努力木仙庵三藏谈诗",
+ "duration_sec": null,
+ "fps": 24,
+ "continuity_from": "sr100_ep63",
+ "continuity_state": {
+  "inherited": {},
+  "outgoing": {}
+ },
+ "cast_in_episode": [
+  {
+   "char_id": "ch_bajie",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_shaseng",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_tangmonk",
+   "variant": "base"
+  },
+  {
+   "char_id": "ch_wukong",
+   "variant": "base"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "sr100_ep64_sc01",
+   "location": "伏龙寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc01_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "荆棘岭悟能努力木仙庵三藏谈诗话表祭赛国王谢了唐三藏师徒获宝擒怪之恩，所赠金玉，分毫不受，却命当驾官照依四位常穿的衣服，各做两套，鞋袜各做两双，绦环各做两条，外备干粮烘炒，倒换了通关文牒，大排銮驾，并文"
+    },
+    {
+     "shot_id": "sr100_ep64_sc01_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "约有二十里，先辞了国王。众人又送二十里辞回。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc02",
+   "location": "伏龙寺",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc02_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "伏龙寺僧人送有五六十里不回，有的要同上西天，有的要修行伏侍。行者见都不肯回去，遂弄个手段，把毫毛拔了三四十根，吹口仙气，叫：“变！”都变作斑斓猛虎，拦住前路，哮吼踊跃。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc02_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "众僧方惧，不敢前进，大圣才引师父策马而去。少时间，去得远了，众僧人放声大哭，都喊：“有恩有义的老爷！我等无缘，不肯度我们也！”"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc03",
+   "location": "忽见一条长岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc03_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "且不说众僧啼哭，却说师徒四众，走上大路，却才收回毫毛，一直西去。正是时序易迁，又早冬残春至，不暖不寒，正好逍遥行路。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc03_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "忽见一条长岭，岭顶上是路。三藏勒马观看，那岭上荆棘丫叉，薜萝牵绕，虽是有道路的痕迹，左右却都是荆刺棘针。唐僧叫：“徒弟，这路怎生走得？”行者道：“怎么"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc04",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc04_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "走不得？"
+    },
+    {
+     "shot_id": "sr100_ep64_sc04_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "又道：“徒弟啊，路痕在下，荆棘在上，只除是蛇虫伏地而游，方可去了。若你们走，腰也难伸，教我如何乘马？”",
+     "_dialogue": [
+      {
+       "speaker": "又",
+       "speaker_raw": "又",
+       "verb": "道",
+       "line": "徒弟啊，路痕在下，荆棘在上，只除是蛇虫伏地而游，方可去了。若你们走，腰也难伸，教我如何乘马？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc04_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc05",
+   "location": "漫山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc05_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "无际。真个是——匝地远天，凝烟带雨。夹道柔茵乱，漫山翠盖张。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc05_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "密密搓搓初发叶，攀攀扯扯正芬芳。遥望不知何所尽，近观一似绿云茫。蒙蒙茸茸，郁郁苍苍。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc05_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "风声飘索索，日影映煌煌。那中间有松有柏还有竹，多梅多柳更多桑。薜萝缠古树，藤葛绕垂杨。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc05_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "盘团似架，联络如床。有处花开真布锦，无端卉发远生香。为"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc06",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc06_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "人谁不遭荆棘，那见西方荆棘长！"
+    },
+    {
+     "shot_id": "sr100_ep64_sc06_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "将云头按下道：“师父，这去处远哩！”",
+     "_dialogue": [
+      {
+       "speaker": "将云头按下",
+       "speaker_raw": "将云头按下",
+       "verb": "道",
+       "line": "师父，这去处远哩！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc06_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc07",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc07_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "盛之时，怎么烧得！"
+    },
+    {
+     "shot_id": "sr100_ep64_sc07_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "行者道：“就是烧得，也怕人子。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "就是烧得，也怕人子。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc07_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc07_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "后面沙僧挑"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc08",
+   "location": "乃“荆棘岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc08_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "着行李，行者也使铁棒拨开。这一日未曾住手，行有百十里，将次天晚，见有一块空阔之处，当路上有一通石碣，上有三个大字，乃“荆棘岭”；下有两行十四个小字，乃“荆棘蓬攀八百里，古来有路少人行”。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc08_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "八戒见了笑道：“等我老猪与他添上两句：自今八戒能开破，直透西方路尽平！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒见了",
+       "verb": "笑道",
+       "line": "等我老猪与他添上两句：自今八戒能开破，直透西方路尽平！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc08_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc09",
+   "location": "连夜搂开路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc09_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "八戒道：“师父莫住，趁此天色晴明，我等有兴，连夜搂开路走他娘！”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "师父莫住，趁此天色晴明，我等有兴，连夜搂开路走他娘！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc09_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc09_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "八戒上前努力，师徒们人不住手，马不停蹄，又行了一日一夜，却又天色晚矣。那前面蓬蓬结结，又闻得风敲竹韵，飒飒松声。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc09_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "却好又有一段空地，中间乃是一座古庙，庙门之外，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc10",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc10_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "有松柏凝青，桃梅斗丽。三藏下马，与三个徒弟同看，只见——岩前古庙枕寒流，落目荒烟锁废丘。白鹤丛中深岁月，绿芜台下自春秋。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc10_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "竹摇青□疑闻语，鸟弄余音似诉愁。鸡犬不通人迹少，闲花野蔓绕墙头。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc11",
+   "location": "小神乃荆棘岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc11_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "行者看了道：“此地少吉多凶，不宜久坐。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者看了",
+       "verb": "道",
+       "line": "此地少吉多凶，不宜久坐。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc11_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc12",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc12_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie"
+     ],
+     "action_id": "act_eat",
+     "dialogue_id": null,
+     "_text": "土地，知大圣到此，无以接待，特备蒸饼一盘，奉上老师父，各请一餐。此地八百里，更无人家，聊吃些儿充饥。”八戒欢喜，上前舒手，就欲取饼。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc12_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "不知行者端详已久，喝一声：“且住，这厮不是好人！休得无礼！你是什么土地，来诳老孙！看棍！”那老者见他打来，将身一转，化作一阵阴风，呼的一声，把个长老摄将起去，飘飘荡荡，不知摄去何所。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc12_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "慌得那大圣没"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc13",
+   "location": "乃荆棘岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc13_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "跟寻处，八戒、沙僧俱相顾失色，白马亦只自惊吟。三兄弟连马四口，恍恍忽忽，远望高张，并无一毫下落，前后找寻不题。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc13_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "却说那老者同鬼使，把长老抬到一座烟霞石屋之前，轻轻放下，与他携手相搀道：“圣僧休怕，我等不是歹人，乃荆棘岭十八公是也。因风清月霁之宵，特请你来会友谈诗，消遣情"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc14",
+   "location": "睁眼仔细观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc14_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "怀故耳。”那长老却才定性，睁眼仔细观看，真个是——漠漠烟云去所，清清仙境人家。正好洁身修炼，堪宜种竹栽花。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc14_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "每见翠岩来鹤，时闻青沼鸣蛙。更赛天台丹灶，仍期华岳明霞。说甚耕云钓月，此间隐逸堪夸。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc15",
+   "location": "坐久幽怀如海",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc15_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "坐久幽怀如海，朦胧月上窗纱。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc15_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "都道：“十八公请得圣僧来也。”",
+     "_dialogue": [
+      {
+       "speaker": "都",
+       "speaker_raw": "都",
+       "verb": "道",
+       "line": "十八公请得圣僧来也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc15_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc15_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "各各面貌、衣服俱不相同，都来与三藏作礼。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc15_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_04",
+     "_text": "长老还了礼道：“弟子有何德行，敢劳列位仙翁下爱？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "长老还了礼",
+       "verb": "道",
+       "line": "弟子有何德行，敢劳列位仙翁下爱？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc15_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc16",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc16_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "道，等待多时，今幸一遇。如果不吝珠玉，宽坐叙怀，足见禅机真派。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc16_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "三藏躬身道：“敢问仙翁尊号？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏躬身",
+       "verb": "道",
+       "line": "敢问仙翁尊号？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc16_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc16_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "香枝郁郁龙蛇状，碎影重重霜雪身。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc17",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc17_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "自幼坚刚能耐老，从今正直喜修真。乌栖凤宿非凡辈，落落森森远俗尘。凌空子笑道：吾年千载傲风霜，高干灵枝力自刚。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc17_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "夜静有声如雨滴，秋晴荫影似云张。盘根已得长生诀，受命尤宜不老方。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc18",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc18_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "留鹤化龙非俗辈，苍苍爽爽近仙乡。拂云叟笑道：岁寒虚度有千秋，老景潇然清更幽。不杂嚣尘终冷淡，饱经霜雪自风流。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc18_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "七贤作侣同谈道，六逸为朋共唱酬。戛玉敲金非琐琐，天然情性与仙游。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc19",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc19_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "劲节十八公笑道：我亦千年约有余，苍然贞秀自如如。堪怜雨露生成力，借得乾坤造化机。万壑风烟惟我盛，四时洒落让吾疏。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc19_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "盖张翠影留仙客，博弈调琴讲道书。三藏称谢道：“四位仙翁，俱享高寿，但劲节翁又千岁余矣。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc20",
+   "location": "乃深山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc20_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "高年得道，丰采清奇，得非汉时之四皓乎？"
+    },
+    {
+     "shot_id": "sr100_ep64_sc20_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "四老道：“承过奖，承过奖！吾等非四皓，乃深山之四操也。敢问圣僧，妙龄几何？”",
+     "_dialogue": [
+      {
+       "speaker": "四老",
+       "speaker_raw": "四老",
+       "verb": "道",
+       "line": "承过奖，承过奖！吾等非四皓，乃深山之四操也。敢问圣僧，妙龄几何？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc20_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc20_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "逃生落水随波滚，幸遇金山脱本骸。养性看经无懈怠，诚心拜佛敢俄捱？今蒙皇上差西去，路"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc21",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc21_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "遇仙翁下爱来。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc21_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "四老俱称道：“圣僧自出娘胎，即从佛教，果然是从小修行，真中正有道之上僧也。我等幸接台颜，敢求大教，望以禅法指教一二，足慰生平。”",
+     "_dialogue": [
+      {
+       "speaker": "四老俱称",
+       "speaker_raw": "四老俱称",
+       "verb": "道",
+       "line": "圣僧自出娘胎，即从佛教，果然是从小修行，真中正有道之上僧也。我等幸接台颜，敢求大教，望以禅法指教一二，足慰生平。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc21_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc21_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "静中之度，非悟不成。悟者，洗心涤虑，脱俗离尘是也。夫人身难得，中土难生，正法难遇：全"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc22",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc22_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "此三者，幸莫大焉。至德妙道，渺漠希夷，六根六识，遂可扫除。菩提者，不死不生，无余无欠，空色包罗，圣凡俱遣。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc22_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "访真了元始钳锤，悟实了牟尼手段。发挥象罔，踏碎涅槃。必须觉中觉了悟中悟，一点灵光全保护。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc22_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "放开烈焰照婆娑，法界纵横独显露。至幽微，更守固，玄关口说谁人度？我本元修大觉禅，有缘有志方记悟。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc23",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc23_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "躬身拜谢道：“圣僧乃禅机之悟本也！”",
+     "_dialogue": [
+      {
+       "speaker": "躬身拜谢",
+       "speaker_raw": "躬身拜谢",
+       "verb": "道",
+       "line": "圣僧乃禅机之悟本也！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc23_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc23_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "感天地以生身，蒙雨露而"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc24",
+   "location": "本安中国",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc24_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "滋色。笑傲风霜，消磨日月。一叶不凋，千枝节操。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc24_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "似这话不叩冲虚，你执持梵语。道也者，本安中国，反来求证西方。空费了草鞋，不知寻个什么？"
+    },
+    {
+     "shot_id": "sr100_ep64_sc24_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "石狮子剜了心肝，野狐涎灌彻骨髓。忘本参禅，妄求佛果，都似我荆棘岭葛藤谜语，萝？浑言。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc24_sh04",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "此般君子，怎生接引？这等规模，如何印授？必须要检点见前面目，静中自有生涯。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc24_sh05",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "没底竹篮汲水，无根铁树生花。灵宝峰头"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc25",
+   "location": "向石屋前观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc25_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "牢着脚，归来雅会上龙华。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc25_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "凌空子打个哈哈道：“拂云之言，分明漏泄。圣僧请起，不可尽信。我等趁此月明，原不为讲论修持，且自吟哦逍遥，放荡襟怀也。”",
+     "_dialogue": [
+      {
+       "speaker": "凌空子打个哈哈",
+       "speaker_raw": "凌空子打个哈哈",
+       "verb": "道",
+       "line": "拂云之言，分明漏泄。圣僧请起，不可尽信。我等趁此月明，原不为讲论修持，且自吟哦逍遥，放荡襟怀也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc25_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc26",
+   "location": "“木仙庵",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc26_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "“木仙庵”。遂此同入，又叙了坐次，忽见那赤身鬼使，捧一盘茯苓膏，将五盏香汤奉上。四老请唐僧先吃，三藏惊疑，不敢便吃。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc26_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那四老一齐享用，三藏却才吃了两块，各饮香汤收去。三藏留心偷看，只见那里玲珑光彩，如月下一般——水自石边流出，香从花里飘来。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc26_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "满座清虚雅致，全无半点尘埃。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc27",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc27_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "那长老见此仙境。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc27_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "忍不住念了一句道：“禅心似月迥无尘。”",
+     "_dialogue": [
+      {
+       "speaker": "忍不住念了一句",
+       "speaker_raw": "忍不住念了一句",
+       "verb": "道",
+       "line": "禅心似月迥无尘。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc27_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc28",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc28_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "三藏道：“弟子一时失口，胡谈几字，诚所谓班门弄斧。适闻列仙之言，清新飘逸，真诗翁也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "弟子一时失口，胡谈几字，诚所谓班门弄斧。适闻列仙之言，清新飘逸，真诗翁也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc28_sh01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc29",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc29_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "春。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc29_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "十八公道：“好个‘吟怀潇洒满腔春’ ！”",
+     "_dialogue": [
+      {
+       "speaker": "十八公",
+       "speaker_raw": "十八公",
+       "verb": "道",
+       "line": "好个‘吟怀潇洒满腔春’ ！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc29_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc30",
+   "location": "道：“图似西山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc30_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "欣怜福寿图。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc30_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "拂云叟亦顶针道：“图似西山坚节老，清如南国没心夫。”",
+     "_dialogue": [
+      {
+       "speaker": "拂云叟亦顶针",
+       "speaker_raw": "拂云叟亦顶针",
+       "verb": "道",
+       "line": "图似西山坚节老，清如南国没心夫。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc30_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc31",
+   "location": "修成玉象庄",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc31_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "三藏无已，只得笑吟一律曰：杖锡西来拜法王，愿求妙典远传扬。金芝三秀诗坛瑞，宝树千花莲蕊香。百尺竿头须进步，十方世界立行藏。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc31_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "修成玉象庄严体，极乐门前是道场。四老听毕，俱极赞扬。十八公道：“老拙无能，大胆搀越，也"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc32",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc32_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "勉和一首。”云：劲节孤高笑木王，灵椿不似我名扬。山空百丈龙蛇影。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc32_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "泉泌千年琥珀香。解与乾坤生气概，喜因风雨化行藏。衰残自愧无仙骨，惟有苓膏结寿场。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc32_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "孤直公道：“此诗起句豪雄，联句有力，但结句自谦太过矣，"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc33",
+   "location": "老来寄傲在山",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc33_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "堪羡，堪羡！老拙也和一首。”云：霜姿常喜宿禽王，四绝堂前大器扬。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc33_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "露重珠缨蒙翠盖，风轻石齿碎寒香。长廊夜静吟声细，古殿秋阴淡影藏。元日迎春曾献寿，老来寄傲在山场。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc33_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "凌空子笑而言曰：“好诗，好诗！真个是月胁天心，老拙何能为和？但不可空过，也须扯谈几句。”曰："
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc34",
+   "location": "太清宫",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc34_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "梁栋之材近帝王，太清宫外有声扬。晴轩恍若来青气，暗壁寻常度翠香。壮节凛然千古秀，深根结矣九泉藏。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc34_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "凌云势盖婆娑影，不在群芳艳丽场。拂云叟道：“三公之诗，高雅清淡，正是放开锦绣之囊也。我身无力，我腹无才，得三公之教，茅塞顿开，无已，也打油几"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc35",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc35_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "句，幸勿哂焉。”诗曰：淇澳园中乐圣王，渭川千亩任分扬。翠筠不染湘娥泪，班箨堪传汉史香。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc35_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "霜叶自来颜不改，烟梢从此色何藏？子猷去世知音少，亘古留名翰墨场。三藏道：“众仙老之诗，真个是吐凤喷珠，游夏莫赞。厚"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc36",
+   "location": "晓自当远送过岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc36_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "爱高情，感之极矣。但夜已深沉，三个小徒，不知在何处等我。意者弟子不能久留，敢此告回寻访，尤无穷之至爱也，望老仙指示归路。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc36_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "四老笑道：“圣僧勿虑，我等也是千载奇逢，况天光晴爽，虽夜深却月明如昼，再宽坐坐，待天晓自当远送过岭，高徒一定可相会也。”",
+     "_dialogue": [
+      {
+       "speaker": "四老",
+       "speaker_raw": "四老",
+       "verb": "笑道",
+       "line": "圣僧勿虑，我等也是千载奇逢，况天光晴爽，虽夜深却月明如昼，再宽坐坐，待天晓自当远送过岭，高徒一定可相会也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc36_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc37",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc37_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "正话间，只见石屋之外，有两个青衣女童，挑一对绛纱灯笼，后引着一个仙女。那仙女拈着一枝杏花，笑吟吟进门相见。那仙女怎生模样？"
+    },
+    {
+     "shot_id": "sr100_ep64_sc37_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "他生得——青姿妆翡翠，丹脸赛胭脂。星眼光还彩，蛾眉秀又齐。下衬一条五色梅浅红裙子，上穿一件烟里火比甲轻衣。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc37_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "弓鞋弯凤嘴，绫袜锦绣泥。妖娆娇似天台女，不亚当年俏妲姬。四老欠"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc38",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc38_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "身问道：“杏仙何来？”",
+     "_dialogue": [
+      {
+       "speaker": "身",
+       "speaker_raw": "身",
+       "verb": "问道",
+       "line": "杏仙何来？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc38_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc38_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那女子叫：“快献茶来。”又有两个黄衣女童，捧一个红漆丹盘，盘内有六个细磁茶盂，盂内设几品异果，横担着匙儿，提一把白铁嵌黄铜的茶壶，壶内香茶喷鼻。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc38_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "斟了茶，那女子微露春葱，捧磁盂先"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc39",
+   "location": "乞赐一观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc39_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "奉三藏，次奉四老，然后一盏，自取而陪。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc39_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "凌空子道：“杏仙为何不坐？”",
+     "_dialogue": [
+      {
+       "speaker": "凌空子",
+       "speaker_raw": "凌空子",
+       "verb": "道",
+       "line": "杏仙为何不坐？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc39_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc39_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_03",
+     "_text": "茶毕欠身问道：“仙翁今宵盛乐，佳句请教一二如何？”",
+     "_dialogue": [
+      {
+       "speaker": "茶毕欠身",
+       "speaker_raw": "茶毕欠身",
+       "verb": "问道",
+       "line": "仙翁今宵盛乐，佳句请教一二如何？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc39_sh03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc40",
+   "location": "董仙爱我成林",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc40_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "论，宣了一遍。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc40_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "那女子满面春风对众道：“妾身不才，不当献丑。但聆此佳句，似不可虚也，勉强将后诗奉和一律如何？”",
+     "_dialogue": [
+      {
+       "speaker": "那女子满面春风对众",
+       "speaker_raw": "那女子满面春风对众",
+       "verb": "道",
+       "line": "妾身不才，不当献丑。但聆此佳句，似不可虚也，勉强将后诗奉和一律如何？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc40_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc40_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "董仙爱我成林积，孙楚曾怜寒食香。雨润红姿娇且嫩，烟蒸翠色显还藏。"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc41",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc41_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "自知过熟微酸意，落处年年伴麦场。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc41_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "都道：“清雅脱尘，句内包含春意。好个‘雨润红姿娇且嫩’、‘雨润红姿娇且嫩’ ！”",
+     "_dialogue": [
+      {
+       "speaker": "都",
+       "speaker_raw": "都",
+       "verb": "道",
+       "line": "清雅脱尘，句内包含春意。好个‘雨润红姿娇且嫩’、‘雨润红姿娇且嫩’ ！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc41_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc41_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那女子渐有见爱之情，挨挨轧轧，渐近坐边，低声悄语呼道：“佳客莫者，趁"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc42",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc42_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "此良宵，不耍子待要怎的？人生光景，能有几何？"
+    },
+    {
+     "shot_id": "sr100_ep64_sc42_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "十八公道：“杏仙尽有仰高之情，圣僧岂可无俯就之意？如不见怜，是不知趣了也。”",
+     "_dialogue": [
+      {
+       "speaker": "十八公",
+       "speaker_raw": "十八公",
+       "verb": "道",
+       "line": "杏仙尽有仰高之情，圣僧岂可无俯就之意？如不见怜，是不知趣了也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc42_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc43",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc43_sh01",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_01",
+     "_text": "跳起来高叫道：“汝等皆是一类邪物，这般诱我！当时只以砥砺之言，谈玄谈道可也，如今怎么以美人局来骗害贫僧！是何道理！”",
+     "_dialogue": [
+      {
+       "speaker": "跳起来",
+       "speaker_raw": "跳起来",
+       "verb": "高叫道",
+       "line": "汝等皆是一类邪物，这般诱我！当时只以砥砺之言，谈玄谈道可也，如今怎么以美人局来骗害贫僧！是何道理！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc43_sh01"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc43_sh02",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "那赤身鬼使暴躁如雷道：“这和尚好不识抬举！我这姐姐，那些儿不好？他人材俊雅，玉质娇姿，不必说那女工针指，只这一段诗才，也配得过你。你怎么这等"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc44",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc44_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "推辞！休错过了！孤直公之言甚当，如果不可苟合，待我再与你主婚。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc44_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "”三藏大惊失色，凭他们怎么胡谈乱讲，只是不从。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc44_sh03",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_03",
+     "_text": "鬼使又道：“你这和尚，我们好言好语，你不听从，若是我们发起村野之性，还把你摄了去，教你和尚不得做，老婆不得娶，却不枉为人一世也？”",
+     "_dialogue": [
+      {
+       "speaker": "鬼使又",
+       "speaker_raw": "鬼使又",
+       "verb": "道",
+       "line": "你这和尚，我们好言好语，你不听从，若是我们发起村野之性，还把你摄了去，教你和尚不得做，老婆不得娶，却不枉为人一世也？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc44_sh03"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc44_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_04",
+     "_text": "暗想道：“我徒弟们不知在那里寻我哩！”",
+     "_dialogue": [
+      {
+       "speaker": "暗想",
+       "speaker_raw": "暗想",
+       "verb": "道",
+       "line": "我徒弟们不知在那里寻我哩！",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc44_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc45",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc45_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "那女子陪着笑，挨至身边，翠袖中取出一个蜜合绫汗巾儿与他揩泪，道：“佳客勿得烦恼，我与你倚玉偎香，耍子去来。”长老咄的一声吆喝，跳起身来就走，被那些人扯扯拽拽，嚷到天明。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc45_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong",
+      "ch_bajie",
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "忽听得那里叫声：“师父，师父！你在那方言语也？”原来那孙大圣与八戒沙僧，牵着马，挑着担，一夜不曾住脚，穿"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc46",
+   "location": "了八百里荆棘岭",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc46_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "荆度棘，东寻西找，却好半云半雾的，过了八百里荆棘岭西下，听得唐僧吆喝，却就喊了一声。那长老挣出门来，叫声：“悟空，我在这里哩，快来救我，快来救我！”那四老与鬼使，那女子与女童，幌一幌都不见了。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc46_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_shaseng"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "沙僧俱到边前道：“师父，你怎么得到此也？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_shaseng",
+       "speaker_raw": "沙僧俱到边前",
+       "verb": "道",
+       "line": "师父，你怎么得到此也？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc46_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc47",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc47_sh01",
+     "camera": {
+      "type": "远景",
+      "move": "tracking"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_fight",
+     "dialogue_id": null,
+     "_text": "是你喝声要打，他就把我抬到此方。他与我携手相搀，走入门，又见三个老者，来此会我，俱道我做圣僧，一个个言谈清雅，极善吟诗。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc47_sh02",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "我与他赓和相攀，觉有夜半时候，又见一个美貌女子执灯火，也来这里会我，吟了一首诗，称我做佳客。因见我相貌，欲求配偶，我方省悟，正不从时，又被他做媒的做媒，保亲的保亲，主婚的主婚，我立誓不肯，正欲挣着要走"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc48",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc48_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "嚷闹，不期你们到了。一则天明，二来还是怕你，只才还扯扯拽拽，忽然就不见了。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc48_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "行者道：“你既与他叙话谈诗，就不曾问他个名字？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "你既与他叙话谈诗，就不曾问他个名字？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc48_sh02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc49",
+   "location": "”行者仔细观",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc49_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "之处，去此不远。”他三人同师父看处，只见一座石崖，崖上有“木仙庵”三字。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc49_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_tangmonk"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "三藏道：“此间正是。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_tangmonk",
+       "speaker_raw": "三藏",
+       "verb": "道",
+       "line": "此间正是。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc49_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc49_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_see",
+     "dialogue_id": null,
+     "_text": "再看崖那边，还有一株老杏，二株腊梅，二株丹桂。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc49_sh04",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_04",
+     "_text": "行者笑道：“你可曾看见妖怪？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "笑道",
+       "line": "你可曾看见妖怪？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc49_sh04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc50",
+   "location": "未明确",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc50_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "就是这几株树木在此成精也。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc50_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "八戒道：“哥哥怎得知成精者是树？”",
+     "_dialogue": [
+      {
+       "speaker": "ch_bajie",
+       "speaker_raw": "八戒",
+       "verb": "道",
+       "line": "哥哥怎得知成精者是树？",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc50_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc50_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [
+      "ch_tangmonk",
+      "ch_bajie"
+     ],
+     "action_id": "act_speak",
+     "dialogue_id": null,
+     "_text": "三藏近前扯住道：“悟能，不可伤了他！"
+    }
+   ]
+  },
+  {
+   "scene_id": "sr100_ep64_sc51",
+   "location": "我等找路",
+   "shots": [
+    {
+     "shot_id": "sr100_ep64_sc51_sh01",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_idle",
+     "dialogue_id": null,
+     "_text": "他虽成了气候，却不曾伤我，我等找路去罢。"
+    },
+    {
+     "shot_id": "sr100_ep64_sc51_sh02",
+     "camera": {
+      "type": "中景",
+      "move": "static"
+     },
+     "characters": [
+      "ch_wukong"
+     ],
+     "action_id": "act_move",
+     "dialogue_id": "dl_sr100_ep64_02",
+     "_text": "行者道：“师父不可惜他，恐日后成了大怪，害人不浅也。”",
+     "_dialogue": [
+      {
+       "speaker": "ch_wukong",
+       "speaker_raw": "行者",
+       "verb": "道",
+       "line": "师父不可惜他，恐日后成了大怪，害人不浅也。",
+       "ep": 64,
+       "shot_id": "sr100_ep64_sc51_sh02"
+      }
+     ]
+    },
+    {
+     "shot_id": "sr100_ep64_sc51_sh03",
+     "camera": {
+      "type": "全景",
+      "move": "slowpan"
+     },
+     "characters": [],
+     "action_id": "act_move",
+     "dialogue_id": null,
+     "_text": "毕竟不知前去如何，且听下回分解。"
+    }
+   ]
+  }
+ ],
+ "status": "parsed",
+ "_stats": {
+  "scene_count": 51,
+  "shot_count": 128,
+  "char_count": 4,
+  "dialogue_count": 33
+ }
+}

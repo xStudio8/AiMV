@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep99_01",
+ "line": "佛门中九九归真，圣僧受过八十难，还少一难，不得完成此数。",
+ "speaker": "急传声",
+ "speaker_raw": "急传声",
+ "verb": "道",
+ "ep": 99,
+ "shot_id": "sr100_ep99_sc08_sh01",
+ "status": "parsed"
+}

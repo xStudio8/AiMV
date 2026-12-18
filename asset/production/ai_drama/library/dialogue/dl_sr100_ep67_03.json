@@ -1,0 +1,10 @@
+{
+ "dialogue_id": "dl_sr100_ep67_03",
+ "line": "开门，开门。",
+ "speaker": "ch_tangmonk",
+ "speaker_raw": "长老敲门",
+ "verb": "道",
+ "ep": 67,
+ "shot_id": "sr100_ep67_sc03_sh03",
+ "status": "parsed"
+}

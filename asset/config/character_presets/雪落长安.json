@@ -1,0 +1,19 @@
+{
+  "base_asset": "/Game/Characters/NPR/LanRuo/lanruo_Apose",
+  "body": {
+    "morphs": {}
+  },
+  "face": {},
+  "groom": [],
+  "materials": [],
+  "outfit": {},
+  "preset_id": "snowchangan",
+  "preset_sha256": "",
+  "provenance": {
+    "tool": "migration-from-outfit_map",
+    "version": 1
+  },
+  "slots": [],
+  "source": "metahuman",
+  "version": 1
+}

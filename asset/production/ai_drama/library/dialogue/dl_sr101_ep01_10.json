@@ -1,0 +1,16 @@
+{
+ "dialogue_id": "dl_sr101_ep01_10",
+ "speaker": null,
+ "line": [
+  {
+   "speaker": "未知",
+   "speaker_raw": null,
+   "verb": null,
+   "line": "你念哪所小学？",
+   "ep": 1,
+   "shot_id": "sr101_ep01_sc125_sh10"
+  }
+ ],
+ "status": "placeholder",
+ "source": "urban_stage1"
+}
