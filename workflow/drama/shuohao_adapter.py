@@ -52,6 +52,54 @@ def _summary(text, limit=40):
     return text[:limit]
 
 
+# ---- ②机位优化：景别 → 相对舞台机位（UE 左手系，朝 -X 看向舞台）----
+# 说明：原实现所有镜头共用 loc=[0,410,170]，成片等同单机位直录。
+# 这里按景别给差异化机位，并在同景别多镜时左右交替（y 偏移 + rot 微偏）防跳轴。
+SIZE_RIG = {
+    "extreme wide": (0.0, 900.0, 420.0, -18.0, 52.0),
+    "wide":         (0.0, 410.0, 170.0, -9.8, 52.67),
+    "full":         (0.0, 380.0, 150.0, -8.0, 50.0),
+    "medium":       (120.0, 240.0, 165.0, -5.0, 45.0),
+    "medium close": (160.0, 190.0, 168.0, -3.0, 42.0),
+    "close":        (200.0, 120.0, 170.0, -2.0, 40.0),
+    "extreme close":(220.0, 80.0, 172.0, -1.0, 35.0),
+    "over shoulder":(150.0, 150.0, 160.0, -4.0, 42.0),
+}
+SIZE_ALIAS = {
+    "近景": "close", "特写": "close", "中景": "medium", "全景": "wide",
+    "远景": "wide", "大远景": "extreme wide", "中近景": "medium close",
+    "过肩": "over shoulder", "全身": "full",
+}
+# 景别基准时长（秒）：cut 未给 seconds 时兜底，替代写死 3.0
+SIZE_SEC = {
+    "extreme wide": 4.0, "wide": 3.5, "full": 3.0, "medium": 2.5,
+    "medium close": 2.2, "close": 2.0, "extreme close": 1.5,
+    "over shoulder": 2.2,
+}
+
+
+def _norm_size(size):
+    """任意景别写法 → SIZE_RIG 规范键（缺省 medium）。"""
+    if not size:
+        return "medium"
+    s = str(size).strip().lower()
+    if s in SIZE_RIG:
+        return s
+    for cn, en in SIZE_ALIAS.items():
+        if cn in str(size):
+            return en
+    return "medium"
+
+
+def _rig_for(size, cut_idx):
+    """按景别取机位；同景别多镜左右交替（跳轴防护）。返回 (loc, rot, fov)。"""
+    x, y, z, rx, fov = SIZE_RIG[_norm_size(size)]
+    if cut_idx % 2 == 1:      # 交替机位：左右偏移 + 微偏航，避免同框跳切
+        y -= 40.0
+        rx += 1.5
+    return [x, y, z], [rx, -90.0, 0.0], fov
+
+
 def adapt_script(script_json):
     """shuohao script.json → drama_front scenes（含 episode 级 hook/cliff 派生）。
 
@@ -116,7 +164,9 @@ def adapt_storyboard(storyboard, fps=30):
         for seg in episode.get("segments") or []:
             seg_id = seg.get("id", "E00-00")
             for i, cut in enumerate(seg.get("cuts") or []):
-                seconds = float(cut.get("seconds", 3.0))
+                # ②时长兜底：cut 未给 seconds 时按景别基准，替代写死 3.0
+                _sz = _norm_size(cut.get("size"))
+                seconds = float(cut.get("seconds") or SIZE_SEC.get(_sz, 3.0))
                 start_frame = int(round(clock * fps))
                 dur_frames = max(1, int(round(seconds * fps)))
                 movement = MOVEMENT_MAP.get(cut.get("camera", ""), "static")
@@ -132,19 +182,24 @@ def adapt_storyboard(storyboard, fps=30):
                     _summary(cut.get("shot"), 40))
                 if on_screen:
                     label += " | 出镜:" + ",".join(on_screen)
+                # ②机位：按景别差异化 + 交替防跳轴（原为写死单机位）
+                _loc, _rot, _fov = _rig_for(cut.get("size"), i)
                 shot = {
                     "shot_id": shot_id,
                     "label": label,
                     "camera": {
                         "label": "MV_Cam_%s" % (cut.get("size", "Wide")),
-                        "loc": [0.0, 410.0, 170.0],
-                        "rot": [-9.8, -90.0, 0.0],
-                        "fov": 52.67,
+                        "loc": _loc,
+                        "rot": _rot,
+                        "fov": _fov,
                         "movement": movement,
                     },
                     "cut_start": start_frame,
                     "cut_end": start_frame + dur_frames,
                 }
+                # ②出镜角色：原实现读了 on_screen 却未挂到 shot，下游绑演员拿不到
+                if on_screen:
+                    shot["characters"] = on_screen
                 if seg.get("set"):
                     # set_id（场景主键）→ set.asset 留给资产匹配填 /Game 路径
                     shot["set"] = {"asset": seg["set"]}
@@ -162,8 +217,15 @@ def build_episode(storyboard, script_json=None, default_map=None, fps=30):
     返回 (episode, errors)：errors 非空即编译失败（validate_episode 口径）。
     """
     shots, warnings = adapt_storyboard(storyboard, fps=fps)
+    # 集号优先用源契约的 episode_id / ep（如 E001），缺失才回退 source/DRAMA。
+    # 原实现只取 source，导致每集都退化成同一个 "DRAMA"，集号无法区分。
+    _src_ep = (storyboard.get("episodes") or [{}])[0]
+    _raw = (_src_ep.get("episode_id") or _src_ep.get("id")
+            or storyboard.get("episode_id"))
+    if not _raw and _src_ep.get("ep") is not None:
+        _raw = "E%03d" % _src_ep.get("ep") if str(_src_ep.get("ep")).isdigit() else str(_src_ep.get("ep"))
     episode_id = safe_episode_id(
-        storyboard.get("source") or
+        _raw or storyboard.get("source") or
         (script_json or {}).get("source") or "DRAMA")
     ep = {
         "episode_id": episode_id,
@@ -178,9 +240,21 @@ def build_episode(storyboard, script_json=None, default_map=None, fps=30):
 
 
 def safe_episode_id(title, fallback="DRAMA"):
-    """标题 → schema 合法的 episode_id（与 contract.drama_front 同口径）。"""
-    from contract.drama_front import safe_episode_id as _safe
-    return _safe(title, fallback)
+    """标题 → schema 合法的 episode_id（与 contract.drama_front 同口径）。
+
+    注：contract.drama_front 在部分检出中缺失，这里优先用官方实现，
+    缺失时降级到本地同口径实现（^[A-Za-z][A-Za-z0-9_-]*$），保证可跑。
+    """
+    try:
+        from contract.drama_front import safe_episode_id as _safe
+        return _safe(title, fallback)
+    except Exception:
+        import re as _re
+        t = _re.sub(r"[^A-Za-z0-9_-]", "", str(title or ""))
+        t = t[:48] or fallback
+        if t[:1].isdigit():
+            t = "E" + t
+        return t
 
 
 def load_json(path):
